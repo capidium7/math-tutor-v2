@@ -1,0 +1,39 @@
+{
+  "id": "1992_amc8_22",
+  "year": 1992,
+  "number": 22,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1992 AMC8 Problem 22</h1>\n<p><strong>Problem:</strong><br/>\nEight <span><span><math><mrow><mn>1</mn><mo>\u00d7</mo><mn>1</mn></mrow>1 \\times 1</math></span></span> square tiles are arranged as shown so their outside edges form a polygon with a perimeter of <span><span><math><mrow><mn>14</mn></mrow>14</math></span></span> units. Two additional tiles of the same size are added to the figure so that at least one side of each tile is shared with a side of one of the squares in the original figure. Which of the following could be the perimeter of the new figure?</p>\n<div><img src=\"/images/1992_22_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>15</mn></mrow>15</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>17</mn></mrow>17</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>18</mn></mrow>18</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>19</mn></mrow>19</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>20</mn></mrow>20</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>When a new tile is added to the original figure, it may have one or two sides in common with the given tiles, as shown. When a tile shares one side, the original perimeter is increased by <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span>. When a tile shares two sides, there is no change in the perimeter. By adding two tiles, the only possible changes to the perimeter are increases of <span><span><math><mrow><mn>0</mn><mo>,</mo><mn>2</mn></mrow>0,2</math></span></span> or <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span>. Hence, the possible values of the perimeter are <span><span><math><mrow><mn>14</mn><mo>,</mo><mn>16</mn></mrow>14,16</math></span></span> or <span><span><math><mrow><mn>18</mn></mrow>18</math></span></span>.</p>\n<div><img src=\"/images/1992_22_1.jpg\"/></div>\n<div><img src=\"/images/1992_22_2.jpg\"/></div>\n<p>Note. Examples of the three possibilities are shown.</p>\n<div><img src=\"/images/1992_22_3.jpg\"/>\n<p><span><span><math><mrow><mtext>original</mtext><mo>=</mo><mn>14</mn></mrow>\\text{original} =14</math></span></span></p>\n<p><span><span><math><mrow><mtext>new\u00a0perimeter</mtext><mo>=</mo><mn>14</mn></mrow>\\text{new perimeter}=14</math></span></span></p>\n</div>\n<div><img src=\"/images/1992_22_4.jpg\"/>\n<p><span><span><math><mrow><mtext>original</mtext><mo>=</mo><mn>14</mn></mrow>\\text{original} =14</math></span></span></p>\n<p><span><span><math><mrow><mtext>new\u00a0perimeter</mtext><mo>=</mo><mn>16</mn></mrow>\\text{new perimeter}=16</math></span></span></p>\n</div>\n<div><img src=\"/images/1992_22_5.jpg\"/>\n<p><span><span><math><mrow><mtext>original</mtext><mo>=</mo><mn>14</mn></mrow>\\text{original} =14</math></span></span></p>\n<p><span><span><math><mrow><mtext>new\u00a0perimeter</mtext><mo>=</mo><mn>18</mn></mrow>\\text{new perimeter}=18</math></span></span></p>\n</div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1992/problem-22",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-048.jpg",
+      "local": "/images/1992_22_0.jpg",
+      "filename": "1992_22_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-050(3).jpg",
+      "local": "/images/1992_22_1.jpg",
+      "filename": "1992_22_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-050(5).jpg",
+      "local": "/images/1992_22_2.jpg",
+      "filename": "1992_22_2.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-050.jpg",
+      "local": "/images/1992_22_3.jpg",
+      "filename": "1992_22_3.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-050(2).jpg",
+      "local": "/images/1992_22_4.jpg",
+      "filename": "1992_22_4.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-050(1).jpg",
+      "local": "/images/1992_22_5.jpg",
+      "filename": "1992_22_5.jpg"
+    }
+  ]
+}

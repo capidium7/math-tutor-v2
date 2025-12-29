@@ -1,0 +1,48 @@
+{
+  "id": "2004_amc8_12",
+  "metadata": {
+    "year": 2004,
+    "number": 12,
+    "url": "https://wiki.randommath.com/amc8/2004/problem-12"
+  },
+  "content": {
+    "question_html": "<p>Niki usually leaves her cell phone on. If her cell phone is on but she is not actually using it, the battery will last for $24$ hours. If she is using it constantly, the battery will last for only $3$ hours. Since the last recharge, her phone has been on $9$ hours, and during that time she has used it for $60$ minutes. If she doesn't talk any more but leaves the phone on, how many more hours will the battery last?</p><div><img src=\"/images/2004_12_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The phone has been used for $60$ minutes, or $1$ hour, to talk, during which time it has used $\\frac{1}{3}$ of the battery. In addition, the phone has been on for $8$ hours without talking, which used an additional $\\frac{8}{24}$ or $\\frac{1}{3}$ of the battery. Consequently, $\\frac{1}{3}+\\frac{1}{3}=\\frac{2}{3}$ of the battery has been used, meaning that $\\frac{1}{3}$ of the battery, or $\\frac{1}{3} \\times 24=8$ hours remain if Niki does not talk on her phone.</p>",
+      "<p>Niki's battery has $24$ hours of potential battery life. By talking for one hour, she uses $\\frac{1}{3} \\times 24=8$ hours of battery life. In addition, the phone is left on and unused for $8$ hours, using an additional $8$ hours. This leaves $24-8-8=8$ hours of battery life if the phone is on and unused.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-140(1).jpg",
+        "local": "/images/2004_12_0.jpg",
+        "filename": "2004_12_0.jpg"
+      }
+    ],
+    "options": [
+      "$7$",
+      "$8$",
+      "$11$",
+      "$14$",
+      "$15$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "distance_rate_time",
+      "tag_name": "Distance, Rate & Time"
+    }
+  ]
+}

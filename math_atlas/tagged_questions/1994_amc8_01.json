@@ -1,0 +1,33 @@
+{
+  "id": "1994_amc8_01",
+  "metadata": {
+    "year": 1994,
+    "number": 1,
+    "url": "https://wiki.randommath.com/amc8/1994/problem-1"
+  },
+  "content": {
+    "question_html": "<p>Which of the following is the largest?</p>",
+    "solutions": [
+      "<p>Express all the choices as fractions using their least common denominator:</p>\n<p>$$\\frac{1}{3}=\\frac{8}{24}, \\quad \\frac{1}{4}=\\frac{6}{24}, \\quad \\frac{3}{8}=\\frac{9}{24}, \\quad \\frac{5}{12}=\\frac{10}{24}, \\quad \\frac{7}{24}.$$</p><p>Thus, $\\frac{5}{12}$ is the largest.</p>",
+      "<p>Express each choice as a decimal:</p>\n<p>$$\\frac{1}{3}=0.333\\ldots, \\quad \\frac{1}{4}=0.25, \\quad \\frac{3}{8}=0.375, \\quad \\frac{5}{12}=0.41666\\ldots, \\quad \\frac{7}{24}=0.291666\\ldots$$</p><p>Thus, $\\frac{5}{12}$ is the largest.</p>",
+      "<p>All choices are less than $\\frac{1}{2}$, so the choice least distant from $\\frac{1}{2}$ will be the largest:</p>\n<p>$$\\begin{aligned}\n    &amp; \\text{Fraction: } &amp;&amp; \\frac{1}{3}, \\; \\frac{1}{4}, \\; \\frac{3}{8}, \\; \\frac{5}{12}, \\; \\frac{7}{24} \\\\\n    &amp; \\text{Distance from } \\frac{1}{2}: &amp;&amp; \\frac{1}{6}, \\; \\frac{1}{4}, \\; \\frac{1}{8}, \\; \\underline{\\frac{1}{12}}, \\; \\frac{5}{24}\n\\end{aligned}$$</p>"
+    ],
+    "images": [],
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{3}{8}$",
+      "$\\frac{5}{12}$",
+      "$\\frac{7}{24}$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

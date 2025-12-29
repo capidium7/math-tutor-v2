@@ -1,0 +1,38 @@
+{
+  "id": "2023_amc8_23",
+  "metadata": {
+    "year": 2023,
+    "number": 23,
+    "url": "https://wiki.randommath.com/amc8/2023/problem-23"
+  },
+  "question_html": "<p>Each square in a $3 \\times 3$ grid is randomly filled with one of the four gray-and-white tiles shown below on the right.</p>\n<div><img src=\"https://wiki.randommath.com/images/2023_23_0.jpg\"/></div>\n<p>What is the probability that the tiling will contain a large gray diamond in one of the smaller $2 \\times 2$ grids? Below is an example of such tiling.</p>\n<div><img src=\"https://wiki.randommath.com/images/2023_23_1.jpg\"/></div>",
+  "solutions": [
+    "<p>Observe that at most one large gray diamond can appear in a tiling. Because each of the $9$ squares is filled with $1$ of $4$ possible tiles, a total of $4^9$ tilings are possible. If a tiling has a $2 \\times 2$ gray diamond , then there are $4$ possible locations for the center of the diamond: any one of the $4$ corners of the center square. Once that location is determined, each of the remaining $5$ squares can be filled with any of the $4$ possible tiles, for a total of $4 \\cdot 4^5 = 4^6$ tilings. Therefore the probability that a tiling contains a $2 \\times 2$ gray diamond is</p>\n<p>$$\\frac{4^6}{4^9} = \\frac{1}{4^3} = \\frac{1}{64}.$$</p>",
+    "<p>If a tiling has a $2 \\times 2$ gray diamond the diamond must include the center tile, which will have one corner that is all gray.  The $3$ tiles adjacent to that corner must be oriented to match the gray color of the center tile. There is no restriction on the orientations of the other $5$ squares. Because each of the $3$ adjacent tiles has a probability of $\\frac{1}{4}$ of having the correct orientation, the probability that a tiling g contains a large gray diamond is $(\\frac{1}{4})^3 = \\frac{1}{64}$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2023_que_23.jpg",
+      "local": "/images/2023_23_0.jpg",
+      "filename": "2023_23_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2023_que_23_2.jpg",
+      "local": "/images/2023_23_1.jpg",
+      "filename": "2023_23_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2023_23.jpg",
+      "local": "/images/2023_23_2.jpg",
+      "filename": "2023_23_2.jpg"
+    }
+  ],
+  "options": [
+    "$\\frac{1}{1024}$",
+    "$\\frac{1}{256}$",
+    "$\\frac{1}{64}$",
+    "$\\frac{1}{16}$",
+    "$\\frac{1}{4}$"
+  ],
+  "correct_answer": "C"
+}

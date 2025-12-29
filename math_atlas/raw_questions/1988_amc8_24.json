@@ -1,0 +1,59 @@
+{
+  "id": "1988_amc8_24",
+  "year": 1988,
+  "number": 24,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1988 AMC8 Problem 24</h1>\n<p><strong>Problem:</strong><br/>\nThe square in the first diagram \"rolls\" clockwise around the fixed regular hexagon until it reaches the bottom. In which position will the solid triangle be in diagram <span><span><math><mrow><mn>4</mn><mo>?</mo></mrow>4?</math></span></span></p>\n<div><img src=\"/images/1988_24_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. </p><div><img src=\"/images/1988_24_1.jpg\"/></div><br/><div>\nB.</div><div><img src=\"/images/1988_24_2.jpg\"/></div><br/><div>\nC.</div><div><img src=\"/images/1988_24_3.jpg\"/></div><br/><div>\nD.</div><div><img src=\"/images/1988_24_4.jpg\"/></div><br/><div>\nE.</div><div><img src=\"/images/1988_24_5.jpg\"/></div><p></p>\n<p><strong>Solution:</strong></p>\n<div><img src=\"/images/1988_24_6.jpg\"/></div>\n<div><img src=\"/images/1988_24_7.jpg\"/></div>\n<div><img src=\"/images/1988_24_8.jpg\"/></div>\n<p>Keep track of the \"bottom\" side of the square in the first figure. In the fourth figure, it will appear on the left, so the solid triangle will be in the position shown in <span><span><math><mrow><mo>(</mo><mi>A</mi><mo>)</mo></mrow>(A)</math></span></span>.</p>\n<p><span><span><span><math><mrow><mtext>OR</mtext></mrow>\\textbf{OR}\n</math></span></span></span></p><div><img src=\"/images/1988_24_9.jpg\"/></div>\n<p>Each time the square \"rolls\" to the next edge of the hexagon, it turns through an angle of <span><span><math><mrow><mn>15</mn><msup><mn>0</mn><mo>\u2218</mo></msup></mrow>150^{\\circ}</math></span></span>. In going from the top to the bottom of the hexagon, the square makes three such turns for a total of <span><span><math><mrow><mn>3</mn><mo>(</mo><mn>150</mn><mo>)</mo><mo>=</mo><mn>45</mn><msup><mn>0</mn><mo>\u2218</mo></msup></mrow>3(150)=450^{\\circ}</math></span></span>. This <span><span><math><mrow><mn>45</mn><msup><mn>0</mn><mo>\u2218</mo></msup></mrow>450^{\\circ}</math></span></span> represents one complete revolution and <span><span><math><mrow><mn>1</mn><mi>/</mi><mn>4</mn></mrow>1 / 4</math></span></span> of a second revolution.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>A</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{A}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1988/problem-24",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/1988_amc8_24.jpg",
+      "local": "/images/1988_24_0.jpg",
+      "filename": "1988_24_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-023(1).jpg",
+      "local": "/images/1988_24_1.jpg",
+      "filename": "1988_24_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-023(6).jpg",
+      "local": "/images/1988_24_2.jpg",
+      "filename": "1988_24_2.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-023(8).jpg",
+      "local": "/images/1988_24_3.jpg",
+      "filename": "1988_24_3.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-023.jpg",
+      "local": "/images/1988_24_4.jpg",
+      "filename": "1988_24_4.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-023(3).jpg",
+      "local": "/images/1988_24_5.jpg",
+      "filename": "1988_24_5.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-024(1).jpg",
+      "local": "/images/1988_24_6.jpg",
+      "filename": "1988_24_6.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-024(3).jpg",
+      "local": "/images/1988_24_7.jpg",
+      "filename": "1988_24_7.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-024(4).jpg",
+      "local": "/images/1988_24_8.jpg",
+      "filename": "1988_24_8.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-024(2).jpg",
+      "local": "/images/1988_24_9.jpg",
+      "filename": "1988_24_9.jpg"
+    }
+  ]
+}

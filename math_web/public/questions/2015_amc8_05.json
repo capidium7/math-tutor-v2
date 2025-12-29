@@ -1,0 +1,37 @@
+{
+  "id": "2015_amc8_05",
+  "metadata": {
+    "year": 2015,
+    "number": 5,
+    "url": "https://wiki.randommath.com/amc8/2015/problem-5"
+  },
+  "content": {
+    "question_html": "<p>Billy's basketball team scored the following points over the course of the first $11$ games of the season:</p><p>$42, 47, 53, 53, 58, 58, 58, 61, 64, 65, 73.$</p><p>If his team scores $40$ in the $12$th game, which of the following statistics will show an increase?</p><div><img src=\"/images/2015_05_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The range is the high score minus the low score, so the range changes from $31$ to $33$. The range is the only listed statistic that will increase. Because $40$ is the lowest score for the season, it will cause the mean to decrease. The median value of the first $11$ games is the $6$th highest score, or $58$. The median value of the first $12$ games will be the average of the $6$th highest and $7$th highest scores, or $\\frac{58+58}{2}=58$, so no change will occur in the median. Similarly, the score that occurs most frequently in either situation is $58$, so the mode will not change. The mid-range is the average of the highest score and the lowest score. The mid-range of the first $11$ games is $\\frac{73+42}{2}=57.5$. The mid-range of the first $12$ games is $56.5$, a decrease from $57.5$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-237.jpg",
+        "local": "/images/2015_05_0.jpg",
+        "filename": "2015_05_0.jpg"
+      }
+    ],
+    "options": [
+      "range",
+      "median",
+      "mean",
+      "mode",
+      "mid-range"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    }
+  ]
+}

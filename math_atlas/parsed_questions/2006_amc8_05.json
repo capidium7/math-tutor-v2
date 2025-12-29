@@ -1,0 +1,32 @@
+{
+  "id": "2006_amc8_05",
+  "metadata": {
+    "year": 2006,
+    "number": 5,
+    "url": "https://wiki.randommath.com/amc8/2006/problem-5"
+  },
+  "question_html": "<p>Points $A, B, C$ and $D$ are midpoints of the sides of the larger square. If the larger square has area $60$, what is the area of the smaller square?</p><div><img src=\"/images/2006_05_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Divide the larger square into $8$ congruent triangles, as shown, $4$ of which make up the smaller square.</p><div><img src=\"/images/2006_05_1.jpg\"/></div><p>The area of the smaller square is $\\frac{4}{8}$ or $\\frac{1}{2}$ of the area of the larger square, so the area of the smaller square is equal to $30$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-155(2).jpg",
+      "local": "/images/2006_05_0.jpg",
+      "filename": "2006_05_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-150.jpg",
+      "local": "/images/2006_05_1.jpg",
+      "filename": "2006_05_1.jpg"
+    }
+  ],
+  "options": [
+    "$15$",
+    "$20$",
+    "$24$",
+    "$30$",
+    "$40$"
+  ],
+  "correct_answer": "D"
+}

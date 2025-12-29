@@ -1,0 +1,27 @@
+{
+  "id": "2012_amc8_05",
+  "metadata": {
+    "year": 2012,
+    "number": 5,
+    "url": "https://wiki.randommath.com/amc8/2012/problem-5"
+  },
+  "question_html": "<p>In the diagram, all angles are right angles and the lengths of the sides are given in centimeters. Note the diagram is not drawn to scale. What is $X$, in centimeters?</p>\n<div><img src=\"/images/2012_05_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The vertical sides on the left add up to $5+X$ while the vertical sides on the right add up to $10$. Therefore $X=5$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-212(1).jpg",
+      "local": "/images/2012_05_0.jpg",
+      "filename": "2012_05_0.jpg"
+    }
+  ],
+  "options": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$4$",
+    "$5$"
+  ],
+  "correct_answer": "E"
+}

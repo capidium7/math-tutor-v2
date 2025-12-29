@@ -1,0 +1,32 @@
+{
+  "id": "2009_amc8_25",
+  "metadata": {
+    "year": 2009,
+    "number": 25,
+    "url": "https://wiki.randommath.com/amc8/2009/problem-25"
+  },
+  "question_html": "<p>A one-cubic-foot cube is cut into four pieces by three cuts parallel to the top face of the cube. The first cut is $\\frac{1}{2}$ foot from the top face. The second cut is $\\frac{1}{3}$ foot below the first cut, and the third cut is $\\frac{1}{17}$ foot below the second cut. From the top to the bottom the pieces are labeled $A, B, C$ and $D$.</p>\n<div><img src=\"/images/2009_25_0.jpg\"/></div>\n<p>The pieces are then glued together end to end in the order $C, B, A, D$ to make a long solid as shown below. What is the total surface area of this solid in square feet?</p>\n<div><img src=\"/images/2009_25_1.jpg\"/></div>",
+  "solutions": [
+    "<p>Looking from either end, the visible area totals $\\frac{1}{2}$ square foot because piece $A$ measures $\\frac{1}{2} \times 1=\\frac{1}{2} \\text{ ft}^{2}$, and the other pieces decrease in height from that piece. The two side views each show four blocks that can stack to a unit cube. So the area as seen from each side is $1 \\text{ ft}^{2}$. Finally, the top and bottom views each show four unit squares. So the top and bottom view each contribute $4 \\text{ ft}^{2}$ to the area. Summing, the total surface area is</p><p>$$\\frac{1}{2}+\\frac{1}{2}+1+1+4+4=11 \\text{ square feet}.$$</p><p>CHALLENGE: Suppose the cuts are $\\frac{1}{2}, \\frac{1}{4}$ and $\\frac{1}{8}$. Does this change the solution?</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-188(1).jpg",
+      "local": "/images/2009_25_0.jpg",
+      "filename": "2009_25_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-188.jpg",
+      "local": "/images/2009_25_1.jpg",
+      "filename": "2009_25_1.jpg"
+    }
+  ],
+  "options": [
+    "$6$",
+    "$7$",
+    "$\\frac{419}{51}$",
+    "$\\frac{158}{17}$",
+    "$11$"
+  ],
+  "correct_answer": "E"
+}

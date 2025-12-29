@@ -1,0 +1,22 @@
+{
+  "id": "1994_amc8_09",
+  "metadata": {
+    "year": 1994,
+    "number": 9,
+    "url": "https://wiki.randommath.com/amc8/1994/problem-9"
+  },
+  "question_html": "<p>A shopper buys a <span>$</span>100 coat on sale for $20\\%$ off. An additional <span>$</span>5 is taken off the sale price by using a discount coupon. A sales tax of $8\\%$ is paid on the final selling price. The total amount the shopper pays for the coat is</p>",
+  "solutions": [
+    "<p>The $20\\%$ discount lowers the price to <span>$</span>80.</p>\n<p>Then the <span>$</span>5 coupon reduces the price to <span>$</span>75.</p>\n<p>The sales tax is $8\\%$ of <span>$</span>75, or $0.08 \\times <span>$</span>75 = <span>$</span>6$.</p>\n<p>Thus, the final cost is $<span>$</span>75 + <span>$</span>6 = <span>$</span>81.00$.</p>",
+    "<p>The discounted price is $0.8(<span>$</span>100) - <span>$</span>5 = <span>$</span>75$.</p>\n<p>The final price with tax is $1.08(<span>$</span>75) = <span>$</span>81.00$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "<span>$</span>81.00",
+    "<span>$</span>81.40",
+    "<span>$</span>82.00",
+    "<span>$</span>82.08",
+    "<span>$</span>82.40"
+  ],
+  "correct_answer": "A"
+}

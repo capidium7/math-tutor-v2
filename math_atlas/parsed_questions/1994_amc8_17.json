@@ -1,0 +1,22 @@
+{
+  "id": "1994_amc8_17",
+  "metadata": {
+    "year": 1994,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/1994/problem-17"
+  },
+  "question_html": "<p>Pauline Bunyan can shovel snow at the rate of $20$ cubic yards for the first hour, $19$ cubic yards for the second, $18$ for the third, etc., always shoveling one cubic yard less per hour than the previous hour. If her driveway is $4$ yards wide, $10$ yards long, and covered with snow $3$ yards deep, then the number of hours it will take her to shovel it clean is closest to</p>",
+  "solutions": [
+    "<p>The volume of the snow on the driveway is $4 \\times 10 \\times 3 = 120$ cubic yards. Adding the rates for $7$ consecutive hours yields $20+19+18+17+16+15+14=119$, while $8$ consecutive hours yields $20+19+18+17+16+15+14+13=132$. The $7$-hour solution is closest to $120$ cubic yards.</p>",
+    "<p>The volume of the snow on the driveway is $4 \\times 10 \\times 3 = 120$ cubic yards. Computing the amount left after each hour, we have:</p><p>$$ \n    \\begin{aligned}\n    120 - 20 = 100, \\quad 100 - 19 = 81, \\quad 81 - 18 = 63, \\quad 63 - 17 &amp;= 46, \\\\\n    46 - 16 = 30, \\quad 30 - 15 = 15, \\quad 15 - 14 = 1, \\quad 1 - 13 &amp;= -12.\n\\end{aligned}\n$$</p><p>Since $1$ is closer to zero than is $-12$, the $7$-hour solution is closest to $120$ cubic yards.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$4$",
+    "$5$",
+    "$6$",
+    "$7$",
+    "$12$"
+  ],
+  "correct_answer": "D"
+}

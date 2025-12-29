@@ -1,0 +1,36 @@
+{
+  "id": "2024_amc8_05",
+  "metadata": {
+    "year": 2024,
+    "number": 5,
+    "url": "https://wiki.randommath.com/amc8/2024/problem-5"
+  },
+  "content": {
+    "question_html": "<p>Aaliyah rolls two standard $6$-sided dice. She notices that the product of the two numbers rolled is a multiple of $6$. Which of the following integers cannot be the sum of the two numbers?</p>",
+    "solutions": [
+      "<p>We can draw a $2 \\times 2$ chart of possible rolls. We can simply list down all possible combinations of the two rolls:</p><p>$(1, 6), (2, 3), (2, 6), (3, 6), (4, 6), (5, 6), (6, 6)$</p><p>Respectively, the sums would be:</p><p>$7, 5, 8, 9, 10, 11, 12.$</p><p>Among the choices, only $6$ is not a possible sum.</p><p>Thus, $B$ is the correct answer.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$5$",
+      "$6$",
+      "$7$",
+      "$8$",
+      "$9$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "divisibility_remainders",
+      "tag_name": "Divisibility & Remainders"
+    }
+  ]
+}

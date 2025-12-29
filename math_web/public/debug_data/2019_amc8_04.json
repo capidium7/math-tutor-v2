@@ -1,0 +1,33 @@
+{
+  "id": "2019_amc8_04",
+  "metadata": {
+    "year": 2019,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/2019/problem-4"
+  },
+  "question_html": "<p>Quadrilateral $ABCD$ is a rhombus with a perimeter of $52$ meters. The length of diagonal $\\overline{AC}$ is $24$ meters. What is the area in square meters of rhombus $ABCD$?</p><div><img src=\"/images/2019_04_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Let $M$ be the midpoint of $\\overline{AC}$. Then $AM = 12$. Because the diagonals of a rhombus are perpendicular and bisect each other, $\\overline{BM}$ is perpendicular to $\\overline{AC}$. Because all four sides of a rhombus have the same length, $AB = \\frac{52}{4} = 13$. By the Pythagorean Theorem, $BM = \\sqrt{13^2 - 12^2} = 5$. The area of $\\triangle ABM$ is $\\frac{1}{2} \\cdot 12 \\cdot 5 = 30$ square meters. Thus the area of rhombus $ABCD$ is $4 \\cdot 30 = 120$ square meters.</p><div><img src=\"/images/2019_04_1.jpg\"/></div>",
+    "<p>As above, $BM = 5$, so $BD = 10$. The area of a rhombus is one-half the product of the lengths of the diagonals. The area of $ABCD$ is therefore $\\frac{1}{2}\\cdot24\\cdot10= 120$ square meters.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2019_q4.jpg",
+      "local": "/images/2019_04_0.jpg",
+      "filename": "2019_04_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2019_4.jpg",
+      "local": "/images/2019_04_1.jpg",
+      "filename": "2019_04_1.jpg"
+    }
+  ],
+  "options": [
+    "$60$",
+    "$90$",
+    "$105$",
+    "$120$",
+    "$144$"
+  ],
+  "correct_answer": "D"
+}

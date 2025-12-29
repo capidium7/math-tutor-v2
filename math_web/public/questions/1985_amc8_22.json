@@ -1,0 +1,41 @@
+{
+  "id": "1985_amc8_22",
+  "metadata": {
+    "year": 1985,
+    "number": 22,
+    "url": "https://wiki.randommath.com/amc8/1985/problem-22"
+  },
+  "content": {
+    "question_html": "<p>Assume every $7$-digit whole number is a possible telephone number except those which begin with $0$ or $1$. What fraction of telephone numbers begin with $9$ and end with $0$?</p>",
+    "solutions": [
+      "<p>There are $10$ digits. Excluding $0$ and $1$ leaves $8$ digits. Thus $\\frac{1}{8}$ of all telephone numbers begin with $9$. Of these, $\\frac{1}{10}$ end with $0$ giving $\\frac{1}{8} \\times \\frac{1}{10}=\\frac{1}{80}$ which begin with $9$ and end with $0$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$\\frac{1}{63}$",
+      "$\\frac{1}{80}$",
+      "$\\frac{1}{81}$",
+      "$\\frac{1}{90}$",
+      "$\\frac{1}{100}$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "probability",
+      "tag_name": "Probability"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "digits_place_value",
+      "tag_name": "Digits & Place Value"
+    }
+  ]
+}

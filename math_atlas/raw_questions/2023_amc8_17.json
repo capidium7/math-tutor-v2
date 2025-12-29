@@ -1,0 +1,24 @@
+{
+  "id": "2023_amc8_17",
+  "year": 2023,
+  "number": 17,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2023 AMC8 Problem 17</h1>\n<p><strong>Problem:</strong><br/>\nA regular octahedron has eight equilateral triangle face with four faces meeting at each vertex. Jun will make the regular octahedron shown in the figure by folding the piece of paper below. Which number face will end up to the right of the shaded region <span><span><math><mrow><mi>Q</mi><mo>?</mo></mrow>Q?</math></span></span></p>\n<div><img src=\"/images/2023_17_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span><br/><br/>\nB. <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span><br/><br/>\nC. <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span><br/><br/>\nD. <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span><br/><br/>\nE. <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span><br/></p>\n<p><strong>Solution:</strong></p>\n<p>The left figure shows that the four faces in the top half of the octahedron must be <span><span><math><mrow><mi>Q</mi><mo>,</mo><mn>6</mn><mo>,</mo><mn>7</mn></mrow>Q, 6, 7</math></span></span>, and the unknown face. Note that each vertex of the octahedron belongs to exactly four faces. The figure shows that the four faces <span><span><math><mrow><mn>2</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>4</mn></mrow>2, 3, 4</math></span></span>, and <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> all meet at a vertex. Since this vertex cannot be part of <span><span><math><mrow><mi>Q</mi><mo>,</mo><mn>6</mn><mo>,</mo><mn>7</mn></mrow>Q, 6, 7</math></span></span>, or the unknown face, it is the vertex at the bottom of the octahedron and the faces <span><span><math><mrow><mn>2</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>4</mn></mrow>2, 3, 4</math></span></span>, and <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> are the four faces in the bottom half of the octahedron. By elimination, the remaining face <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span> is in the top half of the octahedron and must end up to the right of <span><span><math><mrow><mi>Q</mi></mrow>Q</math></span></span>. The front and back views of the folded octahedron are shown below.</p>\n<div><img src=\"/images/2023_17_1.jpg\"/></div>\n<p><span><span><span><math><mrow><mi>O</mi><mi>R</mi></mrow>OR\n</math></span></span></span></p><div><img src=\"/images/2023_17_2.jpg\"/></div>\n<p>The top edge of face <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> will meet the left edge of face <span><span><math><mrow><mn>7</mn></mrow>7</math></span></span>, the top edge of face <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span> will meet the right edge of face <span><span><math><mrow><mn>7</mn></mrow>7</math></span></span>, and the left edge of face <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span> will meet the right edge of <span><span><math><mrow><mi>Q</mi></mrow>Q</math></span></span>, so face <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span> will end up to the right of <span><span><math><mrow><mi>Q</mi></mrow>Q</math></span></span>.</p>\n<p>To complete the octahedron, the right edge of face <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> will meet the bottom edge of face <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span>, and the left edge of face <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> will meet the bottom edge of <span><span><math><mrow><mi>Q</mi></mrow>Q</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>A</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{A}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2023/problem-17",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2023_que_17.jpg",
+      "local": "/images/2023_17_0.jpg",
+      "filename": "2023_17_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2023_17_1.jpg",
+      "local": "/images/2023_17_1.jpg",
+      "filename": "2023_17_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2023_17_2.jpg",
+      "local": "/images/2023_17_2.jpg",
+      "filename": "2023_17_2.jpg"
+    }
+  ]
+}

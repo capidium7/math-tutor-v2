@@ -1,0 +1,14 @@
+{
+  "id": "2018_amc8_23",
+  "year": 2018,
+  "number": 23,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2018 AMC8 Problem 23</h1>\n<h1><a>\u00b6</a> nan</h1>\n<p><strong>Problem:</strong><br/>\nFrom a regular octagon, a triangle is formed by connecting three randomly chosen vertices of the octagon. What is the probability that at least one of the sides of the triangle is also a side of the octagon?</p>\n<div><img src=\"/images/2018_23_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mstyle><mfrac><mn>2</mn><mn>7</mn></mfrac></mstyle></mrow>\\dfrac{2}{7}</math></span></span><br/></p>\n<p>B. <span><span><math><mrow><mstyle><mfrac><mn>5</mn><mn>42</mn></mfrac></mstyle></mrow>\\dfrac{5}{42}</math></span></span><br/></p>\n<p>C. <span><span><math><mrow><mstyle><mfrac><mn>11</mn><mn>14</mn></mfrac></mstyle></mrow>\\dfrac{11}{14}</math></span></span><br/></p>\n<p>D. <span><span><math><mrow><mstyle><mfrac><mn>5</mn><mn>7</mn></mfrac></mstyle></mrow>\\dfrac{5}{7}</math></span></span><br/></p>\n<p>E. <span><span><math><mrow><mstyle><mfrac><mn>6</mn><mn>7</mn></mfrac></mstyle></mrow>\\dfrac{6}{7}</math></span></span><br/></p>\n<p><strong>Solution:</strong></p>\n<p>For each side of the octagon, there are <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> triangles containing that side. Because the <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span> triangles containing two adjacent sides of the octagon are counted twice, there are a total of <span><span><math><mrow><mn>8</mn><mo>\u22c5</mo><mn>6</mn><mo>\u2212</mo><mn>8</mn><mo>=</mo><mn>40</mn></mrow>8\\cdot6 - 8 = 40</math></span></span> triangles sharing a side with the octagon. The total number of triangles that can be formed from the eight vertices is <span><span><math><mrow><mstyle><mfrac><mrow><mn>8</mn><mo>\u22c5</mo><mn>7</mn><mo>\u22c5</mo><mn>6</mn></mrow><mrow><mn>3</mn><mo>!</mo></mrow></mfrac></mstyle><mo>=</mo><mn>56</mn></mrow>\\dfrac{8\\cdot7\\cdot6}{3!} = 56</math></span></span>, so the probability is <span><span><math><mrow><mstyle><mfrac><mn>40</mn><mn>56</mn></mfrac></mstyle></mrow>\\dfrac{40}{56}</math></span></span> = <span><span><math><mrow><mstyle><mfrac><mn>5</mn><mn>7</mn></mfrac></mstyle></mrow>\\dfrac{5}{7}</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>D</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{D}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2018/problem-23",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2018_que_23.jpg",
+      "local": "/images/2018_23_0.jpg",
+      "filename": "2018_23_0.jpg"
+    }
+  ]
+}

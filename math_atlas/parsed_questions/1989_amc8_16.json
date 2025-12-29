@@ -1,0 +1,21 @@
+{
+  "id": "1989_amc8_16",
+  "metadata": {
+    "year": 1989,
+    "number": 16,
+    "url": "https://wiki.randommath.com/amc8/1989/problem-16"
+  },
+  "question_html": "<p>In how many ways can $47$ be written as the sum of two primes?</p>",
+  "solutions": [
+    "<p>It is not possible to write $47$ as the sum of two primes. When $47$ is written as the sum of two whole numbers, one must be even and the other odd. Since $2$ is the only even prime, there is only one case to consider. In that case, the other summand must be $45$ which is not a prime since it has a factor of $5$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$0$",
+    "$1$",
+    "$2$",
+    "$3$",
+    "more than $3$"
+  ],
+  "correct_answer": "A"
+}

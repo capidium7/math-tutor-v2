@@ -1,0 +1,67 @@
+{
+  "id": "1994_amc8_18",
+  "metadata": {
+    "year": 1994,
+    "number": 18,
+    "url": "https://wiki.randommath.com/amc8/1994/problem-18"
+  },
+  "content": {
+    "question_html": "<p>Mike leaves home and drives slowly east through city traffic. When he reaches the highway he drives east more rapidly until he reaches the shopping mall where he stops. He shops at the mall for an hour. Mike returns home by the same route as he came, driving west rapidly along the highway and then slowly through city traffic. Each graph shows the distance from home on the vertical axis versus the time elapsed since leaving home on the horizontal axis. Which graph is the best representation of Mike's trip?</p>",
+    "solutions": [
+      "<p>Both graphs $(A)$ and $(B)$ show a flat segment indicating no change in distance, or a stop. Graph $(A)$ shows a constant change in distance indicating a constant rate of driving before and after the stop. Graph $(B)$ shows a slow change in distance (shallow graph) followed by a more rapid change in distance (steep graph) indicating a slower rate followed by a faster rate of driving before the stop. After the stop, it shows a faster rate of driving followed by a slower rate. Thus, graph $(B)$ corresponds to Mike's trip.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-063(4).jpg",
+        "local": "/images/1994_18_0.jpg",
+        "filename": "1994_18_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-063(3).jpg",
+        "local": "/images/1994_18_1.jpg",
+        "filename": "1994_18_1.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-063(1).jpg",
+        "local": "/images/1994_18_2.jpg",
+        "filename": "1994_18_2.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-063(5).jpg",
+        "local": "/images/1994_18_3.jpg",
+        "filename": "1994_18_3.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-063.jpg",
+        "local": "/images/1994_18_4.jpg",
+        "filename": "1994_18_4.jpg"
+      }
+    ],
+    "options": [
+      "<img src=\"/images/1994_18_0.jpg\"/>",
+      "<img src=\"/images/1994_18_1.jpg\"/>",
+      "<img src=\"/images/1994_18_2.jpg\"/>",
+      "<img src=\"/images/1994_18_3.jpg\"/>",
+      "<img src=\"/images/1994_18_4.jpg\"/>"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "distance_rate_time",
+      "tag_name": "Distance, Rate & Time"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "coordinate_geometry",
+      "tag_name": "Coordinate Geometry"
+    }
+  ]
+}

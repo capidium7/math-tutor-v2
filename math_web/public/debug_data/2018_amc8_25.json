@@ -1,0 +1,21 @@
+{
+  "id": "2018_amc8_25",
+  "metadata": {
+    "year": 2018,
+    "number": 25,
+    "url": "https://wiki.randommath.com/amc8/2018/problem-25"
+  },
+  "question_html": "<p>How many perfect cubes lie between $2^8 + 1$ and $2^{18} + 1$, inclusive?</p>",
+  "solutions": [
+    "<p>Note that $2^8 + 1 = 257$ and that $216 = 6^3 &lt; 257 &lt; 7^3 = 343$. Also note that $2^{18} = (2^6)^3 = 64^3$, so the perfect cube that is closest to and less than $2^{18} + 1$ is $64^3$. Thus the numbers $7^3, 8^3, \\dots, 63^3, 64^3$ are precisely the perfect cubes that lie between the two given numbers, and so there are $64-6 = 58$ of these perfect cubes.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$4$",
+    "$9$",
+    "$10$",
+    "$57$",
+    "$58$"
+  ],
+  "correct_answer": "E"
+}

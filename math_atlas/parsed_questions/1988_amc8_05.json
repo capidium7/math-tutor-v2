@@ -1,0 +1,28 @@
+{
+  "id": "1988_amc8_05",
+  "metadata": {
+    "year": 1988,
+    "number": 5,
+    "url": "https://wiki.randommath.com/amc8/1988/problem-5"
+  },
+  "question_html": "<p>If $\\angle \\mathrm{CBD}$ is a right angle, then this protractor indicates that the measure of $\\angle \\mathrm{ABC}$ is approximately</p><div><img src=\"/images/1988_05_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Since $\\angle \\mathrm{CBD}$ is a right angle, side $\\mathrm{BC}$ must cross the protractor at $70^{\\circ}$. Thus the measure of $\\angle \\mathrm{ABC}$ is $70^{\\circ}-20^{\\circ}=50^{\\circ}$.</p>",
+    "<p>$\\angle \\mathrm{ABC}$ = $\\angle \\mathrm{ABD}-\\angle \\mathrm{CBD}$ = $(\\angle \\mathrm{OBD}-\\angle \\mathrm{OBA})-\\angle \\mathrm{CBD} = \\left(160^{\\circ}-20^{\\circ}\\right)-90^{\\circ}$ = $50^{\\circ}$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-020.jpg",
+      "local": "/images/1988_05_0.jpg",
+      "filename": "1988_05_0.jpg"
+    }
+  ],
+  "options": [
+    "$20^{\\circ}$",
+    "$40^{\\circ}$",
+    "$50^{\\circ}$",
+    "$70^{\\circ}$",
+    "$120^{\\circ}$"
+  ],
+  "correct_answer": "C"
+}

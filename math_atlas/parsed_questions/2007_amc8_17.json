@@ -1,0 +1,27 @@
+{
+  "id": "2007_amc8_17",
+  "metadata": {
+    "year": 2007,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/2007/problem-17"
+  },
+  "question_html": "A mixture of $30$ liters of paint is $25\\%$ red tint, $30\\%$ yellow tint and $45\\%$ water. Five liters of yellow tint are added to the original mixture. What is the percent of yellow tint in the new mixture?<div><img src=\"/images/2007_17_0.jpg\"/></div>",
+  "solutions": [
+    "<p>There are $0.30(30) = 9$ liters of yellow tint in the original $30$-liter mixture. After adding $5$ liters of yellow tint, $14$ of the $35$ liters of the new mixture are yellow tint. The percent of yellow tint in the new mixture is $100 \\times \\frac{14}{35} = 100 \\times \\frac{2}{5}$ or $40\\%$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-167(2).jpg",
+      "local": "/images/2007_17_0.jpg",
+      "filename": "2007_17_0.jpg"
+    }
+  ],
+  "options": [
+    "$25$",
+    "$35$",
+    "$40$",
+    "$45$",
+    "$50$"
+  ],
+  "correct_answer": "C"
+}

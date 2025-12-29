@@ -1,0 +1,32 @@
+{
+  "id": "2012_amc8_24",
+  "metadata": {
+    "year": 2012,
+    "number": 24,
+    "url": "https://wiki.randommath.com/amc8/2012/problem-24"
+  },
+  "question_html": "<p>A circle of radius $2$ is cut into four congruent arcs. The four arcs are joined to form the star figure shown. What is the ratio of the area of the star figure to the area of the original circle?</p><div><img src=\"/images/2012_24_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Translate the star into the circle so that the points of the star coincide with the points on the circle. Construct four segments connecting the consecutive points of the circle and the star, creating a square concentric to the circle.</p><p>The area of the circle is $\\pi(2)^{2}=4 \\pi$. The square is made up of four congruent right triangles with area $\\frac{1}{2}(2 \\times 2)=2$, so the area of the square is $4 \\times 2=8$. The area inside the circle but outside the square is $4 \\pi-8$.</p><p>This is also the area inside the square but outside the star. So, the area of the star is $8-(4 \\pi-8)=16-4 \\pi$. The ratio of the area of the star figure to the area of the original circle is $\\frac{16-4 \\pi}{4 \\pi}=\\frac{4-\\pi}{\\pi}$.</p><div><img src=\"/images/2012_24_1.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-215(1).jpg",
+      "local": "/images/2012_24_0.jpg",
+      "filename": "2012_24_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2012_amc8_24.jpg",
+      "local": "/images/2012_24_1.jpg",
+      "filename": "2012_24_1.jpg"
+    }
+  ],
+  "options": [
+    "$\\frac{4-\\pi}{\\pi}$",
+    "$\\frac{1}{\\pi}$",
+    "$\\frac{\\sqrt{2}}{\\pi}$",
+    "$\\frac{\\pi-1}{\\pi}$",
+    "$\\frac{3}{\\pi}$"
+  ],
+  "correct_answer": "A"
+}

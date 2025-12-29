@@ -1,0 +1,34 @@
+{
+  "id": "1985_amc8_04",
+  "metadata": {
+    "year": 1985,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/1985/problem-4"
+  },
+  "question_html": "<p>The area of polygon $ABCDEF$, In square units, is</p><div><img src=\"/images/1985_04_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The area is greater than $6 \\times 5=30$ and less than $6 \\times 9=54$ so $(C)$ must be correct.</p>",
+    "<p>Extending $FE$ partitions the polygon into a rectangle and a square whose areas are $30$ and $16$ respectively.</p>",
+    "<div><img src=\"/images/1985_04_1.jpg\"/></div><p>Extending $AF$ and $DC$ to form the large rectangle shows that area is $(6 \\times 9)-(4 \\times 2)=54-8=46$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-002.jpg",
+      "local": "/images/1985_04_0.jpg",
+      "filename": "1985_04_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-002(1).jpg",
+      "local": "/images/1985_04_1.jpg",
+      "filename": "1985_04_1.jpg"
+    }
+  ],
+  "options": [
+    "$24$",
+    "$30$",
+    "$46$",
+    "$66$",
+    "$74$"
+  ],
+  "correct_answer": "C"
+}

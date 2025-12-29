@@ -1,0 +1,33 @@
+{
+  "id": "2014_amc8_11",
+  "metadata": {
+    "year": 2014,
+    "number": 11,
+    "url": "https://wiki.randommath.com/amc8/2014/problem-11"
+  },
+  "question_html": "<p>Jack wants to bike from his house to Jill's house, which is located three blocks east and two blocks north of Jack's house. After biking each block, Jack can continue either east or north, but he needs to avoid a dangerous intersection one block east and one block north of his house. In how many ways can he reach Jill's house by biking a total of five blocks?</p>",
+  "solutions": [
+    "<p>Let $E$ represent traveling a block east and $N$ represent traveling a block north. To avoid the dangerous intersection the first two blocks must be $EE$ or $NN$. So there $4$ possible paths: $EEENN, EENEN, EENNE$, and $NNEEE$.</p><div><img src=\"/images/2014_11_0.jpg\"/></div>",
+    "<p>In the following diagram, the numbers indicate the number of ways to get to each of the intersections. In each case, the number of ways to get to any particular intersection is the sum of the numbers of ways to get to any of the intersections leading directly to it. Thus, there are four paths to Jill's house, avoiding the dangerous intersection.</p><div><img src=\"/images/2014_11_1.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-199.jpg",
+      "local": "/images/2014_11_0.jpg",
+      "filename": "2014_11_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-200(1).jpg",
+      "local": "/images/2014_11_1.jpg",
+      "filename": "2014_11_1.jpg"
+    }
+  ],
+  "options": [
+    "$4$",
+    "$5$",
+    "$6$",
+    "$8$",
+    "$10$"
+  ],
+  "correct_answer": "A"
+}

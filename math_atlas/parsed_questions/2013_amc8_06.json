@@ -1,0 +1,27 @@
+{
+  "id": "2013_amc8_06",
+  "metadata": {
+    "year": 2013,
+    "number": 6,
+    "url": "https://wiki.randommath.com/amc8/2013/problem-6"
+  },
+  "question_html": "<p>The number in each box below is the product of the numbers in the two boxes that touch it in the row above. For example, $30=6 \\times 5$. What is the missing number in the top row?</p><div><img src=\"/images/2013_06_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The product of the two numbers in the second row is $600$, so the missing number in that row is $\\frac{600}{30}=20$. The product of $5$ with the missing number in the top row is $20$, so the missing number in the top row is $\\frac{20}{5}=4$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-218(1).jpg",
+      "local": "/images/2013_06_0.jpg",
+      "filename": "2013_06_0.jpg"
+    }
+  ],
+  "options": [
+    "$2$",
+    "$3$",
+    "$4$",
+    "$5$",
+    "$6$"
+  ],
+  "correct_answer": "C"
+}

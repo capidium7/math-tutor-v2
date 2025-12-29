@@ -1,0 +1,21 @@
+{
+  "id": "2005_amc8_08",
+  "metadata": {
+    "year": 2005,
+    "number": 8,
+    "url": "https://wiki.randommath.com/amc8/2005/problem-8"
+  },
+  "question_html": "<p>Suppose $m$ and $n$ are positive odd integers. Which of the following must also be an odd integer?</p>",
+  "solutions": [
+    "<p>To check the possible answers, choose the easiest odd numbers for $m$ and $n$. If $m=n=1$, then</p>\n<p>$$m+3n=4, \\quad 3m-n=2, \\quad 3m^{2}+3n^{2}=6, \\quad (mn+3)^{2}=16 \\text{ and } 3mn=3.$$</p><p>This shows that $(A)$, $(B)$, $(C)$ and $(D)$ can be even when $m$ and $n$ are odd. On the other hand, because the product of odd integers is always odd, $3mn$ is always odd if $m$ and $n$ are odd.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$m+3n$",
+    "$3m-n$",
+    "$3m^{2}+3n^{2}$",
+    "$(nm+3)^{2}$",
+    "$3mn$"
+  ],
+  "correct_answer": "E"
+}

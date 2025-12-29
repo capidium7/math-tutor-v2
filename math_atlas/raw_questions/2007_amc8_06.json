@@ -1,0 +1,14 @@
+{
+  "id": "2007_amc8_06",
+  "year": 2007,
+  "number": 6,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2007 AMC8 Problem 6</h1>\n<p><strong>Problem:</strong><br/>\nThe average cost of a long-distance call in the USA in <span><span><math><mrow><mn>1985</mn></mrow>1985</math></span></span> was <span><span><math><mrow><mn>41</mn></mrow>41</math></span></span> cents per minute, and the average cost of a long-distance call in the USA in <span><span><math><mrow><mn>2005</mn></mrow>2005</math></span></span>was <span><span><math><mrow><mn>7</mn></mrow>7</math></span></span> cents per minute. Find the approximate percent decrease in the cost per minute of a longdistance call.</p>\n<div><img src=\"/images/2007_06_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>7</mn></mrow>7</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>17</mn></mrow>17</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>34</mn></mrow>34</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>41</mn></mrow>41</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>80</mn></mrow>80</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The difference in the cost of a long-distance call per minute from <span><span><math><mrow><mn>1985</mn></mrow>1985</math></span></span> to <span><span><math><mrow><mn>2005</mn></mrow>2005</math></span></span> was <span><span><math><mrow><mn>41</mn><mo>\u2212</mo><mn>7</mn><mo>=</mo><mn>34</mn></mrow>41-7=34</math></span></span> cents. The percent decrease is <span><span><math><mrow><mn>100</mn><mo>\u00d7</mo><mstyle><mfrac><mn>34</mn><mn>41</mn></mfrac></mstyle><mo>\u2248</mo><mn>100</mn><mo>\u00d7</mo><mstyle><mfrac><mn>32</mn><mn>40</mn></mfrac></mstyle><mo>=</mo></mrow>100 \\times \\dfrac{34}{41} \\approx 100 \\times \\dfrac{32}{40}=</math></span></span> <span><span><math><mrow><mn>100</mn><mo>\u00d7</mo><mstyle><mfrac><mn>8</mn><mn>10</mn></mfrac></mstyle><mo>=</mo><mn>80</mn><mi>%</mi></mrow>100 \\times \\dfrac{8}{10}=80 \\%</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>E</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{E}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2007/problem-6",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-164.jpg",
+      "local": "/images/2007_06_0.jpg",
+      "filename": "2007_06_0.jpg"
+    }
+  ]
+}

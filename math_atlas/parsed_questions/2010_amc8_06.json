@@ -1,0 +1,32 @@
+{
+  "id": "2010_amc8_06",
+  "metadata": {
+    "year": 2010,
+    "number": 6,
+    "url": "https://wiki.randommath.com/amc8/2010/problem-6"
+  },
+  "question_html": "<p>Which of the following figures has the greatest number of lines of symmetry?</p>",
+  "solutions": [
+    "<p>A square has four lines of symmetry.</p><div><img src=\"/images/2010_06_0.jpg\"/></div><p>The number of lines of symmetry for the other figures are: equilateral triangle $3$, non-square rhombus $2$, non-square rectangle $2$, isosceles trapezoid $1$.</p><div><img src=\"/images/2010_06_1.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-182.jpg",
+      "local": "/images/2010_06_0.jpg",
+      "filename": "2010_06_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-182(1).jpg",
+      "local": "/images/2010_06_1.jpg",
+      "filename": "2010_06_1.jpg"
+    }
+  ],
+  "options": [
+    "equilateral triangle",
+    "non-square rhombus",
+    "non-square rectangle",
+    "isosceles trapezoid",
+    "square"
+  ],
+  "correct_answer": "E"
+}

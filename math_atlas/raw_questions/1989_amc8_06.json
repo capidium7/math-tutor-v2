@@ -1,0 +1,14 @@
+{
+  "id": "1989_amc8_06",
+  "year": 1989,
+  "number": 6,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1989 AMC8 Problem 6</h1>\n<p><strong>Problem:</strong><br/>\nIf the markings on the number line are equally spaced, what is the number <span><span><math><mrow><mi>y</mi><mo>?</mo></mrow>y?</math></span></span></p>\n<div><img src=\"/images/1989_06_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>12</mn></mrow>12</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>15</mn></mrow>15</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>16</mn></mrow>16</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Since the distance between two consecutive marks is <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>5</mn></mfrac></mstyle></mrow>\\dfrac{1}{5}</math></span></span> of the total distance, <span><span><math><mrow><mi>y</mi><mo>=</mo><mn>3</mn><mo>\u00d7</mo><mrow><mo>(</mo><mstyle><mfrac><mn>1</mn><mn>5</mn></mfrac></mstyle><mo>\u00d7</mo><mn>20</mn><mo>)</mo></mrow><mo>=</mo><mn>3</mn><mo>\u00d7</mo><mn>4</mn><mo>=</mo><mn>12</mn></mrow>y=3 \\times\\left(\\dfrac{1}{5} \\times 20\\right)=3 \\times 4=12</math></span></span>.</p>\n<p><span><span><span><math><mrow><mtext>OR</mtext></mrow>\\textbf{OR}\n</math></span></span></span></p><p>Use a proportion: <span><span><math><mrow><mstyle><mfrac><mi>y</mi><mn>20</mn></mfrac></mstyle><mo>=</mo><mstyle><mfrac><mn>3</mn><mn>5</mn></mfrac></mstyle></mrow>\\dfrac{y}{20}=\\dfrac{3}{5}</math></span></span>, so <span><span><math><mrow><mi>y</mi><mo>=</mo><mn>12</mn></mrow>y=12</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1989/problem-6",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-026.jpg",
+      "local": "/images/1989_06_0.jpg",
+      "filename": "1989_06_0.jpg"
+    }
+  ]
+}

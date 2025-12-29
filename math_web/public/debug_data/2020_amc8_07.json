@@ -1,0 +1,28 @@
+{
+  "id": "2020_amc8_07",
+  "metadata": {
+    "year": 2020,
+    "number": 7,
+    "url": "https://wiki.randommath.com/amc8/2020/problem-7"
+  },
+  "question_html": "<p>How many integers between $2020$ and $2400$ have four distinct digits arranged in increasing order? (For example, $2357$ is one integer.)</p>",
+  "solutions": [
+    "<p>The digits are in increasing order so the first digit must be $2$, the second digit must be $3$, and the third digit must be $4, 5, 6, 7, \\text{or } 8$. The possible integers are listed below.</p><div><img src=\"/images/2020_07_0.jpg\"/></div><p>The total is $5+4+3+2+1 = 15$ integers.</p>",
+    "<p>The first digit must be $2$, the second digit must be $3$, and the remaining two digits must be chosen from among the six digits $4, 5, 6, 7, 8, \\text{and } 9$. There are $_{6}C_{2} = \\binom{6}{2} = \\frac{6!}{4!2!} = \\frac{6\\cdot5}{2} = 15$ pairs of those digits and only one possible order for each pair, so there are $15$ such integers.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2020_7.jpg",
+      "local": "/images/2020_07_0.jpg",
+      "filename": "2020_07_0.jpg"
+    }
+  ],
+  "options": [
+    "$9$",
+    "$10$",
+    "$15$",
+    "$21$",
+    "$28$"
+  ],
+  "correct_answer": "C"
+}

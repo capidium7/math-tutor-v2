@@ -1,0 +1,41 @@
+{
+  "id": "1990_amc8_10",
+  "metadata": {
+    "year": 1990,
+    "number": 10,
+    "url": "https://wiki.randommath.com/amc8/1990/problem-10"
+  },
+  "content": {
+    "question_html": "<p>On this monthly calendar, the date behind one of the letters is added to the date behind $C$. If this sum equals the sum of the dates behind $A$ and $B$, then the letter is:</p><p>$$ \\begin{array}{|c|c|c|c|c|} \\hline \\text{Tues.} &amp; \\text{Wed.} &amp; \\text{Thurs.} &amp; \\text{Fri.} &amp; \\text{Sat.} \\\\ \\hline &amp; &amp; C &amp; A &amp; \\\\ \\hline &amp; &amp; Q &amp; &amp; \\\\ \\hline S &amp; B &amp; P &amp; T &amp; R \\\\ \\hline \\end{array} $$</p>",
+    "solutions": [
+      "<p>Since the date behind $C$ is one less than that behind $A$, the date behind the desired letter must be one more than that behind $B$. This date is behind $P$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$P$",
+      "$Q$",
+      "$R$",
+      "$S$",
+      "$T$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "modular_arithmetic_patterns",
+      "tag_name": "Modular Arithmetic & Patterns"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    }
+  ]
+}

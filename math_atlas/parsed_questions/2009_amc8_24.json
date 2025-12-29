@@ -1,0 +1,21 @@
+{
+  "id": "2009_amc8_24",
+  "metadata": {
+    "year": 2009,
+    "number": 24,
+    "url": "https://wiki.randommath.com/amc8/2009/problem-24"
+  },
+  "question_html": "<p>The letters $A, B, C$ and $D$ all represent different digits. If</p>$$ \\begin{array}{r} \\phantom{+} AB \\\\ +\\ CA \\\\ \\hline DA \\end{array} \\qquad \\text{and} \\qquad \\begin{array}{r} \\phantom{-} AB \\\\ -\\ CA \\\\ \\hline A \\end{array} $$<p>what digit does $D$ represent?</p>",
+  "solutions": [
+    "<p>Because $A+B=A$ in the units column of the addition, we must have $B=0$.</p><p>In the subtraction problem $AB - CA = A$, since $B=0$, the units column calculation is $0 - A$. We must borrow from the tens place, so we have $10 - A = A$. Solving for $A$, we get $2A = 10$, so $A = 5$. Thus, the number $AB$ is $50$.</p><p>Substituting these values into the subtraction equation: $50 - C5 = 5$. This implies $C5 = 45$, so $C=4$.</p><p>Finally, checking the addition: $50 + 45 = 95$. Since $DA = 95$, we have $D=9$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$5$",
+    "$6$",
+    "$7$",
+    "$8$",
+    "$9$"
+  ],
+  "correct_answer": "E"
+}

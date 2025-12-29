@@ -1,0 +1,49 @@
+{
+  "id": "2023_amc8_13",
+  "metadata": {
+    "year": 2023,
+    "number": 13,
+    "url": "https://wiki.randommath.com/amc8/2023/problem-13"
+  },
+  "content": {
+    "question_html": "<p>Along the route of a bicycle race, $7$ water stations are evenly spaced between the start and finish lines, as shown in the figure below. There are also $2$ repair stations evenly spaced between the start and finish lines. The $3rd$ water station is located $2$ miles after the $1st$ repair station. How long is the race in miles?</p><div><img src=\"/images/2023_13_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The $2$ repair stations are equally spaced along the route, so they divide the total race distance into thirds. Similarly, the $7$ water stations are equally spaced, so they divide the distance into eighths. The $1st$ repair station is $\\frac{1}{3}$ of the way from start to finish, and the $3rd$ water station is $2$ miles further, $\\frac{3}{8}$ of the distance along the way. The difference between $\\frac{3}{8}$ and $\\frac{1}{3}$ is $\\frac{9}{24} - \\frac{8}{24} = \\frac{1}{24}$, and because $\\frac{1}{24}$ of the total distance is $2$ miles, the race must be $48$ miles long.</p><div><img src=\"/images/2023_13_1.jpg\"/></div>",
+      "<p>Let the total distance be $x$ miles. Then the water stations are spaced $\\frac{x}{8}$ miles apart and the repair stations are $\\frac{x}{3}$ miles apart. It is given that the $3rd$ water station is located $2$ miles after the $1st$ repair station, so</p><p>$$\\frac{3x}{8} = \\frac{x}{3} + 2.$$</p><p>Multiplying both sides of the equation by $24$ and simplifying gives</p><p>$$9x = 8x + 48$$</p><p>$$x = 48.$$</p><p>Therefore the length of the race is $48$ miles.</p>",
+      "<p>Let $w$ represent the distance between water stations and $r$ represent the distance between repair stations in miles. The stations are equally spaced along the road and the $3rd$ water station is located $2$ miles past the $1st$ repair station, so</p><p>$$8w = 3r \\text{ and } 3w = r + 2.$$</p><p>Solving for $r$ in the second equation gives $r=3w-2$ and substituting into the first equation yields</p><p>$$8w = 3(3w - 2) = 9w - 6,$$</p><p>thus</p><p>$$w = 6.$$</p><p>Therefore the length of the race is $8w = 8 \\cdot 6 = 48 \\text{ miles}$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2023_que_13.jpg",
+        "local": "/images/2023_13_0.jpg",
+        "filename": "2023_13_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/amc8_2023_13.jpg",
+        "local": "/images/2023_13_1.jpg",
+        "filename": "2023_13_1.jpg"
+      }
+    ],
+    "options": [
+      "8",
+      "16",
+      "24",
+      "48",
+      "96"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "2011_amc8_01",
+  "year": 2011,
+  "number": 1,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2011 AMC8 Problem 1</h1>\n<p><strong>Problem:</strong><br/>\nMargie bought <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> apples at a cost of <span><span><math><mrow><mn>50</mn></mrow>50</math></span></span> cents per apple. She paid with a <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span>-dollar bill. How much change did Margie receive?</p>\n<div><img src=\"/images/2011_01_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mi>$</mi><mn>1.50</mn></mrow>\\$ 1.50</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mi>$</mi><mn>2.00</mn></mrow>\\$ 2.00</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mi>$</mi><mn>2.50</mn></mrow>\\$ 2.50</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mi>$</mi><mn>3.00</mn></mrow>\\$ 3.00</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mi>$</mi><mn>3.50</mn></mrow>\\$ 3.50</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The cost of the apples was <span><span><math><mrow><mn>3</mn><mo>\u00d7</mo><mi>$</mi><mn>0.50</mn><mo>=</mo><mi>$</mi><mn>1.50</mn></mrow>3 \\times \\$ 0.50=\\$ 1.50</math></span></span>. Her change was <span><span><math><mrow><mi>$</mi><mn>5.00</mn><mo>\u2212</mo><mi>$</mi><mn>1.50</mn><mo>=</mo><mi>$</mi><mn>3.50</mn></mrow>\\$ 5.00-\\$ 1.50=\\$ 3.50</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>E</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{E}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2011/problem-1",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-201(1).jpg",
+      "local": "/images/2011_01_0.jpg",
+      "filename": "2011_01_0.jpg"
+    }
+  ]
+}

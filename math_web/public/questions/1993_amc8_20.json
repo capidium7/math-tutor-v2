@@ -1,0 +1,42 @@
+{
+  "id": "1993_amc8_20",
+  "metadata": {
+    "year": 1993,
+    "number": 20,
+    "url": "https://wiki.randommath.com/amc8/1993/problem-20"
+  },
+  "content": {
+    "question_html": "<p>When $10^{93} - 93$ is expressed as a single whole number, the sum of the digits is</p>",
+    "solutions": [
+      "<p>Since $10^{93} = 1\\overbrace{00 \\cdots 00}^{93\\text{ zeros}}$, we have</p><p>$$ \\begin{array}{r} 100\\cdots000 \\\\ -\\quad\\quad\\quad\\quad 93 \\\\ \\hline \\underbrace{99\\cdots9}_{91 \\text{ nines}}07 \\end{array} $$</p><p>and the sum of the digits is $(91 \\times 9) + 7 = 826$.</p>",
+      "<p>Look for a pattern using simpler cases:</p><p>$$ \\begin{array}{rcrcr} 10^{2} - 93 &amp; = &amp; 100 - 93 &amp; = &amp; 07 \\\\ 10^{3} - 93 &amp; = &amp; 1,000 - 93 &amp; = &amp; 907 \\\\ 10^{4} - 93 &amp; = &amp; 10,000 - 93 &amp; = &amp; 9907 \\\\ 10^{5} - 93 &amp; = &amp; 100,000 - 93 &amp; = &amp; 99907 \\\\ \\vdots &amp; &amp; \\vdots &amp; &amp; \\vdots \\\\ 10^{93} - 93 &amp; = &amp; &amp; &amp; \\underbrace{999 \\ldots 9}_{91 \\text{ nines }}07 \\end{array} $$</p><p>Thus the sum of the digits is $(91 \\times 9) + 7 = 826$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$10$",
+      "$93$",
+      "$819$",
+      "$826$",
+      "$833$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "digits_place_value",
+      "tag_name": "Digits & Place Value"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    }
+  ]
+}

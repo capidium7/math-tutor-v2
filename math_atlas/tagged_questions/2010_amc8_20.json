@@ -1,0 +1,48 @@
+{
+  "id": "2010_amc8_20",
+  "metadata": {
+    "year": 2010,
+    "number": 20,
+    "url": "https://wiki.randommath.com/amc8/2010/problem-20"
+  },
+  "content": {
+    "question_html": "<p>In a room, $\\frac{2}{5}$ of all the people are wearing gloves, and $\\frac{3}{4}$ of the people are wearing hats. What is the minimum number of people in the room wearing both a hat and gloves?</p>\n<div><img src=\"/images/2010_20_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Because $\\frac{2}{5}$ and $\\frac{3}{4}$ of the people in the room are whole numbers, the number of people in the room is a multiple of both $5$ and $4$. The least common multiple of $4$ and $5$ is $20$, so the minimum number of people in the room is $20$. If $\\frac{2}{5}$ of $20$ people are wearing gloves, then $8$ people are wearing gloves. If $\\frac{3}{4}$ of $20$ people are wearing hats, then $15$ are wearing hats. The minimum number wearing gloves and hats occurs if the $5$ not wearing hats are each wearing gloves. This leaves $8-5=3$ people wearing both gloves and hats.</p>",
+      "<p>If $8$ are wearing gloves and $15$ are wearing hats, then $8+15$ are wearing gloves and/or hats. There is a minimum of $20$ people in the room, so $23-20=3$ people are wearing both a hat and gloves.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-195(2).jpg",
+        "local": "/images/2010_20_0.jpg",
+        "filename": "2010_20_0.jpg"
+      }
+    ],
+    "options": [
+      "$3$",
+      "$5$",
+      "$8$",
+      "$15$",
+      "$20$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "primes_factors",
+      "tag_name": "Primes & Factors"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "sets_logic",
+      "tag_name": "Sets & Logic"
+    }
+  ]
+}

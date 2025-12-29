@@ -1,0 +1,43 @@
+{
+  "id": "2007_amc8_19",
+  "metadata": {
+    "year": 2007,
+    "number": 19,
+    "url": "https://wiki.randommath.com/amc8/2007/problem-19"
+  },
+  "content": {
+    "question_html": "<p>Pick two consecutive positive integers whose sum is less than $100$. Square both of those integers and then find the difference of the squares. Which of the following could be the difference?</p>",
+    "solutions": [
+      "<p>One of the squares of two consecutive integers is odd and the other is even, so their difference must be odd. This eliminates $A, B$ and $D$. The largest consecutive integers that have a sum less than $100$ are $49$ and $50$, whose squares are $2401$ and $2500$, with a difference of $99$. Because the difference of the squares of consecutive positive integers increases as the integers increase, the difference cannot be $131$. The difference between the squares of $40$ and $39$ is $79$.</p>",
+      "<p>Let the consecutive integers be $n$ and $n+1$, with $n \\le 49$. Then</p><p>$$(n+1)^{2}-n^{2} = (n^{2}+2n+1)-n^{2} = 2n+1 = n+(n+1).$$</p><p>That means the difference of the squares is an odd number. Therefore, the difference is an odd number less than or equal to $49+(49+1)=99$, and choice $C$ is the only possible answer. The sum of $n=39$ and $n+1=40$ is $79$.</p><p><strong>Note:</strong> The difference of the squares of any two consecutive integers is not only odd but also the sum of the two consecutive integers. Every positive odd integer greater than $1$ and less than $100$ could be the answer.</p><p>Seen in geometric terms, $(n+1)^{2}-n^{2}$ looks like</p><div><img src=\"/images/2007_19_0.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-161.jpg",
+        "local": "/images/2007_19_0.jpg",
+        "filename": "2007_19_0.jpg"
+      }
+    ],
+    "options": [
+      "$2$",
+      "$64$",
+      "$79$",
+      "$96$",
+      "$131$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "modular_arithmetic_patterns",
+      "tag_name": "Modular Arithmetic & Patterns"
+    }
+  ]
+}

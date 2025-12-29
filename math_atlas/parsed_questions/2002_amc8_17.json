@@ -1,0 +1,23 @@
+{
+  "id": "2002_amc8_17",
+  "metadata": {
+    "year": 2002,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/2002/problem-17"
+  },
+  "question_html": "<p>In a mathematics contest with ten problems, a student gains $5$ points for a correct answer and loses $2$ points for an incorrect answer. If Olivia answered every problem and her score was $29$, how many correct answers did she have?</p>",
+  "solutions": [
+    "<p>Olivia solved at least $6$ correctly to have scored over $25$. Her score for six correct would be $6(+5) + 4(-2) = 22$, which is too low. If she answered $7$ correctly, her score would be $7(+5) + 3(-2) = 29$, and this was her score. The correct choice is $(C)$.</p>",
+    "<p>Make a table: $$ \\begin{array}{|c|c|c|c|c|} \\hline \\text{Right} &amp; \\text{+score} &amp; \\text{Wrong} &amp; \\text{-score} &amp; \\text{Total} \\\\ \\hline 9 &amp; 45 &amp; 1 &amp; -2 &amp; 43 \\\\ 8 &amp; 40 &amp; 2 &amp; -4 &amp; 36 \\\\ 7 &amp; 35 &amp; 3 &amp; -6 &amp; 29 \\\\ \\hline \\end{array} $$</p>",
+    "<p>If Olivia answers $x$ problems correctly, then she answered $10-x$ incorrectly and her score was</p><p>$$ \\begin{aligned} 5x - 2(10 - x) &amp;= 29 \\\\ 5x - 20 + 2x &amp;= 29 \\\\ 7x &amp;= 49 \\\\ x &amp;= 7 \\end{aligned} $$</p>"
+  ],
+  "images": [],
+  "options": [
+    "$5$",
+    "$6$",
+    "$7$",
+    "$8$",
+    "$9$"
+  ],
+  "correct_answer": "C"
+}

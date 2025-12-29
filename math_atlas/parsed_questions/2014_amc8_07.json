@@ -1,0 +1,22 @@
+{
+  "id": "2014_amc8_07",
+  "metadata": {
+    "year": 2014,
+    "number": 7,
+    "url": "https://wiki.randommath.com/amc8/2014/problem-7"
+  },
+  "question_html": "<p>There are four more girls than boys in Ms. Raub's class of $28$ students. What is the ratio of the number of girls to the number of boys in her class?</p>",
+  "solutions": [
+    "<p>If there were an equal number of girls and boys, there would be $14$ of each. By increasing the number of girls by $2$ and decreasing the number of boys by $2$, we see that there are $16$ girls and $12$ boys for a ratio of $16:12$ or $4:3$.</p>",
+    "<p>If there were $4$ fewer girls, then the class would be half boys and half girls. Remove $4$ girls from the $28$, and the other $24$ students are evenly split into $12$ boys and $12$ girls. Add back the $4$ girls to get $16$ girls and $12$ boys for a $16:12$ ratio, which simplifies to $4:3$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$3:4$",
+    "$4:3$",
+    "$3:2$",
+    "$7:4$",
+    "$2:1$"
+  ],
+  "correct_answer": "B"
+}

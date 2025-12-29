@@ -1,0 +1,21 @@
+{
+  "id": "2006_amc8_16",
+  "metadata": {
+    "year": 2006,
+    "number": 16,
+    "url": "https://wiki.randommath.com/amc8/2006/problem-16"
+  },
+  "question_html": "<p>The students in Mrs. Reed's English class are reading the same $760$-page novel. Three friends, Alice, Bob and Chandra, are in the class. Alice reads a page in $20$ seconds, Bob reads a page in $45$ seconds and Chandra reads a page in $30$ seconds.</p>\n<p>Before Chandra and Bob start reading, Alice says she would like to team read with them. If they divide the book into three sections so that each reads for the same length of time, how many seconds will each have to read?</p>",
+  "solutions": [
+    "<p>The least common multiple of $20, 45$ and $30$ is $2^{2} \\cdot 3^{2} \\cdot 5=180$. Using the LCM, in $180$ seconds Alice reads $\\frac{180}{20}=9$ pages, Chandra reads $\\frac{180}{30}=6$ pages and Bob reads $\\frac{180}{45}=4$ pages. Together they read a total of $19$ pages in $180$ seconds. The total number of seconds each reads is $\\frac{760}{19} \\cdot 180=7200$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$6400$",
+    "$6600$",
+    "$6800$",
+    "$7000$",
+    "$7200$"
+  ],
+  "correct_answer": "E"
+}

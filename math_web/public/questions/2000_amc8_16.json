@@ -1,0 +1,36 @@
+{
+  "id": "2000_amc8_16",
+  "metadata": {
+    "year": 2000,
+    "number": 16,
+    "url": "https://wiki.randommath.com/amc8/2000/problem-16"
+  },
+  "content": {
+    "question_html": "<p>In order for Mateen to walk a kilometer $(1000\\text{ m})$ in his rectangular backyard, he must walk the length $25$ times or walk its perimeter $10$ times. What is the area of Mateen's backyard in square meters?</p>",
+    "solutions": [
+      "<p>The perimeter is $1000 \\div 10 = 100$, and this is two lengths and two widths. The length of the backyard is $1000 \\div 25 = 40$. Since two lengths total $80$, the two widths total $20$, and the width is $10$. The area is $10 \\times 40 = 400$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$40$",
+      "$200$",
+      "$400$",
+      "$500$",
+      "$1000$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

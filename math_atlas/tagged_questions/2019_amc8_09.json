@@ -1,0 +1,42 @@
+{
+  "id": "2019_amc8_09",
+  "metadata": {
+    "year": 2019,
+    "number": 9,
+    "url": "https://wiki.randommath.com/amc8/2019/problem-9"
+  },
+  "content": {
+    "question_html": "<p>Alex and Felicia each have cats as pets. Alex buys cat food in cylindrical cans that are $6 \\text{ cm}$ in diameter and $12 \\text{ cm}$ high. Felicia buys cat food in cylindrical cans that are $12 \\text{ cm}$ in diameter and $6 \\text{ cm}$ high. What is the ratio of the volume of one of Alex's cans to the volume of one of Felicia's cans?</p>",
+    "solutions": [
+      "<p>The volume of a cylinder with radius $r$ and height $h$ is $V = \\pi r^2 h$. Alex's cans have radius $3 \\text{ cm}$ and height $12 \\text{ cm}$, so the volume of one of his cans is $\\pi \\cdot 3^2 \\cdot 12 = 108\\pi \\text{ cm}^3$. Felicia's cans have radius $6 \\text{ cm}$ and height $6 \\text{ cm}$, so the volume of one of her cans is $\\pi \\cdot 6^2 \\cdot 6 = 216\\pi \\text{ cm}^3$. Thus the ratio of the volume of one of Alex's cans to the volume of one of Felicia's cans is $108\\pi : 216\\pi = 1:2$.</p>",
+      "<p>Because the volume of a cylindrical can depends upon the height and the square of the radius, when the height is doubled, the volume is multiplied by 2, and when the radius is divided by $2$, the volume is divided by $4$. Thus doubling the height and halving the radius results in Alex's cans having a volume that is one-half the volume of Felicia's cans. The requested ratio is therefore $1:2$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$1:4$",
+      "$1:2$",
+      "$1:1$",
+      "$2:1$",
+      "$4:1$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "3d_geometry_spatial",
+      "tag_name": "3D Geometry & Spatial Visualization"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "circles",
+      "tag_name": "Circles"
+    }
+  ]
+}

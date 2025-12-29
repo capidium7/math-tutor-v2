@@ -1,0 +1,21 @@
+{
+  "id": "1991_amc8_08",
+  "metadata": {
+    "year": 1991,
+    "number": 8,
+    "url": "https://wiki.randommath.com/amc8/1991/problem-8"
+  },
+  "question_html": "<p>What is the largest quotient that can be formed using two numbers chosen from the set $\\{-24,-3,-2,1,2,8\\}$?</p>",
+  "solutions": [
+    "<p>The largest quotient would be a positive number. To obtain a positive quotient either both numbers must be positive or both must be negative. Using two positive numbers, the largest quotient is $\\frac{8}{1}=8$. Using two negative numbers, the largest quotient is $\\frac{-24}{-2}=12$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$-24$",
+    "$-3$",
+    "$8$",
+    "$12$",
+    "$24$"
+  ],
+  "correct_answer": "D"
+}

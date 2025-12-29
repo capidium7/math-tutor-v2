@@ -1,0 +1,37 @@
+{
+  "id": "1992_amc8_12",
+  "metadata": {
+    "year": 1992,
+    "number": 12,
+    "url": "https://wiki.randommath.com/amc8/1992/problem-12"
+  },
+  "content": {
+    "question_html": "<p>The five tires of a car (four road tires and a full-sized spare) were rotated so that each tire was used the same number of miles during the first $30,000$ miles the car traveled. For how many miles was each tire used?</p>",
+    "solutions": [
+      "<p>The total number of miles of wear is $30,000 \\times 4 = 120,000$. Since this wear is shared equally by each of the $5$ tires, each tire traveled $120,000 \\div 5 = 24,000$ miles.</p>",
+      "<p>Since each of the tires was on for $\\frac{4}{5}$ of the driving, it follows that each was used $\\frac{4}{5} \\times 30,000 = 24,000$ miles.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$6000$",
+      "$7500$",
+      "$24,000$",
+      "$30,000$",
+      "$37,500$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

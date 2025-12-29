@@ -1,0 +1,22 @@
+{
+  "id": "2008_amc8_07",
+  "metadata": {
+    "year": 2008,
+    "number": 7,
+    "url": "https://wiki.randommath.com/amc8/2008/problem-7"
+  },
+  "question_html": "<p>If $\\frac{3}{5}=\\frac{M}{45}=\\frac{60}{N}$, what is $M+N$?</p>",
+  "solutions": [
+    "<p>Note that $\\frac{M}{45}=\\frac{3}{5}=\\frac{3 \\cdot 9}{5 \\cdot 9}=\\frac{27}{45}$, so $M=27$. Similarly, $\\frac{60}{N}=\\frac{3}{5}= \\frac{3 \\cdot 20}{5 \\cdot 20}=\\frac{60}{100}$, so $N=100$. The sum $M+N=27+100=127$.</p>",
+    "<p>Note that $\\frac{M}{45}=\\frac{3}{5}$, so $M=\\frac{3}{5} \\cdot 45=27$. Also $\\frac{60}{N}=\\frac{3}{5}$, so $\\frac{N}{60}=\\frac{5}{3}$, and $N=\\frac{5}{3} \\cdot 60 = 100$. The $\\operatorname{sum} M+N=27+100=127$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$27$",
+    "$29$",
+    "$45$",
+    "$105$",
+    "$127$"
+  ],
+  "correct_answer": "E"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "1997_amc8_01",
+  "metadata": {
+    "year": 1997,
+    "number": 1,
+    "url": "https://wiki.randommath.com/amc8/1997/problem-1"
+  },
+  "content": {
+    "question_html": "<p>$$\\frac{1}{10}+\\frac{9}{100}+\\frac{9}{1000}+\\frac{7}{10000}=$$</p>",
+    "solutions": [
+      "<p>In decimal form:</p>\n<p>$$\\begin{array}{ll}\n   &amp; 0.1 \\\\\n+  &amp; 0.09 \\\\\n+  &amp; 0.009 \\\\\n+  &amp; 0.0007 \\\\\n\\hline\n   &amp; 0.1997 \\\\\n\\end{array}$$</p>"
+    ],
+    "images": [],
+    "options": [
+      "$0.0026$",
+      "$0.0197$",
+      "$0.1997$",
+      "$0.26$",
+      "$1.997$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "digits_place_value",
+      "tag_name": "Digits & Place Value"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

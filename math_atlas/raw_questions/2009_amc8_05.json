@@ -1,0 +1,14 @@
+{
+  "id": "2009_amc8_05",
+  "year": 2009,
+  "number": 5,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2009 AMC8 Problem 5</h1>\n<p><strong>Problem:</strong><br/>\nA sequence of numbers starts with <span><span><math><mrow><mn>1</mn><mo>,</mo><mn>2</mn></mrow>1,2</math></span></span> and <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span>. The fourth number of the sequence is the sum of the previous three numbers in the sequence: <span><span><math><mrow><mn>1</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>6</mn></mrow>1+2+3=6</math></span></span>. In the same way, every number after the fourth is the sum of the previous three numbers. What is the eighth number in the sequence?</p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>11</mn></mrow>11</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>20</mn></mrow>20</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>37</mn></mrow>37</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>68</mn></mrow>68</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>99</mn></mrow>99</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Make the list:</p>\n<div><img src=\"/images/2009_05_0.jpg\"/></div>\n<p>So the eighth number in the sequence is <span><span><math><mrow><mn>68</mn></mrow>68</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>D</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{D}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2009/problem-5",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2009_amc8_5.jpg",
+      "local": "/images/2009_05_0.jpg",
+      "filename": "2009_05_0.jpg"
+    }
+  ]
+}

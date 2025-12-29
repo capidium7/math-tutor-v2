@@ -1,0 +1,32 @@
+[
+    {
+        "id": "2023_amc8_08",
+        "type": "tagging",
+        "description": "Incorrect tag assignment. Should NOT have 'Linear Equations and Inequalities'.",
+        "details": {
+            "expected_tags": [
+                "(Unknown - User specified removal only)"
+            ],
+            "actual_tags": [
+                "Linear Equations and Inequalities"
+            ]
+        },
+        "status": "open",
+        "detected_at": "2025-11-29T09:25:16.000000"
+    },
+    {
+        "id": "2024_amc8_10",
+        "type": "tagging",
+        "description": "Missing tag assignment.",
+        "details": {
+            "expected_tags": [
+                "Distance, Rate, and Time"
+            ],
+            "actual_tags": [
+                "(Unknown - User specified addition)"
+            ]
+        },
+        "status": "open",
+        "detected_at": "2025-11-29T09:43:51.000000"
+    }
+]

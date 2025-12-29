@@ -1,0 +1,34 @@
+{
+  "id": "2022_amc8_10",
+  "year": 2022,
+  "number": 10,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2022 AMC8 Problem 10</h1>\n<p><strong>Problem:</strong><br/>\nOne sunny day, Ling decided to take a hike in the mountains. She left her house at <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span> a.m., drove at a constant speed of <span><span><math><mrow><mn>45</mn></mrow>45</math></span></span> miles per hour, and arrived at the hiking trail at <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span> a.m. After hiking for <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> hours, Ling drove home at a constant speed of <span><span><math><mrow><mn>60</mn></mrow>60</math></span></span> miles per hour. Which of the following graphs best illustrates the distance between Ling\u2019s car and her house over the course of her trip?</p>\n<p><b>Answer Choices:</b></p>\n<p>A. <img src=\"/images/2022_10_0.jpg\"/> <br/><br/>\nB. <img src=\"/images/2022_10_1.jpg\"/> <br/><br/>\nC. <img src=\"/images/2022_10_2.jpg\"/> <br/><br/>\nD. <img src=\"/images/2022_10_3.jpg\"/> <br/><br/>\nE. <img src=\"/images/2022_10_4.jpg\"/> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>It took Ling <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> hours to drive from her house to the hiking trail, driving at a speed of <span><span><math><mrow><mn>45</mn></mrow>45</math></span></span> miles per hour. This means the trail was <span><span><math><mrow><mn>2</mn><mo>\u22c5</mo><mn>45</mn><mo>=</mo><mn>90</mn></mrow>2\\cdot45 = 90</math></span></span> miles from her house. She arrived at <span><span><math><mrow><mn>10</mn><mtext>\u00a0</mtext><mi>A</mi><mi>M</mi></mrow>10\\ AM</math></span></span> and hiked for <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> hours, so she left the trail at <span><span><math><mrow><mn>1</mn><mtext>\u00a0</mtext><mi>P</mi><mi>M</mi></mrow>1\\ PM</math></span></span>. She then drove home, covering a distance of <span><span><math><mrow><mn>90</mn></mrow>90</math></span></span> miles at a speed of <span><span><math><mrow><mn>60</mn></mrow>60</math></span></span> miles per hour. Hence the return trip took <span><span><math><mrow><mn>90</mn><mo>\u00f7</mo><mn>60</mn><mo>=</mo><mn>1.5</mn></mrow>90\\div60 = 1.5</math></span></span> hours, and Ling arrived at home at <span><span><math><mrow><mn>2</mn><mo>:</mo><mn>30</mn></mrow>2:30</math></span></span> PM.</p>\n<p>Graphs <span><span><math><mrow><mo>(</mo><mi>A</mi><mo>)</mo></mrow>(A)</math></span></span> and <span><span><math><mrow><mo>(</mo><mi>E</mi><mo>)</mo></mrow>(E)</math></span></span> are the only ones where Ling drove <span><span><math><mrow><mn>90</mn></mrow>90</math></span></span> miles to reach the trail. Graphs <span><span><math><mrow><mo>(</mo><mi>C</mi><mo>)</mo></mrow>(C)</math></span></span> and <span><span><math><mrow><mo>(</mo><mi>E</mi><mo>)</mo></mrow>(E)</math></span></span> are the only ones where she returns home at <span><span><math><mrow><mn>2</mn><mo>:</mo><mn>30</mn><mi>P</mi><mi>M</mi></mrow>2:30 PM</math></span></span>. This means the correct answer must be <span><span><math><mrow><mo>(</mo><mi>E</mi><mo>)</mo></mrow>(E)</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>E</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{E}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2022/problem-10",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2022_que_10a.jpg",
+      "local": "/images/2022_10_0.jpg",
+      "filename": "2022_10_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2022_que_10b.jpg",
+      "local": "/images/2022_10_1.jpg",
+      "filename": "2022_10_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2022_que_10c.jpg",
+      "local": "/images/2022_10_2.jpg",
+      "filename": "2022_10_2.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2022_que_10d.jpg",
+      "local": "/images/2022_10_3.jpg",
+      "filename": "2022_10_3.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2022_que_10e.jpg",
+      "local": "/images/2022_10_4.jpg",
+      "filename": "2022_10_4.jpg"
+    }
+  ]
+}

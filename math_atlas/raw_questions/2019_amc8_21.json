@@ -1,0 +1,14 @@
+{
+  "id": "2019_amc8_21",
+  "year": 2019,
+  "number": 21,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2019 AMC8 Problem 21</h1>\n<p><strong>Problem:</strong><br/>\nWhat is the area of the triangle formed by the lines</p>\n<p><span><span><span><math><mrow><mi>y</mi><mo>=</mo><mn>5</mn><mo>,</mo><mspace></mspace><mi>y</mi><mo>=</mo><mn>1</mn><mo>+</mo><mi>x</mi><mo>,</mo><mspace></mspace><mtext>and</mtext><mspace></mspace><mi>y</mi><mo>=</mo><mn>1</mn><mo>\u2212</mo><mi>x</mi><mo>?</mo></mrow>y = 5, \\quad y = 1 + x, \\quad \\text{and} \\quad y = 1 - x?\n</math></span></span></span></p><p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span><br/><br/>\nB. <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span><br/><br/>\nC. <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span><br/><br/>\nD. <span><span><math><mrow><mn>12</mn></mrow>12</math></span></span><br/><br/>\nE. <span><span><math><mrow><mn>16</mn></mrow>16</math></span></span><br/></p>\n<p><strong>Solution:</strong></p>\n<p>These three lines enclose a triangle whose vertices are <span><span><math><mrow><mo>(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>)</mo><mo>,</mo><mo>(</mo><mn>4</mn><mo>,</mo><mn>5</mn><mo>)</mo><mo>,</mo><mi>a</mi><mi>n</mi><mi>d</mi><mo>(</mo><mo>\u2212</mo><mn>4</mn><mo>,</mo><mn>5</mn><mo>)</mo></mrow>(0, 1), (4,5), and (-4,5)</math></span></span>. The base of this triangle on the line <span><span><math><mrow><mi>y</mi><mo>=</mo><mn>5</mn></mrow>y = 5</math></span></span> has length <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span>, and its altitude on the <span><span><math><mrow><mi>y</mi><mo>\u2212</mo><mi>a</mi><mi>x</mi><mi>i</mi><mi>s</mi></mrow>y-axis</math></span></span> has length <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span>. Thus the area of the triangle is <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mo>\u22c5</mo><mn>8</mn><mo>\u22c5</mo><mn>4</mn><mo>=</mo><mn>16</mn></mrow>\\dfrac{1}{2}\\cdot8\\cdot4 = 16</math></span></span>.</p>\n<div><img src=\"/images/2019_21_0.jpg\"/></div><div>\n</div><p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>E</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{E}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2019/problem-21",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2019_21.jpg",
+      "local": "/images/2019_21_0.jpg",
+      "filename": "2019_21_0.jpg"
+    }
+  ]
+}

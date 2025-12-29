@@ -1,0 +1,37 @@
+{
+  "id": "1985_amc8_23",
+  "metadata": {
+    "year": 1985,
+    "number": 23,
+    "url": "https://wiki.randommath.com/amc8/1985/problem-23"
+  },
+  "content": {
+    "question_html": "<p>King Middle School has $1200$ students. Each student takes $5$ classes a day. Each teacher teaches $4$ classes. Each class has $30$ students and $1$ teacher. How many teachers are there at King Middle School?</p>",
+    "solutions": [
+      "<p>There are $1200 \\times 5=6000$ times a day a student attends a class. Thus there are $\\frac{6000}{30}=200$ times a day a teacher teaches a class, so there must be $\\frac{200}{4}=50$ teachers.</p>",
+      "<p>If each student took $4$ classes and each teacher taught $4$ classes, then $\\frac{1200}{30}=40$ teachers would be required. But each student takes $5$ classes, so $\\frac{5}{4} \\times 40=50$ teachers are needed.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$30$",
+      "$32$",
+      "$40$",
+      "$45$",
+      "$50$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

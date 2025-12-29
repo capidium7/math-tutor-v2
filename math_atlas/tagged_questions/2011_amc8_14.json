@@ -1,0 +1,36 @@
+{
+  "id": "2011_amc8_14",
+  "metadata": {
+    "year": 2011,
+    "number": 14,
+    "url": "https://wiki.randommath.com/amc8/2011/problem-14"
+  },
+  "content": {
+    "question_html": "<p>There are $270$ students at Colfax Middle School, where the ratio of boys to girls is $5:4$. There are $180$ students at Winthrop Middle School, where the ratio of boys to girls is $4:5$. The two schools hold a dance and all students from both schools attend. What fraction of the students at the dance are girls?</p>",
+    "solutions": [
+      "<p>The number of girls at the dance is $\\frac{4}{9}(270)+\\frac{5}{9}(180)=120+100=220$. So the fraction of the students that are girls is $\\frac{220}{450}=\\frac{22}{45}$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$\\frac{7}{18}$",
+      "$\\frac{7}{15}$",
+      "$\\frac{22}{45}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{23}{45}$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

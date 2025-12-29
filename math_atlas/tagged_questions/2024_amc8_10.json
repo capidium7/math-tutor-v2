@@ -1,0 +1,41 @@
+{
+  "id": "2024_amc8_10",
+  "metadata": {
+    "year": 2024,
+    "number": 10,
+    "url": "https://wiki.randommath.com/amc8/2024/problem-10"
+  },
+  "content": {
+    "question_html": "In January $1980$, the Mauna Loa Observatory recorded carbon dioxide $(CO_2)$ levels of $338$ ppm (parts per million). Over the years, the average $CO_2$ reading has increased by about $1.515$ ppm each year. What is the expected $CO_2$ level in ppm in January $2030?$ Round your answer to the nearest integer.",
+    "solutions": [
+      "<p>There are $50$ years between $1980$ and $2030$, so we can expect the $CO_2$ reading to increase by $50 \\times 1.515 = 75.75 \\approx 76$ ppm by $2030$. Since the $CO_2$ reading in $1980$ was $338$ ppm, then we will have $338 + 76 = 414$ ppm by $2030$.</p><p>Thus, $B$ is the correct answer.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$399$",
+      "$414$",
+      "$420$",
+      "$444$",
+      "$459$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

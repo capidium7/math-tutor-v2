@@ -1,0 +1,27 @@
+{
+  "id": "1990_amc8_11",
+  "metadata": {
+    "year": 1990,
+    "number": 11,
+    "url": "https://wiki.randommath.com/amc8/1990/problem-11"
+  },
+  "question_html": "<p>The numbers on the faces of this cube are consecutive whole numbers. The sums of the two numbers on each of the three pairs of opposite faces are equal. The sum of the six numbers on this cube is</p><div><img src=\"/images/1990_11_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Since $11, 12, 13, 14$, and $15$ are on five of the faces, the number on the remaining face must be $10$ or $16$. In the first case, $10$ must be on the face opposite the face with $15$ which is impossible since $15+10=25$ would force $14$ and $11$ to be on opposite faces. Thus $16$ is opposite $11, 12$ is opposite $15$, and $14$ is opposite $13$. The sum on each pair of opposite faces is $27$, and the desired sum, is $3 \\times 27=81$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-033.jpg",
+      "local": "/images/1990_11_0.jpg",
+      "filename": "1990_11_0.jpg"
+    }
+  ],
+  "options": [
+    "$75$",
+    "$76$",
+    "$78$",
+    "$80$",
+    "$81$"
+  ],
+  "correct_answer": "E"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "1986_amc8_07",
+  "metadata": {
+    "year": 1986,
+    "number": 7,
+    "url": "https://wiki.randommath.com/amc8/1986/problem-7"
+  },
+  "content": {
+    "question_html": "<p>How many whole numbers are between $\\sqrt{8}$ and $\\sqrt{80}$?</p>",
+    "solutions": [
+      "<p>Since $\\sqrt{8} &lt; \\sqrt{9} = 3$, and $\\sqrt{80} &lt; \\sqrt{81} = 9$, the desired whole numbers are $3, 4, 5, 6, 7, 8$; there are six of them.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$5$",
+      "$6$",
+      "$7$",
+      "$8$",
+      "$9$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

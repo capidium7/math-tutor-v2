@@ -1,0 +1,42 @@
+{
+  "id": "1993_amc8_10",
+  "metadata": {
+    "year": 1993,
+    "number": 10,
+    "url": "https://wiki.randommath.com/amc8/1993/problem-10"
+  },
+  "content": {
+    "question_html": "<p>This line graph represents the price of a trading card during the first $6$ months of $1993$. The greatest monthly drop in price occurred during</p><div><img src=\"/images/1993_10_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The graph shows the following changes in the price of the card:</p><table border=\"1\" style=\"width:100%; text-align:center;\"><tr><td> </td><td> <strong>Price Change</strong> </td><td> <strong>Description</strong> </td></tr><tr><td> <strong>Jan:</strong> </td><td> <span>$</span>2.50 to <span>$</span>2.00 </td><td> drop of <span>$</span>0.50 </td></tr><tr><td> <strong>Feb:</strong> </td><td> <span>$</span>2.00 to <span>$</span>4.00 </td><td> rise of <span>$</span>2.00 </td></tr><tr><td> <strong>Mar:</strong> </td><td> <span>$</span>4.00 to <span>$</span>1.50 </td><td> drop of <span>$</span>2.50 </td></tr><tr><td> <strong>Apr:</strong> </td><td> <span>$</span>1.50 to <span>$</span>4.50 </td><td> rise of <span>$</span>3.00 </td></tr><tr><td> <strong>May:</strong> </td><td> <span>$</span>4.50 to <span>$</span>3.00 </td><td> drop of <span>$</span>1.50 </td></tr><tr><td> <strong>Jun:</strong> </td><td> <span>$</span>3.00 to <span>$</span>1.00 </td><td> drop of <span>$</span>2.00 </td></tr></table><p>The greatest drop occurred during March.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-053.jpg",
+        "local": "/images/1993_10_0.jpg",
+        "filename": "1993_10_0.jpg"
+      }
+    ],
+    "options": [
+      "January",
+      "March",
+      "April",
+      "May",
+      "June"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

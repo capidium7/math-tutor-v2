@@ -1,0 +1,41 @@
+{
+  "id": "1996_amc8_04",
+  "metadata": {
+    "year": 1996,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/1996/problem-4"
+  },
+  "content": {
+    "question_html": "<p>$$\\frac{2+4+6+\\cdots+34}{3+6+9+\\cdots+51}=$$</p>",
+    "solutions": [
+      "<p>$$\\frac{2+4+6+\\cdots+34}{3+6+9+\\cdots+51}=\\frac{2(1+2+3+\\cdots+17)}{3(1+2+3+\\cdots+17)}=\\frac{2}{3}.$$</p>"
+    ],
+    "images": [],
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{3}{2}$",
+      "$\\frac{17}{3}$",
+      "$\\frac{34}{3}$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    }
+  ]
+}

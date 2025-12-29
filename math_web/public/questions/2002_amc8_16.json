@@ -1,0 +1,48 @@
+{
+  "id": "2002_amc8_16",
+  "metadata": {
+    "year": 2002,
+    "number": 16,
+    "url": "https://wiki.randommath.com/amc8/2002/problem-16"
+  },
+  "content": {
+    "question_html": "<p>Right isosceles triangles are constructed on the sides of a $3-4-5$ right triangle, as shown. A capital letter represents the area of each triangle. Which one of the following is true?</p>\n<div><img src=\"/images/2002_16_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The areas are $W=\\frac{1}{2}(3)(4)=6$, $X=\\frac{1}{2}(3)(3)=4\\frac{1}{2}$, $Y=\\frac{1}{2}(4)(4)=8$ and $Z=\\frac{1}{2}(5)(5)=12\\frac{1}{2}$. Therefore, $(E)$ is correct. $X+Y=4\\frac{1}{2}+8=12\\frac{1}{2}=Z$. The other choices are incorrect.</p>",
+      "<p>By the Pythagorean Theorem, if squares are constructed on each side of any right triangle, the sum of the areas of the squares on the legs equal the area of the square on the hypotenuse. So $2X+2Y=2Z$, and $X+Y=Z$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-124(1).jpg",
+        "local": "/images/2002_16_0.jpg",
+        "filename": "2002_16_0.jpg"
+      }
+    ],
+    "options": [
+      "$X+Z=W+Y$",
+      "$W+X=Z$",
+      "$3X+4Y=5Z$",
+      "$X+W=\\frac{1}{2}(Y+Z)$",
+      "$X+Y=Z$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

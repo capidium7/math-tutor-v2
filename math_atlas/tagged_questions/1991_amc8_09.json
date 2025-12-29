@@ -1,0 +1,37 @@
+{
+  "id": "1991_amc8_09",
+  "metadata": {
+    "year": 1991,
+    "number": 9,
+    "url": "https://wiki.randommath.com/amc8/1991/problem-9"
+  },
+  "content": {
+    "question_html": "<p>How many whole numbers from $1$ through $46$ are divisible by either $3$ or $5$ or both?</p>",
+    "solutions": [
+      "<p>A number is divisible by $3$ if it is a multiple of $3$, and it is divisible by $5$ if it is a multiple of $5$. There are $15$ multiples of $3$, and $9$ multiples of $5$ which are whole numbers less than $46$. However, $3$ numbers $(15, 30$ and $45)$ which are divisible by both $3$ and $5$ have been counted twice. Thus the total number which are divisible by either $3$ or $5$ or both is $15+9-3=21$.</p>",
+      "<p>Using the Sieve of Eratosthenes and marking each $3^{\text{rd}}$ number, multiples of $3$, and each $5^{\text{th}}$ number, multiples of $5$, yields</p><p>$$1,2, \\overline{|3|}, 4, \\overline{|5|}, \\overline{|6|}, 7,8, \\overline{|9|}, \\overline{|10|}, 11, \\ldots, \\overline{|45|}, 46$$</p><p>Thus, the total number which are divisible by either $3$ or $5$ or both is $21$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$18$",
+      "$21$",
+      "$24$",
+      "$25$",
+      "$27$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "sets_logic",
+      "tag_name": "Sets & Logic"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "divisibility_remainders",
+      "tag_name": "Divisibility & Remainders"
+    }
+  ]
+}

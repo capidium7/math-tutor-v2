@@ -1,0 +1,14 @@
+{
+  "id": "2005_amc8_16",
+  "year": 2005,
+  "number": 16,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2005 AMC8 Problem 16</h1>\n<p><strong>Problem:</strong><br/>\nA five-legged Martian has a drawer full of socks, each of which is red, white or blue, and there are at least five socks of each color. The Martian pulls out one sock at a time without looking. How many socks must the Martian remove from the drawer to be certain there will be <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> socks of the same color?</p>\n<div><img src=\"/images/2005_16_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>9</mn></mrow>9</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>12</mn></mrow>12</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>13</mn></mrow>13</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>15</mn></mrow>15</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>It is possible for the Martian to pull out at most <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> red, <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> white and <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> blue socks without having a matched set. The next sock it pulls out must be red, white or blue, which gives a matched set. So the Martian must select <span><span><math><mrow><mn>4</mn><mo>\u00d7</mo><mn>3</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>13</mn></mrow>4 \\times 3+1=13</math></span></span> socks to be guaranteed a matched set of five socks.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>D</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{D}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2005/problem-16",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-149.jpg",
+      "local": "/images/2005_16_0.jpg",
+      "filename": "2005_16_0.jpg"
+    }
+  ]
+}

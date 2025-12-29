@@ -1,0 +1,32 @@
+{
+  "id": "2024_amc8_03",
+  "metadata": {
+    "year": 2024,
+    "number": 3,
+    "url": "https://wiki.randommath.com/amc8/2024/problem-3"
+  },
+  "question_html": "<p>Four squares of side length $4, 7, 9$ and $10$ units are arranged in increasing size order so that their left edges and bottom edges align. The squares alternate in color, as shown in the figure. What is the area of the visible colored region in square units?</p><div><img src=\"/images/2024_03_0.jpg\"/></div>",
+  "solutions": [
+    "<div><img src=\"/images/2024_03_1.jpg\"/></div><p>The visible colored region includes the area of the square with side length $10$ subtracted by the area of the square with side length $9$ plus the area of the square with side length $7$ minus the area of the square with side length $4$. Hence, we get</p><p>$$100 - 81 + 49 - 16 = 52.$$</p><p>Thus, $E$ is the correct answer.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_que_3.jpg",
+      "local": "/images/2024_03_0.jpg",
+      "filename": "2024_03_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_sol_3.jpg",
+      "local": "/images/2024_03_1.jpg",
+      "filename": "2024_03_1.jpg"
+    }
+  ],
+  "options": [
+    "$42$",
+    "$45$",
+    "$49$",
+    "$50$",
+    "$52$"
+  ],
+  "correct_answer": "E"
+}

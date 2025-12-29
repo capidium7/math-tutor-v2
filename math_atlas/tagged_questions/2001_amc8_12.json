@@ -1,0 +1,41 @@
+{
+  "id": "2001_amc8_12",
+  "metadata": {
+    "year": 2001,
+    "number": 12,
+    "url": "https://wiki.randommath.com/amc8/2001/problem-12"
+  },
+  "content": {
+    "question_html": "<p>If $a \\otimes b = \\frac{a+b}{a-b}$, then $(6 \\otimes 4) \\otimes 3 =$</p>",
+    "solutions": [
+      "<p>$6 \\otimes 4 = \\frac{6+4}{6-4} = \\frac{10}{2} = 5$, and $5 \\otimes 3 = \\frac{5+3}{5-3} = \\frac{8}{2} = 4$.</p><p>Note: $(6 \\otimes 4) \\otimes 3 \\neq 6 \\otimes(4 \\otimes 3)$. Does $(6 \\otimes 4) \\otimes 3 = 3 \\otimes(6 \\otimes 4)?$</p>"
+    ],
+    "images": [],
+    "options": [
+      "$4$",
+      "$13$",
+      "$15$",
+      "$30$",
+      "$72$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

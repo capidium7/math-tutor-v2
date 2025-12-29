@@ -1,0 +1,36 @@
+{
+  "id": "2010_amc8_11",
+  "metadata": {
+    "year": 2010,
+    "number": 11,
+    "url": "https://wiki.randommath.com/amc8/2010/problem-11"
+  },
+  "content": {
+    "question_html": "<p>The top of one tree is $16$ feet higher than the top of another tree. The heights of the two trees are in the ratio $3:4$. In feet, how tall is the taller tree?</p>",
+    "solutions": [
+      "<p>The sum of the heights of the two trees can be divided into $7$ parts where one part is $16$ feet. The taller tree has $4$ parts so its height is $4 \\times 16 = 64$ feet.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$48$",
+      "$64$",
+      "$80$",
+      "$96$",
+      "$112$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "2018_amc8_03",
+  "year": 2018,
+  "number": 3,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2018 AMC8 Problem 3</h1>\n<p><strong>Problem:</strong><br/>\nStudents Arn, Bob, Cyd, Dan, Eve, and Fon are arranged in that order in a circle. They start counting: Arn first, then Bob, and so forth. When the number contains a <span><span><math><mrow><mn>7</mn></mrow>7</math></span></span> as a digit (such as <span><span><math><mrow><mn>47</mn><mo>)</mo></mrow>47)</math></span></span> or is a multiple of <span><span><math><mrow><mn>7</mn></mrow>7</math></span></span> that person leaves the circle and the counting continues. Who is the last one present in the circle?</p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. Arn <br/><br/>\nB. Bob <br/><br/>\nC. Cyd <br/><br/>\nD. Dan <br/><br/>\nE. Eve <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Dan is the last one present beacause Arn is out on <span><span><math><mrow><mn>7</mn></mrow>7</math></span></span>, Cyd on <span><span><math><mrow><mn>14</mn></mrow>14</math></span></span>, Fon on <span><span><math><mrow><mn>17</mn></mrow>17</math></span></span>, Bob on <span><span><math><mrow><mn>21</mn></mrow>21</math></span></span> and Eve on <span><span><math><mrow><mn>27</mn></mrow>27</math></span></span></p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>D</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{D}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2018/problem-3",
+  "saved_images": []
+}

@@ -1,0 +1,42 @@
+{
+  "id": "2009_amc8_06",
+  "metadata": {
+    "year": 2009,
+    "number": 6,
+    "url": "https://wiki.randommath.com/amc8/2009/problem-6"
+  },
+  "content": {
+    "question_html": "<p>Steve's empty swimming pool will hold $24,000$ gallons of water when full. It will be filled by $4$ hoses, each of which supplies $2.5$ gallons of water per minute. How many hours will it take to fill Steve's pool?</p>",
+    "solutions": [
+      "<p>Together the hoses supply $10$ gallons per minute to the pool. The pool holds $24,000$ gallons, so it will take a total of $$\\frac{24000 \\text{ gallons}}{10 \\text{ gallons/minute}} = 2400 \\text{ minutes}$$. Because $2400$ minutes equals $40$ hours, it takes $40$ hours to fill Steve's pool.</p>",
+      "<p>The hoses supply $$(10 \\text{ gallons/minute})(60 \\text{ minutes/hour}) = 600 \\text{ gallons/hour}$$. So it will take $$\\frac{24000 \\text{ gallons}}{600 \\text{ gallons/hour}} = 40 \\text{ hours}$$ to fill Steve's pool.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$40$",
+      "$42$",
+      "$44$",
+      "$46$",
+      "$48$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "distance_rate_time",
+      "tag_name": "Distance, Rate & Time"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    }
+  ]
+}

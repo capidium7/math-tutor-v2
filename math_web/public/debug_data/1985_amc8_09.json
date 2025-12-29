@@ -1,0 +1,21 @@
+{
+  "id": "1985_amc8_09",
+  "metadata": {
+    "year": 1985,
+    "number": 9,
+    "url": "https://wiki.randommath.com/amc8/1985/problem-9"
+  },
+  "question_html": "<p>The product of the $9$ factors $\\left(1-\\frac{1}{2}\\right)\\left(1-\\frac{1}{3}\\right)\\left(1-\\frac{1}{4}\\right) \\ldots\\left(1-\\frac{1}{10}\\right)=$</p>",
+  "solutions": [
+    "<p>The desired product equals $\\frac{1}{2} \\times \\frac{2}{3} \\times \\frac{3}{4} \\times \\ldots \\times \\frac{8}{9} \\times \\frac{9}{10}=\\frac{1}{10}$ Notice that since $\\frac{1}{2} \\times \\frac{2}{3}=\\frac{1}{3}$, the product is less than $\\frac{1}{3}$ so $(C), (D)$ and $(E)$ are easily eliminated.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$\\frac{1}{10}$",
+    "$\\frac{1}{9}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{10}{11}$",
+    "$\\frac{11}{2}$"
+  ],
+  "correct_answer": "A"
+}

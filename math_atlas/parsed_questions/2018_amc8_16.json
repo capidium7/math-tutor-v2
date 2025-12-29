@@ -1,0 +1,21 @@
+{
+  "id": "2018_amc8_16",
+  "metadata": {
+    "year": 2018,
+    "number": 16,
+    "url": "https://wiki.randommath.com/amc8/2018/problem-16"
+  },
+  "question_html": "<p>Professor Chang has nine different language books lined up on a bookshelf: two Arabic, three German, and four Spanish. How many ways are there to arrange the nine books on the shelf keeping the Arabic books together and keeping the Spanish books together?</p>",
+  "solutions": [
+    "<p>There are two ways to arrange the two Arabic books among themselves and there are $4\\cdot3\\cdot2\\cdot1 = 24$ ways to arrange the four Spanish books among themselves. If the two Arabic books are considered as a unit and the four Spanish books are considered as a unit, then, including the three German books, there are five objects to arrange on the shelf. These five objects can be arranged on the shelf in $5\\cdot4\\cdot3\\cdot2\\cdot1 = 120$ ways. So altogether the books can be arranged in $2\\cdot24\\cdot120 = 5760$ ways.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$1440$",
+    "$2880$",
+    "$5760$",
+    "$182,440$",
+    "$362,880$"
+  ],
+  "correct_answer": "C"
+}

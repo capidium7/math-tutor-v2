@@ -1,0 +1,32 @@
+{
+  "id": "1985_amc8_24",
+  "metadata": {
+    "year": 1985,
+    "number": 24,
+    "url": "https://wiki.randommath.com/amc8/1985/problem-24"
+  },
+  "question_html": "<p>In a magic trlangle, each of the six whole numbers $10-15$ is placed in one of the circles so that the sum, $S$, of the three numbers on each side of the triangle is the same. The largest possible value for $S$ is</p><div><img src=\"/images/1985_24_0.jpg\"/></div>",
+  "solutions": [
+    "<p>If the sum $S$ is as large as possible. then the three largest numbers should be at the vertices so they each occur in two sums $S$. Thus</p><p>$$S=\\frac{2(13+14+15)+10+11+12}{3}=39.$$</p><p>One such triangle is indicated.</p><div><img src=\"/images/1985_24_1.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-005(2).jpg",
+      "local": "/images/1985_24_0.jpg",
+      "filename": "1985_24_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-006.jpg",
+      "local": "/images/1985_24_1.jpg",
+      "filename": "1985_24_1.jpg"
+    }
+  ],
+  "options": [
+    "$36$",
+    "$37$",
+    "$38$",
+    "$39$",
+    "$40$"
+  ],
+  "correct_answer": "D"
+}

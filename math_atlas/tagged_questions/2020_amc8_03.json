@@ -1,0 +1,41 @@
+{
+  "id": "2020_amc8_03",
+  "metadata": {
+    "year": 2020,
+    "number": 3,
+    "url": "https://wiki.randommath.com/amc8/2020/problem-3"
+  },
+  "content": {
+    "question_html": "Carrie has a rectangular garden that measures $6$ feet by $8$ feet. She plants the entire garden with strawberry plants. Carrie is able to plant $4$ strawberry plants per square foot, and she harvests an average of $10$ strawberries per plant. How many strawberries can she expect to harvest?",
+    "solutions": [
+      "<p>The area of Carrie's garden is $6 \\cdot 8 = 48$ square feet. She can plant $4$ plants per square foot, so Carrie is able to plant $4 \\cdot 48 = 192$ strawberry plants. She can expect to harvest $10$ strawberries per plant for a total of $192 \\cdot 10 = 1920$ strawberries.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$560$",
+      "$960$",
+      "$1120$",
+      "$1920$",
+      "$3840$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    }
+  ]
+}

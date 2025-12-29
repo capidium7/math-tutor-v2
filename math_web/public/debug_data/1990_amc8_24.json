@@ -1,0 +1,32 @@
+{
+  "id": "1990_amc8_24",
+  "metadata": {
+    "year": 1990,
+    "number": 24,
+    "url": "https://wiki.randommath.com/amc8/1990/problem-24"
+  },
+  "question_html": "<p><strong>Problem:</strong><br/>Three $\\Delta$'s and a $\\diamondsuit$ will balance nine $\\bullet$'s. One $\\Delta$ will balance a $\\diamond$ and a $\\bullet$.</p><div><img src=\"/images/1990_24_0.jpg\"/></div><p>How many $\\bullet$'s will balance the two $\\diamondsuit$'s in this balance?</p><div><img src=\"/images/1990_24_1.jpg\"/></div>",
+  "solutions": [
+    "<p>The second balance shows each $\\Delta$ balances $\\diamondsuit \\bullet$. Replace each $\\Delta$ on the first balance with $\\diamondsuit \\bullet$. Then after removing three $\\bullet$'s from each side, the balance has $4\\diamondsuit$ on the left and $6\\bullet$ on the right. Thus $2\\diamondsuit$ will be balanced by $3\\bullet$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-035(2).jpg",
+      "local": "/images/1990_24_0.jpg",
+      "filename": "1990_24_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-035(1).jpg",
+      "local": "/images/1990_24_1.jpg",
+      "filename": "1990_24_1.jpg"
+    }
+  ],
+  "options": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$4$",
+    "$5$"
+  ],
+  "correct_answer": "C"
+}

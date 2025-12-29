@@ -1,0 +1,21 @@
+{
+  "id": "2013_amc8_01",
+  "metadata": {
+    "year": 2013,
+    "number": 1,
+    "url": "https://wiki.randommath.com/amc8/2013/problem-1"
+  },
+  "question_html": "<p>Danica wants to arrange her model cars in rows with exactly $6$ cars in each row. She now has $23$ model cars. What is the smallest number of additional cars she must buy in order to be able to arrange her cars in this way?</p>",
+  "solutions": [
+    "<p>The smallest multiple of $6$ that is at least $23$ is $24$, so Danica must buy $1$ additional car.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$4$",
+    "$5$"
+  ],
+  "correct_answer": "A"
+}

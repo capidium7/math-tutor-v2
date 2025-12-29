@@ -1,0 +1,14 @@
+{
+  "id": "2008_amc8_11",
+  "year": 2008,
+  "number": 11,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2008 AMC8 Problem 11</h1>\n<h1><a>\u00b6</a> nan</h1>\n<p><strong>Problem:</strong><br/>\nEach of the <span><span><math><mrow><mn>39</mn></mrow>39</math></span></span> students in the eighth grade at Lincoln Middle School has one dog or one cat or both a dog and a cat. Twenty students have a dog and <span><span><math><mrow><mn>26</mn></mrow>26</math></span></span> students have a cat. How many students have both a dog and a cat?</p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>7</mn></mrow>7</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>13</mn></mrow>13</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>19</mn></mrow>19</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>39</mn></mrow>39</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>46</mn></mrow>46</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The number of cat owners plus the number of dog owners is <span><span><math><mrow><mn>20</mn><mo>+</mo><mn>26</mn><mo>=</mo><mn>46</mn></mrow>20+26=46</math></span></span>. Because there are only <span><span><math><mrow><mn>39</mn></mrow>39</math></span></span> students in the class, there are <span><span><math><mrow><mn>46</mn><mo>\u2212</mo><mn>39</mn></mrow>46-39</math></span></span> <span><span><math><mrow><mo>=</mo><mn>7</mn></mrow>=7</math></span></span> students who have both.</p>\n<p><span><span><span><math><mrow><mtext>OR</mtext></mrow>\\textbf{OR}\n</math></span></span></span></p><p>Because each student has at least a cat or a dog, there are <span><span><math><mrow><mn>39</mn><mo>\u2212</mo><mn>20</mn><mo>=</mo><mn>19</mn></mrow>39-20=19</math></span></span> students with a cat but no dog, and <span><span><math><mrow><mn>39</mn><mo>\u2212</mo><mn>26</mn><mo>=</mo><mn>13</mn></mrow>39-26=13</math></span></span> students with a dog but no cat. So there are <span><span><math><mrow><mn>39</mn><mo>\u2212</mo><mn>13</mn><mo>\u2212</mo><mn>19</mn><mo>=</mo><mn>7</mn></mrow>39-13-19=7</math></span></span> students with both a cat and a dog.</p>\n<div><img src=\"/images/2008_11_0.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>A</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{A}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2008/problem-11",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-167.jpg",
+      "local": "/images/2008_11_0.jpg",
+      "filename": "2008_11_0.jpg"
+    }
+  ]
+}

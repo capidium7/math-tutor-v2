@@ -1,0 +1,31 @@
+{
+  "id": "1995_amc8_04",
+  "metadata": {
+    "year": 1995,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/1995/problem-4"
+  },
+  "content": {
+    "question_html": "<p>A teacher tells the class,</p>\n<p>\"Think of a number, add $1$ to it, and double the result. Give the answer to your partner. Partner, subtract $1$ from the number you are given and double the result to get your answer.\"</p>\n<p>Ben thinks of $6$, and gives his answer to Sue. What should Sue's answer be?</p>",
+    "solutions": [
+      "<p>Ben adds $1$ to $6$ to get $7$, and then doubles $7$ to get $14$. Sue subtracts $1$ from $14$ to get $13$, and then doubles $13$ to get $26$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$18$",
+      "$24$",
+      "$26$",
+      "$27$",
+      "$27$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "1992_amc8_22",
+  "metadata": {
+    "year": 1992,
+    "number": 22,
+    "url": "https://wiki.randommath.com/amc8/1992/problem-22"
+  },
+  "content": {
+    "question_html": "<p><strong>Problem:</strong><br/>Eight $1 \\times 1$ square tiles are arranged as shown so their outside edges form a polygon with a perimeter of $14$ units. Two additional tiles of the same size are added to the figure so that at least one side of each tile is shared with a side of one of the squares in the original figure. Which of the following could be the perimeter of the new figure?</p><div><img src=\"/images/1992_22_0.jpg\"/></div>",
+    "solutions": [
+      "<p>When a new tile is added to the original figure, it may have one or two sides in common with the given tiles, as shown. When a tile shares one side, the original perimeter is increased by $2$. When a tile shares two sides, there is no change in the perimeter. By adding two tiles, the only possible changes to the perimeter are increases of $0, 2$ or $4$. Hence, the possible values of the perimeter are $14, 16$ or $18$.</p><div><img src=\"/images/1992_22_1.jpg\"/></div><div><img src=\"/images/1992_22_2.jpg\"/></div><p>Note. Examples of the three possibilities are shown.</p><div><img src=\"/images/1992_22_3.jpg\"/><p>$\\text{original} = 14$</p><p>$\\text{new perimeter} = 14$</p></div><div><img src=\"/images/1992_22_4.jpg\"/><p>$\\text{original} = 14$</p><p>$\\text{new perimeter} = 16$</p></div><div><img src=\"/images/1992_22_5.jpg\"/><p>$\\text{original} = 14$</p><p>$\\text{new perimeter} = 18$</p></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-048.jpg",
+        "local": "/images/1992_22_0.jpg",
+        "filename": "1992_22_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-050(3).jpg",
+        "local": "/images/1992_22_1.jpg",
+        "filename": "1992_22_1.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-050(5).jpg",
+        "local": "/images/1992_22_2.jpg",
+        "filename": "1992_22_2.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-050.jpg",
+        "local": "/images/1992_22_3.jpg",
+        "filename": "1992_22_3.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-050(2).jpg",
+        "local": "/images/1992_22_4.jpg",
+        "filename": "1992_22_4.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-050(1).jpg",
+        "local": "/images/1992_22_5.jpg",
+        "filename": "1992_22_5.jpg"
+      }
+    ],
+    "options": [
+      "$15$",
+      "$17$",
+      "$18$",
+      "$19$",
+      "$20$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

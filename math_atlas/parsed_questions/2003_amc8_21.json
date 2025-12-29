@@ -1,0 +1,33 @@
+{
+  "id": "2003_amc8_21",
+  "metadata": {
+    "year": 2003,
+    "number": 21,
+    "url": "https://wiki.randommath.com/amc8/2003/problem-21"
+  },
+  "question_html": "<p>The area of trapezoid $ABCD$ is $164 \\text{ cm}^2$. The altitude is $8 \\text{ cm}, AB$ is $10 \\text{ cm}$, and $CD$ is $17 \\text{ cm}$. What is $BC$, in centimeters?</p><div><img src=\"/images/2003_21_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Label the feet of the altitudes from $B$ and $C$ as $E$ and $F$ respectively. Considering right triangles $\\triangle AEB$ and $\\triangle DFC, AE=\\sqrt{10^{2}-8^{2}}=\\sqrt{36}=6 \\text{ cm}$, and $FD=\\sqrt{17^{2}-8^{2}}=\\sqrt{225}=15 \\text{ cm}$. So the area of $\\triangle AEB$ is $\\frac{1}{2}(6)(8)= 24 \\text{ cm}^2$, and the area of $\\triangle DFC$ is $(\\frac{1}{2})(15)(8)=60 \\text{ cm}^2$. Rectangle $BCFE$ has area $164-(24+60)=80 \\text{ cm}^2$. Because $BE=CF=8 \\text{ cm}$, it follows that $BC=10 \\text{ cm}$.</p><div><img src=\"/images/2003_21_1.jpg\"/></div>",
+    "<p>Let $BC=EF=x$. From the first solution we know that $AE=6$ and $FD=15$. Therefore, $AD=x+21$, and the area of the trapezoid $ABCD$ is $(8) {\\frac{1}{2}[x+(x+21)]} =164$. So</p><p>$$ \\begin{aligned}\n4(2x + 21) &amp;= 164, \\\\\n2x + 21 &amp;= 41, \\\\\n2x &amp;= 20,\n\\end{aligned} $$</p><p>and $x=10$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-133(1).jpg",
+      "local": "/images/2003_21_0.jpg",
+      "filename": "2003_21_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-131.jpg",
+      "local": "/images/2003_21_1.jpg",
+      "filename": "2003_21_1.jpg"
+    }
+  ],
+  "options": [
+    "$9$",
+    "$10$",
+    "$12$",
+    "$15$",
+    "$20$"
+  ],
+  "correct_answer": "B"
+}

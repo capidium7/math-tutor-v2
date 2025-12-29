@@ -1,0 +1,21 @@
+{
+  "id": "1990_amc8_13",
+  "metadata": {
+    "year": 1990,
+    "number": 13,
+    "url": "https://wiki.randommath.com/amc8/1990/problem-13"
+  },
+  "question_html": "<p>One proposal for new postage rates for a letter was $30\\text{\u00a2}$ for the first ounce and $22\\text{\u00a2}$ for each additional ounce (or fraction of an ounce). The postage for a letter weighing $4.5$ ounces was</p>",
+  "solutions": [
+    "<p>The first ounce costs $\\$.30$. The additional $3.5$ ounces would cost $4(\\$.22)=\\$.88$. Thus the postage was $\\$.30+\\$.88=\\$1.18$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$96\\text{\u00a2}$",
+    "$\\$1.07$",
+    "$\\$1.18$",
+    "$\\$1.20$",
+    "$\\$1.40$"
+  ],
+  "correct_answer": "C"
+}

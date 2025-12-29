@@ -1,0 +1,34 @@
+{
+  "id": "2019_amc8_05",
+  "year": 2019,
+  "number": 5,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2019 AMC8 Problem 5</h1>\n<p><strong>Problem:</strong><br/>\nA tortoise challenges a hare to a race. The hare eagerly agrees and quickly runs ahead, leaving the slow-moving tortoise behind. Confident that he will win, the hare stops to take a nap. Meanwhile, the tortoise walks at a slow steady pace for the entire race. The hare awakes and runs to the finish line, only to find the tortoise already there. Which of the following graphs matches the description of the race, showing the distance <span><span><math><mrow><mi>d</mi></mrow>d</math></span></span> traveled by the two animals over time <span><span><math><mrow><mi>t</mi></mrow>t</math></span></span> from start to finish?</p>\n<p><b>Answer Choices:</b></p>\n<p>A. <img src=\"/images/2019_05_0.jpg\"/><br/>\nB. <img src=\"/images/2019_05_1.jpg\"/><br/>\nC. <img src=\"/images/2019_05_2.jpg\"/><br/>\nD. <img src=\"/images/2019_05_3.jpg\"/><br/>\nE. <img src=\"/images/2019_05_4.jpg\"/></p>\n<p><strong>Solution:</strong></p>\n<p>The tortoise moves at a slow and steady speed. The graph of the tortoise's journey corresponds to a straight line. <span><span><math><mrow><mi>G</mi><mi>r</mi><mi>a</mi><mi>p</mi><mi>h</mi><mo>(</mo><mi>D</mi><mo>)</mo></mrow>Graph(D)</math></span></span> is eliminated because there is no straight line. The hare's journey consists of running, then napping, then running again. The graph of the hare's journey corresponds to a line with  steeper slope than the tortoise's, a horizontal line during his nap when his distance does not change, and another steep line. <span><span><math><mrow><mi>G</mi><mi>r</mi><mi>a</mi><mi>p</mi><mi>h</mi><mi>s</mi><mo>(</mo><mi>C</mi><mo>)</mo></mrow>Graphs (C)</math></span></span> and <span><span><math><mrow><mo>(</mo><mi>E</mi><mo>)</mo></mrow>(E)</math></span></span> are eliminated because there is no horizontal line corresponding to the hare's nap. The tortoise reaches the finish line before the hare. <span><span><math><mrow><mi>G</mi><mi>r</mi><mi>a</mi><mi>p</mi><mi>h</mi><mo>(</mo><mi>A</mi><mo>)</mo></mrow>Graph (A)</math></span></span> is eliminated because it shows the hare catching up to the tortoise and finishing first. Only <span><span><math><mrow><mi>G</mi><mi>r</mi><mi>a</mi><mi>p</mi><mi>h</mi><mo>(</mo><mi>B</mi><mo>)</mo></mrow>Graph (B)</math></span></span> matches the description of the problem.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>B</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{B}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2019/problem-5",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2019_que_5a.jpg",
+      "local": "/images/2019_05_0.jpg",
+      "filename": "2019_05_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2019_que_5b.jpg",
+      "local": "/images/2019_05_1.jpg",
+      "filename": "2019_05_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2019_que_5c.jpg",
+      "local": "/images/2019_05_2.jpg",
+      "filename": "2019_05_2.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2019_que_5d.jpg",
+      "local": "/images/2019_05_3.jpg",
+      "filename": "2019_05_3.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2019_que_5e.jpg",
+      "local": "/images/2019_05_4.jpg",
+      "filename": "2019_05_4.jpg"
+    }
+  ]
+}

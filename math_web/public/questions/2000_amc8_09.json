@@ -1,0 +1,42 @@
+{
+  "id": "2000_amc8_09",
+  "metadata": {
+    "year": 2000,
+    "number": 9,
+    "url": "https://wiki.randommath.com/amc8/2000/problem-9"
+  },
+  "content": {
+    "question_html": "<p><strong>Problem:</strong><br/>Three-digit powers of $2$ and $5$ are used in this cross-number puzzle. What is the only possible digit for the outlined square?</p><p>$$ \\begin{array}{lcl} \\text{ACROSS} &amp; &amp; \\text{DOWN} \\\\ \\text{2. } 2^m &amp; &amp; \\text{1. } 5^n \\end{array} $$</p><div><img src=\"/images/2000_09_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The $3$-digit powers of $5$ are $125$ and $625$. The middle digit for the DOWN entry (1. $5^n$) must therefore be $2$. The ACROSS entry (2. $2^m$) must be a $3$-digit power of $2$ that starts with the digit $2$. The only such number is $2^8 = 256$. Therefore, the outlined square, which is the last digit of the ACROSS entry, must be $6$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-106.jpg",
+        "local": "/images/2000_09_0.jpg",
+        "filename": "2000_09_0.jpg"
+      }
+    ],
+    "options": [
+      "$0$",
+      "$2$",
+      "$4$",
+      "$6$",
+      "$8$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "digits_place_value",
+      "tag_name": "Digits & Place Value"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

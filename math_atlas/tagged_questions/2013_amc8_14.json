@@ -1,0 +1,36 @@
+{
+  "id": "2013_amc8_14",
+  "metadata": {
+    "year": 2013,
+    "number": 14,
+    "url": "https://wiki.randommath.com/amc8/2013/problem-14"
+  },
+  "content": {
+    "question_html": "<p>Abe holds $1$ green and $1$ red jelly bean in his hand. Bea holds $1$ green, $1$ yellow, and $2$ red jelly beans in her hand. Each randomly picks a jelly bean to show the other. What is the probability that the colors match?</p>",
+    "solutions": [
+      "<p>Denote Abe's jelly beans by $g$ and $r$. Denote Bea's jelly beans by $G, Y, R_{1}$, and $R_{2}$. There are $8$ equally likely pairings: $(g, G),(g, Y),\\left(g, R_{1}\\right)$, $\\left(g, R_{2}\\right),(r, G),(r, Y),\\left(r, R_{1}\\right)$, and $\\left(r, R_{2}\\right)$. Only $(g, G),\\left(r, R_{1}\\right)$, and $\\left(r, R_{2}\\right)$ match, so the probability that the colors match is $\\frac{3}{8}$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{3}{8}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{3}$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "probability",
+      "tag_name": "Probability"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

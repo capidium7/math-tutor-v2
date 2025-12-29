@@ -1,0 +1,32 @@
+{
+  "id": "2022_amc8_24",
+  "metadata": {
+    "year": 2022,
+    "number": 24,
+    "url": "https://wiki.randommath.com/amc8/2022/problem-24"
+  },
+  "question_html": "<p>The figure below shows a polygon $ABCDEFGH$, consisting of rectangles and right triangles. When cut out and folded on the dotted lines, the polygon forms a triangular prism. Suppose that $AH = EF = 8$ and $GH = 14$. What is the volume of the prism?</p>\n<div><img src=\"/images/2022_24_0.jpg\"/></div>",
+  "solutions": [
+    "<p>When folded, point $A$ coincides with $C$, point $E$ with $G$, point $H$ with $I$, and point $D$ with $J$. The triangular prism can be oriented to have $\\triangle BJG$ as the base and $BC = FG = HJ = DI = 8$ as the height. Note that $GJ = GH - HJ = 14 - 8 = 6$, so $BJG$ is a right triangle with legs of lengths $8$ and $6$, and an area of $\\frac{1}{2}\\cdot8 \\cdot6 = 24$. The volume of a prism is the area of its base multiplied by its height, and so the volume is $24 \\cdot 8 = 192$.</p>\n<div><img src=\"/images/2022_24_1.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2022_que_24.jpg",
+      "local": "/images/2022_24_0.jpg",
+      "filename": "2022_24_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2022_24.jpg",
+      "local": "/images/2022_24_1.jpg",
+      "filename": "2022_24_1.jpg"
+    }
+  ],
+  "options": [
+    "$112$",
+    "$128$",
+    "$192$",
+    "$240$",
+    "$288$"
+  ],
+  "correct_answer": "C"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2001_amc8_02",
+  "metadata": {
+    "year": 2001,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/2001/problem-2"
+  },
+  "content": {
+    "question_html": "<p>I'm thinking of two whole numbers. Their product is $24$ and their sum is $11$. What is the larger number?</p>",
+    "solutions": [
+      "<p>Since their sum is to be $11$, only positive factors need to be considered. Number pairs whose product is $24$ are $(1,24)$, $(2,12)$, $(3,8)$ and $(4,6)$. The sum of the third pair is $11$, so the numbers are $3$ and $8$. The larger one is $8$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$3$",
+      "$4$",
+      "$6$",
+      "$8$",
+      "$12$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "primes_factors",
+      "tag_name": "Primes & Factors"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

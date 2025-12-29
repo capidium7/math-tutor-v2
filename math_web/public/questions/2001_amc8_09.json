@@ -1,0 +1,53 @@
+{
+  "id": "2001_amc8_09",
+  "metadata": {
+    "year": 2001,
+    "number": 9,
+    "url": "https://wiki.randommath.com/amc8/2001/problem-9"
+  },
+  "content": {
+    "question_html": "<p><strong>Problem:</strong><br/>\nTo promote her school's annual Kite Olympics, Genevieve makes a small kite and a large kite for a bulletin board display. The kites look like the one in the diagram. For her small kite Genevieve draws the kite on a one-inch grid. For the large kite she triples both the height and width of the entire grid.</p>\n<div><img src=\"/images/2001_09_0.jpg\"/></div>\n<p>The large kite is covered with gold foil. The foil is cut from a rectangular piece that just covers the entire grid. How many square inches of waste material are cut off from the four corners?</p>",
+    "solutions": [
+      "<p>The upper corners can be arranged to form a $6 \\times 9$ rectangle and the lower corners can be arranged to form a $15 \\times 9$ rectangle. The total area is $54+135=189$ square inches. (Note that the kite's area is also $189$ square inches.)</p>\n<div><img src=\"/images/2001_09_1.jpg\"/></div>",
+      "<p>The area cut off equals the area of the kite. If each dimension is tripled, the area is $3 \\times 3=9$ times as large as the original area and $21 \\times 9=189$ square inches. In general, if one dimension is multiplied by a number $x$ and the other by a number $y$, the area is multiplied by $x \\times y$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-114.jpg",
+        "local": "/images/2001_09_0.jpg",
+        "filename": "2001_09_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-112(3).jpg",
+        "local": "/images/2001_09_1.jpg",
+        "filename": "2001_09_1.jpg"
+      }
+    ],
+    "options": [
+      "$63$",
+      "$72$",
+      "$180$",
+      "$189$",
+      "$264$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "coordinate_geometry",
+      "tag_name": "Coordinate Geometry"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2023_amc8_11",
+  "metadata": {
+    "year": 2023,
+    "number": 11,
+    "url": "https://wiki.randommath.com/amc8/2023/problem-11"
+  },
+  "content": {
+    "question_html": "<p>NASA's Perseverance Rover was launched on July $30, 2020$. After traveling $292,526,838$ miles, it landed on Mars in Jezero Crater about $6.5$ months later. Which of the following is closest to the Rover's average interplanetary speed in miles per hour?</p>",
+    "solutions": [
+      "<p>The average speed of the Rover can be calculated by dividing the total distance traveled by the number of hours in flight. The Rover covered almost $300,000,000$ miles over $6.5$ months. Assuming about $30$ days in a month, the trip lasted about $6.5 \\times 30 = 195$ days, which is almost $200$ days. Therefore the Rover\u2019s average interplanetary speed was approximately</p><p>$$ \\frac{300,000,000 \\text{ miles}}{200 \\text{ days}} \\cdot \\frac{1 \\text{ day}}{24 \\text{ hours}} \\approx \\frac{300,000,000 \\text{ miles}}{5000 \\text{ hours}} = 60,000 \\text{ mph.} $$</p><p>Note: Input data was taken from the NASA website <a href=\"https://mars.nasa.gov/mars2020/\">https://mars.nasa.gov/mars2020/</a>.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$6,000$",
+      "$12,000$",
+      "$60,000$",
+      "$120,000$",
+      "$600,000$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "distance_rate_time",
+      "tag_name": "Distance, Rate & Time"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

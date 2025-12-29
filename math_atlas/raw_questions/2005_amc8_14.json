@@ -1,0 +1,14 @@
+{
+  "id": "2005_amc8_14",
+  "year": 2005,
+  "number": 14,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2005 AMC8 Problem 14</h1>\n<p><strong>Problem:</strong><br/>\nThe Little Twelve Basketball Conference has two divisions, with six teams in each division. Each team plays each of the other teams in its own division twice and every team in the other division once. How many conference games are scheduled?</p>\n<div><img src=\"/images/2005_14_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>80</mn></mrow>80</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>96</mn></mrow>96</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>100</mn></mrow>100</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>108</mn></mrow>108</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>192</mn></mrow>192</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Each team plays <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span> games in its own division and <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> games against teams in the other division. So each of the <span><span><math><mrow><mn>12</mn></mrow>12</math></span></span> teams plays <span><span><math><mrow><mn>16</mn></mrow>16</math></span></span> conference games. Because each game involves two teams, there are <span><span><math><mrow><mstyle><mfrac><mrow><mn>12</mn><mo>\u00d7</mo><mn>16</mn></mrow><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>96</mn></mrow>\\dfrac{12 \\times 16}{2}=96</math></span></span> games scheduled.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>B</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{B}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2005/problem-14",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-149(1).jpg",
+      "local": "/images/2005_14_0.jpg",
+      "filename": "2005_14_0.jpg"
+    }
+  ]
+}

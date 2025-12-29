@@ -1,0 +1,22 @@
+{
+  "id": "2014_amc8_24",
+  "metadata": {
+    "year": 2014,
+    "number": 24,
+    "url": "https://wiki.randommath.com/amc8/2014/problem-24"
+  },
+  "question_html": "<p>One day the Beverage Barn sold $252$ cans of soda to $100$ customers, and every customer bought at least one can of soda. What is the maximum possible median number of cans of soda bought per customer on that day?</p>",
+  "solutions": [
+    "<p>Suppose the numbers of cans purchased by the $100$ customers are listed in increasing order. The median is the average of the $50$th and $51$st numbers in the ordered list. To maximize the median, minimize the first $49$ numbers by taking them all to be $1$. If the $50$ th number is $4$, then the sum of all $100$ numbers would at least $49+51 \\cdot 4=253$, which is too large. If instead the $50$ th number is $3$ and the following numbers all equal $4$, then the sum of the $100$ numbers is $49+3+50 \\cdot 4=252$ and the median is $(3+4) \\div 2=3.5$.</p>",
+    "<p>To maximize the median, the largest $50$ should be the same and as large as possible. The lower $49$ should be as small as possible. The median of the list will be the average of the $50$th and $51$st numbers. If every customer has $1$ can of soda, there are $152$ left to distribute. Giving the upper $50$ three more each gives the top $50$ four cans each ($200$ total) and the lower $50$ one each ($50$ total). There are $2$ cans left. Giving the $50$ th person the extra $2$ means the $50$ th has $3$ cans, and the $51$ st has $4$ cans for a median of $(3+4) \\div 2=3.5$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$2.5$",
+    "$3.0$",
+    "$3.5$",
+    "$4.0$",
+    "$4.5$"
+  ],
+  "correct_answer": "C"
+}

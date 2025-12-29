@@ -1,0 +1,42 @@
+{
+  "id": "2005_amc8_13",
+  "metadata": {
+    "year": 2005,
+    "number": 13,
+    "url": "https://wiki.randommath.com/amc8/2005/problem-13"
+  },
+  "content": {
+    "question_html": "<p>The area of polygon $ABCDEF$ is $52$ with $AB=8, BC=9$ and $FA=5$. What is $DE+EF$?</p>\n<div><img src=\"/images/2005_13_0.jpg\"/></div>",
+    "solutions": [
+      "<div><img src=\"/images/2005_13_1.jpg\"/></div>\n<p>Rectangle $ABCG$ has area $8 \\times 9=72$, so rectangle $FEDG$ has area $72-52=20$. The length of $\\overline{FG}$ equals $DE=9-5=4$, so the length of $\\overline{EF}$ is $\\frac{20}{4}=5$. Therefore, $DE+EF=4+5=9$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-149(2).jpg",
+        "local": "/images/2005_13_0.jpg",
+        "filename": "2005_13_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-144.jpg",
+        "local": "/images/2005_13_1.jpg",
+        "filename": "2005_13_1.jpg"
+      }
+    ],
+    "options": [
+      "$7$",
+      "$8$",
+      "$9$",
+      "$10$",
+      "$11$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "2016_amc8_18",
+  "metadata": {
+    "year": 2016,
+    "number": 18,
+    "url": "https://wiki.randommath.com/amc8/2016/problem-18"
+  },
+  "question_html": "<p>In an All-Area track meet, $216$ sprinters enter a $100$-meter dash competition. The track has $6$ lanes, so only $6$ sprinters can compete at a time. At the end of each race the five non-winners are eliminated, and the winner will compete again in a later race. How many races are needed to determine the champion sprinter?</p>",
+  "solutions": [
+    "<p>Divide the $216$ sprinters into $36$ groups of $6$. Run $36$ races to eliminate $180$ sprinters, leaving $36$ winners. Divide the $36$ winners into $6$ groups of $6$, run $6$ races to eliminate $30$ sprinters, leaving $6$ winners. Finally run the last race to determine the champion. The number of races run is $36+6+1=43$.</p>",
+    "<p>When all the races have been run, $215$ sprinters will have been eliminated. Since $5$ sprinters are eliminated in each race, there are $\\frac{215}{5}=43$ races needed to determine the champion.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$36$",
+    "$42$",
+    "$43$",
+    "$60$",
+    "$72$"
+  ],
+  "correct_answer": "C"
+}

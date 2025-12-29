@@ -1,0 +1,53 @@
+{
+  "id": "2001_amc8_11",
+  "metadata": {
+    "year": 2001,
+    "number": 11,
+    "url": "https://wiki.randommath.com/amc8/2001/problem-11"
+  },
+  "content": {
+    "question_html": "<p>Points $A, B, C$ and $D$ have these coordinates: $A(3,2), B(3,-2), C(-3,-2)$ and $D(-3,0)$. The area of quadrilateral $ABCD$ is</p>\n<div><img src=\"/images/2001_11_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The lower part is a $6 \\times 2$ rectangle with area $12$. The upper part is a triangle with base $6$ and altitude $2$ with area $6$. The total area is $12+6=18$.</p>\n<div><img src=\"/images/2001_11_1.jpg\"/></div>",
+      "<p>Trapezoid $ABCD$ has bases $2$ and $4$ with altitude $6$. Using the formula:</p>\n<p>$$A=\\frac{h(b_1+b_2)}{2}, \\text{ the area is } \\frac{6(2+4)}{2}=18.$$</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-114(1).jpg",
+        "local": "/images/2001_11_0.jpg",
+        "filename": "2001_11_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-113.jpg",
+        "local": "/images/2001_11_1.jpg",
+        "filename": "2001_11_1.jpg"
+      }
+    ],
+    "options": [
+      "$12$",
+      "$15$",
+      "$18$",
+      "$21$",
+      "$24$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "coordinate_geometry",
+      "tag_name": "Coordinate Geometry"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "angles_polygons",
+      "tag_name": "Angles & Polygons"
+    }
+  ]
+}

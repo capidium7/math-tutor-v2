@@ -1,0 +1,42 @@
+{
+  "id": "1995_amc8_21",
+  "metadata": {
+    "year": 1995,
+    "number": 21,
+    "url": "https://wiki.randommath.com/amc8/1995/problem-21"
+  },
+  "content": {
+    "question_html": "<p>A plastic snap-together cube has a protruding snap on one side and receptacle holes on the other five sides as shown. What is the smallest number of these cubes that can be snapped together so that only receptacle holes are showing?</p><div><img src=\"/images/1995_21_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Using one, two or three cubes always leaves one protuding snap showing. The smallest number of cubes is four, arranged as shown (viewed from above).</p><div><img src=\"/images/1995_21_1.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-071(1).jpg",
+        "local": "/images/1995_21_0.jpg",
+        "filename": "1995_21_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-076.jpg",
+        "local": "/images/1995_21_1.jpg",
+        "filename": "1995_21_1.jpg"
+      }
+    ],
+    "options": [
+      "$3$",
+      "$4$",
+      "$5$",
+      "$6$",
+      "$8$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "3d_geometry_spatial",
+      "tag_name": "3D Geometry & Spatial Visualization"
+    }
+  ]
+}

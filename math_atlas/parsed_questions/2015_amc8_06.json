@@ -1,0 +1,22 @@
+{
+  "id": "2015_amc8_06",
+  "metadata": {
+    "year": 2015,
+    "number": 6,
+    "url": "https://wiki.randommath.com/amc8/2015/problem-6"
+  },
+  "question_html": "<p>In $\\triangle ABC, AB=BC=29$, and $AC=42$. What is the area of $\\triangle ABC$?</p>",
+  "solutions": [
+    "<p>Let $D$ be the midpoint of side $\\overline{AC}$. Then $\\overline{BD}$ is the altitude to $\\overline{AC}$ and $\\triangle BDC$ is a right triangle with $BC=29$ and $DC=21$. So $BD = \\sqrt{29^{2}-21^{2}}=\\sqrt{400}=20$. The area of $\\triangle ABC=\\frac{1}{2} \\cdot 20 \\cdot 42=420$.</p>",
+    "<p>Heron's formula gives the area of a triangle in terms of the lengths of its sides. If the side lengths are $a, b$ and $c$, then let $s=\\frac{a+b+c}{2}$. The area is then $\\sqrt{s(s-a)(s-b)(s-c)}$. In this problem, $s=\\frac{29+29+42}{2}=50$, and the area is $\\sqrt{50 \\cdot 21 \\cdot 21 \\cdot 8}=21 \\sqrt{400}=21 \\cdot 20=420$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$100$",
+    "$420$",
+    "$500$",
+    "$609$",
+    "$701$"
+  ],
+  "correct_answer": "B"
+}

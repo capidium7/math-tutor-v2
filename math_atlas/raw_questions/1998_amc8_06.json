@@ -1,0 +1,19 @@
+{
+  "id": "1998_amc8_06",
+  "year": 1998,
+  "number": 6,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1998 AMC8 Problem 6</h1>\n<p><strong>Problem:</strong><br/>\nDots are spaced one unit part, horizontally and vertically. The number of square units enclosed by the polygon is</p>\n<div><img src=\"/images/1998_06_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>7</mn></mrow>7</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>9</mn></mrow>9</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Slide triangle <span><span><math><mrow><mi>A</mi></mrow>A</math></span></span> down to fill in triangle <span><span><math><mrow><mi>B</mi></mrow>B</math></span></span>. The resulting <span><span><math><mrow><mn>2</mn><mo>\u00d7</mo><mn>3</mn></mrow>2 \\times 3</math></span></span> rectangle has area <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span>.</p>\n<div><img src=\"/images/1998_06_1.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>B</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{B}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1998/problem-6",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-089(1).jpg",
+      "local": "/images/1998_06_0.jpg",
+      "filename": "1998_06_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-092(1).jpg",
+      "local": "/images/1998_06_1.jpg",
+      "filename": "1998_06_1.jpg"
+    }
+  ]
+}

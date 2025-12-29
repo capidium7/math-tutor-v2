@@ -1,0 +1,47 @@
+{
+  "id": "2008_amc8_05",
+  "metadata": {
+    "year": 2008,
+    "number": 5,
+    "url": "https://wiki.randommath.com/amc8/2008/problem-5"
+  },
+  "content": {
+    "question_html": "<p>Barney Schwinn notices that the odometer on his bicycle reads $1441$, a palindrome, because it reads the same forward and backward. After riding $4$ more hours that day and $6$ the next, he notices that the odometer shows another palindrome, $1661$. What was his average speed in miles per hour?</p><div><img src=\"/images/2008_05_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Barney rides $1661 - 1441 = 220$ miles in $10$ hours, so his average speed is $\\frac{220}{10} = 22$ miles per hour.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-173.jpg",
+        "local": "/images/2008_05_0.jpg",
+        "filename": "2008_05_0.jpg"
+      }
+    ],
+    "options": [
+      "$15$",
+      "$16$",
+      "$18$",
+      "$20$",
+      "$22$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "distance_rate_time",
+      "tag_name": "Distance, Rate & Time"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "digits_place_value",
+      "tag_name": "Digits & Place Value"
+    }
+  ]
+}

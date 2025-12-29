@@ -1,0 +1,21 @@
+{
+  "id": "2006_amc8_01",
+  "metadata": {
+    "year": 2006,
+    "number": 1,
+    "url": "https://wiki.randommath.com/amc8/2006/problem-1"
+  },
+  "question_html": "Mindy made three purchases for <span>$</span>1.98, <span>$</span>5.04 and <span>$</span>9.89. What was her total, to the nearest dollar?",
+  "solutions": [
+    "<p>Mindy's total was approximately $2+5+10 = 17$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "<span>$</span>10",
+    "<span>$</span>15",
+    "<span>$</span>16",
+    "<span>$</span>17",
+    "<span>$</span>18"
+  ],
+  "correct_answer": "D"
+}

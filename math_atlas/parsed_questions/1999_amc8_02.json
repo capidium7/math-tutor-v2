@@ -1,0 +1,27 @@
+{
+  "id": "1999_amc8_02",
+  "metadata": {
+    "year": 1999,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/1999/problem-2"
+  },
+  "question_html": "<p>What is the degree measure of the smaller angle formed by the hands of a clock at $10$ o'clock?</p>",
+  "solutions": [
+    "<p>There are $360^{\\circ}$ (degrees) in a circle and twelve spaces on a clock. This means that each space measures $30^{\\circ}$. At $10$ o'clock the hands point to $10$ and $12$. They are two spaces or $60^{\\circ}$ apart.</p><div><img src=\"/images/1999_02_0.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-098.jpg",
+      "local": "/images/1999_02_0.jpg",
+      "filename": "1999_02_0.jpg"
+    }
+  ],
+  "options": [
+    "$30$",
+    "$45$",
+    "$60$",
+    "$75$",
+    "$90$"
+  ],
+  "correct_answer": "C"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "2003_amc8_06",
+  "metadata": {
+    "year": 2003,
+    "number": 6,
+    "url": "https://wiki.randommath.com/amc8/2003/problem-6"
+  },
+  "content": {
+    "question_html": "<p>Given the areas of the three squares in the figure, what is the area of the interior triangle?</p><div><img src=\"/images/2003_06_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The side length of a square is the square root of its area. The three squares have areas 144, 25, and 169 (which is not labeled but is the square on the hypotenuse). The side lengths of the two smaller squares are $\\sqrt{144} = 12$ and $\\sqrt{25} = 5$. These two sides form the legs of the interior right triangle. The area of a right triangle is half the product of its legs.</p><p>$$ \\begin{aligned} A &amp;= \\frac{1}{2}(\\sqrt{144})(\\sqrt{25}) \\\\ A &amp;= \\frac{1}{2} \\cdot 12 \\cdot 5 \\\\ A &amp;= 30\\ \\text{square units} \\end{aligned} $$</p><div><img src=\"/images/2003_06_1.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-129(1).jpg",
+        "local": "/images/2003_06_0.jpg",
+        "filename": "2003_06_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2003_amc8_6.jpg",
+        "local": "/images/2003_06_1.jpg",
+        "filename": "2003_06_1.jpg"
+      }
+    ],
+    "options": [
+      "$13$",
+      "$30$",
+      "$60$",
+      "$300$",
+      "$1800$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    }
+  ]
+}

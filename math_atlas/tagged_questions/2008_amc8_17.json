@@ -1,0 +1,41 @@
+{
+  "id": "2008_amc8_17",
+  "metadata": {
+    "year": 2008,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/2008/problem-17"
+  },
+  "content": {
+    "question_html": "<p>Ms. Osborne asks each student in her class to draw a rectangle with integer side lengths and a perimeter of $50$ units. All of her students calculate the area of the rectangle they draw. What is the difference between the largest and smallest possible areas of the rectangles?</p>",
+    "solutions": [
+      "<p>The formula for the perimeter of a rectangle is $2l+2w$, so $2l+2w=50$, and $l+w=25$. Make a chart of the possible widths, lengths, and areas, assuming all the widths are shorter than all the lengths.</p><p>$$\\begin{array}{|c|c|c|c|c|c|c|c|c|c|c|c|c|}\n\\hline\n\\text{Width}  &amp; 1 &amp; 2 &amp; 3 &amp; 4 &amp; 5 &amp; 6 &amp; 7 &amp; 8 &amp; 9 &amp; 10 &amp; 11 &amp; 12 \\\\\n\\hline\n\\text{Length} &amp; 24 &amp; 23 &amp; 22 &amp; 21 &amp; 20 &amp; 19 &amp; 18 &amp; 17 &amp; 16 &amp; 15 &amp; 14 &amp; 13 \\\\\n\\hline\n\\text{Area}   &amp; 24 &amp; 46 &amp; 66 &amp; 84 &amp; 100 &amp; 114 &amp; 126 &amp; 136 &amp; 144 &amp; 150 &amp; 154 &amp; 156 \\\\\n\\hline\n\\end{array}$$</p><p>The largest possible area is $13 \\times 12=156$ and the smallest is $1 \\times 24=24$, for a difference of $156-24=132$ square units.</p>\n<p><strong>Note:</strong> The product of two numbers with a fixed sum increases as the numbers get closer together. That means, given the same perimeter, the square has a larger area than any rectangle, and a rectangle with a shape closest to a square will have a larger area than other rectangles with equal perimeters.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$76$",
+      "$120$",
+      "$128$",
+      "$132$",
+      "$136$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

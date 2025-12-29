@@ -1,0 +1,59 @@
+{
+  "id": "2020_amc8_04",
+  "metadata": {
+    "year": 2020,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/2020/problem-4"
+  },
+  "content": {
+    "question_html": "<p>Three hexagons of increasing size are shown below. Suppose the dot pattern continues so that each successive hexagon contains one more band of dots. How many dots are in the next hexagon?</p>\n<div><img src=\"/images/2020_04_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The fourth hexagon has $3$ bands of dots surrounding a center dot, as shown below. The innermost band has $6 \\cdot 1 = 6$ dots, the middle band has $6 \\cdot 2 = 12$ dots, and the outermost band has $6 \\cdot 3 = 18$ dots. Therefore the total number of dots in the fourth hexagon is $1 + 6 + 12 + 18 = 37$</p>\n<div><img src=\"/images/2020_04_1.jpg\"/></div>",
+      "<p>Excluding the center dot, each hexagon can be subdivided into six congruent triangular regions, as shown in the figure below. In the fourth hexagon, each triangular region contains $1 + 2 + 3 = 6$ dots, so the total number of dots in the fourth hexagon is $1 + 6 \\cdot 6 = 37$.</p>\n<div><img src=\"/images/2020_04_2.jpg\"/></div>",
+      "<p>In each hexagon, the dots that lie on a diagonal form a line of symmetry, as shown in the figure below. The fourth hexagon has $7$ dots on a diagonal and $6 + 5 + 4 = 15$ dots on either side, for a total of $7 + 2 \\cdot 15 = 37$ dots.</p>\n<div><img src=\"/images/2020_04_3.jpg\"/></div>\n<p>Note: The number of dots in each hexagon is called a hex number. Generalizing from the first and second solutions, the $n$th hex number can be calculated as</p>\n<p>$$1 + 6 \\cdot (1 + 2 + 3 + \\dots + (n - 1)) = 1 + 6 \\cdot \\frac{n(n - 1)}{2} = 1 + 3n(n - 1).$$</p>\n<p>Generalizing from the third solution, the $n$th hex number equals</p>\n<p>$$(2n - 1) + 2 \\cdot ((2n - 2) + (2n - 3) + \\dots + n) = 1 + 3n(n - 1).$$</p>\n<p>It can be shown that the sum of the first $n$ hex numbers is $n^3$. For example, the sum of the first $2$ hex numbers is $1 + 7 = 8 = 2^3$ the sum of the first $3$ hex numbers is $1 + 7 + 19 = 27 = 3^3$ , and the sum of the first $4$ hex numbers is $1 + 7 + 19 + 37 = 64 = 4^3$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2020_que_4.jpg",
+        "local": "/images/2020_04_0.jpg",
+        "filename": "2020_04_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/amc8_2020_4_1.jpg",
+        "local": "/images/2020_04_1.jpg",
+        "filename": "2020_04_1.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/amc8_2020_4_2.jpg",
+        "local": "/images/2020_04_2.jpg",
+        "filename": "2020_04_2.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/amc8_2020_4_3.jpg",
+        "local": "/images/2020_04_3.jpg",
+        "filename": "2020_04_3.jpg"
+      }
+    ],
+    "options": [
+      "$35$",
+      "$37$",
+      "$39$",
+      "$43$",
+      "$49$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

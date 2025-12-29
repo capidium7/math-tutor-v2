@@ -1,0 +1,32 @@
+{
+  "id": "2010_amc8_19",
+  "metadata": {
+    "year": 2010,
+    "number": 19,
+    "url": "https://wiki.randommath.com/amc8/2010/problem-19"
+  },
+  "question_html": "<p>The two circles pictured have the same center $C$. Chord $\\overline{AD}$ is tangent to the inner circle at $B, AC$ is $10$, and chord $\\overline{AD}$ has length $16$. What is the area between the two circles?</p>\n<div><img src=\"/images/2010_19_0.jpg\"/></div>",
+  "solutions": [
+    "<p>In the right triangle $ABC, AB$ is $8$. By the Pythagorean Theorem, $8^2 + BC^2 = 10^2$ so $BC = 6$. The area of the outer circle is $10^2\\pi = 100\\pi$ and the area of the inner circle is $6^2\\pi = 36\\pi$. The area between the circles is $100\\pi - 36\\pi = 64\\pi$.</p>\n<div><img src=\"/images/2010_19_1.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-195.jpg",
+      "local": "/images/2010_19_0.jpg",
+      "filename": "2010_19_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-186.jpg",
+      "local": "/images/2010_19_1.jpg",
+      "filename": "2010_19_1.jpg"
+    }
+  ],
+  "options": [
+    "$36\\pi$",
+    "$49\\pi$",
+    "$64\\pi$",
+    "$81\\pi$",
+    "$100\\pi$"
+  ],
+  "correct_answer": "C"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2019_amc8_07",
+  "metadata": {
+    "year": 2019,
+    "number": 7,
+    "url": "https://wiki.randommath.com/amc8/2019/problem-7"
+  },
+  "content": {
+    "question_html": "<p>Shauna takes five tests, each worth a maximum of $100$ points. Her scores on the first three tests are $76, 94,$ and $87$. In order to average $81$ for all five tests, what is the lowest score she could earn on one of the other two tests?</p>",
+    "solutions": [
+      "<p>To average $81$ for all five tests, Shauna would have to earn a total of $5 \\times 81 = 405$ points. So far, she has earned $76 + 94 + 87 = 257$ points, so she would need to earn $405 - 257 = 148$ points on the remaining two tests. The most she could score on one test is $100$ points, so the lowest score she could earn on the other test is $148 - 100 = 48$ points.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$48$",
+      "$52$",
+      "$66$",
+      "$70$",
+      "$74$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "1995_amc8_20",
+  "metadata": {
+    "year": 1995,
+    "number": 20,
+    "url": "https://wiki.randommath.com/amc8/1995/problem-20"
+  },
+  "content": {
+    "question_html": "<p>Diana and Apollo each roll a standard die obtaining a number at random from $1$ to $6$. What is the probability that Diana's number is larger than Apollo's number?</p>",
+    "solutions": [
+      "<p>There are $6 \\times 6 = 36$ possible outcomes of rolling the dice. Since Diana and Apollo roll the same number in 6 of these, there are $30$ in which the numbers on the two dice are different. By symmetry, Diana's number is larger than Apollo's number in exactly half of these. Thus the requested probability is $\\frac{15}{36} = \\frac{5}{12}$.</p>",
+      "<p>Let $(d, a)$ represent \"Diana rolled $d$ and Apollo rolled a.\" List the $36$ outcomes and mark those where $d &gt; a$.</p><div><img src=\"/images/1995_20_0.jpg\"/></div><p>Since there are $15$ marked pairs, the probability that Diana rolls a larger number than Apollo is $15/36 = 5/12$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-075.jpg",
+        "local": "/images/1995_20_0.jpg",
+        "filename": "1995_20_0.jpg"
+      }
+    ],
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{5}{12}$",
+      "$\\frac{4}{9}$",
+      "$\\frac{17}{36}$",
+      "$\\frac{1}{2}$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "probability",
+      "tag_name": "Probability"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

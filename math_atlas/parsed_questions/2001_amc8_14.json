@@ -1,0 +1,21 @@
+{
+  "id": "2001_amc8_14",
+  "metadata": {
+    "year": 2001,
+    "number": 14,
+    "url": "https://wiki.randommath.com/amc8/2001/problem-14"
+  },
+  "question_html": "<p>Tyler has entered a buffet line in which he chooses one kind of meat, two different vegetables and one dessert. If the order of food items is not important, how many different meals might he choose?</p>\n<ul>\n<li>\n<p>Meat: beef, chicken, pork</p>\n</li>\n<li>\n<p>Vegetables: baked beans, corn, potatoes, tomatoes</p>\n</li>\n<li>\n<p>Dessert: brownies, chocolate cake, chocolate pudding, ice cream</p>\n</li>\n</ul>",
+  "solutions": [
+    "<p>There are $3$ choices for the meat and $4$ for dessert.</p>\n<p>There are $6$ ways to choose the two vegetables. The first vegetable may be chosen in $4$ ways and the second in $3$ ways. This would seem to make $12$ ways, but since the order is not important the $12$ must be divided by $2$. Otherwise, for example, both tomatoes/corn and corn/tomatoes would be included. The $6$ choices are beans/corn, beans/potatoes, beans/tomatoes, corn/potatoes, corn/tomatoes and potatoes/tomatoes.</p>\n<p>The answer is $3(4)(6)=72$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$4$",
+    "$24$",
+    "$72$",
+    "$80$",
+    "$144$"
+  ],
+  "correct_answer": "C"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "1985_amc8_18",
+  "metadata": {
+    "year": 1985,
+    "number": 18,
+    "url": "https://wiki.randommath.com/amc8/1985/problem-18"
+  },
+  "content": {
+    "question_html": "<p>Nine copies of a certain pamphlet cost less than <span>$</span>10.00 while ten copies of the same pamphlet (at the same price) cost more than <span>$</span>11.00. How much does one copy of this pamphlet cost?</p>",
+    "solutions": [
+      "<p>Only (E) satisfies the hypothesis that ten copies of the pamphlet cost more than <span>$</span>11.00.</p>",
+      "<p>If $P$ is the price of the pamphlet, then $9P &lt; 10$ and $10P &gt; 11$ or $1.10 &lt; P &lt; 1.1111 \\ldots$. Thus $P =$ <span>$</span>1.11.</p>"
+    ],
+    "images": [],
+    "options": [
+      "<span>$</span>1.07",
+      "<span>$</span>1.08",
+      "<span>$</span>1.09",
+      "<span>$</span>1.10",
+      "<span>$</span>1.11"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

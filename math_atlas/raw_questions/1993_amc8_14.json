@@ -1,0 +1,19 @@
+{
+  "id": "1993_amc8_14",
+  "year": 1993,
+  "number": 14,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1993 AMC8 Problem 14</h1>\n<p><strong>Problem:</strong><br/>\nThe nine squares in the table shown are to be filled so that every row and every column contains each of the numbers <span><span><math><mrow><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>3</mn></mrow>1,2,3</math></span></span>. Then <span><span><math><mrow><mi>A</mi><mo>+</mo><mi>B</mi><mo>=</mo></mrow>A+B=</math></span></span></p>\n<div><img src=\"/images/1993_14_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Only <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span>'s can complete the <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> by <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> square whose diagonal is given. If two entries in a row or column are known, the third is determined. Use this to complete the table:</p>\n<div><img src=\"/images/1993_14_1.jpg\"/></div>\n<p>Thus, <span><span><math><mrow><mi>A</mi><mo>+</mo><mi>B</mi><mo>=</mo><mn>4</mn></mrow>A+B=4</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1993/problem-14",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-055.jpg",
+      "local": "/images/1993_14_0.jpg",
+      "filename": "1993_14_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/1993_amc8_14.jpg",
+      "local": "/images/1993_14_1.jpg",
+      "filename": "1993_14_1.jpg"
+    }
+  ]
+}

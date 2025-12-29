@@ -1,0 +1,52 @@
+{
+  "id": "1990_amc8_25",
+  "metadata": {
+    "year": 1990,
+    "number": 25,
+    "url": "https://wiki.randommath.com/amc8/1990/problem-25"
+  },
+  "content": {
+    "question_html": "<p>How many different patterns can be made by shading exactly two of the nine squares? Patterns that can be matched by flips and/or turns are not considered different.</p><div><img src=\"/images/1990_25_0.jpg\"/></div><p>For example, the patterns shown below are not considered different.</p><div><img src=\"/images/1990_25_1.jpg\"/></div>",
+    "solutions": [
+      "<p>There are $8$. Be systematic. You can begin with the five cases that have one corner square. Then consider the other three cases that do not have a corner square.</p><div><img src=\"/images/1990_25_2.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-035(3).jpg",
+        "local": "/images/1990_25_0.jpg",
+        "filename": "1990_25_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-035.jpg",
+        "local": "/images/1990_25_1.jpg",
+        "filename": "1990_25_1.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-035.jpg",
+        "local": "/images/1990_25_2.jpg",
+        "filename": "1990_25_2.jpg"
+      }
+    ],
+    "options": [
+      "$3$",
+      "$6$",
+      "$8$",
+      "$12$",
+      "$18$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "combinatorics",
+      "tag_name": "Combinatorics"
+    }
+  ]
+}

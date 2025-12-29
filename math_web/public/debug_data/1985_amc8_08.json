@@ -1,0 +1,21 @@
+{
+  "id": "1985_amc8_08",
+  "metadata": {
+    "year": 1985,
+    "number": 8,
+    "url": "https://wiki.randommath.com/amc8/1985/problem-8"
+  },
+  "question_html": "<p>If $a=-2$, the largest number in the set $\\left\\{-3 a, 4 a, \\frac{24}{a}, a^{2}, 1\\right\\}$ is</p>",
+  "solutions": [
+    "<p>If $a=-2$, the set is $\\{6,-8,-12,4,1\\}$ so $6=-3a$ is the largest. Notice that $4a$ and $\\frac{24}{a}$ could be eliminated immediately since they are negative if $a$ is negative.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$-3a$",
+    "$4a$",
+    "$\\frac{24}{a}$",
+    "$a^2$",
+    "$1$"
+  ],
+  "correct_answer": "A"
+}

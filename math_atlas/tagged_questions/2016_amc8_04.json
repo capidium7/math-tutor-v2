@@ -1,0 +1,41 @@
+{
+  "id": "2016_amc8_04",
+  "metadata": {
+    "year": 2016,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/2016/problem-4"
+  },
+  "content": {
+    "question_html": "<p>When Cheenu was a boy he could run $15$ miles in $3$ hours and $30$ minutes. As an old man he can now walk $10$ miles in $4$ hours. How many minutes longer does it take for him to walk a mile now compared to when he was a boy?</p>",
+    "solutions": [
+      "<p>As a boy it took Cheenu $3$ hours and $30$ minutes, which is $210$ minutes, to go $15$ miles. That is a rate of $210 \\div 15=14$ minutes per mile. As an old man it takes him $4$ hours, or $240$ minutes, to travel $10$ miles. That is a rate of $240 \\div 10=24$ minutes per mile. It takes him $24-14=10$ minutes more to walk a mile as an old man.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$6$",
+      "$10$",
+      "$15$",
+      "$18$",
+      "$30$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "distance_rate_time",
+      "tag_name": "Distance, Rate & Time"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

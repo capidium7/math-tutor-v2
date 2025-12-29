@@ -1,0 +1,21 @@
+{
+  "id": "2015_amc8_03",
+  "metadata": {
+    "year": 2015,
+    "number": 3,
+    "url": "https://wiki.randommath.com/amc8/2015/problem-3"
+  },
+  "question_html": "<p>Jack and Jill are going swimming at a pool that is one mile from their house. They leave home simultaneously. Jill rides her bicycle to the pool at a constant speed of $10$ miles per hour. Jack walks to the pool at a constant speed of $4$ miles per hour. How many minutes before Jack does Jill arrive?</p>",
+  "solutions": [
+    "<p>Jill takes $\\frac{1}{10}$ of an hour, or $6$ minutes, to get to the pool, and Jack takes $\\frac{1}{4}$ of an hour, or $15$ minutes, so Jill arrives $15-6=9$ minutes before Jack.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$5$",
+    "$6$",
+    "$8$",
+    "$9$",
+    "$10$"
+  ],
+  "correct_answer": "D"
+}

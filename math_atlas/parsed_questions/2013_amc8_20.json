@@ -1,0 +1,27 @@
+{
+  "id": "2013_amc8_20",
+  "metadata": {
+    "year": 2013,
+    "number": 20,
+    "url": "https://wiki.randommath.com/amc8/2013/problem-20"
+  },
+  "question_html": "<p>A $1 \\times 2$ rectangle is inscribed in a semicircle with the longer side on the diameter. What is the area of the semicircle?</p>",
+  "solutions": [
+    "<div><img src=\"/images/2013_20_0.jpg\"/></div><p>By the Pythagorean Theorem, the radius of the semicircle is $\\sqrt{2}$, so its area is $\\frac{\\pi(\\sqrt{2})^{2}}{2}=\\pi$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-194.jpg",
+      "local": "/images/2013_20_0.jpg",
+      "filename": "2013_20_0.jpg"
+    }
+  ],
+  "options": [
+    "$\\frac{\\pi}{2}$",
+    "$\\frac{2 \\pi}{3}$",
+    "$\\pi$",
+    "$\\frac{4 \\pi}{3}$",
+    "$\\frac{5 \\pi}{3}$"
+  ],
+  "correct_answer": "C"
+}

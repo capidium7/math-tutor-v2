@@ -1,0 +1,47 @@
+{
+  "id": "2024_amc8_24",
+  "metadata": {
+    "year": 2024,
+    "number": 24,
+    "url": "https://wiki.randommath.com/amc8/2024/problem-24"
+  },
+  "content": {
+    "question_html": "<p>Jean made a piece of stained glass art in the shape of two mountains, as shown in the figure below. One mountain peak is $8$ feet high and the other peak is $12$ feet high. Each peak forms a $90^\\circ$ angle, and the straight sides of the mountains form $45^\\circ$ angles with the ground. The artwork has an area of $183$ square feet. The sides of the mountains meet at an intersection point near the center of the artwork, $h$ feet above the ground. What is the value of $h$?</p><div><img src=\"/images/2024_24_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Observe that we can extend the two mountains at the intersection point to make three triangles as shown in the diagram below.</p><div><img src=\"/images/2024_24_1.jpg\"/></div><p>All triangles formed are $45^\\circ - 45^\\circ - 90^\\circ$ triangles, and based on the given height information, we can determine that the side lengths of the triangles, from left to right, are $8\\sqrt{2}$, $h\\sqrt{2}$, and $12\\sqrt{2}$. Hence, we have areas of $64$, $h^2$, and $144$, respectively. To find $h$, we use the total area of the diagram, which we can obtain by adding the area of the two large triangles and subtracting the area of the triangle with height $h$ since this area was counted twice. Doing this, we get:</p><p>$$64 + 144 - h^2 = 183.$$</p><p>Rearranging this gives:</p><p>$$h^2 = 144 + 64 - 183 = 25.$$</p><p>Thus,</p><p>$$h = 5.$$</p><p>Hence, $B$ is the correct answer.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_que_24.jpg",
+        "local": "/images/2024_24_0.jpg",
+        "filename": "2024_24_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_sol_24.jpg",
+        "local": "/images/2024_24_1.jpg",
+        "filename": "2024_24_1.jpg"
+      }
+    ],
+    "options": [
+      "$4$",
+      "$5$",
+      "$4\\sqrt{2}$",
+      "$6$",
+      "$5\\sqrt{2}$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    }
+  ]
+}

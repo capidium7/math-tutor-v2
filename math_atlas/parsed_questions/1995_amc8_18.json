@@ -1,0 +1,33 @@
+{
+  "id": "1995_amc8_18",
+  "metadata": {
+    "year": 1995,
+    "number": 18,
+    "url": "https://wiki.randommath.com/amc8/1995/problem-18"
+  },
+  "question_html": "<p>The area of each of the four congruent L-shaped regions of this $100$-inch by $100$-inch square is $\\frac{3}{16}$ of the total area. How many inches long is the side of the center square?</p><div><img src=\"/images/1995_18_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The four $L$-shaped regions account for $4 \\times (\\frac{3}{16}) = \\frac{12}{16} = \\frac{3}{4}$ of the total area. That leaves $\\frac{1}{4}$ of the total area for the center square, which yields $(\\frac{1}{4})(100 \\times 100) = 2500$ square inches. Thus the length of the side of the center square is $\\sqrt{2500} = 50$ inches.</p>",
+    "<p>As in the first solution, the center square is $\\frac{1}{4}$ of the total area. Dividing the large square into four equal parts as shown yields a square that is $50$ by $50$ inches.</p><div><img src=\"/images/1995_18_1.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-070.jpg",
+      "local": "/images/1995_18_0.jpg",
+      "filename": "1995_18_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-074.jpg",
+      "local": "/images/1995_18_1.jpg",
+      "filename": "1995_18_1.jpg"
+    }
+  ],
+  "options": [
+    "$25$",
+    "$44$",
+    "$50$",
+    "$62$",
+    "$75$"
+  ],
+  "correct_answer": "C"
+}

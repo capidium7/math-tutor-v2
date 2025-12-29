@@ -1,0 +1,21 @@
+{
+  "id": "1995_amc8_23",
+  "metadata": {
+    "year": 1995,
+    "number": 23,
+    "url": "https://wiki.randommath.com/amc8/1995/problem-23"
+  },
+  "question_html": "How many four-digit whole numbers are there such that the leftmost digit is odd, the second digit is even, and all four digits are different?",
+  "solutions": [
+    "<p>There are $5$ odd and $5$ even digits that can be used for the two leftmost digits in the number. Once an odd and even digit have been selected and since all four digits are different, there are $8$ choices remaining for the third digit, and then $7$ choices for the fourth digit. Thus there are $5 \\times 5 \\times 8 \\times 7 = 1400$ such whole numbers.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$1120$",
+    "$1400$",
+    "$1800$",
+    "$2025$",
+    "$2500$"
+  ],
+  "correct_answer": "B"
+}

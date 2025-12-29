@@ -1,0 +1,22 @@
+{
+  "id": "2010_amc8_13",
+  "metadata": {
+    "year": 2010,
+    "number": 13,
+    "url": "https://wiki.randommath.com/amc8/2010/problem-13"
+  },
+  "question_html": "<p>The lengths of the sides of a triangle measured in inches are three consecutive integers. The length of the shortest side is $30\\%$ of the perimeter. What is the length of the longest side?</p>",
+  "solutions": [
+    "<p>One strategy is to try the choices:</p><p>$$ \\begin{aligned} 5 + 6 + 7 &amp;= 18; \\quad &amp; 5 &amp;\\neq 30\\% \\text{ of } 18 \\\\ 6 + 7 + 8 &amp;= 21; \\quad &amp; 6 &amp;\\neq 30\\% \\text{ of } 21 \\\\ 7 + 8 + 9 &amp;= 24; \\quad &amp; 7 &amp;\\neq 30\\% \\text{ of } 24 \\\\ 8 + 9 + 10 &amp;= 27; \\quad &amp; 8 &amp;\\neq 30\\% \\text{ of } 27 \\\\ 9 + 10 + 11 &amp;= 30; \\quad &amp; 9 &amp;= 30\\% \\text{ of } 30 \\end{aligned} $$</p><p>If the shortest side is $9$, then the longest side is $11$.</p>",
+    "<p>Let the three consecutive integers be side lengths $x, x-1$, and $x-2$.</p><p>$$ \\begin{aligned} x - 2 &amp;= 0.3(x + x - 1 + x - 2) \\\\ x - 2 &amp;= 0.3(3x - 3) \\\\ x - 2 &amp;= 0.9x - 0.9 \\\\ 0.1x &amp;= 1.1 \\\\ x &amp;= 11 \\end{aligned} $$</p><p>The longest side is $11$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$7$",
+    "$8$",
+    "$9$",
+    "$10$",
+    "$11$"
+  ],
+  "correct_answer": "E"
+}

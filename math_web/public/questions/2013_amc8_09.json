@@ -1,0 +1,31 @@
+{
+  "id": "2013_amc8_09",
+  "metadata": {
+    "year": 2013,
+    "number": 9,
+    "url": "https://wiki.randommath.com/amc8/2013/problem-9"
+  },
+  "content": {
+    "question_html": "<p>The Incredible Hulk can double the distance he jumps with each succeeding jump. If his first jump is $1$ meter, the second jump is $2$ meters, the third jump is $4$ meters, and so on, then on which jump will he first be able to jump more than $1$ kilometer?</p>",
+    "solutions": [
+      "<p>$$ \\begin{aligned} &amp;\\begin{array}{|c|c|} \\hline \\text{Jump} &amp; \\text{Distance (meters)} \\\\ \\hline 1 &amp; 1 = 2^{0} \\\\ \\hline 2 &amp; 2 = 2^{1} \\\\ \\hline 3 &amp; 4 = 2^{2} \\\\ \\hline \\ldots &amp; \\ldots \\\\ \\hline 10 &amp; 512 = 2^{9} \\\\ \\hline 11 &amp; 1024 = 2^{10} \\\\ \\hline \\end{array} \\end{aligned} $$</p><p>Because $1024$ meters is greater than $1$ kilometer, he first exceeds $1$ kilometer on the $11^{\\text{th}}$ jump.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$9^{\\text{th}}$",
+      "$10^{\\text{th}}$",
+      "$11^{\\text{th}}$",
+      "$12^{\\text{th}}$",
+      "$13^{\\text{th}}$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    }
+  ]
+}

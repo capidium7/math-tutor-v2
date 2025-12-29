@@ -1,0 +1,21 @@
+{
+  "id": "2018_amc8_07",
+  "metadata": {
+    "year": 2018,
+    "number": 7,
+    "url": "https://wiki.randommath.com/amc8/2018/problem-7"
+  },
+  "question_html": "<p>The $5$-digit number $\\underline{2}\\hspace{1mm}\\underline{0}\\hspace{1mm}\\underline{1}\\hspace{1mm}\\underline{8}\\hspace{1mm}\\underline{U}$ is divisible by $9$. What is the remainder when this number is divided by $8$?</p>",
+  "solutions": [
+    "<p>To be divisible by $9$, the sum of the digits must be divisible by $9$, so $2+0+1+8+U = 11+U$ is divisible by $9$. Thus $U=7$, and the $5$-digit number is $20187$. Then because $20187 = 8 \\cdot 2523 + 3$, the remainder is $3$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$1$",
+    "$3$",
+    "$5$",
+    "$6$",
+    "$7$"
+  ],
+  "correct_answer": "B"
+}

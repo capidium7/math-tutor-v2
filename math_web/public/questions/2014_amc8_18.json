@@ -1,0 +1,47 @@
+{
+  "id": "2014_amc8_18",
+  "metadata": {
+    "year": 2014,
+    "number": 18,
+    "url": "https://wiki.randommath.com/amc8/2014/problem-18"
+  },
+  "content": {
+    "question_html": "<p>Four children were born at City Hospital yesterday. Assume each child is equally likely to be a boy or a girl. Which of the following outcomes is most likely?</p>\n<div><img src=\"/images/2014_18_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The $16$ equally likely outcomes may be grouped as follows:</p>\n<p>$4$ boys: $BBBB$</p>\n<p>$3$ boys, $1$ girl: $BBBG, BBGB, BGBB, GBBB$</p>\n<p>$2$ boys, $2$ girls: $BBGG, BGBG, BGGB, GBBG, GBGB, GGBB$</p>\n<p>$1$ boy, $3$ girls: $BGGG, GBGG, GGBG, GGGB$</p>\n<p>$4$ girls: $GGGG$</p>\n<p>There are $8$ equally likely outcomes that produce $3$ of one gender and $1$ of the other gender, so that result is most likely.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-230.jpg",
+        "local": "/images/2014_18_0.jpg",
+        "filename": "2014_18_0.jpg"
+      }
+    ],
+    "options": [
+      "all $4$ are boys",
+      "all $4$ are girls",
+      "$2$ are girls and $2$ are boys",
+      "$3$ are of one gender and $1$ is of the other gender",
+      "all of these outcomes are equally likely"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "combinatorics",
+      "tag_name": "Combinatorics"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "probability",
+      "tag_name": "Probability"
+    }
+  ]
+}

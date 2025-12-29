@@ -1,0 +1,27 @@
+{
+  "id": "1988_amc8_09",
+  "metadata": {
+    "year": 1988,
+    "number": 9,
+    "url": "https://wiki.randommath.com/amc8/1988/problem-9"
+  },
+  "question_html": "<p>An isosceles triangle is a triangle with two sides of equal length. How many of the five triangles on the square grid below are isosceles?</p><div><img src=\"/images/1988_09_0.jpg\"/></div>",
+  "solutions": [
+    "<p>All but the triangle in the upper right are isosceles.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-021.jpg",
+      "local": "/images/1988_09_0.jpg",
+      "filename": "1988_09_0.jpg"
+    }
+  ],
+  "options": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$4$",
+    "$5$"
+  ],
+  "correct_answer": "D"
+}

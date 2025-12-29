@@ -1,0 +1,31 @@
+{
+  "id": "2010_amc8_01",
+  "metadata": {
+    "year": 2010,
+    "number": 1,
+    "url": "https://wiki.randommath.com/amc8/2010/problem-1"
+  },
+  "content": {
+    "question_html": "<p>At Euclid Middle School the mathematics teachers are Miss Germain, Mr. Newton, and Mrs. Young. There are $11$ students in Miss Germain's class, $8$ students in Mr. Newton's class, and $9$ students in Mrs. Young's class taking the $\\text{AMC } 8$ Contest this year. How many mathematics students at Euclid Middle School are taking the contest?</p>",
+    "solutions": [
+      "<p>The total number of students taking the test is $11+8+9=28$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$26$",
+      "$27$",
+      "$28$",
+      "$29$",
+      "$30$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

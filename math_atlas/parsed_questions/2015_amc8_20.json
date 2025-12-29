@@ -1,0 +1,28 @@
+{
+  "id": "2015_amc8_20",
+  "metadata": {
+    "year": 2015,
+    "number": 20,
+    "url": "https://wiki.randommath.com/amc8/2015/problem-20"
+  },
+  "question_html": "<p>Ralph went to the store and bought $12$ pairs of socks for a total of <span>$</span>24. Some of the socks he bought cost <span>$</span>1 a pair, some of the socks he bought cost <span>$</span>3 a pair, and some of the socks he bought cost <span>$</span>4 a pair. If he bought at least one pair of each type, how many pairs of <span>$</span>1 socks did Ralph buy?</p>\n<div><img src=\"/images/2015_20_0.jpg\"/></div>",
+  "solutions": [
+    "<p>If Ralph buys $6$ pairs of <span>$</span>1 socks, then the other $6$ pairs of socks would cost at least <span>$</span>19 making the total cost more than <span>$</span>24. Buying fewer than $6$ pairs of <span>$</span>1 socks would make Ralph's cost even higher. If he bought $8$ pairs of <span>$</span>1 socks, then the other $4$ pairs would cost less than <span>$</span>16 making the total cost less than <span>$</span>24. Buying more than $8$ pairs of <span>$</span>1 socks would make his total cost even lower. So Ralph bought $7$ pairs of <span>$</span>1 socks, $3$ pairs of <span>$</span>3 socks, and $2$ pairs of <span>$</span>4 socks.</p>",
+    "<p>Let $a, b$ and $c$ be the number of pairs of <span>$</span>1, <span>$</span>3 and <span>$</span>4 socks, respectively. Then $a+b+c=12$ and $a+3b+4c=24$. Subtracting the first equation from the second gives $2b+3c=12$. Since $3$ is a factor of both $12$ and $3c$, $3$ must also be a factor of $2b$. Since $c&gt;0$, it follows that $b=3, c=2$, and $a=7$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-241(1).jpg",
+      "local": "/images/2015_20_0.jpg",
+      "filename": "2015_20_0.jpg"
+    }
+  ],
+  "options": [
+    "$4$",
+    "$5$",
+    "$6$",
+    "$7$",
+    "$8$"
+  ],
+  "correct_answer": "D"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "1987_amc8_19",
+  "metadata": {
+    "year": 1987,
+    "number": 19,
+    "url": "https://wiki.randommath.com/amc8/1987/problem-19"
+  },
+  "content": {
+    "question_html": "<p>A calculator has a squaring key $\\boxed{x^{2}}$ which replaces the current number displayed with its square. For example, if the display is $\\boxed{000003}$ and the $\\boxed{x^{2}}$ key is depressed, then the display becomes $\\boxed{000009}$. If the display reads $\\boxed{000002}$, how many times must you depress the $\\boxed{x^{2}}$ key to produce a displayed number greater than $500$?</p>",
+    "solutions": [
+      "<p>The next four numbers displayed are $4, 16, 256$, and $256^{2} \\approx 60,000$. Thus $500$ is exceeded on the fourth depression of the $x^{2}$ key.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$4$",
+      "$5$",
+      "$8$",
+      "$9$",
+      "$250$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

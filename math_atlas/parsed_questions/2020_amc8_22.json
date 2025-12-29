@@ -1,0 +1,32 @@
+{
+  "id": "2020_amc8_22",
+  "metadata": {
+    "year": 2020,
+    "number": 22,
+    "url": "https://wiki.randommath.com/amc8/2020/problem-22"
+  },
+  "question_html": "<p>When a positive integer $N$ is fed into a machine, the output is a number calculated according to the rule shown below:</p>\n<div><img src=\"/images/2020_22_0.jpg\"/></div>\n<p>For example, starting with an input of $N=7$, the machine will output $3 \\cdot 7 + 1 = 22$. Then if the output is repeatedly inserted into the machine five more times, the final output is $26$.</p>\n<p>$$7 \\to 22 \\to 11 \\to 34 \\to 17 \\to 52 \\to 26.$$</p>\n<p>When the same $6$-step process is applied to a different starting value of $N$, the final output is $1$. What is the sum of all such integers $N$?</p>\n<p>$$N \\to \\text{\\_\\_} \\to \\text{\\_\\_} \\to \\text{\\_\\_} \\to \\text{\\_\\_} \\to \\text{\\_\\_} \\to 1$$</p>",
+  "solutions": [
+    "<p>Working backwards from the number $1$, as shown below, there are $4$ possible starting values of $N$: $1, 8, 10$, and $64$. The sum of these values is $1+8+10+64 = 83$.</p>\n<div><img src=\"/images/2020_22_1.jpg\"/></div>\n<p><strong>Note:</strong> The Collatz Conjecture states that the number $1$ will appear eventually no matter which positive integer $N$ is chosen as the starting value. For example if the $N = 7$ sequence is extended past $26$, the outputs will be</p>\n<p>$$26 \\to 13 \\to 40 \\to 20 \\to 10 \\to 5 \\to 16 \\to 8 \\to 4 \\to 2 \\to 1.$$</p>\n<p>It is not known whether this conjecture is true.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2020_amc8_22.jpg",
+      "local": "/images/2020_22_0.jpg",
+      "filename": "2020_22_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2020_22.jpg",
+      "local": "/images/2020_22_1.jpg",
+      "filename": "2020_22_1.jpg"
+    }
+  ],
+  "options": [
+    "$73$",
+    "$74$",
+    "$75$",
+    "$82$",
+    "$83$"
+  ],
+  "correct_answer": "E"
+}

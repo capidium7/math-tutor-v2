@@ -1,0 +1,22 @@
+{
+  "id": "1991_amc8_20",
+  "metadata": {
+    "year": 1991,
+    "number": 20,
+    "url": "https://wiki.randommath.com/amc8/1991/problem-20"
+  },
+  "question_html": "<p>In the addition problem, each digit has been replaced by a letter.</p>\n<p>$$ \\begin{array}{r}\nABC \\\\\nAB \\\\\n+\\quad A \\\\\n\\hline\n300\n\\end{array} $$</p>\n<p>What is the value of C?</p>",
+  "solutions": [
+    "<p>For the sum to be $300$, $A=2$ in the hundreds' place, since $A=1$ gives numbers too small and $A=3,4, \\ldots$ makes the sum too large. If $A=2$ then $B=7$, since $A=2$ and $B=8$ or $9$ would be too large for the ones' place and $A=2$ and $B=6,5, \\ldots$ would not be enough to carry a $1$ from the tens' to the hundreds' place. Thus, if $A=2$ and $B=7$ and $A+B+C=10$ in the ones' place, then $C=1$.</p>",
+    "<p>Since the second column carry is $1, A=2$. The first column carry is also $1$ since the sum of $B$ and $C$ is less than or equal to $17$ and $A=2$. In the second column, this makes $A+B+$ (first column carry) $=2+B+1=10$, so $B=7$. Then from the first column $A+B+C=2+7+C=10$, so $C=1$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$1$",
+    "$3$",
+    "$5$",
+    "$7$",
+    "$9$"
+  ],
+  "correct_answer": "A"
+}

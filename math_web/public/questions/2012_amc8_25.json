@@ -1,0 +1,47 @@
+{
+  "id": "2012_amc8_25",
+  "metadata": {
+    "year": 2012,
+    "number": 25,
+    "url": "https://wiki.randommath.com/amc8/2012/problem-25"
+  },
+  "content": {
+    "question_html": "<p><strong>Problem:</strong><br/>A square with area $4$ is inscribed in a square with area $5$, with one vertex of the smaller square on each side of the larger square. A vertex of the smaller square divides a side of the larger square into two segments, one of length $a$ and the other of length $b$. What is the value of $ab$?</p>\n<div><img src=\"/images/2012_25_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The area of the region inside the larger square and outside the smaller square has total area $5-4=1$ and is equal to the area of four congruent right triangles, each with one side of length $a$ and the other of length $b$. The area of each triangle is $\\frac{1}{4}$. If $\\frac{1}{2}ab = \\frac{1}{4}$, then $ab = \\frac{1}{2}$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-215.jpg",
+        "local": "/images/2012_25_0.jpg",
+        "filename": "2012_25_0.jpg"
+      }
+    ],
+    "options": [
+      "$\\frac{1}{5}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{1}{2}$",
+      "$1$",
+      "$4$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

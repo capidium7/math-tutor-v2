@@ -1,0 +1,47 @@
+{
+  "id": "2004_amc8_25",
+  "metadata": {
+    "year": 2004,
+    "number": 25,
+    "url": "https://wiki.randommath.com/amc8/2004/problem-25"
+  },
+  "content": {
+    "question_html": "<p>Two $4 \\times 4$ squares intersect at right angles, bisecting their intersecting sides, as shown. The circle's diameter is the segment between the two points of intersection. What is the area of the shaded region created by removing the circle from the squares?</p><div><img src=\"/images/2004_25_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The overlap of the two squares is a smaller square with side length $2$ , so the area of the region covered by the squares is $2(4 \\times 4)-(2 \\times 2)=32-4=28$. The diameter of the circle has length $\\sqrt{2^{2}+2^{2}}=\\sqrt{8}$, the length of the diagonal of the smaller square. The shaded area created by removing the circle from the squares is $28-\\pi(\\frac{\\sqrt{8}}{2})^{2}=28-2\\pi$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-143.jpg",
+        "local": "/images/2004_25_0.jpg",
+        "filename": "2004_25_0.jpg"
+      }
+    ],
+    "options": [
+      "$16-4\\pi$",
+      "$16-2\\pi$",
+      "$28-4\\pi$",
+      "$28-2\\pi$",
+      "$32-2\\pi$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "circles",
+      "tag_name": "Circles"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    }
+  ]
+}

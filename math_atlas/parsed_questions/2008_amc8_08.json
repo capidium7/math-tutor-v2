@@ -1,0 +1,28 @@
+{
+  "id": "2008_amc8_08",
+  "metadata": {
+    "year": 2008,
+    "number": 8,
+    "url": "https://wiki.randommath.com/amc8/2008/problem-8"
+  },
+  "question_html": "<p>Candy sales of the Boosters Club for January through April are shown. What were the average sales per month in dollars?</p>\n<div><img src=\"/images/2008_08_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The sales in the $4$ months were <span>$</span>100, <span>$</span>60, <span>$</span>40 and <span>$</span>120. The average sales were $$\\frac{100+60+40+120}{4}=\\frac{320}{4}=<span>$</span>80$$.</p>",
+    "<p>In terms of the <span>$</span>20 intervals, the sales were $5,3,2$ and $6$ on the chart. Their sum is $5+3+2+6=16$ and the average is $\\frac{16}{4}=4$. The average sales were $4 \\cdot <span>$</span>20 = <span>$</span>80$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-174(1).jpg",
+      "local": "/images/2008_08_0.jpg",
+      "filename": "2008_08_0.jpg"
+    }
+  ],
+  "options": [
+    "$60$",
+    "$70$",
+    "$75$",
+    "$80$",
+    "$85$"
+  ],
+  "correct_answer": "D"
+}

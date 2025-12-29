@@ -1,0 +1,21 @@
+{
+  "id": "2015_amc8_22",
+  "metadata": {
+    "year": 2015,
+    "number": 22,
+    "url": "https://wiki.randommath.com/amc8/2015/problem-22"
+  },
+  "question_html": "<p>On June $1$, a group of students is standing in rows, with $15$ students in each row. On June $2$, the same group is standing with all of the students in one long row. On June $3$, the same group is standing with just one student in each row. On June $4$, the same group is standing with $6$ students in each row. This process continues through June $12$ with a different number of students per row each day. However, on June $13$, they cannot find a new way of organizing the students. What is the smallest possible number of students in the group?</p>",
+  "solutions": [
+    "<p>The number of students must be a multiple of $6$ and also a multiple of $15$. So the number of students must be divisible by the least common multiple of $6$ and $15$ which is $30$. The divisors of $30$ are $1, 2, 3, 5, 6, 10, 15$ and $30$, so there are only $8$ divisors. The divisors of $60$ are $1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30$ and $60$. So $60$ has $12$ divisors and $60$ is the smallest possible number of students.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$21$",
+    "$30$",
+    "$60$",
+    "$90$",
+    "$1080$"
+  ],
+  "correct_answer": "C"
+}

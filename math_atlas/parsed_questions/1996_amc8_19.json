@@ -1,0 +1,28 @@
+{
+  "id": "1996_amc8_19",
+  "metadata": {
+    "year": 1996,
+    "number": 19,
+    "url": "https://wiki.randommath.com/amc8/1996/problem-19"
+  },
+  "question_html": "<p>The pie charts at the right indicate the percent of students who prefer golf, bowling, or tennis at East Junior High School and West Middle School. The total number of students at East is $2000$ and at West, $2500$. In the two schools combined, the percent of students who prefer tennis</p><div><img src=\"/images/1996_19_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The first pie chart shows that $22\\%$ of $2000$, or $440$ students at East prefer tennis. The second chart shows that $40\\%$ of $2500$, or $1000$ students at West prefer tennis. Thus $1440$ of the total of $4500$ students prefer tennis. This gives $1440/4500 = 0.32$, or $32\\%$ that prefer tennis.</p>",
+    "<p>East has $2000$ of the $4500$ students, and West has $2500$ of the $4500$ students. Using a weighted average yields $$\\frac{2000}{4500} \\cdot 0.22 + \\frac{2500}{4500} \\cdot 0.40 = 0.32$$, or $32\\%$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/1996_amc8_19.jpg",
+      "local": "/images/1996_19_0.jpg",
+      "filename": "1996_19_0.jpg"
+    }
+  ],
+  "options": [
+    "$30\\%$",
+    "$31\\%$",
+    "$32\\%$",
+    "$33\\%$",
+    "$34\\%$"
+  ],
+  "correct_answer": "C"
+}

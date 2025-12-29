@@ -1,0 +1,46 @@
+{
+  "id": "2014_amc8_23",
+  "metadata": {
+    "year": 2014,
+    "number": 23,
+    "url": "https://wiki.randommath.com/amc8/2014/problem-23"
+  },
+  "content": {
+    "question_html": "<p>Three members of the Euclid Middle School girls' softball team had the following conversation.</p><p>Ashley: I just realized that our uniform numbers are all $2$-digit primes.</p><p>Bethany: And the sum of your two uniform numbers is the date of my birthday earlier this month.</p><p>Caitlin: That's funny. The sum of your two uniform numbers is the date of my birthday later this month.</p><p>Ashley: And the sum of your two uniform numbers is today's date.</p><p>What number does Caitlin wear?</p>",
+    "solutions": [
+      "<p>The sum of any two of the girls' uniform numbers must be no greater than $31$. The only possible sums of two $2$-digit primes that are no greater than $31$ are\n$$11+13=24, \\quad 11+17=28, \\quad 11+19=30, \\quad \\text { and } \\quad 13+17=30.$$\nTherefore the required dates are $24, 28$, and $30$. Caitlin's uniform number must appear in the two smallest sums, $11+13=24$ and $11+17=28$. So Caitlin's uniform number is $11$. The other two girl's uniform numbers are $13$ for Ashley and $17$ for Bethany.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$11$",
+      "$13$",
+      "$17$",
+      "$19$",
+      "$23$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "primes_factors",
+      "tag_name": "Primes & Factors"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "sets_logic",
+      "tag_name": "Sets & Logic"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

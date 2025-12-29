@@ -1,0 +1,36 @@
+{
+  "id": "2009_amc8_08",
+  "metadata": {
+    "year": 2009,
+    "number": 8,
+    "url": "https://wiki.randommath.com/amc8/2009/problem-8"
+  },
+  "content": {
+    "question_html": "<p>The length of a rectangle is increased by $10\\%$ and the width is decreased by $10\\%$. What percent of the old area is the new area?</p>",
+    "solutions": [
+      "<p>A rectangle with length $L$ and width $W$ has area $LW$. The new rectangle has area $(1.1)L \\times (0.9)W = 0.99LW$. The new area $0.99LW$ is $99\\%$ of the old area.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$90$",
+      "$99$",
+      "$100$",
+      "$101$",
+      "$110$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    }
+  ]
+}

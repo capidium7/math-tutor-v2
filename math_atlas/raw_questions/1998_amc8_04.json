@@ -1,0 +1,19 @@
+{
+  "id": "1998_amc8_04",
+  "year": 1998,
+  "number": 4,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1998 AMC8 Problem 4</h1>\n<p><strong>Problem:</strong><br/>\nHow many triangles are in this figure? (Some triangles may overlap other triangles.)</p>\n<div><img src=\"/images/1998_04_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>9</mn></mrow>9</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>7</mn></mrow>7</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The triangles are <span><span><math><mrow><mi>A</mi><mi>B</mi><mi>E</mi><mo>,</mo><mi>A</mi><mi>C</mi><mi>E</mi><mo>,</mo><mi>B</mi><mi>C</mi><mi>D</mi></mrow>A B E, A C E, B C D</math></span></span>, <span><span><math><mrow><mi>B</mi><mi>C</mi><mi>E</mi><mo>,</mo><mi>B</mi><mi>D</mi><mi>E</mi></mrow>B C E, B D E</math></span></span>.</p>\n<div><img src=\"/images/1998_04_1.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>E</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{E}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1998/problem-4",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-089.jpg",
+      "local": "/images/1998_04_0.jpg",
+      "filename": "1998_04_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-092.jpg",
+      "local": "/images/1998_04_1.jpg",
+      "filename": "1998_04_1.jpg"
+    }
+  ]
+}

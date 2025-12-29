@@ -1,0 +1,36 @@
+{
+  "id": "2001_amc8_10",
+  "metadata": {
+    "year": 2001,
+    "number": 10,
+    "url": "https://wiki.randommath.com/amc8/2001/problem-10"
+  },
+  "content": {
+    "question_html": "A collector offers to buy state quarters for $2000\\%$ of their face value. At that rate how much will Bryden get for his four state quarters?",
+    "solutions": [
+      "<p>$2000\\% = 20.00$, so the quarters are worth $20$ times their face value. That makes the total value $20(4)(<span>$</span>0.25) = <span>$</span>20$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "<span>$</span>20",
+      "<span>$</span>50",
+      "<span>$</span>200",
+      "<span>$</span>500",
+      "<span>$</span>2000"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

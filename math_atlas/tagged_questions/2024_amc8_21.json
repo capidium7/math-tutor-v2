@@ -1,0 +1,36 @@
+{
+  "id": "2024_amc8_21",
+  "metadata": {
+    "year": 2024,
+    "number": 21,
+    "url": "https://wiki.randommath.com/amc8/2024/problem-21"
+  },
+  "content": {
+    "question_html": "<p>A group of frogs (called an army) is living in a tree. A frog turns green when in the shade and turns yellow when in the sun. Initially, the ratio of green to yellow frogs was $3:1$. Then $3$ green frogs moved to the sunny side and $5$ yellow frogs moved to the shady side. Now the ratio is $4:1$. What is the difference between the number of green frogs and yellow frogs now?</p>",
+    "solutions": [
+      "<p>We can let $g$ be the number of green frogs and $y$ be the number of yellow frogs. Initially, we have $g = 3y$. Then, after some frogs moved, we have the following proportion:</p><p>$$\\frac{g + 2}{y - 2} = 4$$</p><p>Substituting $3y$ for $g$ will allow us to determine the number of yellow frogs originally $(y)$:</p><p>$$\\frac{3y + 2}{y - 2} = 4.$$</p><p>This simplifies to:</p><p>$$3y + 2 = 4(y - 2) = 4y - 8.$$</p><p>Rearranging gives $y = 10$.</p><p>Hence, there were $10$ yellow frogs and $3 \\times 10 = 30$ green frogs initially. After some frogs moved, we now have $10 + 3 - 5 = 8$ yellow frogs and $30 + 5 - 3 = 32$ green frogs, giving us a difference of $32 - 8 = 24$ between the number of green and yellow frogs.</p><p>Thus, $E$ is the correct answer.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$10$",
+      "$12$",
+      "$16$",
+      "$20$",
+      "$24$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

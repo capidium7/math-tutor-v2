@@ -1,0 +1,42 @@
+{
+  "id": "2017_amc8_15",
+  "metadata": {
+    "year": 2017,
+    "number": 15,
+    "url": "https://wiki.randommath.com/amc8/2017/problem-15"
+  },
+  "content": {
+    "question_html": "<p>In the arrangement of letters and numerals below, by how many different paths can one spell $\\text{AMC} 8?$ Beginning at the $A$ in the middle, a path allows only moves from one letter to an adjacent (above, below, left, or right, but not diagonal) letter. One example of such a path is traced in the picture.</p>\n<div><img src=\"/images/2017_15_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Starting at $A$, there are $4$ choices for the $M$, each of which is followed by $3$ choices for the $C$, each of which is followed by $2$ choices for the $8$. So all together, there are $4 \\cdot 3 \\cdot 2=24$ paths.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2017_amc8_15.jpg",
+        "local": "/images/2017_15_0.jpg",
+        "filename": "2017_15_0.jpg"
+      }
+    ],
+    "options": [
+      "$8$",
+      "$9$",
+      "$12$",
+      "$24$",
+      "$36$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "pathfinding",
+      "tag_name": "Pathfinding"
+    }
+  ]
+}

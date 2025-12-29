@@ -1,0 +1,42 @@
+{
+  "id": "1994_amc8_07",
+  "metadata": {
+    "year": 1994,
+    "number": 7,
+    "url": "https://wiki.randommath.com/amc8/1994/problem-7"
+  },
+  "content": {
+    "question_html": "<p>If $\\angle A=60^{\\circ}, \\angle E=40^{\\circ}$ and $\\angle C=30^{\\circ}$, then $\\angle B D C=$</p><div><img src=\"/images/1994_07_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Since the sum of the angles in any triangle is $180^{\\circ}$,</p><p>$$\\angle A B E=180^{\\circ}-\\left(60^{\\circ}+40^{\\circ}\\right)=80^{\\circ}.$$</p><p>Since $\\angle A B D$ and $\\angle D B C$ together form a straight angle, their sum is $180^{\\circ}$, so $\\angle D B C=180^{\\circ}-80^{\\circ}=100^{\\circ}$. Thus $\\angle B D C=180^{\\circ}-\\left(100^{\\circ}+30^{\\circ}\\right)=50^{\\circ}$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-060.jpg",
+        "local": "/images/1994_07_0.jpg",
+        "filename": "1994_07_0.jpg"
+      }
+    ],
+    "options": [
+      "$40^{\\circ}$",
+      "$50^{\\circ}$",
+      "$60^{\\circ}$",
+      "$70^{\\circ}$",
+      "$80^{\\circ}$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "angles_polygons",
+      "tag_name": "Angles & Polygons"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    }
+  ]
+}

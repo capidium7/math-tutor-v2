@@ -1,0 +1,33 @@
+{
+  "id": "1985_amc8_17",
+  "metadata": {
+    "year": 1985,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/1985/problem-17"
+  },
+  "content": {
+    "question_html": "If your average score on your first six mathematics tests was $84$ and your average score on your first seven mathematics tests was $85$, then your score on the seventh test was",
+    "solutions": [
+      "<p>To get an average of $85$ on $7$ tests, you needed a total of $7 \\times 85=595$ points. After $6$ tests, you had a total of $6 \\times 84=504$ points. Thus you needed $595-504=91$ points on the seventh test.</p>",
+      "<p>If $n$ was your score on the seventh test, then $\\frac{6(84)+n}{7}=85$ so $n=91$.</p>",
+      "<p>To raise your average by one point, you needed seven additional points on the seventh test, so your score was $84+7=91$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$86$",
+      "$88$",
+      "$90$",
+      "$91$",
+      "$92$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    }
+  ]
+}

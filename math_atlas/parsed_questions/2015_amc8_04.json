@@ -1,0 +1,27 @@
+{
+  "id": "2015_amc8_04",
+  "metadata": {
+    "year": 2015,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/2015/problem-4"
+  },
+  "question_html": "<p>The Centerville Middle School chess team consists of two boys and three girls. A photographer wants to take a picture of the team to appear in the local newspaper. She decides to have them sit in a row with a boy at each end and the three girls in the middle. How many such arrangements are possible?</p>\n<div><img src=\"/images/2015_04_0.jpg\"/></div>",
+  "solutions": [
+    "<p>There are $2$ ways to seat the boys, one on each end, and $3 \\cdot 2 \\cdot 1=6$ ways to seat the three girls in the middle. So there are $2 \\cdot 6=12$ possible arrangements.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-236.jpg",
+      "local": "/images/2015_04_0.jpg",
+      "filename": "2015_04_0.jpg"
+    }
+  ],
+  "options": [
+    "$2$",
+    "$4$",
+    "$5$",
+    "$6$",
+    "$12$"
+  ],
+  "correct_answer": "E"
+}

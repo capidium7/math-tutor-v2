@@ -1,0 +1,21 @@
+{
+  "id": "2003_amc8_14",
+  "metadata": {
+    "year": 2003,
+    "number": 14,
+    "url": "https://wiki.randommath.com/amc8/2003/problem-14"
+  },
+  "question_html": "<p>In this addition problem, each letter stands for a different digit.</p>\n<p>$$\n\\begin{array}{cccc}\n     &amp; T &amp; W &amp; O \\\\\n+    &amp; T &amp; W &amp; O \\\\\n\\hline\nF &amp; O &amp; U &amp; R \\\\\n\\end{array}\n$$</p><p>If $T=7$ and the letter $O$ represents an even number, what is the only possible value for $W?$</p>",
+  "solutions": [
+    "<p>As given, $T=7$. This implies that $F=1$ and that there is a carry-over of 1 from the hundreds column to the thousands column. The sum in the hundreds column is $T+T = 7+7=14$. So, $O=4$. This aligns with the condition that $O$ is an even number. The sum in the ones column is $O+O = 4+4=8$, so $R=8$. Replacing the known letters with their values gives:</p>\n<p>$$\n\\begin{array}{cccc}\n     &amp; 7 &amp; W &amp; 4 \\\\\n+    &amp; 7 &amp; W &amp; 4 \\\\\n\\hline\n1 &amp; 4 &amp; U &amp; 8 \\\\\n\\end{array}\n$$</p><p>From the tens column, we have $W+W=U$. Since $T+T$ in the hundreds column did not require a carry-over from the tens column for $O$ to be 4, the sum $W+W$ must be less than 10. This means there is no carry-over to the hundreds column, so $W &lt; 5$.</p>\n<p>We must find a value for $W$ such that all letters represent different digits. Let's test the possible values for $W$ less than 5:</p>\n<ul>\n<li>$W$ cannot be 4, because $O=4$.</li>\n<li>If $W=2$, then $U = 2+2=4$. This is not possible because $O=4$, and $U$ and $O$ must be different digits.</li>\n<li>$W$ cannot be 1, because $F=1$.</li>\n<li>$W$ cannot be 0. If $W=0$, then $U=0$, which is not allowed.</li>\n<li>The only remaining possibility is $W=3$. If $W=3$, then $U=3+3=6$. All the digits are distinct: $T=7, W=3, O=4, F=1, U=6, R=8$.</li>\n</ul>\n<p>So, the only possible value for $W$ is 3.</p>\n<p>The completed addition is:</p>\n<p>$$\n\\begin{array}{cccc}\n     &amp; 7 &amp; 3 &amp; 4 \\\\\n+    &amp; 7 &amp; 3 &amp; 4 \\\\\n\\hline\n1 &amp; 4 &amp; 6 &amp; 8 \\\\\n\\end{array}\n$$</p>"
+  ],
+  "images": [],
+  "options": [
+    "$0$",
+    "$1$",
+    "$2$",
+    "$3$",
+    "$4$"
+  ],
+  "correct_answer": "D"
+}

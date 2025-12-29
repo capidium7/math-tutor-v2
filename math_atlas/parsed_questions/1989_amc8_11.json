@@ -1,0 +1,52 @@
+{
+  "id": "1989_amc8_11",
+  "metadata": {
+    "year": 1989,
+    "number": 11,
+    "url": "https://wiki.randommath.com/amc8/1989/problem-11"
+  },
+  "question_html": "<p>Which of the five \"T-like shapes\" would be symmetric to the one shown with respect to the dashed line?</p>\n<div><img src=\"/images/1989_11_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Two figures are symmetric with respect to a line if the figures coincide when the paper is folded along that line.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/1989_amc8_11.jpg",
+      "local": "/images/1989_11_0.jpg",
+      "filename": "1989_11_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-027(3).jpg",
+      "local": "/images/1989_11_1.jpg",
+      "filename": "1989_11_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-027(1).jpg",
+      "local": "/images/1989_11_2.jpg",
+      "filename": "1989_11_2.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-027.jpg",
+      "local": "/images/1989_11_3.jpg",
+      "filename": "1989_11_3.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-027(4).jpg",
+      "local": "/images/1989_11_4.jpg",
+      "filename": "1989_11_4.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-027(2).jpg",
+      "local": "/images/1989_11_5.jpg",
+      "filename": "1989_11_5.jpg"
+    }
+  ],
+  "options": [
+    "<div><img src=\"/images/1989_11_1.jpg\"/></div>",
+    "<div><img src=\"/images/1989_11_2.jpg\"/></div>",
+    "<div><img src=\"/images/1989_11_3.jpg\"/></div>",
+    "<div><img src=\"/images/1989_11_4.jpg\"/></div>",
+    "<div><img src=\"/images/1989_11_5.jpg\"/></div>"
+  ],
+  "correct_answer": "B"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "1997_amc8_09",
+  "metadata": {
+    "year": 1997,
+    "number": 9,
+    "url": "https://wiki.randommath.com/amc8/1997/problem-9"
+  },
+  "content": {
+    "question_html": "<p>Three students, with different names, line up single file. What is the probability that they are in alphabetical order from front-to-back?</p>",
+    "solutions": [
+      "<p>There are six ways to line up: $ABC$, $ACB$, $BAC$, $BCA$, $CAB$, $CBA$, and only one of these is in alphabetical order front-to-back. The probability is one in six or $\\frac{1}{6}$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$\\frac{1}{12}$",
+      "$\\frac{1}{9}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{2}{3}$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "probability",
+      "tag_name": "Probability"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "combinatorics",
+      "tag_name": "Combinatorics"
+    }
+  ]
+}

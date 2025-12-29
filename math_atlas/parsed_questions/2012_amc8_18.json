@@ -1,0 +1,21 @@
+{
+  "id": "2012_amc8_18",
+  "metadata": {
+    "year": 2012,
+    "number": 18,
+    "url": "https://wiki.randommath.com/amc8/2012/problem-18"
+  },
+  "question_html": "<p>What is the smallest positive integer that is neither prime nor square and that has no prime factor less than $50$?</p>",
+  "solutions": [
+    "<p>Since the integer is neither prime nor square, it is divisible either by two distinct primes or by the cube of a prime. The smallest prime numbers not less than $50$ are $53$ and $59$. Since $53 \\times 59 = 3127 &lt; 53^3$, the smallest number satisfying this description is $3127$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$3127$",
+    "$3133$",
+    "$3137$",
+    "$3139$",
+    "$3149$"
+  ],
+  "correct_answer": "A"
+}

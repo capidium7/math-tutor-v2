@@ -1,0 +1,29 @@
+{
+  "id": "2022_amc8_05",
+  "metadata": {
+    "year": 2022,
+    "number": 5,
+    "url": "https://wiki.randommath.com/amc8/2022/problem-5"
+  },
+  "question_html": "<p>Anna and Bella are celebrating their birthdays together. Five years ago, when Bella turned $6$ years old, she received a newborn kitten as a birthday present. Today the sum of the ages of the two children and the kitten is $30$ years. How many years older than Bella is Anna?</p>",
+  "solutions": [
+    "<p>The kitten is now $5$ years old, and Bella is $6+5=11$ years old. Thus Anna\u2019s age is $30-(5+11)=14$ years, so Anna is $14-11=3$ years older than Bella.</p>",
+    "<p>Let $x$ denote the difference between Anna\u2019s and Bella\u2019s ages. The table below shows the ages of the children and the kitten $5$ years ago and today.</p><div><img src=\"/images/2022_05_0.jpg\"/></div><p>The sum of their ages today is $30$ so $11 + (11 + x) + 5 = 30$, which gives $x = 3$. Thus Anna is $3$ years older than Bella.</p>",
+    "<p>Five years ago the combined ages of Anna, Bella, and the kitten was $30 - 3 \\cdot 5 = 15$ years. Because Bella was $6$ years old at the time and the kitten was newborn, Anna must have been $15 - 6 = 9$ years old, so Anna is $3$ years older than Bella.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2022_5.jpg",
+      "local": "/images/2022_05_0.jpg",
+      "filename": "2022_05_0.jpg"
+    }
+  ],
+  "options": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$4$",
+    "$5$"
+  ],
+  "correct_answer": "C"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2023_amc8_01",
+  "metadata": {
+    "year": 2023,
+    "number": 1,
+    "url": "https://wiki.randommath.com/amc8/2023/problem-1"
+  },
+  "content": {
+    "question_html": "<p>What is the value of</p><p>$(8 \\times 4 + 2) - (8 + 4 \\times 2)?$</p>",
+    "solutions": [
+      "<p>By order of operations, multiplication has higher precedence than addition, so.</p><p>$(8 \\times 4 + 2) - (8 + 4 \\times 2) = (32+2) - (8+8) = 34-16 = 18$</p>"
+    ],
+    "images": [],
+    "options": [
+      "0",
+      "6",
+      "10",
+      "18",
+      "24"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

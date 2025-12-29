@@ -1,0 +1,53 @@
+{
+  "id": "2009_amc8_10",
+  "metadata": {
+    "year": 2009,
+    "number": 10,
+    "url": "https://wiki.randommath.com/amc8/2009/problem-10"
+  },
+  "content": {
+    "question_html": "<p>On a checkerboard composed of $64$ unit squares, what is the probability that a randomly chosen unit square does not touch the outer edge of the board?</p>\n<div><img src=\"/images/2009_10_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The checkerboard has $64$ unit squares. There are $2 \\cdot 8+2 \\cdot 6=28$ unit squares on the outer edge, and $64-28=36$ unit squares in the interior. Therefore the probability of choosing a unit square that does not touch the outer edge is $\\frac{36}{64}=\\frac{18}{32}=\\frac{9}{16}$.</p>",
+      "<div><img src=\"/images/2009_10_1.jpg\"/></div>\n<p>There are $(8-2)^{2}=36$ unit squares in the interior. Therefore, the probability of choosing a unit square that is does not touch the outer edge is $\\frac{36}{64}=\\frac{18}{32}=\\frac{9}{16}$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-185(1).jpg",
+        "local": "/images/2009_10_0.jpg",
+        "filename": "2009_10_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-176.jpg",
+        "local": "/images/2009_10_1.jpg",
+        "filename": "2009_10_1.jpg"
+      }
+    ],
+    "options": [
+      "$\\frac{1}{16}$",
+      "$\\frac{7}{16}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{9}{16}$",
+      "$\\frac{49}{64}$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "probability",
+      "tag_name": "Probability"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "2016_amc8_23",
+  "metadata": {
+    "year": 2016,
+    "number": 23,
+    "url": "https://wiki.randommath.com/amc8/2016/problem-23"
+  },
+  "content": {
+    "question_html": "<p>Two congruent circles centered at points $A$ and $B$ each pass through the other's center. The line containing both $A$ and $B$ is extended to intersect the circles at points $C$ and $D$. The two circles intersect at two points, one of which is $E$. What is the degree measure of $\\angle CED$?</p>\n<div><img src=\"/images/2016_23_0.jpg\"/></div>",
+    "solutions": [
+      "<p>We know $\\triangle AEB$ is equilateral since each of its sides is a radius of one of the congruent circles. Thus the measure of $\\angle AEB$ is $60^{\\circ}$. Since $\\overline{DB}$ is a diameter of circle $A$ and $\\overline{AC}$ is a diameter of circle $B$, it follows that $\\angle DEB$ and $\\angle AEC$ are both right angles. Therefore the degree measure of $\\angle DEC$ is $90^{\\circ}+90^{\\circ}-60^{\\circ}=$ $120^{\\circ}$.</p>",
+      "<p>We know $\\triangle AEB$ is equilateral since each of its sides is a radius of one of the congruent circles. Thus the measures of $\\angle AEB$ and $\\angle EAB$ are both $60^{\\circ}$. Then the measure of $\\angle DAE$ is $120^{\\circ}$, and since $\\triangle DAE$ is isosceles, the measure of $\\angle DEA$ is $30^{\\circ}$. Similarly, the measure of $\\angle BEC$ is also $30^{\\circ}$. Therefore the degree measure of $\\angle DEC$ is $30^{\\circ}+60^{\\circ}+30^{\\circ}=120^{\\circ}$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2016_amc8_23.jpg",
+        "local": "/images/2016_23_0.jpg",
+        "filename": "2016_23_0.jpg"
+      }
+    ],
+    "options": [
+      "$90$",
+      "$105$",
+      "$120$",
+      "$135$",
+      "$150$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "circles",
+      "tag_name": "Circles"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "angles_polygons",
+      "tag_name": "Angles & Polygons"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "1998_amc8_23",
+  "metadata": {
+    "year": 1998,
+    "number": 23,
+    "url": "https://wiki.randommath.com/amc8/1998/problem-23"
+  },
+  "question_html": "<p>If the pattern in the diagram continues, what fraction of the interior would be shaded in the eighth triangle?</p>\n<div><img src=\"/images/1998_23_0.jpg\"/></div>",
+  "solutions": [
+    "<p>$$ \\begin{array}{ccc}\n\\text{Step} &amp; \\text{Number of triangles} &amp; \\text{Number of shaded triangles} \\\\\n1 &amp; 1 &amp; 0+1=1 \\\\\n2 &amp; 4 &amp; 1+2=3 \\\\\n3 &amp; 9 &amp; 1+2+3=6 \\\\\n4 &amp; 16 &amp; 1+2+3+4=10 \\\\\n5 &amp; 25 &amp; 1+2+3+4+5=15 \\\\\n6 &amp; 36 &amp; 1+2+3+4+5+6=21 \\\\\n7 &amp; 49 &amp; 1+2+3+4+5+6+7=28\n\\end{array} $$</p><p>The ratio at step eight: $\\frac{28}{64}=\\frac{7}{16}$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-092(1).jpg",
+      "local": "/images/1998_23_0.jpg",
+      "filename": "1998_23_0.jpg"
+    }
+  ],
+  "options": [
+    "$\\frac{3}{8}$",
+    "$\\frac{5}{27}$",
+    "$\\frac{7}{16}$",
+    "$\\frac{9}{16}$",
+    "$\\frac{11}{45}$"
+  ],
+  "correct_answer": "C"
+}

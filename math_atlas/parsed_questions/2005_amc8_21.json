@@ -1,0 +1,21 @@
+{
+  "id": "2005_amc8_21",
+  "metadata": {
+    "year": 2005,
+    "number": 21,
+    "url": "https://wiki.randommath.com/amc8/2005/problem-21"
+  },
+  "question_html": "<p>How many distinct triangles can be drawn using three of the dots below as vertices?</p>\n<img alt=\"p21.png\" height=\"60\" src=\"/images/math/3/5/3/3530852054281a4b213a8a2d0c52857d.png\" width=\"120\"/>",
+  "solutions": [
+    "<p>To make a triangle, select as vertices two dots from one row and one from the other row. To select two dots in the top row, decide which dot is not used. This can be done in three ways. There are also three ways to choose one dot to use from the bottom row. So there are $3 \\times 3 = 9$ triangles with two vertices in the top row and one in the bottom. Similarly, there are nine triangles with one vertex in the top row and two in the bottom. This gives a total of $9 + 9 = 18$ triangles.</p>\n<p>Note: Can you find the four noncongruent triangles?</p>"
+  ],
+  "images": [],
+  "options": [
+    "$9$",
+    "$12$",
+    "$18$",
+    "$20$",
+    "$24$"
+  ],
+  "correct_answer": "C"
+}

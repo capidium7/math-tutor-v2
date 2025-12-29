@@ -1,0 +1,24 @@
+{
+  "id": "1999_amc8_08",
+  "year": 1999,
+  "number": 8,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1999 AMC8 Problem 8</h1>\n<p><strong>Problem:</strong><br/>\nSix squares are colored, front and back, <span><span><math><mrow><mo>(</mo><mi>R</mi><mo>=</mo><mtext>red</mtext><mo>,</mo><mtext>\u00a0</mtext><mi>B</mi><mo>=</mo><mtext>blue</mtext><mo>,</mo><mtext>\u00a0</mtext><mi>O</mi><mo>=</mo><mtext>orange</mtext><mo>,</mo><mtext>\u00a0</mtext><mi>Y</mi><mo>=</mo><mtext>yellow</mtext><mo>,</mo><mtext>\u00a0</mtext><mi>G</mi><mo>=</mo><mtext>green</mtext><mo>,</mo><mtext>\u00a0</mtext><mi>W</mi><mo>=</mo><mtext>white</mtext><mo>)</mo></mrow>(\\mathrm{R} = \\text{red},\\ \\mathrm{B} = \\text{blue},\\ \\mathrm{O} = \\text{orange},\\ \\mathrm{Y} = \\text{yellow},\\ \\mathrm{G} = \\text{green},\\ \\mathrm{W} = \\text{white})</math></span></span>. They are hinged together as shown, then folded to form a cube. The face opposite the white face is</p>\n<div><img src=\"/images/1999_08_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mi>B</mi></mrow>\\mathrm{B}</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mtext>G</mtext></mrow>\\text{G}</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mi>O</mi></mrow>\\mathrm{O}</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mi>R</mi></mrow>\\mathrm{R}</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mi>Y</mi></mrow>\\mathrm{Y}</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>When <span><span><math><mrow><mtext>G</mtext></mrow>\\text{G}</math></span></span> is arranged to be the base, <span><span><math><mrow><mi>B</mi></mrow>\\mathrm{B}</math></span></span> is the back face and <span><span><math><mrow><mi>W</mi></mrow>\\mathrm{W}</math></span></span> is the front face. Thus, <span><span><math><mrow><mi>B</mi></mrow>\\mathrm{B}</math></span></span> is opposite <span><span><math><mrow><mi>W</mi></mrow>\\mathrm{W}</math></span></span>.</p>\n<div><img src=\"/images/1999_08_1.jpg\"/></div>\n<p><span><span><span><math><mrow><mtext>OR</mtext></mrow>\\textbf{OR}\n</math></span></span></span></p><p>Let <span><span><math><mrow><mtext>Y</mtext></mrow>\\text{Y}</math></span></span> be the top and fold <span><span><math><mrow><mtext>G</mtext><mo>,</mo><mtext>O</mtext></mrow>\\text{G}, \\text{O}</math></span></span>, and <span><span><math><mrow><mtext>W</mtext></mrow>\\text{W}</math></span></span> down. Then <span><span><math><mrow><mtext>B</mtext></mrow>\\text{B}</math></span></span> will fold to become the back face and be opposite <span><span><math><mrow><mtext>W</mtext></mrow>\\text{W}</math></span></span>.</p>\n<div><img src=\"/images/1999_08_2.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>A</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{A}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1999/problem-8",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-098.jpg",
+      "local": "/images/1999_08_0.jpg",
+      "filename": "1999_08_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-099(3).jpg",
+      "local": "/images/1999_08_1.jpg",
+      "filename": "1999_08_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-099.jpg",
+      "local": "/images/1999_08_2.jpg",
+      "filename": "1999_08_2.jpg"
+    }
+  ]
+}

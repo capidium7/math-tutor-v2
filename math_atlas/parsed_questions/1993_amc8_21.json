@@ -1,0 +1,22 @@
+{
+  "id": "1993_amc8_21",
+  "metadata": {
+    "year": 1993,
+    "number": 21,
+    "url": "https://wiki.randommath.com/amc8/1993/problem-21"
+  },
+  "question_html": "<p>If the length of a rectangle is increased by $20\\%$ and its width is increased by $50\\%$, then the area is increased by</p>",
+  "solutions": [
+    "<p>When a problem indicates a general result, then it must hold for any specific case. Therefore, suppose the original rectangle is $10$ by $10$ with area $100$. The new length is $10+2=12$ and the new width is $10+5=15$. Hence the new area is $12 \\times 15=180$ for an increase of $80\\%$.</p>",
+    "<p>The length is changed to $120\\%$, or $1.2$ times its original value, and the width is changed to $150\\%$, or $1.5$ times its original value. Since area is length times width, the new area is $1.2 \\times 1.5=1.8$ times the original area. Thus the area is increased by $80\\%$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$10\\%$",
+    "$30\\%$",
+    "$70\\%$",
+    "$80\\%$",
+    "$100\\%$"
+  ],
+  "correct_answer": "D"
+}

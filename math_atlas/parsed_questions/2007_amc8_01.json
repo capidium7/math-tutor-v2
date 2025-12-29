@@ -1,0 +1,27 @@
+{
+  "id": "2007_amc8_01",
+  "metadata": {
+    "year": 2007,
+    "number": 1,
+    "url": "https://wiki.randommath.com/amc8/2007/problem-1"
+  },
+  "question_html": "<p>Theresa's parents have agreed to buy her tickets to see her favorite band if she spends an average of $10$ hours per week helping around the house for $6$ weeks. For the first $5$ weeks she helps around the house for $8, 11, 7, 12$ and $10$ hours. How many hours must she work during the final week to earn the tickets?</p><div><img src=\"/images/2007_01_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The first $5$ weeks Theresa works a total of $8+11+7+12+10=48$ hours. She has promised to work $6 \\times 10=60$ hours. She must work $60-48=12$ hours during the final week.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-164(1).jpg",
+      "local": "/images/2007_01_0.jpg",
+      "filename": "2007_01_0.jpg"
+    }
+  ],
+  "options": [
+    "$9$",
+    "$10$",
+    "$11$",
+    "$12$",
+    "$13$"
+  ],
+  "correct_answer": "D"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2022_amc8_09",
+  "metadata": {
+    "year": 2022,
+    "number": 9,
+    "url": "https://wiki.randommath.com/amc8/2022/problem-9"
+  },
+  "content": {
+    "question_html": "<p>A cup of boiling water ($212^\\circ\\text{F}$) is placed to cool in a room whose temperature remains constant at $68^\\circ\\text{F}$. Suppose the difference between the water temperature and the room temperature is halved every $5$ minutes. What is the water temperature, in degrees Fahrenheit, after $15$ minutes?</p>",
+    "solutions": [
+      "<p>The initial temperature difference is $212-68 = 144$ degrees, so during the first $5$ minutes the difference decreases by half to $72$ degrees. The next $5$ minutes reduces the difference by half again to $36$ degrees, and another $5$ minutes shrinks the difference to $18$ degrees. Thus after $15$ minutes the water temperature has dropped to $68 + 18 = 86$ degrees Fahrenheit.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$77$",
+      "$86$",
+      "$92$",
+      "$98$",
+      "$104$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

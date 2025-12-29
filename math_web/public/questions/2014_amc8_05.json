@@ -1,0 +1,42 @@
+{
+  "id": "2014_amc8_05",
+  "metadata": {
+    "year": 2014,
+    "number": 5,
+    "url": "https://wiki.randommath.com/amc8/2014/problem-5"
+  },
+  "content": {
+    "question_html": "<p>Margie's car can go $32$ miles on a gallon of gas, and gas currently costs <span>$</span>4 per gallon. How many miles can Margie drive on <span>$</span>20 worth of gas?</p><div><img src=\"/images/2014_05_0.jpg\"/></div>",
+    "solutions": [
+      "<p>For <span>$</span>20, Margie can buy $\\frac{20}{4}=5$ gallons of gas. She can drive $32$ miles on each gallon, for a total of $32 \\cdot 5=160$ miles.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-226.jpg",
+        "local": "/images/2014_05_0.jpg",
+        "filename": "2014_05_0.jpg"
+      }
+    ],
+    "options": [
+      "$64$",
+      "$128$",
+      "$160$",
+      "$320$",
+      "$640$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

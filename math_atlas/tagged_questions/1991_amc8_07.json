@@ -1,0 +1,36 @@
+{
+  "id": "1991_amc8_07",
+  "metadata": {
+    "year": 1991,
+    "number": 7,
+    "url": "https://wiki.randommath.com/amc8/1991/problem-7"
+  },
+  "content": {
+    "question_html": "<p>The value of $\\dfrac{(487,000)(12,027,300)+(9,621,001)(487,000)}{(19,367)(.05)}$ is closest to</p>",
+    "solutions": [
+      "<p>Rounding each number to one significant digit (highest place value) yields</p><p>$$\\dfrac{(500,000)(10,000,000)+(10,000,000)(500,000)}{(20,000)(.05)}$$</p><p>which equals</p><p>$$\\dfrac{(500,000)(10,000,000+10,000,000)}{1,000}$$</p><p>which equals</p><p>$$(500)(20,000,000) = 10,000,000,000.$$</p>"
+    ],
+    "images": [],
+    "options": [
+      "$10,000,000$",
+      "$100,000,000$",
+      "$1,000,000,000$",
+      "$10,000,000,000$",
+      "$100,000,000,000$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

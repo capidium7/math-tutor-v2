@@ -1,0 +1,21 @@
+{
+  "id": "1998_amc8_12",
+  "metadata": {
+    "year": 1998,
+    "number": 12,
+    "url": "https://wiki.randommath.com/amc8/1998/problem-12"
+  },
+  "question_html": "<p>$$2\\left(1-\\frac{1}{2}\\right)+3\\left(1-\\frac{1}{3}\\right)+4\\left(1-\\frac{1}{4}\\right)+\\ldots+10\\left(1-\\frac{1}{10}\\right)=$$</p>",
+  "solutions": [
+    "<p>$$ \\begin{align*} &amp; 2\\left(1 - \\frac{1}{2}\\right) + 3\\left(1 - \\frac{1}{3}\\right) + 4\\left(1 - \\frac{1}{4}\\right) + \\dots + 10\\left(1 - \\frac{1}{10}\\right) \\\\ &amp; = 2\\left(\\frac{1}{2}\\right) + 3\\left(\\frac{2}{3}\\right) + 4\\left(\\frac{3}{4}\\right) + \\dots + 10\\left(\\frac{9}{10}\\right) \\\\ &amp; = 1 + 2 + 3 + \\dots + 9 \\\\ &amp; = 45. \\end{align*} $$</p>"
+  ],
+  "images": [],
+  "options": [
+    "$45$",
+    "$49$",
+    "$50$",
+    "$54$",
+    "$55$"
+  ],
+  "correct_answer": "A"
+}

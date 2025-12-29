@@ -1,0 +1,36 @@
+{
+  "id": "2000_amc8_01",
+  "metadata": {
+    "year": 2000,
+    "number": 1,
+    "url": "https://wiki.randommath.com/amc8/2000/problem-1"
+  },
+  "content": {
+    "question_html": "<p>Aunt Anna is $42$ years old. Caitlin is $5$ years younger than Brianna, and Brianna is half as old as Aunt Anna. How old is Caitlin?</p>",
+    "solutions": [
+      "<p>Brianna is half as old as Aunt Anna, so Brianna is $21$ years old. Caitlin is $5$ years younger than Brianna, so Caitlin is $16$ years old.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$15$",
+      "$16$",
+      "$17$",
+      "$21$",
+      "$37$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

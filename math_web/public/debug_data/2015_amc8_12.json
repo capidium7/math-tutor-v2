@@ -1,0 +1,28 @@
+{
+  "id": "2015_amc8_12",
+  "metadata": {
+    "year": 2015,
+    "number": 12,
+    "url": "https://wiki.randommath.com/amc8/2015/problem-12"
+  },
+  "question_html": "<p>How many pairs of parallel edges, such as $\\overline{AB}$ and $\\overline{GH}$ or $\\overline{EH}$ and $\\overline{FG}$, does a cube have?</p><div><img src=\"/images/2015_12_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Each of the $12$ edges is parallel to $3$ other edges giving $36$ possible pairs of parallel edges. But each pair of parallel edges is counted twice in this process, so there are $18$ pairs of parallel edges.</p>",
+    "<p>There are $6$ pairs of parallel edges related to $\\overline{AB}$ ($\\overline{AB} \\parallel \\overline{EF}$, $\\overline{AB} \\parallel \\overline{HG}$, $\\overline{AB} \\parallel \\overline{DC}$, $\\overline{EF} \\parallel \\overline{HG}$, $\\overline{EF} \\parallel \\overline{DC}$, $\\overline{HG} \\parallel \\overline{DC}$). Similarly there are $6$ pairs of parallel edges related to $\\overline{AE}$ and $6$ pairs of parallel edges related to $\\overline{AD}$ for a total of $18$ pairs of parallel edges.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-238.jpg",
+      "local": "/images/2015_12_0.jpg",
+      "filename": "2015_12_0.jpg"
+    }
+  ],
+  "options": [
+    "$6$",
+    "$12$",
+    "$18$",
+    "$24$",
+    "$36$"
+  ],
+  "correct_answer": "C"
+}

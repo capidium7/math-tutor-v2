@@ -1,0 +1,22 @@
+{
+  "id": "2001_amc8_22",
+  "metadata": {
+    "year": 2001,
+    "number": 22,
+    "url": "https://wiki.randommath.com/amc8/2001/problem-22"
+  },
+  "question_html": "<p>On a twenty-question test, each correct answer is worth $5$ points, each unanswered question is worth $1$ point and each incorrect answer is worth $0$ points. Which of the following scores is NOT possible?</p>",
+  "solutions": [
+    "<p>To get a score in the $90s$, a student must get $18$ or $19$ correct answers. If the number is $18$, then the other two questions are worth $0+0, 0+1, 1+0$ or $1+1$, producing total scores of $90, 91$ or $92$. If the number correct is $19$, then the total is $95+0$ or $95+1$. Therefore, the only possible scores in the $90s$ are $90, 91, 92, 95$ and $96$. This leaves $97$ as an impossible score.</p>",
+    "<p>The highest possible score is $100$ for $20$ correct answers. For $19$ correct the total is $95+0$ or $95+1$. This shows that $97$ is not possible. As above, $90, 91$ and $92$ are possible.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$90$",
+    "$91$",
+    "$92$",
+    "$95$",
+    "$97$"
+  ],
+  "correct_answer": "E"
+}

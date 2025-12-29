@@ -1,0 +1,32 @@
+{
+  "id": "1989_amc8_21",
+  "metadata": {
+    "year": 1989,
+    "number": 21,
+    "url": "https://wiki.randommath.com/amc8/1989/problem-21"
+  },
+  "content": {
+    "question_html": "<p>Jack had a bag of $128$ apples. He sold $25\\%$ of them to Jill. Next he sold $25\\%$ of those remaining to June. Of those apples still in his bag, he gave the shiniest one to his teacher. How many apples did Jack have then?</p>",
+    "solutions": [
+      "<p>Since $25\\% = .25 = \\frac{1}{4}$, Jill bought $\\frac{1}{4} \\times 128 = 32$ apples. June bought $\\frac{1}{4}$ of the remaining $128 - 32 = 96$ apples or $24$ apples. This leaves $72$ apples -- one for the teacher and $71$ for Jack.</p>",
+      "<p>Keep track of the number of apples that Jack has at the end of each transaction:</p><p>$$ \\begin{aligned} \\text{Jill:} \\quad &amp;\\frac{3}{4} \\times 128 = 96 \\\\ \\text{June:} \\quad &amp;\\frac{3}{4} \\times 96 = 72 \\\\ \\text{Teacher:} \\quad &amp;72 - 1 = 71 \\end{aligned} $$</p>"
+    ],
+    "images": [],
+    "options": [
+      "$7$",
+      "$63$",
+      "$65$",
+      "$71$",
+      "$111$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

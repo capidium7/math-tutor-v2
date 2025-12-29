@@ -1,0 +1,14 @@
+{
+  "id": "2011_amc8_09",
+  "year": 2011,
+  "number": 9,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2011 AMC8 Problem 9</h1>\n<p><strong>Problem:</strong><br/>\nCarmen takes a long bike ride on a hilly highway. The graph indicates the miles traveled during the time of her ride. What is Carmen's average speed for her entire ride in miles per hour?</p>\n<div><img src=\"/images/2011_09_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>2.5</mn></mrow>2.5</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>4.5</mn></mrow>4.5</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Carmen covers <span><span><math><mrow><mn>35</mn></mrow>35</math></span></span> miles in <span><span><math><mrow><mn>7</mn></mrow>7</math></span></span> hours, making her average speed <span><span><math><mrow><mstyle><mfrac><mn>35</mn><mn>7</mn></mfrac></mstyle><mo>=</mo><mn>5</mn><mrow><mi>m</mi><mi>p</mi><mi>h</mi></mrow></mrow>\\dfrac{35}{7}=5 \\mathrm{mph}</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>E</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{E}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2011/problem-9",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2011_amc8_9.jpg",
+      "local": "/images/2011_09_0.jpg",
+      "filename": "2011_09_0.jpg"
+    }
+  ]
+}

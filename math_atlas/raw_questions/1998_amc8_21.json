@@ -1,0 +1,19 @@
+{
+  "id": "1998_amc8_21",
+  "year": 1998,
+  "number": 21,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1998 AMC8 Problem 21</h1>\n<p><strong>Problem:</strong><br/>\nA <span><span><math><mrow><mn>4</mn><mo>\u00d7</mo><mn>4</mn><mo>\u00d7</mo><mn>4</mn></mrow>4 \\times 4 \\times 4</math></span></span> cubical box contains <span><span><math><mrow><mn>64</mn></mrow>64</math></span></span> identical small cubes that exactly fill the box. How many of these small cubes touch a side or the bottom of the box?</p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>48</mn></mrow>48</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>52</mn></mrow>52</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>60</mn></mrow>60</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>64</mn></mrow>64</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>80</mn></mrow>80</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The <span><span><math><mrow><mn>2</mn><mo>\u00d7</mo><mn>2</mn><mo>\u00d7</mo><mn>3</mn></mrow>2 \\times 2 \\times 3</math></span></span> core contains all of the small cubes that do not touch a side or the bottom. These <span><span><math><mrow><mn>12</mn></mrow>12</math></span></span> cubes are subtracted from <span><span><math><mrow><mn>64</mn></mrow>64</math></span></span> to leave <span><span><math><mrow><mn>52</mn></mrow>52</math></span></span>.</p>\n<div><img src=\"/images/1998_21_0.jpg\"/></div>\n<p><span><span><span><math><mrow><mtext>OR</mtext></mrow>\\textbf{OR}\n</math></span></span></span></p><div><img src=\"/images/1998_21_1.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>B</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{B}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1998/problem-21",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/1998_amc8_21a.jpg",
+      "local": "/images/1998_21_0.jpg",
+      "filename": "1998_21_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/1998_amc8_21b.jpg",
+      "local": "/images/1998_21_1.jpg",
+      "filename": "1998_21_1.jpg"
+    }
+  ]
+}

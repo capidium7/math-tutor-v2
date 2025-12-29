@@ -1,0 +1,27 @@
+{
+  "id": "1989_amc8_14",
+  "metadata": {
+    "year": 1989,
+    "number": 14,
+    "url": "https://wiki.randommath.com/amc8/1989/problem-14"
+  },
+  "question_html": "<p>When placing each of the digits $2,4,5,6,9$ in exactly one of the boxes of this subtraction problem, what is the smallest difference that is possible?</p>\n<div><img src=\"/images/1989_14_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The smallest difference occurs when the minuend is as small as possible and the subtrahend is as large as possible. Thus $245-96=149$ is the smallest difference.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-027(6).jpg",
+      "local": "/images/1989_14_0.jpg",
+      "filename": "1989_14_0.jpg"
+    }
+  ],
+  "options": [
+    "$58$",
+    "$123$",
+    "$149$",
+    "$171$",
+    "$176$"
+  ],
+  "correct_answer": "C"
+}

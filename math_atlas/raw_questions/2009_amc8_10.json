@@ -1,0 +1,19 @@
+{
+  "id": "2009_amc8_10",
+  "year": 2009,
+  "number": 10,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2009 AMC8 Problem 10</h1>\n<p><strong>Problem:</strong><br/>\nOn a checkerboard composed of <span><span><math><mrow><mn>64</mn></mrow>64</math></span></span> unit squares, what is the probability that a randomly chosen unit square does not touch the outer edge of the board?</p>\n<div><img src=\"/images/2009_10_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>16</mn></mfrac></mstyle></mrow>\\dfrac{1}{16}</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mstyle><mfrac><mn>7</mn><mn>16</mn></mfrac></mstyle></mrow>\\dfrac{7}{16}</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></mrow>\\dfrac{1}{2}</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mstyle><mfrac><mn>9</mn><mn>16</mn></mfrac></mstyle></mrow>\\dfrac{9}{16}</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mstyle><mfrac><mn>49</mn><mn>64</mn></mfrac></mstyle></mrow>\\dfrac{49}{64}</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The checkerboard has <span><span><math><mrow><mn>64</mn></mrow>64</math></span></span> unit squares. There are <span><span><math><mrow><mn>2</mn><mo>\u22c5</mo><mn>8</mn><mo>+</mo><mn>2</mn><mo>\u22c5</mo><mn>6</mn><mo>=</mo><mn>28</mn></mrow>2 \\cdot 8+2 \\cdot 6=28</math></span></span> unit squares on the outer edge, and <span><span><math><mrow><mn>64</mn><mo>\u2212</mo><mn>28</mn><mo>=</mo><mn>36</mn></mrow>64-28=36</math></span></span> unit squares in the interior. Therefore the probability of choosing a unit square that does not touch the outer edge is <span><span><math><mrow><mstyle><mfrac><mn>36</mn><mn>64</mn></mfrac></mstyle><mo>=</mo><mstyle><mfrac><mn>18</mn><mn>32</mn></mfrac></mstyle><mo>=</mo><mstyle><mfrac><mn>9</mn><mn>16</mn></mfrac></mstyle></mrow>\\dfrac{36}{64}=\\dfrac{18}{32}=\\dfrac{9}{16}</math></span></span>.</p>\n<p><span><span><span><math><mrow><mtext>OR</mtext></mrow>\\textbf{OR}\n</math></span></span></span></p><div><img src=\"/images/2009_10_1.jpg\"/></div>\n<p>There are <span><span><math><mrow><mo>(</mo><mn>8</mn><mo>\u2212</mo><mn>2</mn><msup><mo>)</mo><mn>2</mn></msup><mo>=</mo><mn>36</mn></mrow>(8-2)^{2}=36</math></span></span> unit squares in the interior. Therefore, the probability of choosing a unit square that is does not touch the outer edge is <span><span><math><mrow><mstyle><mfrac><mn>36</mn><mn>64</mn></mfrac></mstyle><mo>=</mo><mstyle><mfrac><mn>18</mn><mn>32</mn></mfrac></mstyle><mo>=</mo><mstyle><mfrac><mn>9</mn><mn>16</mn></mfrac></mstyle></mrow>\\dfrac{36}{64}=\\dfrac{18}{32}=\\dfrac{9}{16}</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>D</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{D}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2009/problem-10",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-185(1).jpg",
+      "local": "/images/2009_10_0.jpg",
+      "filename": "2009_10_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-176.jpg",
+      "local": "/images/2009_10_1.jpg",
+      "filename": "2009_10_1.jpg"
+    }
+  ]
+}

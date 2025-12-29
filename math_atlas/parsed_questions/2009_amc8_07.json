@@ -1,0 +1,33 @@
+{
+  "id": "2009_amc8_07",
+  "metadata": {
+    "year": 2009,
+    "number": 7,
+    "url": "https://wiki.randommath.com/amc8/2009/problem-7"
+  },
+  "question_html": "<p>The triangular plot of land $ACD$ lies between Aspen Road, Brown Road and a railroad. Main Street runs east and west, and the railroad runs north and south. The numbers in the diagram indicate distances in miles. The width of the railroad track can be ignored. How many square miles are in the plot of land $ACD$?</p><div><img src=\"/images/2009_07_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The area of $\\triangle ABC$ is $\\frac{1}{2}(3)(3)=\\frac{9}{2}$ square miles. The area of $\\triangle ABD=\\frac{1}{2}(3)(6)=9$ square miles. The shaded area is the area of $\\triangle ABD$ minus the area of $\\triangle ABC$, which is $9-\\frac{9}{2}=\\frac{9}{2}=4.5$ square miles.</p>",
+    "<p>The base $\\overline{CD}$ of $\\triangle ACD$ is $3$ miles. The altitude $\\overline{AB}$ of $\\triangle ACD$ is $3$ miles. The area of $\\triangle ACD$ is $\\frac{1}{2} \\cdot 3 \\cdot 3= \\frac{9}{2}=4.5$ squares miles.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-184(3).jpg",
+      "local": "/images/2009_07_0.jpg",
+      "filename": "2009_07_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-175(1).jpg",
+      "local": "/images/2009_07_1.jpg",
+      "filename": "2009_07_1.jpg"
+    }
+  ],
+  "options": [
+    "$2$",
+    "$3$",
+    "$4.5$",
+    "$6$",
+    "$9$"
+  ],
+  "correct_answer": "C"
+}

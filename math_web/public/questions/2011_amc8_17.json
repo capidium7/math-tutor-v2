@@ -1,0 +1,36 @@
+{
+  "id": "2011_amc8_17",
+  "metadata": {
+    "year": 2011,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/2011/problem-17"
+  },
+  "content": {
+    "question_html": "<p>Let $w, x, y$, and $z$ be whole numbers. If $2^w \\cdot 3^x \\cdot 5^y \\cdot 7^z = 588$, then what does $2w + 3x + 5y + 7z$ equal?</p>",
+    "solutions": [
+      "<p>Factor $588$ into $2^2 \\cdot 3^1 \\cdot 5^0 \\cdot 7^2$. Thus $w=2, x=1, y=0$, and $z=2$, and $2w + 3x + 5y + 7z = 21$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$21$",
+      "$25$",
+      "$27$",
+      "$35$",
+      "$56$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "primes_factors",
+      "tag_name": "Primes & Factors"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "1991_amc8_25",
+  "metadata": {
+    "year": 1991,
+    "number": 25,
+    "url": "https://wiki.randommath.com/amc8/1991/problem-25"
+  },
+  "content": {
+    "question_html": "<p>An equilateral triangle is originally painted black. Each time the triangle is changed, the middle fourth of each black triangle turns white. After five changes, what fractional part of the original area of the black triangle remains black?</p><div><img src=\"/images/1991_25_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Since $1/4$ turns white, it follows that $3/4$ remains black after the first change. After the second change, $3/4$ of the remaining $3/4$ stays black, or $\\frac{3}{4} \\times \\frac{3}{4}$ remains black. Thus, after the fifth change, the amount remaining black is</p><p>$$\\frac{3}{4} \\times \\frac{3}{4} \\times \\frac{3}{4} \\times \\frac{3}{4} \\times \\frac{3}{4} = \\frac{243}{1024}$$</p><p>of the original area.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-042.jpg",
+        "local": "/images/1991_25_0.jpg",
+        "filename": "1991_25_0.jpg"
+      }
+    ],
+    "options": [
+      "$\\frac{1}{1024}$",
+      "$\\frac{15}{64}$",
+      "$\\frac{243}{1024}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{81}{256}$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    }
+  ]
+}

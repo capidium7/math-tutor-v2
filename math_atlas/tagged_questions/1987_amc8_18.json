@@ -1,0 +1,41 @@
+{
+  "id": "1987_amc8_18",
+  "metadata": {
+    "year": 1987,
+    "number": 18,
+    "url": "https://wiki.randommath.com/amc8/1987/problem-18"
+  },
+  "content": {
+    "question_html": "<p>Half the people in a room left. One third of those remaining started to dance. There were then $12$ people who were not dancing. The original number of people in the room was</p>",
+    "solutions": [
+      "<p>The $12$ people not dancing are $\\frac{2}{3}$ of the people remaining, so $18$ people remained. Thus there were $2(18)=36$ people in the room originally.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$24$",
+      "$30$",
+      "$36$",
+      "$42$",
+      "$72$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

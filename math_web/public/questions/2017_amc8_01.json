@@ -1,0 +1,31 @@
+{
+  "id": "2017_amc8_01",
+  "metadata": {
+    "year": 2017,
+    "number": 1,
+    "url": "https://wiki.randommath.com/amc8/2017/problem-1"
+  },
+  "content": {
+    "question_html": "<p>Which of the following values is largest?</p>",
+    "solutions": [
+      "<p>The values of the expressions are, in order, $10, 8, 9, 9$, and $0$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$2+0+1+7$",
+      "$2 \\times 0+1+7$",
+      "$2+0 \\times 1+7$",
+      "$2+0+1 \\times 7$",
+      "$2 \\times 0 \\times 1 \\times 7$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

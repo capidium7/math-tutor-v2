@@ -1,0 +1,53 @@
+{
+  "id": "2023_amc8_24",
+  "metadata": {
+    "year": 2023,
+    "number": 24,
+    "url": "https://wiki.randommath.com/amc8/2023/problem-24"
+  },
+  "content": {
+    "question_html": "<p>Isosceles triangle $\\triangle ABC$ has equal side lengths $AB$ and $BC$. In the figures below, segments are drawn parallel to $\\overline{AC}$ so that the shaded portions of $\\triangle ABC$ have the same area. The heights of the two unshaded portions are $11$ and $5$ units, respectively. What is the height $h$ of $\\triangle ABC$?</p><div><img src=\"/images/2023_24_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Given two similar triangles, the ratio of their areas is equal to the square of the ratio of their corresponding heights. Thus, in the figure on the left, the ratio of the areas of the unshaded triangle and $\\triangle ABC$ is $\\frac{11^2}{h^2}$. It follows that the fraction of $\\triangle ABC$ that is shaded is $1-\\frac{11^2}{h^2}$.</p><p>Similarly, in the figure on the right, the shaded triangle has height $h-5$, and fills $\\frac{(h-5)^2}{h^2}$ of $\\triangle ABC$. The shaded portions in the two figures are equal in area, so</p><p>$$1-\\frac{11^2}{h^2} = \\frac{(h-5)^2}{h^2}$$</p><p>Multiplying both sides by $h^2$ and expanding the right side gives</p><p>$$h^2 - 11^2 = h^2 - 10h +25.$$</p><p>which simplifies to</p><p>$$10h = 121+25 = 146 \\\\ h = \\frac{146}{10} = 14.6.$$</p><p>Therefore the height $h$ of $\\triangle ABC$ is $14.6$.</p>",
+      "<p>Let the base of $\\triangle ABC$ be $b=AC$. Then the area of the triangle is $K = \\frac{1}{2} bh$.</p><p>In the left figure, let the upper triangle have a base of $b_{1}$ and an area of $K_{1} = \\frac{1}{2} \\cdot 11 \\cdot b_{1}$.<br/>The upper triangle is similar to $\\triangle ABC$ because their bases are parallel, so $\\frac{11}{b_{1}} = \\frac{h}{b}$ and $b_{1} = 11 \\frac{b}{h}$. Thus $K_{1} = \\frac{11^2}{2} \\frac{b}{h}$.</p><p>In the right figure, the height of the upper triangle is $h-5$. Let its base be $b_{2}$ and its area be $K_{2} = \\frac{1}{2}b_{2}(h-5)$. The upper triangle is similar to $\\triangle ABC$, so $\\frac{h-5}{b_{2}} = \\frac{h}{b}$ and $b_{2} = (h-5) \\frac{b}{h}$. Thus $K_{2} = \\frac{(h-5)^2}{2} \\frac{b}{h}$.</p><p>The two shaded areas are equal.</p><p>$$K - K_{1} = K_{2} \\\\ \\frac{1}{2}bh - \\frac{11^2}{2} \\frac{b}{h} = \\frac{(h-5)^2}{2} \\frac{b}{h}$$</p><p>The equation above can be solved for $h$ by first multiplying both sides of the equation by $\\frac{2h}{b}$, eliminating $b$.</p><p>$$h^2 - 11^2 = (h-5)^2$$</p><p>Then expanding the expressions and simplifying gives</p><p>$$h^2 - 121 = h^2 -10h+25 \\\\ 10h = 146 \\\\ h = 14.6$$</p><p>The height $h$ of $\\triangle ABC$ equals $14.6$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2023_que_24.jpg",
+        "local": "/images/2023_24_0.jpg",
+        "filename": "2023_24_0.jpg"
+      }
+    ],
+    "options": [
+      "14.6",
+      "14.8",
+      "15",
+      "15.2",
+      "15.4"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

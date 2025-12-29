@@ -1,0 +1,72 @@
+{
+  "id": "2001_amc8_19",
+  "metadata": {
+    "year": 2001,
+    "number": 19,
+    "url": "https://wiki.randommath.com/amc8/2001/problem-19"
+  },
+  "content": {
+    "question_html": "Car $M$ traveled at a constant speed for a given time. This is shown by the dashed line. Car $N$ traveled at twice the speed for the same distance. If Car $N$'s speed and time are shown as solid line, which graph illustrates this?",
+    "solutions": [
+      "<p>The second car travels the same distance at twice the speed; therefore, it needs half the time required for the first car. Graph $D$ shows this relationship.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-116(4).jpg",
+        "local": "/images/2001_19_0.jpg",
+        "filename": "2001_19_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-116(3).jpg",
+        "local": "/images/2001_19_1.jpg",
+        "filename": "2001_19_1.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-116(5).jpg",
+        "local": "/images/2001_19_2.jpg",
+        "filename": "2001_19_2.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-116.jpg",
+        "local": "/images/2001_19_3.jpg",
+        "filename": "2001_19_3.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-116(2).jpg",
+        "local": "/images/2001_19_4.jpg",
+        "filename": "2001_19_4.jpg"
+      }
+    ],
+    "options": [
+      "<img src=\"/images/2001_19_0.jpg\"/>",
+      "<img src=\"/images/2001_19_1.jpg\"/>",
+      "<img src=\"/images/2001_19_2.jpg\"/>",
+      "<img src=\"/images/2001_19_3.jpg\"/>",
+      "<img src=\"/images/2001_19_4.jpg\"/>"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "distance_rate_time",
+      "tag_name": "Distance, Rate & Time"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "coordinate_geometry",
+      "tag_name": "Coordinate Geometry"
+    }
+  ]
+}

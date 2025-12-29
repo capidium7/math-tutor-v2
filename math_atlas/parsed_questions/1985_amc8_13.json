@@ -1,0 +1,21 @@
+{
+  "id": "1985_amc8_13",
+  "metadata": {
+    "year": 1985,
+    "number": 13,
+    "url": "https://wiki.randommath.com/amc8/1985/problem-13"
+  },
+  "question_html": "<p>If you walk for $45$ minutes at a rate of $4 \\text{ mph}$ and then run for $30$ minutes at a rate of, $10 \\text{ mph}$, how many miles have you gone at the end of one hour and $15$ minutes?</p>",
+  "solutions": [
+    "<p>To keep the units of miles and hours, first note $45$ minutes $= \\frac{45}{60} = \\frac{3}{4}$ hour and 30 minutes $= \\frac{1}{2}$ hour. Since distance $=$ rate $\\times$ time, your total distance is</p><p>$$4 \\times \\frac{3}{4} + 10 \\times \\frac{1}{2} = 3 + 5 = 8 \\text{ miles.}$$</p><p>The distance is less than $4+10=14$ miles, so $(D)$ and $(E)$ can be easily eliminated.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$3.5 \\text{ miles}$",
+    "$8 \\text{ miles}$",
+    "$9 \\text{ miles}$",
+    "$25 \\frac{1}{3} \\text{ miles}$",
+    "$480 \\text{ miles}$"
+  ],
+  "correct_answer": "B"
+}

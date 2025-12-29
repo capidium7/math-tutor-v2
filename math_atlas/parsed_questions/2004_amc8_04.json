@@ -1,0 +1,21 @@
+{
+  "id": "2004_amc8_04",
+  "metadata": {
+    "year": 2004,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/2004/problem-4"
+  },
+  "question_html": "<p>Ms. Hamilton's eighth-grade class wants to participate in the annual three-person-team basketball tournament.</p>\n<p>Lance, Sally, Joy and Fred are chosen for the team. In how many ways can the three starters be chosen?</p>",
+  "solutions": [
+    "<p>When three players start, one is the alternate. Because any of the four players might be the alternate, there are four ways to select a starting team: Lance-Sally-Joy, Lance-Sally-Fred, Lance-Joy-Fred and Sally-Joy-Fred.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$2$",
+    "$4$",
+    "$6$",
+    "$8$",
+    "$10$"
+  ],
+  "correct_answer": "B"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "2004_amc8_20",
+  "metadata": {
+    "year": 2004,
+    "number": 20,
+    "url": "https://wiki.randommath.com/amc8/2004/problem-20"
+  },
+  "content": {
+    "question_html": "<p>Two-thirds of the people in a room are seated in three-fourths of the chairs. The rest of the people are standing. If there are $6$ empty chairs, how many people are in the room?</p><div><img src=\"/images/2004_20_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Because the $6$ empty chairs are $\\frac{1}{4}$ of the chairs in the room, there are $6 \\times 4 = 24$ chairs in all. The number of seated people is $(\\frac{3}{4})24 = 18$, and this is $\\frac{2}{3}$ of the people present. It follows that</p><p>$$\\frac{18}{\\text{ people present }} = \\frac{2}{3}.$$</p><p>So there are $27$ people in the room.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-141.jpg",
+        "local": "/images/2004_20_0.jpg",
+        "filename": "2004_20_0.jpg"
+      }
+    ],
+    "options": [
+      "$12$",
+      "$18$",
+      "$24$",
+      "$27$",
+      "$36$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2006_amc8_09",
+  "metadata": {
+    "year": 2006,
+    "number": 9,
+    "url": "https://wiki.randommath.com/amc8/2006/problem-9"
+  },
+  "question_html": "<p>What is the product of $$\\frac{3}{2} \\times \\frac{4}{3} \\times \\frac{5}{4} \\ldots \\times \\frac{2006}{2005}?$$</p>",
+  "solutions": [
+    "<p>Note that in each fraction, the numerator is the same as the denominator in the next fraction, so they divide. The product of $$\\frac{\\cancel{3}}{2} \\times \\frac{\\cancel{4}}{\\cancel{3}} \\times \\frac{\\cancel{5}}{\\cancel{4}} \\times \\ldots \\times \\frac{2006}{\\cancel{2005}}=\\frac{2006}{2}=1003$$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$1$",
+    "$1002$",
+    "$1003$",
+    "$2005$",
+    "$2006$"
+  ],
+  "correct_answer": "C"
+}

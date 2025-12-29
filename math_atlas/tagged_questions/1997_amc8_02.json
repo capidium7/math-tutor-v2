@@ -1,0 +1,36 @@
+{
+  "id": "1997_amc8_02",
+  "metadata": {
+    "year": 1997,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/1997/problem-2"
+  },
+  "content": {
+    "question_html": "<p>Ahn chooses a two-digit number, subtracts it from $200$, and doubles the result. What is the largest number Ahn can get?</p>",
+    "solutions": [
+      "<p>The largest number is achieved by choosing the smallest number to subtract. The smallest two-digit number is $10$, so the largest answer is $(200-10)(2)=380$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$200$",
+      "$202$",
+      "$220$",
+      "$380$",
+      "$398$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "digits_place_value",
+      "tag_name": "Digits & Place Value"
+    }
+  ]
+}

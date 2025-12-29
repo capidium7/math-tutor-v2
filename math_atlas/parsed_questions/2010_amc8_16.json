@@ -1,0 +1,21 @@
+{
+  "id": "2010_amc8_16",
+  "metadata": {
+    "year": 2010,
+    "number": 16,
+    "url": "https://wiki.randommath.com/amc8/2010/problem-16"
+  },
+  "question_html": "<p>A square and a circle have the same area. What is the ratio of the side length of the square to the radius of the circle?</p>",
+  "solutions": [
+    "<p>Let the radius of the circle be $1$. Then the area of the circle is $\\pi(1)^{2}=\\pi$. The area of the square is $\\pi$, so its side length $\\sqrt{\\pi}$. The ratio of the side length of the square to the radius of the circle is $\\frac{\\sqrt{\\pi}}{1}=\\sqrt{\\pi}$.</p><p>Note: The \"squaring of a circle\" is a classical problem. In the latter part of the $19$th century it was proven that a square having an area equal to that of a given circle cannot be constructed with the standard tools of straightedge and compasss because it is impossible to construct a transcendental number, e. g. $\\sqrt{\\pi}$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$\\frac{\\sqrt{\\pi}}{2}$",
+    "$\\sqrt{\\pi}$",
+    "$\\pi$",
+    "$2 \\pi$",
+    "$\\pi^{2}$"
+  ],
+  "correct_answer": "B"
+}

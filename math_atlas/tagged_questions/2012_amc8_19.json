@@ -1,0 +1,43 @@
+{
+  "id": "2012_amc8_19",
+  "metadata": {
+    "year": 2012,
+    "number": 19,
+    "url": "https://wiki.randommath.com/amc8/2012/problem-19"
+  },
+  "content": {
+    "question_html": "<p>In a jar of red, green, and blue marbles, all but $6$ are red marbles, all but $8$ are green, and all but $4$ are blue. How many marbles are in the jar?</p><div><img src=\"/images/2012_19_0.jpg\"/></div>",
+    "solutions": [
+      "<p>There are $4$ non-blue marbles. That is, there are altogether $4$ red and green marbles. There are also $6$ non-red marbles and $8$ non-green marbles, so there are two more red marbles than green marbles. Therefore there are $3$ red marbles and $1$ green marble. Because $3$ of the $8$ non-green marbles are red, the other $5$ must be blue. The total number of marbles is $1+3+5=9$.</p>",
+      "<p>Let $g, b$, and $r$ be the number of green, blue, and red marbles respectively. Then</p><p>$$\\begin{aligned} g + b &amp;= 6 \\\\ r + b &amp;= 8 \\\\ r + g &amp;= 4 \\end{aligned}$$</p><p>Adding all three equations together, $2 g+2 b+2 r=18$, so $g+b+r=9$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-214.jpg",
+        "local": "/images/2012_19_0.jpg",
+        "filename": "2012_19_0.jpg"
+      }
+    ],
+    "options": [
+      "$6$",
+      "$8$",
+      "$9$",
+      "$10$",
+      "$18$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "sets_logic",
+      "tag_name": "Sets & Logic"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2011_amc8_25",
+  "metadata": {
+    "year": 2011,
+    "number": 25,
+    "url": "https://wiki.randommath.com/amc8/2011/problem-25"
+  },
+  "question_html": "<p>A circle with radius $1$ is inscribed in a square and circumscribed about another square as shown. Which fraction is closest to the ratio of the circle's shaded area to the shaded area between the two squares?</p>\n<div><img src=\"/images/2011_25_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The area of a circle of radius $1$ is $\\pi(1)^{2}=\\pi$. The side length of the big square is the diameter of the circle, which is $2$, so its area is $2^{2}=4$. The big square can be divided into $8$ congruent triangles, and the shaded area is made up of $4$ of those triangles. The shaded area is half the area of the big square, which is $2$. The requested ratio of the two shaded areas is $\\frac{\\pi-2}{2} \\approx \\frac{3.14-2}{2} \\approx \\frac{1}{2}$.</p>\n<div><img src=\"/images/2011_25_1.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-207.jpg",
+      "local": "/images/2011_25_0.jpg",
+      "filename": "2011_25_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-191.jpg",
+      "local": "/images/2011_25_1.jpg",
+      "filename": "2011_25_1.jpg"
+    }
+  ],
+  "options": [
+    "$\\frac{1}{2}$",
+    "$1$",
+    "$\\frac{3}{2}$",
+    "$2$",
+    "$\\frac{5}{2}$"
+  ],
+  "correct_answer": "A"
+}

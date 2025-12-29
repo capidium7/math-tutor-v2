@@ -1,0 +1,27 @@
+{
+  "id": "1991_amc8_05",
+  "metadata": {
+    "year": 1991,
+    "number": 5,
+    "url": "https://wiki.randommath.com/amc8/1991/problem-5"
+  },
+  "question_html": "<p>A \"domino\" is made up of two small squares:</p><p>$\\blacksquare \\square$</p><p>Which of the \"checkerboards\" illustrated below CANNOT be covered exactly and completely by a whole number of non-overlapping dominoes?</p><p><img src=\"/images/1991_05_0.jpg\"/></p>",
+  "solutions": [
+    "<p>A collection of non-overlapping dominoes must cover an even number of squares. Since checkerboard $(B)$ has an odd number of squares, it follows that it cannot be covered as required. A little experimentation shows how the other checkerboards can be covered.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/1991_amc8_5.jpg",
+      "local": "/images/1991_05_0.jpg",
+      "filename": "1991_05_0.jpg"
+    }
+  ],
+  "options": [
+    "$3 \\times 4$",
+    "$3 \\times 5$",
+    "$4 \\times 4$",
+    "$4 \\times 5$",
+    "$6 \\times 3$"
+  ],
+  "correct_answer": "B"
+}

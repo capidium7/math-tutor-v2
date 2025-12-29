@@ -1,0 +1,27 @@
+{
+  "id": "1986_amc8_23",
+  "metadata": {
+    "year": 1986,
+    "number": 23,
+    "url": "https://wiki.randommath.com/amc8/1986/problem-23"
+  },
+  "question_html": "<p>The large circle has diameter $AC$. The two small circles have their centers on $AC$ and just touch at $O$, the center of the large circle. If each small circle has radius $1$, what is the value of the ratio of the area of the shaded region to the area of one of the small circles?</p>\n<div><img src=\"/images/1986_23_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The radius of the large circle is $2$ since it is a diameter of a small circle. The area of the large circle is $\\pi(2)^{2}=4 \\pi$ and the area of each small circle is $\\pi$. The shaded area is (by symmetry) half the difference of the areas of the large circle and the two small circles, i.e. $\\frac{1}{2}(4 \\pi-2 \\pi)=\\pi$. Thus the desired ratio is $1$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-011.jpg",
+      "local": "/images/1986_23_0.jpg",
+      "filename": "1986_23_0.jpg"
+    }
+  ],
+  "options": [
+    "between $\\frac{1}{2}$ and $1$",
+    "$1$",
+    "between $1$ and $\\frac{3}{2}$",
+    "between $\\frac{3}{2}$ and $2$",
+    "cannot be determined from the information given"
+  ],
+  "correct_answer": "B"
+}

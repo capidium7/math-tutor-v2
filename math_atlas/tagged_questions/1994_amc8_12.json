@@ -1,0 +1,63 @@
+{
+  "id": "1994_amc8_12",
+  "metadata": {
+    "year": 1994,
+    "number": 12,
+    "url": "https://wiki.randommath.com/amc8/1994/problem-12"
+  },
+  "content": {
+    "question_html": "<p>Each of the three large squares shown below is the same size. Segments that intersect the sides of the squares intersect at the midpoints of the sides. How do the shaded areas of these squares compare?</p><div><img src=\"/images/1994_12_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The shaded area of square $II$ is clearly $\\frac{1}{4}$ of the total area. In square $I$ each shaded triangle is $\\frac{1}{2}$ of $\\frac{1}{4}$ or $\\frac{1}{8}$ of the total area, so the total shaded area is $\\frac{1}{8}+\\frac{1}{8}=\\frac{1}{4}$ of the total. In square $III$, each shaded diamond can be visualized as two triangles. Each of these triangles is $\\frac{1}{4}$ of $\\frac{1}{4}$ or $\\frac{1}{16}$ of the total area, so the four triangles make up $\\frac{4}{16}$ or $\\frac{1}{4}$ of the total. Thus the shaded areas in all three are equal.</p>",
+      "<p>Partition the squares to note that $2$ of $8$ congruent triangles are shaded in $I$, that $1$ of $4$ congruent small squares is shaded in $II$ and that $4$ of $16$ congruent triangles are shaded in $III$.</p><div><img src=\"/images/1994_12_1.jpg\"/><img src=\"/images/1994_12_2.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-061.jpg",
+        "local": "/images/1994_12_0.jpg",
+        "filename": "1994_12_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-063(1).jpg",
+        "local": "/images/1994_12_1.jpg",
+        "filename": "1994_12_1.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-063.jpg",
+        "local": "/images/1994_12_2.jpg",
+        "filename": "1994_12_2.jpg"
+      }
+    ],
+    "options": [
+      "The shaded areas in all three are equal.",
+      "Only the shaded areas of $I$ and $II$ are equal.",
+      "Only the shaded areas of $I$ and $III$ are equal.",
+      "Only the shaded areas of $II$ and $III$ are equal.",
+      "The shaded areas of $I, II$, and $III$ are all different."
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "probability",
+      "tag_name": "Probability"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "3d_geometry_spatial",
+      "tag_name": "3D Geometry & Spatial Visualization"
+    }
+  ]
+}

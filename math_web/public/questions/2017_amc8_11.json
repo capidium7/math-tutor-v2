@@ -1,0 +1,47 @@
+{
+  "id": "2017_amc8_11",
+  "metadata": {
+    "year": 2017,
+    "number": 11,
+    "url": "https://wiki.randommath.com/amc8/2017/problem-11"
+  },
+  "content": {
+    "question_html": "<p>A square-shaped floor is covered with congruent square tiles. If the total number of tiles that lie on the two diagonals is $37$, how many tiles cover the floor?</p>",
+    "solutions": [
+      "<p>If the total number of tiles in the two diagonals is $37$, there are $19$ tiles in each diagonal (with one tile appearing in both diagonals). The number of tiles on a diagonal is equal to the number of tiles on a side. Therefore, the square floor is covered by $19 \\times 19=361$ square tiles.</p><div><img src=\"/images/2017_11_0.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2017_amc8_11.jpg",
+        "local": "/images/2017_11_0.jpg",
+        "filename": "2017_11_0.jpg"
+      }
+    ],
+    "options": [
+      "$148$",
+      "$324$",
+      "$361$",
+      "$1296$",
+      "$1369$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "sets_logic",
+      "tag_name": "Sets & Logic"
+    }
+  ]
+}

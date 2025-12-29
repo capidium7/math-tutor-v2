@@ -1,0 +1,21 @@
+{
+  "id": "1995_amc8_15",
+  "metadata": {
+    "year": 1995,
+    "number": 15,
+    "url": "https://wiki.randommath.com/amc8/1995/problem-15"
+  },
+  "question_html": "What is the $100^{\\text{th}}$ digit to the right of the decimal point in the decimal form of $\\frac{4}{37}$?",
+  "solutions": [
+    "<p>Since $\\frac{4}{37} = 0.108108\\ldots$, it follows that the $3^{\\text{rd}}, 6^{\\text{th}}, 9^{\\text{th}}, \\ldots, 99^{\\text{th}}$ digits are $8$. Thus the $100^{\\text{th}}$ digit must be $1$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$0$",
+    "$1$",
+    "$2$",
+    "$7$",
+    "$8$"
+  ],
+  "correct_answer": "B"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "2014_amc8_11",
+  "year": 2014,
+  "number": 11,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2014 AMC8 Problem 11</h1>\n<p><strong>Problem:</strong><br/>\nJack wants to bike from his house to Jill's house, which is located three blocks east and two blocks north of Jack's house. After biking each block, Jack can continue either east or north, but he needs to avoid a dangerous intersection one block east and one block north of his house. In how many ways can he reach Jill's house by biking a total of five blocks?</p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Let <span><span><math><mrow><mi>E</mi></mrow>E</math></span></span> represent traveling a block east and <span><span><math><mrow><mi>N</mi></mrow>N</math></span></span> represent traveling a block north. To avoid the dangerous intersection the first two blocks must be <span><span><math><mrow><mi>E</mi><mi>E</mi></mrow>EE</math></span></span> or <span><span><math><mrow><mi>N</mi><mi>N</mi></mrow>NN</math></span></span>. So there <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> possible paths: <span><span><math><mrow><mi>E</mi><mi>E</mi><mi>E</mi><mi>N</mi><mi>N</mi><mo>,</mo><mi>E</mi><mi>E</mi><mi>N</mi><mi>E</mi><mi>N</mi><mo>,</mo><mi>E</mi><mi>E</mi><mi>N</mi><mi>N</mi><mi>E</mi></mrow>EEENN, EENEN, EENNE</math></span></span>, and <span><span><math><mrow><mi>N</mi><mi>N</mi><mi>E</mi><mi>E</mi><mi>E</mi></mrow>NNEEE</math></span></span>.</p>\n<div><img src=\"/images/2014_11_0.jpg\"/></div>\n<p><span><span><span><math><mrow><mtext>OR</mtext></mrow>\\textbf{OR}\n</math></span></span></span></p><p>In the following diagram, the numbers indicate the number of ways to get to each of the intersections. In each case, the number of ways to get to any particular intersection is the sum of the numbers of ways to get to any of the intersections leading directly to it. Thus, there are four paths to Jill's house, avoiding the dangerous intersection.</p>\n<div><img src=\"/images/2014_11_1.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>A</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{A}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2014/problem-11",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-199.jpg",
+      "local": "/images/2014_11_0.jpg",
+      "filename": "2014_11_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-200(1).jpg",
+      "local": "/images/2014_11_1.jpg",
+      "filename": "2014_11_1.jpg"
+    }
+  ]
+}

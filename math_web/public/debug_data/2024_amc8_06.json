@@ -1,0 +1,32 @@
+{
+  "id": "2024_amc8_06",
+  "metadata": {
+    "year": 2024,
+    "number": 6,
+    "url": "https://wiki.randommath.com/amc8/2024/problem-6"
+  },
+  "question_html": "<p>Sergei skated around an ice rink, gliding along different paths. The gray lines in the figures below show four of the paths labeled $P, Q, R$, and $S$. What is the sorted order of the four paths from shortest to longest?</p>\n<div><img src=\"/images/2024_06_0.jpg\"/></div>",
+  "solutions": [
+    "<p>From inspection, we can notice that Path $R$ is the shortest path since it avoids going through the entire loop by taking straight-line shortcuts instead of going through the arc portions of the rink. This leaves us with two possible answer choices, $D$ and $E$, which only differ in how they sort Path $P$ and $S$. To determine which path is longer between Path $P$ and $S$, notice that the difference between the two paths can be related by a right triangle as shown here:</p>\n<div><img src=\"/images/2024_06_1.jpg\"/></div>\n<p>The hypotenuse of the triangle was traversed by Sergei in Path $S$ while one of the legs is part of Path $P$. By the Pythagorean Theorem, we know that the hypotenuse will always be longer than the legs, and so Path $S$ will be longer than Path $P$.</p>\n<p>Thus, $D$ is the correct answer.</p>\n<p><strong>Answer:</strong> $\\boxed{D}$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_que_6.jpg",
+      "local": "/images/2024_06_0.jpg",
+      "filename": "2024_06_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_sol_6.jpg",
+      "local": "/images/2024_06_1.jpg",
+      "filename": "2024_06_1.jpg"
+    }
+  ],
+  "options": [
+    "$P,Q,R,S$",
+    "$P,R,S,Q$",
+    "$Q,S,P,R$",
+    "$R,P,S,Q$",
+    "$R,S,P,Q$"
+  ],
+  "correct_answer": "D"
+}

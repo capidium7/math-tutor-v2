@@ -1,0 +1,22 @@
+{
+  "id": "2006_amc8_21",
+  "metadata": {
+    "year": 2006,
+    "number": 21,
+    "url": "https://wiki.randommath.com/amc8/2006/problem-21"
+  },
+  "question_html": "An aquarium has a rectangular base that measures $100 \\text{ cm}$ by $40 \\text{ cm}$ and has a height of $50 \\text{ cm}$. The aquarium is filled with water to a depth of $37 \\text{ cm}$. A rock with volume $1000 \\text{ cm}^3$ is then placed in the aquarium and completely submerged. By how many centimeters does the water level rise?",
+  "solutions": [
+    "<p>Using the volume formula $lwh=V$, the volume of water in the aquarium is $100 \\times 40 \\times 37=148,000 \\text{ cm}^3$. When the rock is put in, the water and the rock will occupy a box-shaped region with volume $148,000+1000=149,000 \\text{ cm}^3$. The volume of the water and the rock is $100 \\times 40 \\times h$, where $h$ is the new height of the water. The new volume $=4000 h=149,000 \\text{ cm}^3$, so the new height is</p><p>$$h=\\frac{149000}{4000}=37.25 \\text{ cm}.$$</p><p>After adding the rock, the water rises $37.25-37=0.25 \\text{ cm}$.</p>",
+    "<p>Because the shape of the rock is irrelevant, we may assume that the rock is shaped like a rectangular box with base measuring $100 \\text{ cm} \\times 40 \\text{ cm}$ and height $h$ $\\text{cm}$. Using the volume formula, $100 \\times 40 \\times h=1000$, so $h=\\frac{1000}{100 \\times 40}=0.25 \\text{ cm}$. When the rock is put into the aquarium, the water level will rise by $0.25 \\text{ cm}$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$0.25$",
+    "$0.5$",
+    "$1$",
+    "$1.25$",
+    "$2.5$"
+  ],
+  "correct_answer": "A"
+}

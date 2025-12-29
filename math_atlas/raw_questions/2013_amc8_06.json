@@ -1,0 +1,14 @@
+{
+  "id": "2013_amc8_06",
+  "year": 2013,
+  "number": 6,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2013 AMC8 Problem 6</h1>\n<p><strong>Problem:</strong><br/>\nThe number in each box below is the product of the numbers in the two boxes that touch it in the row above. For example, <span><span><math><mrow><mn>30</mn><mo>=</mo><mn>6</mn><mo>\u00d7</mo><mn>5</mn></mrow>30=6 \\times 5</math></span></span>. What is the missing number in the top row?</p>\n<div><img src=\"/images/2013_06_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The product of the two numbers in the second row is <span><span><math><mrow><mn>600</mn></mrow>600</math></span></span>, so the missing number in that row is <span><span><math><mrow><mstyle><mfrac><mn>600</mn><mn>30</mn></mfrac></mstyle><mo>=</mo><mn>20</mn></mrow>\\dfrac{600}{30}=20</math></span></span>. The product of <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> with the missing number in the top row is <span><span><math><mrow><mn>20</mn></mrow>20</math></span></span>, so the missing number in the top row is <span><span><math><mrow><mstyle><mfrac><mn>20</mn><mn>5</mn></mfrac></mstyle><mo>=</mo><mn>4</mn></mrow>\\dfrac{20}{5}=4</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2013/problem-6",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-218(1).jpg",
+      "local": "/images/2013_06_0.jpg",
+      "filename": "2013_06_0.jpg"
+    }
+  ]
+}

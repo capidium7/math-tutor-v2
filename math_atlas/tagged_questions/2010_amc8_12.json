@@ -1,0 +1,42 @@
+{
+  "id": "2010_amc8_12",
+  "metadata": {
+    "year": 2010,
+    "number": 12,
+    "url": "https://wiki.randommath.com/amc8/2010/problem-12"
+  },
+  "content": {
+    "question_html": "<p>Of the $500$ balls in a large bag, $80\\%$ are red and the rest are blue. How many of the red balls must be removed from the bag so that $75\\%$ of the remaining balls are red?</p>",
+    "solutions": [
+      "<p>The number of blue balls in the bag is $20\\%$ of $500$, which is $(0.20)(500)=100$. After some red balls are removed, the $100$ blue balls must be $25\\%$, or $\\frac{1}{4}$, of the number in the bag. There must be $(4)(100)=400$ balls in the bag, so $500-400=100$ red balls must be removed.</p>",
+      "<p>Let $x$ represent the number of red balls removed. Remember that $0.80(500)=400$ is the number of red balls that were originally in the bag. Setup and solve the proportion:</p><p>$$\\begin{aligned} 75\\% &amp;= \\frac{3}{4} = \\frac{400 - x}{500 - x} \\\\ 3(500 - x) &amp;= 4(400 - x) \\\\ 1500 - 3x &amp;= 1600 - 4x \\end{aligned}$$</p><p>The number of red balls removed is $x=100$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$25$",
+      "$50$",
+      "$75$",
+      "$100$",
+      "$150$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

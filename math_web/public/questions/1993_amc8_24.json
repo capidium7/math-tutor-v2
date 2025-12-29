@@ -1,0 +1,37 @@
+{
+  "id": "1993_amc8_24",
+  "metadata": {
+    "year": 1993,
+    "number": 24,
+    "url": "https://wiki.randommath.com/amc8/1993/problem-24"
+  },
+  "content": {
+    "question_html": "<p><strong>Problem:</strong><br/>What number is directly above $142$ in this array of numbers?</p><p>$$\\begin{array}{cccccc}\n&amp; &amp; &amp; &amp; 1 &amp; &amp; \\\\\n&amp; &amp; 2 &amp; 3 &amp; 4 &amp; \\\\ \n&amp; 5 &amp; 6 &amp; 7 &amp; 8 &amp; 9 \\\\\n10 &amp; 11 &amp; 12 &amp; \\cdots &amp; &amp; \n\\end{array}\n$$</p>",
+    "solutions": [
+      "<p>After completing some more rows, the pattern of squares as the last entry in each row becomes apparent. Thus, the line containing $142$ ends in $144$, and the line above it ends in $121$. Therefore $121$ is directly above $143$, and $120$ is above $142$.</p><div><img src=\"/images/1993_24_0.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-058(1).jpg",
+        "local": "/images/1993_24_0.jpg",
+        "filename": "1993_24_0.jpg"
+      }
+    ],
+    "options": [
+      "$99$",
+      "$119$",
+      "$120$",
+      "$121$",
+      "$122$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    }
+  ]
+}

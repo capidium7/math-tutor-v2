@@ -1,0 +1,21 @@
+{
+  "id": "1996_amc8_20",
+  "metadata": {
+    "year": 1996,
+    "number": 20,
+    "url": "https://wiki.randommath.com/amc8/1996/problem-20"
+  },
+  "question_html": "<p>Suppose there is a special key on a calculator that replaces the number $x$ currently displayed with the number given by the formula $\\frac{1}{1-x}$. For example, if the calculator is displaying $2$ and the special key is pressed, then the calculator will display $-1$ since $\\frac{1}{1-2} = -1$. Now suppose that the calculator is displaying $5$. After the special key is pressed $100$ times in a row, the calculator will display</p>",
+  "solutions": [
+    "<p>After the special key is pressed once, the calculator display reads $-0.25$ since $\\frac{1}{1-5} = \\frac{1}{-4} = -0.25$. If the key is pressed again, the calculator display reads $0.8$ since $\\frac{1}{1 - (-0.25)} = \\frac{1}{1.25} = 0.8$. If the key is pressed a third time, the calculator display reads $5$, since $\\frac{1}{1 - 0.8} = \\frac{1}{0.2} = 5$. Thus pressing the special key three times returns to the original calculator display. The calculator display will continue to cycle through the three answers $-0.25, 0.8$, and $5$. Since $100$ is $1$ more than a multiple of $3$, the calculator display will be $-0.25$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$-0.25$",
+    "$0$",
+    "$0.8$",
+    "$1.25$",
+    "$5$"
+  ],
+  "correct_answer": "A"
+}

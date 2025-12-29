@@ -1,0 +1,27 @@
+{
+  "id": "2022_amc8_12",
+  "metadata": {
+    "year": 2022,
+    "number": 12,
+    "url": "https://wiki.randommath.com/amc8/2022/problem-12"
+  },
+  "question_html": "<p>The arrows on the two spinners shown below are spun. Let the number $N$ equal $10$ times the number on Spinner $A$, added to the number on Spinner $B$. What is the probability that $N$ is a perfect square number?</p><div><img src=\"/images/2022_12_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The smallest possible value of $N$ is $5 \\cdot 10 + 1 = 51$ and the largest possible value is $8 \\cdot 10 + 4 = 84$. The only perfect squares in this range are $8^2 = 64$ and $9^2 = 81$, both of which are possible values of $N$. There are $4 \\cdot 4 = 16$ distinct numbers that can be formed from the spinners, and each number is equally likely. The probability that the number $N$ is a perfect square is therefore $\\frac{2}{16}=\\frac{1}{8}$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2022_que_12.jpg",
+      "local": "/images/2022_12_0.jpg",
+      "filename": "2022_12_0.jpg"
+    }
+  ],
+  "options": [
+    "$\\frac{1}{16}$",
+    "$\\frac{1}{8}$",
+    "$\\frac{1}{4}$",
+    "$\\frac{3}{8}$",
+    "$\\frac{1}{2}$"
+  ],
+  "correct_answer": "B"
+}

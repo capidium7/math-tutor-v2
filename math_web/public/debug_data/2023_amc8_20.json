@@ -1,0 +1,21 @@
+{
+  "id": "2023_amc8_20",
+  "metadata": {
+    "year": 2023,
+    "number": 20,
+    "url": "https://wiki.randommath.com/amc8/2023/problem-20"
+  },
+  "question_html": "<p>Two integers are inserted into the list $3,3,8,11,28$ to double its range. The mode and median remain unchanged. What is the maximum possible sum of the two additional numbers?</p>",
+  "solutions": [
+    "<p>The smallest and largest numbers in the original list are $3$ and $28$, respectively, so the original range is $28 - 3 = 25$ and the doubled range is $2 \times 25 = 50$. If $3$ is still the smallest number after the list is expanded, the largest number in the new list will be $3 + 50 = 53$.<br/>Let $a$ and $b$ represent the two additional integers. For the mode of $3$ to remain unchanged, neither a nor b can equal $8, 11$, or $28$, nor can $a$ and $b$ be equal in value. Suppose $a &lt; b$. For the median of $8$ to remain unchanged, a must be less than $8$ and $b$ must be greater than $8$. It follows that the sum $a + b$ will be maximized if $a = 7$ and $b = 53$. The maximum possible sum of the two additional numbers is $7 + 53 = 60$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$56$",
+    "$57$",
+    "$58$",
+    "$60$",
+    "$61$"
+  ],
+  "correct_answer": "D"
+}

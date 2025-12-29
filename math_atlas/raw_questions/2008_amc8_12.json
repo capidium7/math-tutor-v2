@@ -1,0 +1,19 @@
+{
+  "id": "2008_amc8_12",
+  "year": 2008,
+  "number": 12,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2008 AMC8 Problem 12</h1>\n<p><strong>Problem:</strong><br/>\nA ball is dropped from a height of <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> meters. On its first bounce it rises to a height of <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> meters. It keeps falling and bouncing to <span><span><math><mrow><mstyle><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></mrow>\\dfrac{2}{3}</math></span></span> of the height it reached in the previous bounce. On which bounce will it not rise to a height of <span><span><math><mrow><mn>0.5</mn></mrow>0.5</math></span></span> meters?</p>\n<div><img src=\"/images/2008_12_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>7</mn></mrow>7</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The table gives the height of each bounce.</p>\n<div><img src=\"/images/2008_12_1.jpg\"/></div>\n<p>Because <span><span><math><mrow><mstyle><mfrac><mn>16</mn><mn>27</mn></mfrac></mstyle><mo>&gt;</mo><mstyle><mfrac><mn>16</mn><mn>32</mn></mfrac></mstyle><mo>=</mo><mstyle><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></mrow>\\dfrac{16}{27}&gt;\\dfrac{16}{32}=\\dfrac{1}{2}</math></span></span> and <span><span><math><mrow><mstyle><mfrac><mn>32</mn><mn>81</mn></mfrac></mstyle><mo>&lt;</mo><mstyle><mfrac><mn>32</mn><mn>64</mn></mfrac></mstyle><mo>=</mo><mstyle><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></mrow>\\dfrac{32}{81}&lt;\\dfrac{32}{64}=\\dfrac{1}{2}</math></span></span>, the ball first rises to less than <span><span><math><mrow><mn>0.5</mn></mrow>0.5</math></span></span> meters on the fifth bounce.</p>\n<p><strong>Note:</strong> Because all the fractions have odd denominators, it is easier to double the numerators than to halve the denominators. So compare <span><span><math><mrow><mstyle><mfrac><mn>16</mn><mn>27</mn></mfrac></mstyle></mrow>\\dfrac{16}{27}</math></span></span> and <span><span><math><mrow><mstyle><mfrac><mn>32</mn><mn>81</mn></mfrac></mstyle></mrow>\\dfrac{32}{81}</math></span></span> to their numerators' fractional equivalents of <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mo>,</mo><mstyle><mfrac><mn>16</mn><mn>32</mn></mfrac></mstyle></mrow>\\dfrac{1}{2}, \\dfrac{16}{32}</math></span></span> and <span><span><math><mrow><mstyle><mfrac><mn>32</mn><mn>64</mn></mfrac></mstyle></mrow>\\dfrac{32}{64}</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2008/problem-12",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-175(1).jpg",
+      "local": "/images/2008_12_0.jpg",
+      "filename": "2008_12_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-168(3).jpg",
+      "local": "/images/2008_12_1.jpg",
+      "filename": "2008_12_1.jpg"
+    }
+  ]
+}

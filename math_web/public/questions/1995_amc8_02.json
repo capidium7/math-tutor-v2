@@ -1,0 +1,36 @@
+{
+  "id": "1995_amc8_02",
+  "metadata": {
+    "year": 1995,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/1995/problem-2"
+  },
+  "content": {
+    "question_html": "<p>Jose is $4$ years younger than Zack. Zack is $3$ years older than Inez. Inez is $15$ years old. How old is Jose?</p>",
+    "solutions": [
+      "<p>Zack must be $15+3=18$ years old, so Jose must be $18-4=14$ years old.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$8$",
+      "$11$",
+      "$14$",
+      "$16$",
+      "$22$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

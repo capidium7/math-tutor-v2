@@ -1,0 +1,41 @@
+{
+  "id": "2002_amc8_09",
+  "metadata": {
+    "year": 2002,
+    "number": 9,
+    "url": "https://wiki.randommath.com/amc8/2002/problem-9"
+  },
+  "content": {
+    "question_html": "<p>Juan organizes the stamps in his collection by country and by the decade in which they were issued. The prices he paid for them at a stamp shop were: Brazil and France, $6\u00a2$ each, Peru $4\u00a2$ each, and Spain $5\u00a2$ each. (Brazil and Peru are South Americal countries and France and Spain are in Europe.)</p>\n<p>$$ \\textbf{Number of Stamps by Decade} \\\\ \\begin{array}{|c|c|c|c|c|} \\hline \\textbf{Country} &amp; \\textbf{'50s} &amp; \\textbf{'60s} &amp; \\textbf{'70s} &amp; \\textbf{'80s} \\\\ \\hline \\text{Brazil} &amp; 4 &amp; 7 &amp; 12 &amp; 8 \\\\ \\hline \\text{France} &amp; 8 &amp; 4 &amp; 12 &amp; 15 \\\\ \\hline \\text{Peru} &amp; 6 &amp; 4 &amp; 6 &amp; 10 \\\\ \\hline \\text{Spain} &amp; 3 &amp; 9 &amp; 13 &amp; 9 \\\\ \\hline \\end{array} \\\\ \\textbf{Juan's Stamp Collection} $$</p><p>His South American stamps issued before the '70s cost him</p>",
+    "solutions": [
+      "<p>His South American stamps issued before the '70s include $4+7=11$ from Brazil that cost $11 \\times \\$0.06 = \\$0.66$ and $6+4=10$ from Peru that cost $10 \\times \\$0.04 = \\$0.40$. Their total cost is $\\$0.66 + \\$0.40 = \\$1.06$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "<span>$</span>0.40",
+      "<span>$</span>1.06",
+      "<span>$</span>1.80",
+      "<span>$</span>2.38",
+      "<span>$</span>2.64"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "2018_amc8_20",
+  "metadata": {
+    "year": 2018,
+    "number": 20,
+    "url": "https://wiki.randommath.com/amc8/2018/problem-20"
+  },
+  "content": {
+    "question_html": "<p>In $\\triangle ABC$, a point $E$ is on $\\overline{AB}$ such that $AE = 1$ and $EB = 2$. Point $D$ is on $\\overline{AC}$ so that $\\overline{DE} \\parallel \\overline{BC}$ and point $F$ is on $\\overline{BC}$ so that $\\overline{EF} \\parallel \\overline{AC}$. What is the ratio of the area of $CDEF$ to the area of triangle $\\triangle ABC$?</p><div><img src=\"/images/2018_20_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Triangles $AED, EBF$, and $ABC$ are similar with their sides in the ratio of $1:2:3$. Therefore their areas are in the ratio of $1:4:9$. The combined areas of $\\triangle AED$ and $\\triangle EBF$ constitute $\\frac{5}{9}$ of the area of $\\triangle ABC$, so the area of $CDEF$ is $\\frac{4}{9}$ of the area of $\\triangle ABC$.</p>",
+      "<p>Connecting corresponding points of trisection of the three sides of the triangle, as shown in the figure below, results in nine congruent triangles, four of which constitute $CDEF$.</p><div><img src=\"/images/2018_20_1.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2018_que_20.jpg",
+        "local": "/images/2018_20_0.jpg",
+        "filename": "2018_20_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/amc8_2018_20.jpg",
+        "local": "/images/2018_20_1.jpg",
+        "filename": "2018_20_1.jpg"
+      }
+    ],
+    "options": [
+      "$\\frac{4}{9}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{5}{9}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{2}{3}$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    }
+  ]
+}

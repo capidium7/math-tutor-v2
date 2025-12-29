@@ -1,0 +1,32 @@
+{
+  "id": "2003_amc8_11",
+  "metadata": {
+    "year": 2003,
+    "number": 11,
+    "url": "https://wiki.randommath.com/amc8/2003/problem-11"
+  },
+  "content": {
+    "question_html": "<p>Business is a little slow at Lou's Fine Shoes, so Lou decides to have a sale. On Friday, Lou increases all of Thursday's prices by $10\\%$. Over the weekend, Lou advertises the sale: \"Ten percent off the listed price. Sale starts Monday.\" How much does a pair of shoes cost on Monday that cost <span>$</span>40 on Thursday?</p>",
+    "solutions": [
+      "<p>Thursday's price of <span>$</span>40 is increased $10\\%$ or <span>$</span>4, so on Friday the shoes are marked <span>$</span>44. Then $10\\%$ of <span>$</span>44 or <span>$</span>4.40 is taken off, so the price on Monday is $<span>$</span>44 - <span>$</span>4.40 = <span>$</span>39.60$.</p>",
+      "<p>Marking a price $10\\%$ higher multiplies the original price by $1.1$, and reducing a price by $10\\%$ multiplies the price by $0.9$ . So the price of a pair of shoes that was originally <span>$</span>40 will be $<span>$</span>40 \\times 1.1 \\times 0.9 = <span>$</span>39.60$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "<span>$</span>36",
+      "<span>$</span>39.60",
+      "<span>$</span>40",
+      "<span>$</span>40.40",
+      "<span>$</span>44"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

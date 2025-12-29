@@ -1,0 +1,22 @@
+{
+  "id": "1996_amc8_09",
+  "metadata": {
+    "year": 1996,
+    "number": 9,
+    "url": "https://wiki.randommath.com/amc8/1996/problem-9"
+  },
+  "question_html": "<p>If $5$ times a number is $2$, then $100$ times the reciprocal of the number is</p>",
+  "solutions": [
+    "<p>To find the number, divide $2$ by $5$ to obtain $\\frac{2}{5}$. The reciprocal of $\\frac{2}{5}$ is $\\frac{5}{2}$, and $100$ times $\\frac{5}{2}$ equals $250$.</p>",
+    "<p>Let $n$ be the unknown number. Then $5 \\cdot n = 2$ so $n = \\frac{2}{5}$. The reciprocal of $\\frac{2}{5}$ is $\\frac{5}{2}$, and $100 \\cdot \\frac{5}{2} = 250$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$2.5$",
+    "$40$",
+    "$50$",
+    "$250$",
+    "$500$"
+  ],
+  "correct_answer": "D"
+}

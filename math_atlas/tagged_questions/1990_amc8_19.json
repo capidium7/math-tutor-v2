@@ -1,0 +1,37 @@
+{
+  "id": "1990_amc8_19",
+  "metadata": {
+    "year": 1990,
+    "number": 19,
+    "url": "https://wiki.randommath.com/amc8/1990/problem-19"
+  },
+  "content": {
+    "question_html": "<p>There are $120$ seats in a row. What is the fewest number of seats that must be occupied so the next person to be seated must sit next to someone?</p>",
+    "solutions": [
+      "<p>In order for the fewest number of seats to be occupied, there must be someone in every third seat, beginning with $\\#2$ and ending with $\\#119$. There are a total of $\\frac{120}{3}=40$ occupied seats.</p>",
+      "<p>Consider some simpler cases and make a table:</p><p>$$ \\begin{array}{|c|c|c|c|c|} \\hline \\text{Number of seats in the row} &amp; 3 &amp; 6 &amp; 9 &amp; 12 \\\\ \\hline \\text{Number of occupied seats in the row} &amp; 1 &amp; 2 &amp; 3 &amp; 4 \\\\ \\hline \\end{array} $$</p><p>In each case, the middle seat in every group of three seats must be occupied, so the desired number of occupied seats in a row of $120$ seats is $\\frac{120}{3}=40$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$30$",
+      "$40$",
+      "$41$",
+      "$60$",
+      "$119$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "sets_logic",
+      "tag_name": "Sets & Logic"
+    }
+  ]
+}

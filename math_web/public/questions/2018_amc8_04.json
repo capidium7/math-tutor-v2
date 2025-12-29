@@ -1,0 +1,52 @@
+{
+  "id": "2018_amc8_04",
+  "metadata": {
+    "year": 2018,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/2018/problem-4"
+  },
+  "content": {
+    "question_html": "<p>The twelve-sided figure shown has been drawn on $1 \\text{ cm} \\times 1 \\text{ cm}$ graph paper. What is the area of the figure in $\\text{cm}^2$?</p>\n<div><img src=\"/images/2018_04_0.jpg\"/></div>",
+    "solutions": [
+      "<p>In the figure below, the square RSTU has area $3 \\cdot 3 = 9$, and $\\triangle REF$ has area $\\frac{1}{2} \\cdot 2 \\cdot 1 = 1$. The other three triangles are congruent $\\triangle REF$, so the total area is $9 + 4 \\cdot 1 = 13$.</p>\n<div><img src=\"/images/2018_04_1.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2018_que_4.jpg",
+        "local": "/images/2018_04_0.jpg",
+        "filename": "2018_04_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/amc8_2018_4.jpg",
+        "local": "/images/2018_04_1.jpg",
+        "filename": "2018_04_1.jpg"
+      }
+    ],
+    "options": [
+      "$12$",
+      "$12.5$",
+      "$13$",
+      "$13.5$",
+      "$14$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "coordinate_geometry",
+      "tag_name": "Coordinate Geometry"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    }
+  ]
+}

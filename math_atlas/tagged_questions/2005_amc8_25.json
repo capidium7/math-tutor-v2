@@ -1,0 +1,47 @@
+{
+  "id": "2005_amc8_25",
+  "metadata": {
+    "year": 2005,
+    "number": 25,
+    "url": "https://wiki.randommath.com/amc8/2005/problem-25"
+  },
+  "content": {
+    "question_html": "<p>A square with side length $2$ and a circle share the same center. The total area of the regions that are inside the circle and outside the square is equal to the total area of the regions that are outside the circle and inside the square. What is the radius of the circle?</p><div><img src=\"/images/2005_25_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Because the circle and square share the same interior region and the area of the two exterior regions indicated are equal, the square and the circle must have equal area. The area of the square is $2^{2}$ or $4$. Because the area of both the circle and the square is $4$, $4 = \\pi r^{2}$. Solving for $r$, the radius of the circle, yields $r^{2} = \\frac{4}{\\pi}$, so $r = \\sqrt{\\frac{4}{\\pi}} = \\frac{2}{\\sqrt{\\pi}}$.</p><p>Note: It is not necessary that the circle and square have the same center.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-151.jpg",
+        "local": "/images/2005_25_0.jpg",
+        "filename": "2005_25_0.jpg"
+      }
+    ],
+    "options": [
+      "$\\frac{2}{\\sqrt{\\pi}}$",
+      "$\\frac{1+\\sqrt{2}}{2}$",
+      "$\\frac{3}{2}$",
+      "$\\sqrt{3}$",
+      "$\\sqrt{\\pi}$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "circles",
+      "tag_name": "Circles"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "sets_logic",
+      "tag_name": "Sets & Logic"
+    }
+  ]
+}

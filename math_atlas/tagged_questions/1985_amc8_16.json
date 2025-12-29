@@ -1,0 +1,36 @@
+{
+  "id": "1985_amc8_16",
+  "metadata": {
+    "year": 1985,
+    "number": 16,
+    "url": "https://wiki.randommath.com/amc8/1985/problem-16"
+  },
+  "content": {
+    "question_html": "<p>The ratio of boys to girls in Mr. Brown's math class is $2:3$. If there are $30$ students in the class, how many more girls than boys are in the class?</p>",
+    "solutions": [
+      "<p>Since the ratio is $2:3$, $\\frac{2}{5}$ of the students are boys and $\\frac{3}{5}$ of them are girls. Thus there are $\\frac{1}{5}$ more girls than boys and $\\frac{1}{5} \\times 30=6$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$1$",
+      "$3$",
+      "$5$",
+      "$6$",
+      "$10$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

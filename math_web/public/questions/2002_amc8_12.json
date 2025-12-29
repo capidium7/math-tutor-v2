@@ -1,0 +1,42 @@
+{
+  "id": "2002_amc8_12",
+  "metadata": {
+    "year": 2002,
+    "number": 12,
+    "url": "https://wiki.randommath.com/amc8/2002/problem-12"
+  },
+  "content": {
+    "question_html": "<p>A board game spinner is divided into three regions labeled $A, B$ and $C$. The probability of the arrow stopping on region $A$ is $\\frac{1}{3}$ and on region $B$ is $\\frac{1}{2}$. The probability of the arrow stopping on region $C$ is</p>\n<div><img src=\"/images/2002_12_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Since the sum of the three probabilities is $1$, the probability of stopping on region $C$ is $1 - \\frac{1}{3} - \\frac{1}{2} = \\frac{6}{6} - \\frac{2}{6} - \\frac{3}{6} = \\frac{1}{6}$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-123(1).jpg",
+        "local": "/images/2002_12_0.jpg",
+        "filename": "2002_12_0.jpg"
+      }
+    ],
+    "options": [
+      "$\\frac{1}{12}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{2}{5}$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "probability",
+      "tag_name": "Probability"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

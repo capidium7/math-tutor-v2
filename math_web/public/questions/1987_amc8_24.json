@@ -1,0 +1,36 @@
+{
+  "id": "1987_amc8_24",
+  "metadata": {
+    "year": 1987,
+    "number": 24,
+    "url": "https://wiki.randommath.com/amc8/1987/problem-24"
+  },
+  "content": {
+    "question_html": "<p>A multiple choice examination consists of $20$ questions. The scoring is $+5$ for each correct answer, $-2$ for each incorrect answer, and $0$ for each unanswered question. John's score on the examination is $48$. What is the maximum number of questions he could have answered correctly?</p>",
+    "solutions": [
+      "<p>If John answered $13$ or more questions correctly, then his score would have been at least $13(5)-7(2)=51$ ($13$ correct, $7$ incorrect). Checking the other cases, we find that John could have answered $12$ correctly, $6$ incorrectly, and left $2$ unanswered for a score of $12(5)-6(2)=48$. Note that $10$ correct, $1$ incorrect, $9$ unanswered also give a score of $48$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$9$",
+      "$10$",
+      "$11$",
+      "$12$",
+      "$16$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "divisibility_remainders",
+      "tag_name": "Divisibility & Remainders"
+    }
+  ]
+}

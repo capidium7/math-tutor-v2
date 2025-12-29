@@ -1,0 +1,41 @@
+{
+  "id": "2008_amc8_22",
+  "metadata": {
+    "year": 2008,
+    "number": 22,
+    "url": "https://wiki.randommath.com/amc8/2008/problem-22"
+  },
+  "content": {
+    "question_html": "<p>For how many positive integer values of $n$ are both $\\frac{n}{3}$ and $3n$ three-digit whole numbers?</p>",
+    "solutions": [
+      "<p>Because $\\frac{n}{3}$ is at least $100$ and is an integer, $n$ is at least $300$ and is a multiple of $3$. Because $3n$ is at most $999$, $n$ is at most $333$. The possible values of $n$ are $300, 303, 306, \\ldots, 333 = 3 \\cdot 100, 3 \\cdot 101, 3 \\cdot 102, \\ldots, 3 \\cdot 111$, so the number of possible values is $111 - 100 + 1 = 12$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$12$",
+      "$21$",
+      "$27$",
+      "$33$",
+      "$34$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "divisibility_remainders",
+      "tag_name": "Divisibility & Remainders"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

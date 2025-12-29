@@ -1,0 +1,21 @@
+{
+  "id": "2012_amc8_08",
+  "metadata": {
+    "year": 2012,
+    "number": 8,
+    "url": "https://wiki.randommath.com/amc8/2012/problem-8"
+  },
+  "question_html": "<p>A shop advertises that everything is \"half price in today's sale.\" In addition, a coupon gives a $20\\%$ discount on sale prices. Using the coupon, the price today represents what percentage discount off the original price?</p>",
+  "solutions": [
+    "<p>The price of an item costing <span>$</span>d after both discounts are applied is $0.80(0.50d)=0.40d$, a discount of $60\\%$ off the original price.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$10$",
+    "$33$",
+    "$40$",
+    "$60$",
+    "$70$"
+  ],
+  "correct_answer": "D"
+}

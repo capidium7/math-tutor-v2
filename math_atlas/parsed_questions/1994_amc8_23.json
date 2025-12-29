@@ -1,0 +1,21 @@
+{
+  "id": "1994_amc8_23",
+  "metadata": {
+    "year": 1994,
+    "number": 23,
+    "url": "https://wiki.randommath.com/amc8/1994/problem-23"
+  },
+  "question_html": "<p>If $X, Y$ and $Z$ are different digits, then the largest possible $3$-digit sum for</p>\n<p>$$\n\\begin{array}{r}\n\\phantom{+} X \\, X \\, X \\\\\n\\phantom{+} Y \\, X \\\\\n+ \\qquad X \\\\\n\\hline\n\\end{array}\n$$</p><p>has the form</p>",
+  "solutions": [
+    "<p>Since the sum must be only three digits, it follows that $X \\neq 9$ because $X=9$ would give a four-digit sum. Thus the largest value for $X$ must be $8$. Then, to obtain the largest sum, $Y=9$. This yields</p>\n<p>$$\n\\begin{array}{r}\n  888 \\\\\n   98 \\\\\n+ \\qquad 8 \\\\\n\\hline\n  994 \\\\\n\\end{array}\n$$</p><p>Thus, the largest sum has the form $YYZ$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$XXY$",
+    "$XYZ$",
+    "$YYX$",
+    "$YYZ$",
+    "$ZZY$"
+  ],
+  "correct_answer": "D"
+}

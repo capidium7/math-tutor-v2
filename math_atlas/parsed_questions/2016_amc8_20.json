@@ -1,0 +1,21 @@
+{
+  "id": "2016_amc8_20",
+  "metadata": {
+    "year": 2016,
+    "number": 20,
+    "url": "https://wiki.randommath.com/amc8/2016/problem-20"
+  },
+  "question_html": "<p>The least common multiple of $a$ and $b$ is $12$, and the least common multiple of $b$ and $c$ is $15$. What is the least possible value of the least common multiple of $a$ and $c$?</p>",
+  "solutions": [
+    "<p>If $b=1$, then $a=12$ and $c=15$, and the least common multiple of $a$ and $c$ is $60$. If $b&gt;1$, then any prime factor of $b$ must also be a factor of both $12$ and $15$, and thus the only possible value is $b=3$. In this case, $a$ must be a multiple of $4$ and a divisor of $12$, so $a=4$ or $a=12$. Similarly, $c$ must be a multiple of $5$ and a divisor of $15$, so $c=5$ or $c=15$. It follows that the least common multiple of $a$ and $c$ must be a multiple of $20$. When $a=4, b=3$, and $c=5$, the least common multiple of $a$ and $c$ is exactly $20$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$20$",
+    "$30$",
+    "$60$",
+    "$120$",
+    "$180$"
+  ],
+  "correct_answer": "A"
+}

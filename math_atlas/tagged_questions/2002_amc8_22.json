@@ -1,0 +1,48 @@
+{
+  "id": "2002_amc8_22",
+  "metadata": {
+    "year": 2002,
+    "number": 22,
+    "url": "https://wiki.randommath.com/amc8/2002/problem-22"
+  },
+  "content": {
+    "question_html": "<p>Six cubes, each an inch on an edge, are fastened together, as shown. Find the total surface area in square inches. Include the top, bottom and sides.</p><div><img src=\"/images/2002_22_0.jpg\"/></div>",
+    "solutions": [
+      "<p>When viewed from the top and bottom, there are $4$ faces exposed; from the left and right sides, there are $4$ faces exposed and from the front and back, there are $5$ faces exposed. The total is $4+4+4+4+5+5=26$ exposed faces.</p>",
+      "<p>Before the cubes were glued together, there were $6 \\times 6=36$ faces exposed. Five pairs of faces were glued together, so $5 \\times 2=10$ faces were no longer exposed. This leaves $36-10=26$ exposed faces.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-125(2).jpg",
+        "local": "/images/2002_22_0.jpg",
+        "filename": "2002_22_0.jpg"
+      }
+    ],
+    "options": [
+      "$18$",
+      "$24$",
+      "$26$",
+      "$30$",
+      "$36$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "3d_geometry_spatial",
+      "tag_name": "3D Geometry & Spatial Visualization"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

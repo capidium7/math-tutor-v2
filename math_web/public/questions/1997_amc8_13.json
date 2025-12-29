@@ -1,0 +1,41 @@
+{
+  "id": "1997_amc8_13",
+  "metadata": {
+    "year": 1997,
+    "number": 13,
+    "url": "https://wiki.randommath.com/amc8/1997/problem-13"
+  },
+  "content": {
+    "question_html": "<p><strong>Problem:</strong><br/>Three bags of jelly beans contain $26, 28$, and $30$ beans. The ratios of yellow beans to all beans in each of these bags are $50\\%, 25\\%$, and $20\\%$, respectively. All three bags of candy are dumped into one bowl. Which of the following is closest to the ratio of yellow jelly beans to all beans in the bowl?</p>",
+    "solutions": [
+      "<p>First, calculate the total number of jelly beans in the bowl by summing the beans from each bag:</p><p>Total beans = $26 + 28 + 30 = 84$</p><p>Next, calculate the number of yellow jelly beans in each bag based on the given percentages:</p><ul><li>Bag 1: $50\\%$ of $26 = 0.50 \\times 26 = 13$ yellow beans.</li><li>Bag 2: $25\\%$ of $28 = 0.25 \\times 28 = 7$ yellow beans.</li><li>Bag 3: $20\\%$ of $30 = 0.20 \\times 30 = 6$ yellow beans.</li></ul><p>Now, find the total number of yellow jelly beans by summing the yellow beans from all three bags:</p><p>Total yellow beans = $13 + 7 + 6 = 26$</p><p>Finally, calculate the ratio of yellow jelly beans to the total number of beans and express it as a percentage:</p><p>Ratio = $\\frac{\\text{Total yellow beans}}{\\text{Total beans}} = \\frac{26}{84}$</p><p>To convert the fraction to a percentage, divide and multiply by 100:</p><p>$\\frac{26}{84} \\approx 0.3095$</p><p>$0.3095 \\times 100\\% = 30.95\\%$</p><p>The value $30.95\\%$ is closest to $31\\%$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$31\\%$",
+      "$32\\%$",
+      "$33\\%$",
+      "$35\\%$",
+      "$95\\%$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    }
+  ]
+}

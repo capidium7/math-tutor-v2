@@ -1,0 +1,24 @@
+{
+  "id": "1991_amc8_13",
+  "metadata": {
+    "year": 1991,
+    "number": 13,
+    "url": "https://wiki.randommath.com/amc8/1991/problem-13"
+  },
+  "question_html": "<p>How many zeros are at the end of the product</p><p>$$25 \\times 25 \\times 25 \\times 25 \\times 25 \\times 25 \\times 25 \\times 8 \\times 8 \\times 8?$$</p>",
+  "solutions": [
+    "<p>Since $2 \\times 5=10$, each zero at the end of the product comes from a product of $2$ and $5$ in the prime factorization of the number. Since $25=5 \\times 5$ and $8=2 \\times 2 \\times 2$, it follows that there are fourteen factors of $5$ and $9$ factors of $2$. This yields $9$ pairs of $2 \\times 5$ and results in $9$ zeros at the end of the product.</p>",
+    "<p>Multiplying the given numbers using a calculator gives an answer equivalent to $3.125 \\times 10^{12}$ which equals $3,125,000,000,000$. This results in $9$ zeros at the end of the product.</p>",
+    "<p>Factoring each number yields</p><p>$$ \\begin{gathered} \\overbrace{2 \\times 2 \\times 2}^{8} \\times \\overbrace{2 \\times 2 \\times 2}^{8} \\times \\overbrace{2 \\times 2 \\times 2}^{8} \\\\ \\times\\ \\underbrace{5 \\times 5}_{25} \\times \\underbrace{5 \\times 5}_{25} \\times \\underbrace{5 \\times 5}_{25} \\times \\underbrace{5 \\times 5}_{25} \\times \\underbrace{5 \\times 5}_{25} \\times \\underbrace{5 \\times 5}_{25} \\times \\underbrace{5 \\times 5}_{25}. \\end{gathered} $$</p><p>Pairing each factor of $2$ with a factor of $5$ yields $(2 \\times 5)^{9} \\times 5^{5}=10^{9} \\times($ an odd number). Thus the product ends in nine zeros.</p>",
+    "<p>Since $25 \\times 25 \\times 8=25 \\times 200=5000$, regrouping yields</p><p>$$ \\begin{aligned} &amp;(25 \\times 25 \\times 8) \\times (25 \\times 25 \\times 8) \\times (25 \\times 25 \\times 8) \\times 25 \\\\ &amp;= 5000 \\times 5000 \\times 5000 \\times 25 \\\\ &amp;= 125,000,000,000 \\times 25 \\\\ &amp;= 3,125,000,000,000 \\end{aligned} $$</p>"
+  ],
+  "images": [],
+  "options": [
+    "$3$",
+    "$6$",
+    "$9$",
+    "$10$",
+    "$12$"
+  ],
+  "correct_answer": "C"
+}

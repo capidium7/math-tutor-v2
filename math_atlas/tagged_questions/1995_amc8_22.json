@@ -1,0 +1,31 @@
+{
+  "id": "1995_amc8_22",
+  "metadata": {
+    "year": 1995,
+    "number": 22,
+    "url": "https://wiki.randommath.com/amc8/1995/problem-22"
+  },
+  "content": {
+    "question_html": "<p>The number $6545$ can be written as a product of a pair of positive two-digit numbers. What is the sum of this pair of numbers?</p>",
+    "solutions": [
+      "<p>The prime factorization of $6545$ is $5 \\times 7 \\times 11 \\times 17$. Since the product of any three of these primes is a three-digit number and since $7 \\times 17$ and $11 \\times 17$ are both three-digit numbers, it follows that the only pair of two-digit numbers with product $6545$ is $5 \\times 17 = 85$ and $7 \\times 11 = 77$. Thus the answer is $85 + 77 = 162$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$162$",
+      "$172$",
+      "$173$",
+      "$174$",
+      "$222$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "primes_factors",
+      "tag_name": "Primes & Factors"
+    }
+  ]
+}

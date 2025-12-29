@@ -1,0 +1,43 @@
+{
+  "id": "2008_amc8_03",
+  "metadata": {
+    "year": 2008,
+    "number": 3,
+    "url": "https://wiki.randommath.com/amc8/2008/problem-3"
+  },
+  "content": {
+    "question_html": "<p>If February is a month that contains Friday the $13^{\\text{th}}$, what day of the week is February $1$?</p><div><img src=\"/images/2008_03_0.jpg\"/></div>",
+    "solutions": [
+      "<p>A week before the $13^{\\text{th}}$ is the $6^{\\text{th}}$, which is the first Friday of the month. Counting back from that, the $5^{\\text{th}}$ is a Thursday, the $4^{\\text{th}}$ is a Wednesday, the $3^{\\text{rd}}$ is a Tuesday, the $2^{\\text{nd}}$ is a Monday, and the $1^{\\text{st}}$ is a Sunday.</p>",
+      "<p>Counting forward by sevens, February $1$ occurs on the same day of the week as February $8$ and February $15$. Because February $13$ is a Friday, February $15$ is a Sunday, and so is February $1$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-173(2).jpg",
+        "local": "/images/2008_03_0.jpg",
+        "filename": "2008_03_0.jpg"
+      }
+    ],
+    "options": [
+      "Sunday",
+      "Monday",
+      "Wednesday",
+      "Thursday",
+      "Saturday"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "modular_arithmetic_patterns",
+      "tag_name": "Modular Arithmetic & Patterns"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

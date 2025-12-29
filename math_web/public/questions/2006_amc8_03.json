@@ -1,0 +1,47 @@
+{
+  "id": "2006_amc8_03",
+  "metadata": {
+    "year": 2006,
+    "number": 3,
+    "url": "https://wiki.randommath.com/amc8/2006/problem-3"
+  },
+  "content": {
+    "question_html": "<p>Elisa swims laps in the pool. When she first started, she completed $10$ laps in $25$ minutes. Now she can finish $12$ laps in $24$ minutes. By how many minutes has she improved her lap time?</p><div><img src=\"/images/2006_03_0.jpg\"/></div>",
+    "solutions": [
+      "<p>When Elisa started, she completed a lap in $\\frac{25}{10} = 2.5$ minutes. Now she can complete a lap in $\\frac{24}{12} = 2$ minutes. She has improved her lap time by $2.5 - 2 = 0.5$ or $\\frac{1}{2}$ minute.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-155(1).jpg",
+        "local": "/images/2006_03_0.jpg",
+        "filename": "2006_03_0.jpg"
+      }
+    ],
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{4}$",
+      "$1$",
+      "$2$",
+      "$3$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "distance_rate_time",
+      "tag_name": "Distance, Rate & Time"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

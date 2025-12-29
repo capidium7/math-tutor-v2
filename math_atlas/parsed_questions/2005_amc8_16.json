@@ -1,0 +1,27 @@
+{
+  "id": "2005_amc8_16",
+  "metadata": {
+    "year": 2005,
+    "number": 16,
+    "url": "https://wiki.randommath.com/amc8/2005/problem-16"
+  },
+  "question_html": "<p>A five-legged Martian has a drawer full of socks, each of which is red, white or blue, and there are at least five socks of each color. The Martian pulls out one sock at a time without looking. How many socks must the Martian remove from the drawer to be certain there will be $5$ socks of the same color?</p><div><img src=\"/images/2005_16_0.jpg\"/></div>",
+  "solutions": [
+    "<p>It is possible for the Martian to pull out at most $4$ red, $4$ white and $4$ blue socks without having a matched set. The next sock it pulls out must be red, white or blue, which gives a matched set. So the Martian must select $4 \\times 3 + 1 = 13$ socks to be guaranteed a matched set of five socks.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-149.jpg",
+      "local": "/images/2005_16_0.jpg",
+      "filename": "2005_16_0.jpg"
+    }
+  ],
+  "options": [
+    "$6$",
+    "$9$",
+    "$12$",
+    "$13$",
+    "$15$"
+  ],
+  "correct_answer": "D"
+}

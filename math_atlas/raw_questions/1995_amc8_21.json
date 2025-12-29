@@ -1,0 +1,19 @@
+{
+  "id": "1995_amc8_21",
+  "year": 1995,
+  "number": 21,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1995 AMC8 Problem 21</h1>\n<p><strong>Problem:</strong><br/>\nA plastic snap-together cube has a protruding snap on one side and receptacle holes on the other five sides as shown. What is the smallest number of these cubes that can be snapped together so that only receptacle holes are showing?</p>\n<div><img src=\"/images/1995_21_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Using one, two or three cubes always leaves one protuding snap showing. The smallest number of cubes is four, arranged as shown (viewed from above).</p>\n<div><img src=\"/images/1995_21_1.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>B</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{B}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1995/problem-21",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-071(1).jpg",
+      "local": "/images/1995_21_0.jpg",
+      "filename": "1995_21_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-076.jpg",
+      "local": "/images/1995_21_1.jpg",
+      "filename": "1995_21_1.jpg"
+    }
+  ]
+}

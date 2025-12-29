@@ -1,0 +1,21 @@
+{
+  "id": "1990_amc8_06",
+  "metadata": {
+    "year": 1990,
+    "number": 6,
+    "url": "https://wiki.randommath.com/amc8/1990/problem-6"
+  },
+  "question_html": "<p>Which of these five numbers is the largest?</p>",
+  "solutions": [
+    "<p>All of the choices, except $(C)$ and $(D)$, are near $13,579$. In $(D)$, the result is the product $(13579)(2468)$ while in $(C)$ the result is much less than $13,579$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$13579+\\frac{1}{2468}$",
+    "$13579-\\frac{1}{2468}$",
+    "$13579 \\times \\frac{1}{2468}$",
+    "$13579 \\div \\frac{1}{2468}$",
+    "$13579.2468$"
+  ],
+  "correct_answer": "D"
+}

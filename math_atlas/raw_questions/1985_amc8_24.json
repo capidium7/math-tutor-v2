@@ -1,0 +1,19 @@
+{
+  "id": "1985_amc8_24",
+  "year": 1985,
+  "number": 24,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1985 AMC8 Problem 24</h1>\n<h1><a>\u00b6</a> 1985 AMC8 Problem 24</h1>\n<p><strong>Problem:</strong><br/>\nIn a magic trlangle, each of the six whole numbers <span><span><math><mrow><mn>10</mn><mo>\u2212</mo><mn>15</mn></mrow>10 - 15</math></span></span> is placed in one of the circles so that the sum, <span><span><math><mrow><mi>S</mi></mrow>S</math></span></span>, of the three numbers on each side of the triangle is the same. The largest possible value for <span><span><math><mrow><mi>S</mi></mrow>S</math></span></span> is</p>\n<div><img src=\"/images/1985_24_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>36</mn></mrow>36</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>37</mn></mrow>37</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>38</mn></mrow>38</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>39</mn></mrow>39</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>40</mn></mrow>40</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>If the sum <span><span><math><mrow><mi>S</mi></mrow>S</math></span></span> is as large as possible. then the three largest numbers should be at the vertices so they each occur in two sums <span><span><math><mrow><mi>S</mi></mrow>S</math></span></span>. Thus</p>\n<p><span><span><span><math><mrow><mi>S</mi><mo>=</mo><mfrac><mrow><mn>2</mn><mo>(</mo><mn>13</mn><mo>+</mo><mn>14</mn><mo>+</mo><mn>15</mn><mo>)</mo><mo>+</mo><mn>10</mn><mo>+</mo><mn>11</mn><mo>+</mo><mn>12</mn></mrow><mn>3</mn></mfrac><mo>=</mo><mn>39.</mn></mrow>S=\\dfrac{2(13+14+15)+10+11+12}{3}=39.\n</math></span></span></span></p><p>One such triangle is indicated.</p>\n<div><img src=\"/images/1985_24_1.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>D</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{D}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1985/problem-24",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-005(2).jpg",
+      "local": "/images/1985_24_0.jpg",
+      "filename": "1985_24_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-006.jpg",
+      "local": "/images/1985_24_1.jpg",
+      "filename": "1985_24_1.jpg"
+    }
+  ]
+}

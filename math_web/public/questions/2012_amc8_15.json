@@ -1,0 +1,36 @@
+{
+  "id": "2012_amc8_15",
+  "metadata": {
+    "year": 2012,
+    "number": 15,
+    "url": "https://wiki.randommath.com/amc8/2012/problem-15"
+  },
+  "content": {
+    "question_html": "<p>The smallest number greater than $2$ that leaves a remainder of $2$ when divided by $3, 4, 5$, or $6$ lies between what numbers?</p>",
+    "solutions": [
+      "<p>Two less than the number must be divisible by $3, 4, 5$, and $6$. The least common multiple of these numbers is $60$, so $62$ is the smallest number greater than $2$ to leave a remainder of $2$ when divided by $3, 4, 5$, and $6$. Therefore the number lies between $61$ and $65$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$40$ and $50$",
+      "$51$ and $55$",
+      "$56$ and $60$",
+      "$61$ and $65$",
+      "$66$ and $99$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "divisibility_remainders",
+      "tag_name": "Divisibility & Remainders"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "primes_factors",
+      "tag_name": "Primes & Factors"
+    }
+  ]
+}

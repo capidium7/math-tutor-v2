@@ -1,0 +1,72 @@
+{
+  "id": "2009_amc8_04",
+  "metadata": {
+    "year": 2009,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/2009/problem-4"
+  },
+  "content": {
+    "question_html": "<p><strong>Problem:</strong><br/>The five pieces shown at right can be arranged to form four of the five figures below. Which figure cannot be formed?</p><div><img src=\"/images/2009_04_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Figure $B$ does not contain any $5$-square-long piece. One solution is given for each of the other four figures. There are other solutions.</p><div><img src=\"/images/2009_04_6.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-184(5).jpg",
+        "local": "/images/2009_04_0.jpg",
+        "filename": "2009_04_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-184(1).jpg",
+        "local": "/images/2009_04_1.jpg",
+        "filename": "2009_04_1.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-184.jpg",
+        "local": "/images/2009_04_2.jpg",
+        "filename": "2009_04_2.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-184(2).jpg",
+        "local": "/images/2009_04_3.jpg",
+        "filename": "2009_04_3.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-184(4).jpg",
+        "local": "/images/2009_04_4.jpg",
+        "filename": "2009_04_4.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-184(6).jpg",
+        "local": "/images/2009_04_5.jpg",
+        "filename": "2009_04_5.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2009_amc8_4.jpg",
+        "local": "/images/2009_04_6.jpg",
+        "filename": "2009_04_6.jpg"
+      }
+    ],
+    "options": [
+      "<div><img src=\"/images/2009_04_1.jpg\"/></div>",
+      "<div><img src=\"/images/2009_04_2.jpg\"/></div>",
+      "<div><img src=\"/images/2009_04_3.jpg\"/></div>",
+      "<div><img src=\"/images/2009_04_4.jpg\"/></div>",
+      "<div><img src=\"/images/2009_04_5.jpg\"/></div>"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "3d_geometry_spatial",
+      "tag_name": "3D Geometry & Spatial Visualization"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    }
+  ]
+}

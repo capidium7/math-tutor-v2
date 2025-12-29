@@ -1,0 +1,28 @@
+{
+  "id": "2017_amc8_17",
+  "metadata": {
+    "year": 2017,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/2017/problem-17"
+  },
+  "question_html": "<p>Starting with some gold coins and some empty treasure chests, I tried to put $9$ gold coins in each treasure chest, but that left $2$ treasure chests empty. So instead I put $6$ gold coins in each treasure chest, but then I had $3$ gold coins left over. How many gold coins did I have?</p><div><img src=\"/images/2017_17_0.jpg\"/></div>",
+  "solutions": [
+    "<p>After putting $9$ coins in all but two of the chests, I could take $3$ coins out of each chest to leave $6$ coins in those chests. Doing this would allow me to fill the remaining $2$ chests with $6$ coins each, and have another $3$ coins left over. So I must have removed $15$ coins ($3$ from each of $5$ chests). Thus I initially had put $9$ coins into each of $5$ chests, making for a total of $45$ coins (and $7$ chests).</p>",
+    "<p>Let $c$ be the number of chests. Then $9(c-2)=6c+3$. Solving yields $c=7$, so the number of coins is $6 \\cdot 7+3=9(7-2)=45$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-257(1).jpg",
+      "local": "/images/2017_17_0.jpg",
+      "filename": "2017_17_0.jpg"
+    }
+  ],
+  "options": [
+    "$9$",
+    "$27$",
+    "$45$",
+    "$63$",
+    "$81$"
+  ],
+  "correct_answer": "C"
+}

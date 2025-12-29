@@ -1,0 +1,21 @@
+{
+  "id": "2017_amc8_04",
+  "metadata": {
+    "year": 2017,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/2017/problem-4"
+  },
+  "question_html": "<p>When $0.000315$ is multiplied by $7,928,564$ the product is closest to which of the following?</p>",
+  "solutions": [
+    "<p>The product may be estimated as</p><p>$$\\left(3 \\cdot 10^{-4}\\right)\\left(8 \\cdot 10^{6}\\right)=24 \\cdot 10^{2}=2400.$$</p><p>The exact value of the product is $2497.498$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$210$",
+    "$240$",
+    "$2,100$",
+    "$2,400$",
+    "$24,000$"
+  ],
+  "correct_answer": "D"
+}

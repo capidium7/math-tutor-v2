@@ -1,0 +1,31 @@
+{
+  "id": "2019_amc8_20",
+  "metadata": {
+    "year": 2019,
+    "number": 20,
+    "url": "https://wiki.randommath.com/amc8/2019/problem-20"
+  },
+  "content": {
+    "question_html": "<p>How many different real numbers $x$ satisfy the equation</p><p>$(x^2 - 5)^2 = 16?$</p>",
+    "solutions": [
+      "<p>If $x$ is a real number satisfying $(x^2 - 5)^2 = 16$ then either $x^2 - 5 = 4$ or $x^2 - 5 = -4$. There are two numbers, $3$ and $-3$ that satisfy the first equation and two additional numbers, $1$ and $-1$, that satisfy the second equation. Thus there are four solutions in all.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "$4$",
+      "$8$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

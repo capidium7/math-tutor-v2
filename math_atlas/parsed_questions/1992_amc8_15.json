@@ -1,0 +1,21 @@
+{
+  "id": "1992_amc8_15",
+  "metadata": {
+    "year": 1992,
+    "number": 15,
+    "url": "https://wiki.randommath.com/amc8/1992/problem-15"
+  },
+  "question_html": "<p>What is the $1992^{\\text{nd}}$ letter in this sequence?</p>\n<p>$ABCDEDCBAABCDEDCBAABCDEDCBAABCDEDC...$</p>",
+  "solutions": [
+    "<p>The pattern repeats every $9$ letters. Dividing $1992$ by $9$ yields a remainder of $3$. Therefore, the $1992^{\\text{nd}}$ letter corresponds to the third letter in the sequence, which is $C$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$A$",
+    "$B$",
+    "$C$",
+    "$D$",
+    "$E$"
+  ],
+  "correct_answer": "C"
+}

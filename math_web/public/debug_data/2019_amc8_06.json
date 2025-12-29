@@ -1,0 +1,32 @@
+{
+  "id": "2019_amc8_06",
+  "metadata": {
+    "year": 2019,
+    "number": 6,
+    "url": "https://wiki.randommath.com/amc8/2019/problem-6"
+  },
+  "question_html": "<p>There are $81$ grid points (uniformly spaced) in the square shown in the diagram below, including the points on the edges. Point $P$ is in the center of the square. Given that point $Q$ is randomly chosen among the other $80$ points, what is the probability that the line $PQ$ is a line of symmetry for the square?</p><div><img src=\"/images/2019_06_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The square has $4$ lines of symmetry, each containing $P$ and $8$ more grid points. The probability that $Q$ is chosen so that line $PQ$ is a line of symmetry is therefore $\\frac{4\\cdot8}{80} = \\frac{32}{80}=\\frac{2}{5}$.</p><div><img src=\"/images/2019_06_1.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2019_que_6.jpg",
+      "local": "/images/2019_06_0.jpg",
+      "filename": "2019_06_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2019_6.jpg",
+      "local": "/images/2019_06_1.jpg",
+      "filename": "2019_06_1.jpg"
+    }
+  ],
+  "options": [
+    "$\\frac{1}{5}$",
+    "$\\frac{1}{4}$",
+    "$\\frac{2}{5}$",
+    "$\\frac{9}{20}$",
+    "$\\frac{1}{2}$"
+  ],
+  "correct_answer": "C"
+}

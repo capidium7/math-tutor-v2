@@ -1,0 +1,31 @@
+{
+  "id": "2024_amc8_12",
+  "metadata": {
+    "year": 2024,
+    "number": 12,
+    "url": "https://wiki.randommath.com/amc8/2024/problem-12"
+  },
+  "content": {
+    "question_html": "<p>Rohan keeps a total of $90$ guppies in $4$ fish tanks.</p>\n<ul>\n<li>There is $1$ more guppy in the $2$nd tank than in the $1$st tank.</li>\n<li>There are $2$ more guppies in the $3$rd tank than in the $2$nd tank.</li>\n<li>There are $3$ more guppies in the $4$th tank than in the $3$rd tank.</li>\n</ul>\n<p>How many guppies are in the $4$th tank?</p>",
+    "solutions": [
+      "<p>Let $x$ be the number of guppies in the $1$st tank. Hence, there are $x + 1$ guppies in the $2$nd tank, $x + 3$ guppies in the $3$rd tank, and $x + 6$ guppies in the $4$th tank. We then use the fact that there are a total of $90$ guppies in the $4$ tanks to find $x$:</p>\n<p>$$x + (x + 1) + (x + 3) + (x + 6) = 90.$$</p>\n<p>This simplifies to $4x + 10 = 90$. Solving for $x$ gives: $x = 20$.</p>\n<p>Note that we are not yet done since we are asked for the number of guppies in the $4$th tank and not the $1$st. There are $x + 6 = 20 + 6 = 26$ guppies in the $4$th tank.</p>\n<p>Thus, $E$ is the correct answer.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$20$",
+      "$21$",
+      "$23$",
+      "$24$",
+      "$26$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

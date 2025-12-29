@@ -1,0 +1,22 @@
+{
+  "id": "1991_amc8_12",
+  "metadata": {
+    "year": 1991,
+    "number": 12,
+    "url": "https://wiki.randommath.com/amc8/1991/problem-12"
+  },
+  "question_html": "<p>If $\\frac{2+3+4}{3}=\\frac{1990+1991+1992}{N}$, then $N=$</p>",
+  "solutions": [
+    "<p>Any fraction of the form $\\frac{(k-1)+k+(k+1)}{k}$ equals $3$, since $(k-1)+k+(k+1)=3 k$ and $\\frac{3 k}{k}=3$. The denominator of the fraction must equal the middle term of the numerator. Thus $N=1991$.</p>",
+    "<p>Note that</p><p>$$\\frac{2+3+4}{3}=\\frac{9}{3}=\\frac{3 \\times 3}{3}=3 \\times \\frac{3}{3}=3 \\times 1=3.$$</p><p>Also,</p><p>$$\\frac{1990+1991+1992}{N}=\\frac{3 \\times 1991}{N}=3 \\times \\frac{1991}{N}=3 \\times 1=3.$$</p><p>Thus $N$ must equal $1991$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$3$",
+    "$6$",
+    "$1990$",
+    "$1991$",
+    "$1992$"
+  ],
+  "correct_answer": "D"
+}

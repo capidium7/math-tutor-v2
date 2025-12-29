@@ -1,0 +1,43 @@
+{
+  "id": "2008_amc8_11",
+  "metadata": {
+    "year": 2008,
+    "number": 11,
+    "url": "https://wiki.randommath.com/amc8/2008/problem-11"
+  },
+  "content": {
+    "question_html": "<p>Each of the $39$ students in the eighth grade at Lincoln Middle School has one dog or one cat or both a dog and a cat. Twenty students have a dog and $26$ students have a cat. How many students have both a dog and a cat?</p>",
+    "solutions": [
+      "<p>The number of cat owners plus the number of dog owners is $20+26=46$. Because there are only $39$ students in the class, there are $46-39 = 7$ students who have both.</p>",
+      "<p>Because each student has at least a cat or a dog, there are $39-20=19$ students with a cat but no dog, and $39-26=13$ students with a dog but no cat. So there are $39-13-19=7$ students with both a cat and a dog.</p><div><img src=\"/images/2008_11_0.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-167.jpg",
+        "local": "/images/2008_11_0.jpg",
+        "filename": "2008_11_0.jpg"
+      }
+    ],
+    "options": [
+      "$7$",
+      "$13$",
+      "$19$",
+      "$39$",
+      "$46$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "sets_logic",
+      "tag_name": "Sets & Logic"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2006_amc8_07",
+  "metadata": {
+    "year": 2006,
+    "number": 7,
+    "url": "https://wiki.randommath.com/amc8/2006/problem-7"
+  },
+  "question_html": "<p>Circle $X$ has a radius of $\\pi$. Circle $Y$ has a circumference of $8 \\pi$. Circle $Z$ has an area of $9 \\pi$. List the circles in order from smallest to largest radius.</p>",
+  "solutions": [
+    "<p>Because circumference $C=2 \\pi r$ and circle $Y$ has circumference $8 \\pi$, its radius is $\\frac{8 \\pi}{2 \\pi}=4$. Because area $A=\\pi r^{2}$ and circle $Z$ has area $9 \\pi$, its radius is $\\sqrt{9}=3$. Ordering the radii gives $3&lt;\\pi&lt;4$, so the circles in ascending order of radii length are $Z, X$ and $Y$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$X, Y, Z$",
+    "$Z, X, Y$",
+    "$Y, X, Z$",
+    "$Z, Y, X$",
+    "$X, Z, Y$"
+  ],
+  "correct_answer": "B"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2007_amc8_20",
+  "metadata": {
+    "year": 2007,
+    "number": 20,
+    "url": "https://wiki.randommath.com/amc8/2007/problem-20"
+  },
+  "question_html": "<p><strong>Problem:</strong><br/>Before district play, the Unicorns had won $45\\%$ of their basketball games. During district play, they won six more games and lost two, to finish the season having won half their games. How many games did the Unicorns play in all?</p><div><img src=\"/images/2007_20_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Because $45\\%$ is the same as the simplified fraction $\\frac{9}{20}$, the Unicorns won $9$ games for each $20$ games they played. This means that the Unicorns must have played some multiple of $20$ games before district play. The table shows the possibilities that satisfy the conditions in the problem.</p><div><img src=\"/images/2007_20_1.jpg\"/></div><p>Only when the Unicorns played $40$ games before district play do they finish winning half of their games. So the Unicorns played $24+24=48$ games.</p>",
+    "<p>Let $n$ be the number of Unicorn games before district play. Then $0.45n + 6 = 0.5(n+8)$. Solving for $n$ yields</p><p>$$\n\\begin{aligned}\n0.45n + 6 &amp;= 0.5n + 4, \\\\\n2 &amp;= 0.05n, \\\\\nn &amp;= 40.\n\\end{aligned}\n$$</p><p>So the total number of games is $40+8=48$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-168(1).jpg",
+      "local": "/images/2007_20_0.jpg",
+      "filename": "2007_20_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2007_amc8_20.jpg",
+      "local": "/images/2007_20_1.jpg",
+      "filename": "2007_20_1.jpg"
+    }
+  ],
+  "options": [
+    "$48$",
+    "$50$",
+    "$52$",
+    "$54$",
+    "$60$"
+  ],
+  "correct_answer": "A"
+}

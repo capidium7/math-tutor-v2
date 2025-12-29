@@ -1,0 +1,21 @@
+{
+  "id": "2012_amc8_14",
+  "metadata": {
+    "year": 2012,
+    "number": 14,
+    "url": "https://wiki.randommath.com/amc8/2012/problem-14"
+  },
+  "question_html": "<p>In the BIG N, a middle school football conference, each team plays every other team exactly once. If a total of $21$ conference games were played during the $2012$ season, how many teams were members of the BIG N conference?</p>",
+  "solutions": [
+    "<p>If there were $2$ teams in the conference, then there would be only $1$ game played. Each additional team plays a game against each previously listed team.</p><p>$$\\begin{aligned} &amp;\\begin{array}{|c|c|} \\hline \\text{Number of teams} &amp; \\text{Number of games} \\\\ \\hline 2 &amp; 1 \\\\ \\hline 3 &amp; 1+2=3 \\\\ \\hline 4 &amp; 3+3=6 \\\\ \\hline 5 &amp; 6+4=10 \\\\ \\hline 6 &amp; 10+5=15 \\\\ \\hline 7 &amp; 15+6=21 \\\\ \\hline \\end{array} \\end{aligned}$$</p><p>If $21$ conference games were played, then there were $7$ teams in the conference.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$6$",
+    "$7$",
+    "$8$",
+    "$9$",
+    "$10$"
+  ],
+  "correct_answer": "B"
+}

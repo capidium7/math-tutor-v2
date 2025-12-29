@@ -1,0 +1,27 @@
+{
+  "id": "2014_amc8_02",
+  "metadata": {
+    "year": 2014,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/2014/problem-2"
+  },
+  "question_html": "<p>Paul owes Paula $35$ cents and has a pocket full of $5$-cent coins, $10$-cent coins, and $25$-cent coins that he can use to pay her. What is the difference between the largest and the smallest number of coins he can use to pay her?</p><div><img src=\"/images/2014_02_0.jpg\"/></div>",
+  "solutions": [
+    "<p>To use the largest number of coins, Paul would use only $5$-cent coins. Because $35=5 \\cdot 7$, the largest number of coins Paul can use is $7$. To use the smallest number of coins, Paul would use a $25$-cent coin and a $10$-cent coin, for a total of $2$ coins. The difference between the largest and the smallest number of coins he can use is $7-2=5$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-226(2).jpg",
+      "local": "/images/2014_02_0.jpg",
+      "filename": "2014_02_0.jpg"
+    }
+  ],
+  "options": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$4$",
+    "$5$"
+  ],
+  "correct_answer": "E"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "2011_amc8_01",
+  "metadata": {
+    "year": 2011,
+    "number": 1,
+    "url": "https://wiki.randommath.com/amc8/2011/problem-1"
+  },
+  "content": {
+    "question_html": "<p>Margie bought $3$ apples at a cost of $50$ cents per apple. She paid with a $5$-dollar bill. How much change did Margie receive?</p><div><img src=\"/images/2011_01_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The cost of the apples was $3 \times \\$0.50 = \\$1.50$. Her change was $\\$5.00 - \\$1.50 = \\$3.50$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-201(1).jpg",
+        "local": "/images/2011_01_0.jpg",
+        "filename": "2011_01_0.jpg"
+      }
+    ],
+    "options": [
+      "$\\$1.50$",
+      "$\\$2.00$",
+      "$\\$2.50$",
+      "$\\$3.00$",
+      "$\\$3.50$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

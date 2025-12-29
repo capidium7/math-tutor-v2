@@ -1,0 +1,52 @@
+{
+  "id": "1992_amc8_16",
+  "metadata": {
+    "year": 1992,
+    "number": 16,
+    "url": "https://wiki.randommath.com/amc8/1992/problem-16"
+  },
+  "question_html": "<p>Which cylinder has twice the volume of the cylinder shown below?</p>\n<div><img src=\"/images/1992_16_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Cylinder $(B)$ can be obtained by stacking one copy of the given cylinder on top of another. The formula for the volume of a cylinder with radius $r$ and height $h$ is $V=\\pi r^{2} h$. Use this to show that none of the other cylinders has twice the volume of the given cylinder:</p>\n<p>$$\n\\begin{array}{|c|c|}\n\\hline\n\\text{Cylinder} &amp; \\text{Volume} \\\\\n\\hline\n\\text{Given:} &amp; \\pi \\times 10^2 \\times 5 = 500 \\pi \\\\\n\\text{(A):} &amp; \\pi \\times 20^2 \\times 5 = 2000 \\pi \\\\\n\\text{(C):} &amp; \\pi \\times 5^2 \\times 20 = 500 \\pi \\\\\n\\text{(D):} &amp; \\pi \\times 20^2 \\times 10 = 4000 \\pi \\\\\n\\hline\n\\end{array}\n$$</p><div><img src=\"/images/1992_16_5.jpg\"/></div>\n<p>Note. If the radius remains the same and the height is doubled, then the volume will double, as in $(B)$. Doubling the radius while the height remains the same will multiply the volume by $4$, as in $(A)$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/1992_amc8_16q.jpg",
+      "local": "/images/1992_16_0.jpg",
+      "filename": "1992_16_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/1992_amc8_16a.jpg",
+      "local": "/images/1992_16_1.jpg",
+      "filename": "1992_16_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/1992_amc8_16b.jpg",
+      "local": "/images/1992_16_2.jpg",
+      "filename": "1992_16_2.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/1992_amc8_16c.jpg",
+      "local": "/images/1992_16_3.jpg",
+      "filename": "1992_16_3.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/1992_amc8_16d.jpg",
+      "local": "/images/1992_16_4.jpg",
+      "filename": "1992_16_4.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-048.jpg",
+      "local": "/images/1992_16_5.jpg",
+      "filename": "1992_16_5.jpg"
+    }
+  ],
+  "options": [
+    "<img src=\"/images/1992_16_1.jpg\"/>",
+    "<img src=\"/images/1992_16_2.jpg\"/>",
+    "<img src=\"/images/1992_16_3.jpg\"/>",
+    "<img src=\"/images/1992_16_4.jpg\"/>",
+    "None of the above"
+  ],
+  "correct_answer": "B"
+}

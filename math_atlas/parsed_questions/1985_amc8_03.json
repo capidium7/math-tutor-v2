@@ -1,0 +1,22 @@
+{
+  "id": "1985_amc8_03",
+  "metadata": {
+    "year": 1985,
+    "number": 3,
+    "url": "https://wiki.randommath.com/amc8/1985/problem-3"
+  },
+  "question_html": "<p>$$ \\frac{10^{7}}{5 \\times 10^{4}}= $$</p>",
+  "solutions": [
+    "<p>$$ \\frac{10^{7}}{5 \\times 10^{4}}=\\frac{10 \\times 10^{6}}{5 \\times 10^{4}}=2 \\times 10^{2}= 200. $$</p>",
+    "<p>$$ \\frac{10^{7}}{5 \\times 10^{4}}=\\frac{10^{3}}{5}=\\frac{1000}{5}=200. $$</p>"
+  ],
+  "images": [],
+  "options": [
+    "$.002$",
+    "$.2$",
+    "$20$",
+    "$200$",
+    "$2000$"
+  ],
+  "correct_answer": "D"
+}

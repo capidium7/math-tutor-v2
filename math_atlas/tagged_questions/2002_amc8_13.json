@@ -1,0 +1,47 @@
+{
+  "id": "2002_amc8_13",
+  "metadata": {
+    "year": 2002,
+    "number": 13,
+    "url": "https://wiki.randommath.com/amc8/2002/problem-13"
+  },
+  "content": {
+    "question_html": "<p>For his birthday, Bert gets a box that holds $125$ jellybeans when filled to capacity. A few weeks later, Carrie gets a larger box full of jellybeans. Her box is twice as high, twice as wide and twice as long as Bert's. Approximately, how many jellybeans did Carrie get?</p><div><img src=\"/images/2002_13_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Since the exact dimensions of Bert's box do not matter, assume the box is $1 \\times 2 \\times 3$. Its volume is $6$. Carrie's box is $2 \\times 4 \\times 6$, so its volume is $48$ or $8$ times the volume of Bert's box. Carrie has approximately $8(125)=1000$ jellybeans.</p><div><img src=\"/images/2002_13_1.jpg\"/></div><p><strong>Note:</strong> Other examples may help to see that the ratio is always $8$ to $1$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-123.jpg",
+        "local": "/images/2002_13_0.jpg",
+        "filename": "2002_13_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-120.jpg",
+        "local": "/images/2002_13_1.jpg",
+        "filename": "2002_13_1.jpg"
+      }
+    ],
+    "options": [
+      "$250$",
+      "$500$",
+      "$625$",
+      "$750$",
+      "$1000$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "3d_geometry_spatial",
+      "tag_name": "3D Geometry & Spatial Visualization"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    }
+  ]
+}

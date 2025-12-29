@@ -1,0 +1,21 @@
+{
+  "id": "2014_amc8_21",
+  "metadata": {
+    "year": 2014,
+    "number": 21,
+    "url": "https://wiki.randommath.com/amc8/2014/problem-21"
+  },
+  "question_html": "<p>The $7$-digit numbers $\\underline{7} \\ \\underline{4} \\ \\underline{A} \\ \\underline{5} \\ \\underline{2} \\ \\underline{B} \\ \\underline{1}$ and $\\underline{3} \\ \\underline{2} \\ \\underline{6} \\ \\underline{A} \\ \\underline{B} \\ \\underline{4} \\ \\underline{C}$ are each multiples of $3$. Which of the following could be the value of $C$?</p>",
+  "solutions": [
+    "<p>For $\\underline{7} \\ \\underline{4} \\ \\underline{A} \\ \\underline{5} \\ \\underline{2} \\ \\underline{B} \\ \\underline{1}$ to be a multiple of $3$, the sum $7+4+A+5+$ $2+B+1=19+A+B$ must be a multiple of $3$. Therefore $A+B$ is $1$ less than a multiple of $3$. The sum $3+2+6+A+B+4+C=15+A+B+C$ must be a multiple of $3$, so $A+B+C$ must be a multiple of $3$. Since $A+B$ is $1$ less than a multiple of $3, C$ must be $1$ more than a multiple of $3$. Only choice $(A)$ meets this requirement.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$5$",
+    "$8$"
+  ],
+  "correct_answer": "A"
+}

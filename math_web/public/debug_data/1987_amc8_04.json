@@ -1,0 +1,21 @@
+{
+  "id": "1987_amc8_04",
+  "metadata": {
+    "year": 1987,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/1987/problem-4"
+  },
+  "question_html": "<p>Martians measure angles in clerts. There are $500$ clerts in a full circle. How many clerts are there in a right angle?</p>",
+  "solutions": [
+    "<p>A right angle is $1/4$ of a full circle, so there are $\\frac{1}{4}(500)=125$ clerts in a right angle.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$90$",
+    "$100$",
+    "$125$",
+    "$180$",
+    "$250$"
+  ],
+  "correct_answer": "C"
+}

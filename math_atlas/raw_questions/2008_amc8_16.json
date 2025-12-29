@@ -1,0 +1,14 @@
+{
+  "id": "2008_amc8_16",
+  "year": 2008,
+  "number": 16,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2008 AMC8 Problem 16</h1>\n<p><strong>Problem:</strong><br/>\nA shape is created by joining seven unit cubes, as shown. What is the ratio of the volume in cubic units to the surface area in square units?</p>\n<div><img src=\"/images/2008_16_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>1</mn><mo>:</mo><mn>6</mn></mrow>1: 6</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>7</mn><mo>:</mo><mn>36</mn></mrow>7: 36</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>1</mn><mo>:</mo><mn>5</mn></mrow>1: 5</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>7</mn><mo>:</mo><mn>30</mn></mrow>7: 30</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>6</mn><mo>:</mo><mn>25</mn></mrow>6: 25</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The volume is <span><span><math><mrow><mn>7</mn><mo>\u00d7</mo><mn>1</mn><mo>=</mo><mn>7</mn></mrow>7 \\times 1=7</math></span></span> cubic units. Six of the cubes have <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> square faces exposed. The middle cube has no face exposed. So the total surface area of the figure is <span><span><math><mrow><mn>5</mn><mo>\u00d7</mo><mn>6</mn><mo>=</mo><mn>30</mn></mrow>5 \\times 6=30</math></span></span> square units. The ratio of the volume to the surface area is <span><span><math><mrow><mn>7</mn><mo>:</mo><mn>30</mn></mrow>7: 30</math></span></span>.</p>\n<p><span><span><span><math><mrow><mtext>OR</mtext></mrow>\\textbf{OR}\n</math></span></span></span></p><p>The volume is <span><span><math><mrow><mn>7</mn><mo>\u00d7</mo><mn>1</mn><mo>=</mo><mn>7</mn></mrow>7 \\times 1=7</math></span></span> cubic units. There are five unit squares facing each of six directions: front, back, top, bottom, left and right, for a total of <span><span><math><mrow><mn>30</mn></mrow>30</math></span></span> square units of surface area. The ratio of the volume to the surface area is <span><span><math><mrow><mn>7</mn><mo>:</mo><mn>30</mn></mrow>7: 30</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>D</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{D}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2008/problem-16",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-176.jpg",
+      "local": "/images/2008_16_0.jpg",
+      "filename": "2008_16_0.jpg"
+    }
+  ]
+}

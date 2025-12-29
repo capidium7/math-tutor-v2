@@ -1,0 +1,19 @@
+{
+  "id": "2002_amc8_15",
+  "year": 2002,
+  "number": 15,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2002 AMC8 Problem 15</h1>\n<p><strong>Problem:</strong><br/>\nWhich of the following polygons has the largest area?</p>\n<div><img src=\"/images/2002_15_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mi>A</mi></mrow>A</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mi>B</mi></mrow>B</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mi>C</mi></mrow>C</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mi>D</mi></mrow>D</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mi>E</mi></mrow>E</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Areas may be found by dividing each polygon into triangles and squares as shown.</p>\n<div><img src=\"/images/2002_15_1.jpg\"/></div>\n<p><strong>Note:</strong> Pick's Theorem may be used to find areas of geoboard polygons. If <span><span><math><mrow><mi>I</mi></mrow>I</math></span></span> is the number of dots inside the figure, <span><span><math><mrow><mi>B</mi></mrow>B</math></span></span> is the number of dots on the boundary and <span><span><math><mrow><mi>A</mi></mrow>A</math></span></span> is the area, then <span><span><math><mrow><mi>A</mi><mo>=</mo><mi>I</mi><mo>+</mo><mstyle><mfrac><mi>B</mi><mn>2</mn></mfrac></mstyle><mo>\u2212</mo><mn>1</mn></mrow>A=I+\\dfrac{B}{2}-1</math></span></span>. Geoboard figures in this problem have no interior points, so the formula simplifies to <span><span><math><mrow><mi>A</mi><mo>=</mo><mstyle><mfrac><mi>B</mi><mn>2</mn></mfrac></mstyle><mo>\u2212</mo><mn>1</mn></mrow>A=\\dfrac{B}{2}-1</math></span></span>. For example, in polygon <span><span><math><mrow><mi>D</mi></mrow>D</math></span></span> the number of boundary points is <span><span><math><mrow><mn>11</mn></mrow>11</math></span></span> and <span><span><math><mrow><mstyle><mfrac><mrow><mn>1</mn><msup><mn>1</mn><mn>2</mn></msup></mrow><mn>2</mn></mfrac></mstyle><mo>\u2212</mo><mn>1</mn><mo>=</mo><mn>4</mn><mstyle><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></mrow>\\dfrac{11^{2}}{2}-1=4 \\dfrac{1}{2}</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>E</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{E}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2002/problem-15",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2002_amc8_15.jpg",
+      "local": "/images/2002_15_0.jpg",
+      "filename": "2002_15_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-120(1).jpg",
+      "local": "/images/2002_15_1.jpg",
+      "filename": "2002_15_1.jpg"
+    }
+  ]
+}

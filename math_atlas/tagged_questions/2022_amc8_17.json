@@ -1,0 +1,47 @@
+{
+  "id": "2022_amc8_17",
+  "metadata": {
+    "year": 2022,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/2022/problem-17"
+  },
+  "content": {
+    "question_html": "<p>If $n$ is an even positive integer, the double factorial notation $n!!$ represents the product of all the even integers from $2$ to $n$. For example:</p>\n<p>$$8!! = 2 \\times 4 \\times 6 \\times 8$$</p>\n<p>What is the units digit of the following sum?</p>\n<p>$$2!! + 4!! + \\cdots + 2022!!$$</p>",
+    "solutions": [
+      "<p>The values of $n!!$ for the first few terms in the sum are shown in the table below:</p>\n<div><img src=\"/images/2022_17_0.jpg\"/></div>\n<p>The last two rows of the table show that for even numbers $n \\ge 10$, the number $10$ will appear as one of the factors in $n!!$, and hence the units digit of $n!!$ will be $0$. Thus the units digit of the sum given in the problem is the same as the units digit of $2 + 8 + 8 + 4 = 22$, so the answer is $2$.</p>\n<p>Note: If $n$ is an odd positive integer, then $n!!$ represents the product of all the odd integers from $1$ to $n$. For example, $9!! = 1 \\cdot 3 \\cdot 5 \\cdot 7 \\cdot 9$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/amc8_2022_17.jpg",
+        "local": "/images/2022_17_0.jpg",
+        "filename": "2022_17_0.jpg"
+      }
+    ],
+    "options": [
+      "$0$",
+      "$2$",
+      "$4$",
+      "$6$",
+      "$8$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "digits_place_value",
+      "tag_name": "Digits & Place Value"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "modular_arithmetic_patterns",
+      "tag_name": "Modular Arithmetic & Patterns"
+    }
+  ]
+}

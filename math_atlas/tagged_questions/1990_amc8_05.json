@@ -1,0 +1,37 @@
+{
+  "id": "1990_amc8_05",
+  "metadata": {
+    "year": 1990,
+    "number": 5,
+    "url": "https://wiki.randommath.com/amc8/1990/problem-5"
+  },
+  "content": {
+    "question_html": "<p>Which of the following is closest to the product $(.48017)(.48017)(.48017)$?</p>",
+    "solutions": [
+      "<p>The desired product is about $\\frac{1}{2} \\cdot \\frac{1}{2} \\cdot \\frac{1}{2}=\\frac{1}{8}=0.125$.</p>",
+      "<p>The desired product is about $(.5)(.5)(.5)=0.125$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$0.011$",
+      "$0.110$",
+      "$1.10$",
+      "$11.0$",
+      "$110$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

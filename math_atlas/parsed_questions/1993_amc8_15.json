@@ -1,0 +1,21 @@
+{
+  "id": "1993_amc8_15",
+  "metadata": {
+    "year": 1993,
+    "number": 15,
+    "url": "https://wiki.randommath.com/amc8/1993/problem-15"
+  },
+  "question_html": "<p>The arithmetic mean (average) of four numbers is $85$. If the largest of these numbers is $97$, then the mean of the remaining three numbers is</p>",
+  "solutions": [
+    "<p>The sum of the four numbers is $4 \\times 85 = 340$, so the sum of the remaining three numbers is $340 - 97 = 243$. Thus the mean of these three numbers is $243 / 3 = 81$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$81.0$",
+    "$82.7$",
+    "$83.0$",
+    "$84.0$",
+    "$84.3$"
+  ],
+  "correct_answer": "A"
+}

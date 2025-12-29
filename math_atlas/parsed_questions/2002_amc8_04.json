@@ -1,0 +1,21 @@
+{
+  "id": "2002_amc8_04",
+  "metadata": {
+    "year": 2002,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/2002/problem-4"
+  },
+  "question_html": "The year $2002$ is a palindrome (a number that reads the same from left to right as it does from right to left). What is the product of the digits of the next year after $2002$ that is a palindrome?",
+  "solutions": [
+    "<p>The next palindrome is $2112$. The product of its digits is $2 \\cdot 1 \\cdot 1 \\cdot 2=4$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$0$",
+    "$4$",
+    "$9$",
+    "$16$",
+    "$25$"
+  ],
+  "correct_answer": "B"
+}

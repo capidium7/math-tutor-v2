@@ -1,0 +1,27 @@
+{
+  "id": "2002_amc8_21",
+  "metadata": {
+    "year": 2002,
+    "number": 21,
+    "url": "https://wiki.randommath.com/amc8/2002/problem-21"
+  },
+  "question_html": "<p>Harold tosses a nickel four times. The probability that he gets at least as many heads as tails is</p><div><img src=\"/images/2002_21_0.jpg\"/></div>",
+  "solutions": [
+    "<p>There are $16$ possible outcomes: $HHHH$, $HHHT$, $HHTH$, $HTHH$, $THHH$, $HHTT$, $HTHT$, $HTTH$, $THTH$, $THHT$, $TTHH$ and $HTTT$, $THTT$, $TTHT$, $TTTH$, $TTTT$. The first eleven have at least as many heads as tails. The probability is $\\frac{11}{16}$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-125.jpg",
+      "local": "/images/2002_21_0.jpg",
+      "filename": "2002_21_0.jpg"
+    }
+  ],
+  "options": [
+    "$\\frac{5}{16}$",
+    "$\\frac{3}{8}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{5}{8}$",
+    "$\\frac{11}{16}$"
+  ],
+  "correct_answer": "E"
+}

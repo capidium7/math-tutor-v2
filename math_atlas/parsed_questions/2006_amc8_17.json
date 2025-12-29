@@ -1,0 +1,27 @@
+{
+  "id": "2006_amc8_17",
+  "metadata": {
+    "year": 2006,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/2006/problem-17"
+  },
+  "question_html": "<p>Jeff rotates spinners $P, Q$ and $R$ and adds the resulting numbers. What is the probability that his sum is an odd number?</p><div><img src=\"/images/2006_17_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Because the sum of a number from spinner $Q$ and a number from spinner $R$ is always odd, the sum of the numbers on the three spinners will be odd exactly when the number from spinner $P$ is even. Because $2$ is the only even number on spinner $P$, the probability of getting an odd sum is $\\frac{1}{3}$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2006_amc8_17.jpg",
+      "local": "/images/2006_17_0.jpg",
+      "filename": "2006_17_0.jpg"
+    }
+  ],
+  "options": [
+    "$\\frac{1}{4}$",
+    "$\\frac{1}{3}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{2}{3}$",
+    "$\\frac{3}{4}$"
+  ],
+  "correct_answer": "B"
+}

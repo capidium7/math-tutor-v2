@@ -1,0 +1,37 @@
+{
+  "id": "2007_amc8_07",
+  "metadata": {
+    "year": 2007,
+    "number": 7,
+    "url": "https://wiki.randommath.com/amc8/2007/problem-7"
+  },
+  "content": {
+    "question_html": "<p>The average age of $5$ people in a room is $30$ years. An $18$-year-old person leaves the room. What is the average age of the four remaining people?</p>",
+    "solutions": [
+      "<p>Originally the sum of the ages of the people in the room is $5 \\times 30 = 150$. After the $18$-year-old leaves, the sum of the ages of the remaining people is $150 - 18 = 132$. So the average age of the four remaining people is $\\frac{132}{4} = 33$ years.</p>",
+      "<p>The $18$-year-old is $12$ years younger than $30$, so the four remaining people are an average of $\\frac{12}{4} = 3$ years older than $30$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$25$",
+      "$26$",
+      "$29$",
+      "$33$",
+      "$36$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

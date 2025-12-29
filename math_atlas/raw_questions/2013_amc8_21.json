@@ -1,0 +1,19 @@
+{
+  "id": "2013_amc8_21",
+  "year": 2013,
+  "number": 21,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2013 AMC8 Problem 21</h1>\n<p><strong>Problem:</strong><br/>\nSamantha lives <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> blocks west and <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span> block south of the southwest corner of City Park. Her school is <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> blocks east and <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> blocks north of the northeast corner of City Park. On school days she bikes on streets to the southwest corner of City Park, then takes a diagonal path through the park to the northeast corner of City Park, and then bikes on streets to school. If her route is as short as possible, how many different routes can she take?</p>\n<div><img src=\"/images/2013_21_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>9</mn></mrow>9</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>12</mn></mrow>12</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>18</mn></mrow>18</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>There are <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> ways she can bike from home to the southwest corner of the park, <span><span><math><mrow><mi>E</mi><mi>E</mi><mi>N</mi></mrow>EEN</math></span></span>, <span><span><math><mrow><mi>E</mi><mi>N</mi><mi>E</mi></mrow>ENE</math></span></span>, or <span><span><math><mrow><mi>N</mi><mi>E</mi><mi>E</mi></mrow>NEE</math></span></span>. There are <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> ways to bike from the northeast corner of the park to school, <span><span><math><mrow><mi>E</mi><mi>E</mi><mi>N</mi><mi>N</mi></mrow>EENN</math></span></span>, <span><span><math><mrow><mi>E</mi><mi>N</mi><mi>E</mi><mi>N</mi></mrow>ENEN</math></span></span>, <span><span><math><mrow><mi>E</mi><mi>N</mi><mi>N</mi><mi>E</mi></mrow>ENNE</math></span></span>, <span><span><math><mrow><mi>N</mi><mi>E</mi><mi>E</mi><mi>N</mi></mrow>NEEN</math></span></span>, <span><span><math><mrow><mi>N</mi><mi>E</mi><mi>N</mi><mi>E</mi></mrow>NENE</math></span></span>, or <span><span><math><mrow><mi>N</mi><mi>N</mi><mi>E</mi><mi>E</mi></mrow>NNEE</math></span></span>. So there are <span><span><math><mrow><mn>6</mn><mo>\u22c5</mo><mn>3</mn><mo>=</mo><mn>18</mn></mrow>6 \\cdot 3=18</math></span></span> routes.</p>\n<p><span><span><span><math><mrow><mtext>OR</mtext></mrow>\\textbf{OR}\n</math></span></span></span></p><p>Using a Pascal's Triangle approach starting from the house to the school, count the routes to each intermediate point with the following diagram, moving only north or east at each corner.</p>\n<div><img src=\"/images/2013_21_1.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>E</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{E}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2013/problem-21",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-221.jpg",
+      "local": "/images/2013_21_0.jpg",
+      "filename": "2013_21_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/\n2013_amc8_21.jpg",
+      "local": "/images/2013_21_1.jpg",
+      "filename": "2013_21_1.jpg"
+    }
+  ]
+}

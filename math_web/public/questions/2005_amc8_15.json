@@ -1,0 +1,46 @@
+{
+  "id": "2005_amc8_15",
+  "metadata": {
+    "year": 2005,
+    "number": 15,
+    "url": "https://wiki.randommath.com/amc8/2005/problem-15"
+  },
+  "content": {
+    "question_html": "How many different isosceles triangles have integer side lengths and perimeter $23$?",
+    "solutions": [
+      "<p>Because the perimeter of such a triangle is $23$, and the sum of the two equal side lengths is even, the length of the base is odd. Also, the length of the base is less than the sum of the other two side lengths, so it is less than half of $23$. Thus the six possible triangles have side lengths $1,11,11$; $3,10,10$; $5,9,9$; $7,8,8$; $9,7,7$ and $11,6,6$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$2$",
+      "$4$",
+      "$6$",
+      "$9$",
+      "$11$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "divisibility_remainders",
+      "tag_name": "Divisibility & Remainders"
+    }
+  ]
+}

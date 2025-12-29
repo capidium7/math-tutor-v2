@@ -1,0 +1,37 @@
+{
+  "id": "2024_amc8_23",
+  "metadata": {
+    "year": 2024,
+    "number": 23,
+    "url": "https://wiki.randommath.com/amc8/2024/problem-23"
+  },
+  "question_html": "<p>Rodrigo has a very large piece of graph paper. First, he draws a line segment connecting point $(0, 4)$ to point $(2, 0)$ and colors the $4$ cells whose interiors intersect the segment, as shown below. Next, Rodrigo draws a line segment connecting point $(2000, 3000)$ to point $(5000, 8000)$. Again, he colors the cells whose interiors intersect the segment. How many cells will he color this time?</p><div><img src=\"/images/2024_23_0.jpg\"/></div>",
+  "solutions": [
+    "<p>From the given example, observe that if we consider a different line segment with the same slope, for instance the line connecting points $(0,2)$ and $(1,0)$, then the number of colored cells will be halved.</p><div><img src=\"/images/2024_23_1.jpg\"/></div><p>In general, it is possible to scale down the problem as long as we still have the same slope for the line. Next, note that the line segment passing through points $(2000,3000)$ and $(5000,8000)$ has a slope of $\\frac{5}{3}$. Hence, a scaled down version that we can consider is a segment connecting the points $(0,0)$ and $(3,5)$.</p><div><img src=\"/images/2024_23_2.jpg\"/></div><p>From the diagram, it is evident that the line passes through $7$ cells. We know that this will happen $1000$ times as the segment passes through points $(2000,3000)$ and $(5000,8000)$. Hence, Rodrigo will need to color</p><p>$$7 \\times 1000 = 7000 \\text{ cells.}$$</p><p>Thus, $C$ is the correct answer.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_que_23.jpg",
+      "local": "/images/2024_23_0.jpg",
+      "filename": "2024_23_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_sol_23_1.jpg",
+      "local": "/images/2024_23_1.jpg",
+      "filename": "2024_23_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_sol_23_2.jpg",
+      "local": "/images/2024_23_2.jpg",
+      "filename": "2024_23_2.jpg"
+    }
+  ],
+  "options": [
+    "$6000$",
+    "$6500$",
+    "$7000$",
+    "$7500$",
+    "$8000$"
+  ],
+  "correct_answer": "C"
+}

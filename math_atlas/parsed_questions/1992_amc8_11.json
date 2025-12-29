@@ -1,0 +1,27 @@
+{
+  "id": "1992_amc8_11",
+  "metadata": {
+    "year": 1992,
+    "number": 11,
+    "url": "https://wiki.randommath.com/amc8/1992/problem-11"
+  },
+  "question_html": "<p>The bar graph shows the results of a survey on color preferences. What percent preferred blue?</p><div><img src=\"/images/1992_11_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The total frequency for all colors is $50+60+40+60+40=250$. The frequency for blue is $60$. Thus the percent that preferred blue is $60/250$, or $24\\%$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-046(2).jpg",
+      "local": "/images/1992_11_0.jpg",
+      "filename": "1992_11_0.jpg"
+    }
+  ],
+  "options": [
+    "$20\\%$",
+    "$24\\%$",
+    "$30\\%$",
+    "$36\\%$",
+    "$42\\%$"
+  ],
+  "correct_answer": "B"
+}

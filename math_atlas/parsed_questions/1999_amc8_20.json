@@ -1,0 +1,57 @@
+{
+  "id": "1999_amc8_20",
+  "metadata": {
+    "year": 1999,
+    "number": 20,
+    "url": "https://wiki.randommath.com/amc8/1999/problem-20"
+  },
+  "question_html": "<p><strong>Problem:</strong><br/>\nFigure $1$ is called a \"stack map.\" The numbers tell how many cubes are stacked in each position. Fig. $2$ shows these cubes, and Fig. $3$ shows the view of the stacked cubes as seen from the front.</p>\n<div><img src=\"/images/1999_20_0.jpg\"/></div>\n<p>Which of the following is the front view for the stack map in Fig. $4$?</p>",
+  "solutions": [
+    "<p>The front view shows the larger of the numbers of cubes in the front or back stack in each column. Therefore the desired front view will have, from left to right, $2,3$, and $4$ cubes. This is choice $B$.</p>\n<div><img src=\"/images/1999_20_6.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/1999_amc8_20.jpg",
+      "local": "/images/1999_20_0.jpg",
+      "filename": "1999_20_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-100(4).jpg",
+      "local": "/images/1999_20_1.jpg",
+      "filename": "1999_20_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-100(8).jpg",
+      "local": "/images/1999_20_2.jpg",
+      "filename": "1999_20_2.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-100(6).jpg",
+      "local": "/images/1999_20_3.jpg",
+      "filename": "1999_20_3.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-100(1).jpg",
+      "local": "/images/1999_20_4.jpg",
+      "filename": "1999_20_4.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-100(3).jpg",
+      "local": "/images/1999_20_5.jpg",
+      "filename": "1999_20_5.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-101(1).jpg",
+      "local": "/images/1999_20_6.jpg",
+      "filename": "1999_20_6.jpg"
+    }
+  ],
+  "options": [
+    "<div><img src=\"/images/1999_20_1.jpg\"/></div>",
+    "<div><img src=\"/images/1999_20_2.jpg\"/></div>",
+    "<div><img src=\"/images/1999_20_3.jpg\"/></div>",
+    "<div><img src=\"/images/1999_20_4.jpg\"/></div>",
+    "<div><img src=\"/images/1999_20_5.jpg\"/></div>"
+  ],
+  "correct_answer": "B"
+}

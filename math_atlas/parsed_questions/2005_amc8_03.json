@@ -1,0 +1,32 @@
+{
+  "id": "2005_amc8_03",
+  "metadata": {
+    "year": 2005,
+    "number": 3,
+    "url": "https://wiki.randommath.com/amc8/2005/problem-3"
+  },
+  "question_html": "<p><strong>Problem:</strong><br/>What is the minimum number of small squares that must be colored black so that a line of symmetry lies on the diagonal $\\overline{BD}$ of square $ABCD$?</p><div><img src=\"/images/2005_03_0.jpg\"/></div>",
+  "solutions": [
+    "<p>For diagonal $BD$ to lie on a line of symmetry in square $ABCD$, the four small squares labeled $bl$ must be colored black.</p><div><img src=\"/images/2005_03_1.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-147(2).jpg",
+      "local": "/images/2005_03_0.jpg",
+      "filename": "2005_03_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-142.jpg",
+      "local": "/images/2005_03_1.jpg",
+      "filename": "2005_03_1.jpg"
+    }
+  ],
+  "options": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$4$",
+    "$5$"
+  ],
+  "correct_answer": "D"
+}

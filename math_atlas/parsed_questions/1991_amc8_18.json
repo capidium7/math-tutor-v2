@@ -1,0 +1,27 @@
+{
+  "id": "1991_amc8_18",
+  "metadata": {
+    "year": 1991,
+    "number": 18,
+    "url": "https://wiki.randommath.com/amc8/1991/problem-18"
+  },
+  "question_html": "<p>The vertical axis indicates the number of employees, but. the scale was accidentally omitled from this graph. What percent of the employees at the Gauss Company have worked there for $5$ years or more?</p>\n<div> <img src=\"/images/1991_18_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Regardless of the scale on the vertical axis, $9X$'s out of $30X$'s represent employees who have worked $5$ years or more. This is $\\frac{9}{30}$ or $30\\%$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/1991_amc8_18.jpg",
+      "local": "/images/1991_18_0.jpg",
+      "filename": "1991_18_0.jpg"
+    }
+  ],
+  "options": [
+    "$9\\%$",
+    "$23\\frac{1}{3}\\%$",
+    "$30\\%$",
+    "$42\\frac{6}{7}\\%$",
+    "$50\\%$"
+  ],
+  "correct_answer": "C"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2023_amc8_05",
+  "metadata": {
+    "year": 2023,
+    "number": 5,
+    "url": "https://wiki.randommath.com/amc8/2023/problem-5"
+  },
+  "content": {
+    "question_html": "<p>A lake contains $250$ trout, along with a variety of other fish. When a marine biologist catches and releases a sample of $180$ fish from the lake, $30$ are identified as trout. Assume that the ratio of trout to the total number of fish is the same in both the sample and the lake. How many fish are there in the lake?</p>",
+    "solutions": [
+      "<p>In the sample, the trout make up $\\dfrac{30}{180} = \\dfrac{1}{6}$ of the number of fish caught. The trout-to-fish ratio is the same in both the sample and the lake, so the $250$ trout in the lake must make up $\\dfrac{1}{6}$ of the total. Therefore there are $6\\cdot250 = 1500$ fish in the lake.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$1250$",
+      "$1500$",
+      "$1750$",
+      "$1800$",
+      "$2000$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    }
+  ]
+}

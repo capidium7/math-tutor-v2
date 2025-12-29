@@ -1,0 +1,21 @@
+{
+  "id": "2004_amc8_10",
+  "metadata": {
+    "year": 2004,
+    "number": 10,
+    "url": "https://wiki.randommath.com/amc8/2004/problem-10"
+  },
+  "question_html": "<p>Handy Aaron helped a neighbor $1\\frac{1}{4}$ hours on Monday, $50$ minutes on Tuesday, from $8:20$ to $10:45$ on Wednesday morning, and a half-hour on Friday. He is paid <span>$</span>3 per hour. How much did he earn for the week?</p>",
+  "solutions": [
+    "<p>Aaron worked $75$ minutes on Monday, $50$ on Tuesday, $145$ on Wednesday and $30$ on Friday, for a total of $300$ minutes or $5$ hours. He earned $5 \\times <span>$</span>3 = <span>$</span>15$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "<span>$</span>8",
+    "<span>$</span>9",
+    "<span>$</span>10",
+    "<span>$</span>12",
+    "<span>$</span>15"
+  ],
+  "correct_answer": "E"
+}

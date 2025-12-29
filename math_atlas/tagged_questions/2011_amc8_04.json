@@ -1,0 +1,31 @@
+{
+  "id": "2011_amc8_04",
+  "metadata": {
+    "year": 2011,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/2011/problem-4"
+  },
+  "content": {
+    "question_html": "<p>Here is a list of the numbers of fish that Tyler caught in nine outings last summer:</p><p>$2, 0, 1, 3, 0, 3, 3, 1, 2.$</p><p>Which statement about the mean, mode, and median of these numbers is true?</p>",
+    "solutions": [
+      "<p>The ordered list is $0, 0, 1, 1, 2, 2, 3, 3, 3$. The mean is $\\frac{15}{9} = \\frac{5}{3}$, the median is $2$, and the mode is $3$. Because $\\frac{5}{3} &lt; 2 &lt; 3$, the correct order is mean $&lt;$ median $&lt;$ mode.</p>"
+    ],
+    "images": [],
+    "options": [
+      "median $<$ mean $<$ mode",
+      "mean $<$ mode $<$ median",
+      "mean $<$ median $<$ mode",
+      "median $<$ mode $<$ mean",
+      "mode $<$ median $<$ mean"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    }
+  ]
+}

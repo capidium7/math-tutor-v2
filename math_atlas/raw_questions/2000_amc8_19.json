@@ -1,0 +1,24 @@
+{
+  "id": "2000_amc8_19",
+  "year": 2000,
+  "number": 19,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2000 AMC8 Problem 19</h1>\n<p><strong>Problem:</strong><br/>\nThree circular arcs of radius <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> units bound the region shown. Arcs <span><span><math><mrow><mi>A</mi><mi>B</mi></mrow>A B</math></span></span> and <span><span><math><mrow><mi>A</mi><mi>D</mi></mrow>A D</math></span></span> are quarter-circles, and arc <span><span><math><mrow><mi>B</mi><mi>C</mi><mi>D</mi></mrow>B C D</math></span></span> is a semicircle. What is the area, in square units, of the region?</p>\n<div><img src=\"/images/2000_19_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>25</mn></mrow>25</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>10</mn><mo>+</mo><mn>5</mn><mi>\u03c0</mi></mrow>10+5 \\pi</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>50</mn></mrow>50</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>50</mn><mo>+</mo><mn>5</mn><mi>\u03c0</mi></mrow>50+5 \\pi</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>25</mn><mi>\u03c0</mi></mrow>25 \\pi</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Divide the semicircle in half and rotate each half down to fill the space below the quarter-circles. The figure formed is a rectangle with dimensions <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> and <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span>. The area is <span><span><math><mrow><mn>50</mn></mrow>50</math></span></span>.</p>\n<div><img src=\"/images/2000_19_1.jpg\"/></div>\n<p><span><span><span><math><mrow><mtext>OR</mtext></mrow>\\textbf{OR}\n</math></span></span></span></p><p>Slide <span><span><math><mrow><mtext>I</mtext></mrow>\\text{I}</math></span></span> into <span><span><math><mrow><mtext>III</mtext></mrow>\\text{III}</math></span></span> and <span><span><math><mrow><mtext>II</mtext></mrow>\\text{II}</math></span></span> into \\teIV as indicated by the arrows to create the <span><span><math><mrow><mn>5</mn><mo>\u00d7</mo><mn>10</mn></mrow>5 \\times 10</math></span></span> rectangle.</p>\n<div><img src=\"/images/2000_19_2.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2000/problem-19",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-108.jpg",
+      "local": "/images/2000_19_0.jpg",
+      "filename": "2000_19_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2000_amc8_19a.jpg",
+      "local": "/images/2000_19_1.jpg",
+      "filename": "2000_19_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2000_amc8_19b.jpg",
+      "local": "/images/2000_19_2.jpg",
+      "filename": "2000_19_2.jpg"
+    }
+  ]
+}

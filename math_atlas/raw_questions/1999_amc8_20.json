@@ -1,0 +1,44 @@
+{
+  "id": "1999_amc8_20",
+  "year": 1999,
+  "number": 20,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1999 AMC8 Problem 20</h1>\n<p><strong>Problem:</strong><br/>\nFigure <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span> is called a \"stack map.\" The numbers tell how many cubes are stacked in each position. Fig. <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> shows these cubes, and Fig. <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> shows the view of the stacked cubes as seen from the front.</p>\n<div><img src=\"/images/1999_20_0.jpg\"/></div>\n<p>Which of the following is the front view for the stack map in Fig. <span><span><math><mrow><mn>4</mn><mo>?</mo></mrow>4?</math></span></span></p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. </p><div><img src=\"/images/1999_20_1.jpg\"/></div><br/><div>\nB. </div><div><img src=\"/images/1999_20_2.jpg\"/></div><br/><div>\nC. </div><div><img src=\"/images/1999_20_3.jpg\"/></div><br/><div>\nD. </div><div><img src=\"/images/1999_20_4.jpg\"/></div><br/><div>\nE. </div><div><img src=\"/images/1999_20_5.jpg\"/></div><p></p>\n<p><strong>Solution:</strong></p>\n<p>The front view shows the larger of the numbers of cubes in the front or back stack in each column. Therefore the desired front view will have, from left to right, <span><span><math><mrow><mn>2</mn><mo>,</mo><mn>3</mn></mrow>2,3</math></span></span>, and <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> cubes. This is choice <span><span><math><mrow><mi>B</mi></mrow>B</math></span></span>.</p>\n<div><img src=\"/images/1999_20_6.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>B</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{B}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1999/problem-20",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/1999_amc8_20.jpg",
+      "local": "/images/1999_20_0.jpg",
+      "filename": "1999_20_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-100(4).jpg",
+      "local": "/images/1999_20_1.jpg",
+      "filename": "1999_20_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-100(8).jpg",
+      "local": "/images/1999_20_2.jpg",
+      "filename": "1999_20_2.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-100(6).jpg",
+      "local": "/images/1999_20_3.jpg",
+      "filename": "1999_20_3.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-100(1).jpg",
+      "local": "/images/1999_20_4.jpg",
+      "filename": "1999_20_4.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-100(3).jpg",
+      "local": "/images/1999_20_5.jpg",
+      "filename": "1999_20_5.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-101(1).jpg",
+      "local": "/images/1999_20_6.jpg",
+      "filename": "1999_20_6.jpg"
+    }
+  ]
+}

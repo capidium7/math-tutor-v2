@@ -1,0 +1,38 @@
+{
+  "id": "1999_amc8_08",
+  "metadata": {
+    "year": 1999,
+    "number": 8,
+    "url": "https://wiki.randommath.com/amc8/1999/problem-8"
+  },
+  "question_html": "<p>Six squares are colored, front and back, $(R = \\text{red}, B = \\text{blue}, O = \\text{orange}, Y = \\text{yellow}, G = \\text{green}, W = \\text{white})$. They are hinged together as shown, then folded to form a cube. The face opposite the white face is</p><div><img src=\"/images/1999_08_0.jpg\"/></div>",
+  "solutions": [
+    "<p>When $G$ is arranged to be the base, $B$ is the back face and $W$ is the front face. Thus, $B$ is opposite $W$.</p><div><img src=\"/images/1999_08_1.jpg\"/></div>",
+    "<p>Let $Y$ be the top and fold $G, O$, and $W$ down. Then $B$ will fold to become the back face and be opposite $W$.</p><div><img src=\"/images/1999_08_2.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-098.jpg",
+      "local": "/images/1999_08_0.jpg",
+      "filename": "1999_08_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-099(3).jpg",
+      "local": "/images/1999_08_1.jpg",
+      "filename": "1999_08_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-099.jpg",
+      "local": "/images/1999_08_2.jpg",
+      "filename": "1999_08_2.jpg"
+    }
+  ],
+  "options": [
+    "$B$",
+    "$G$",
+    "$O$",
+    "$R$",
+    "$Y$"
+  ],
+  "correct_answer": "A"
+}

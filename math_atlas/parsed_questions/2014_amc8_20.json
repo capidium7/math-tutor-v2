@@ -1,0 +1,27 @@
+{
+  "id": "2014_amc8_20",
+  "metadata": {
+    "year": 2014,
+    "number": 20,
+    "url": "https://wiki.randommath.com/amc8/2014/problem-20"
+  },
+  "question_html": "<p>Rectangle $ABCD$ has sides $CD=3$ and $DA=5$. A circle of radius $1$ is centered at $A$, a circle of radius $2$ is centered at $B$, and a circle of radius $3$ is centered at $C$. Which of the following is closest to the area of the region inside the rectangle but outside all three circles?</p><div><img src=\"/images/2014_20_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The areas of the quarter-circles are $\\frac{\\pi}{4}, \\pi$ and $\\frac{9 \\pi}{4}$. Their total area is $\\frac{7 \\pi}{2}$. Using $\\frac{22}{7}$ as an approximation of $\\pi$, this is $\\frac{7}{2} \\cdot \\frac{22}{7}=11$, leaving $15-11=4$ for the desired area. (Using $3.14$ for $\\pi$ yields $4.01$.)</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-230(1).jpg",
+      "local": "/images/2014_20_0.jpg",
+      "filename": "2014_20_0.jpg"
+    }
+  ],
+  "options": [
+    "$3.5$",
+    "$4.0$",
+    "$4.5$",
+    "$5.0$",
+    "$5.5$"
+  ],
+  "correct_answer": "B"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "2000_amc8_04",
+  "metadata": {
+    "year": 2000,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/2000/problem-4"
+  },
+  "content": {
+    "question_html": "<p>In $1960$ only $5\\%$ of the working adults in Carlin City worked at home. By $1970$ the \"at-home\" work force had increased to $8\\%$. In $1980$ there were approximately $15\\%$ working at home, and in $1990$ there were $30\\%$. The graph that best illustrates this is:</p>",
+    "solutions": [
+      "<p>The data are $1960(5\\%), 1970(8\\%), 1980(15\\%)$, and $1990(30\\%)$. Only graph $(E)$ has these entries.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-105(1).jpg",
+        "local": "/images/2000_04_0.jpg",
+        "filename": "2000_04_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-105(3).jpg",
+        "local": "/images/2000_04_1.jpg",
+        "filename": "2000_04_1.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-105(5).jpg",
+        "local": "/images/2000_04_2.jpg",
+        "filename": "2000_04_2.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-105(4).jpg",
+        "local": "/images/2000_04_3.jpg",
+        "filename": "2000_04_3.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-105.jpg",
+        "local": "/images/2000_04_4.jpg",
+        "filename": "2000_04_4.jpg"
+      }
+    ],
+    "options": [
+      "<img src=\"/images/2000_04_0.jpg\"/>",
+      "<img src=\"/images/2000_04_1.jpg\"/>",
+      "<img src=\"/images/2000_04_2.jpg\"/>",
+      "<img src=\"/images/2000_04_3.jpg\"/>",
+      "<img src=\"/images/2000_04_4.jpg\"/>"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

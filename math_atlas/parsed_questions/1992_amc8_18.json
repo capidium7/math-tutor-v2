@@ -1,0 +1,21 @@
+{
+  "id": "1992_amc8_18",
+  "metadata": {
+    "year": 1992,
+    "number": 18,
+    "url": "https://wiki.randommath.com/amc8/1992/problem-18"
+  },
+  "question_html": "<p>On a trip, a car traveled $80$ miles in an hour and a half, then was stopped in traffic for $30$ minutes, then traveled $100$ miles during the next $2$ hours. What was the car's average speed in miles per hour for the $4$-hour trip?</p>",
+  "solutions": [
+    "<p>During the $4$ hours, the car traveled a total of $80+0+100=180$ miles for an average speed of $180 / 4=45$ miles per hour.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$45$",
+    "$50$",
+    "$60$",
+    "$75$",
+    "$90$"
+  ],
+  "correct_answer": "A"
+}

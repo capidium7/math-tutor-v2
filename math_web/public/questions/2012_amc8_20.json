@@ -1,0 +1,37 @@
+{
+  "id": "2012_amc8_20",
+  "metadata": {
+    "year": 2012,
+    "number": 20,
+    "url": "https://wiki.randommath.com/amc8/2012/problem-20"
+  },
+  "content": {
+    "question_html": "<p>What is the correct ordering of the three numbers $\\frac{5}{19}, \\frac{7}{21}$, and $\\frac{9}{23}$, in increasing order?</p>",
+    "solutions": [
+      "<p>Using a common denominator, $\\frac{5}{19}=\\frac{105}{399}$ and $\\frac{7}{21}=\\frac{133}{399}$, so $\\frac{5}{19}&lt;\\frac{7}{21}$.</p><p>Also $\\frac{7}{21}=\\frac{161}{483}$ and $\\frac{9}{23}=\\frac{189}{483}$, so $\\frac{7}{21}&lt;\\frac{9}{23}$.</p>",
+      "<p>Comparing each fraction, $\\frac{7}{21}=\\frac{1}{3}, \\frac{5}{19}&lt;\\frac{5}{15}=\\frac{1}{3}$, and $\\frac{9}{23}&gt;\\frac{9}{27}=\\frac{1}{3}$, so the correct increasing order is $\\frac{5}{19}&lt;\\frac{7}{21}&lt;\\frac{9}{23}$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$\\frac{9}{23}<\\frac{7}{21}<\\frac{5}{19}$",
+      "$\\frac{5}{19}<\\frac{7}{21}<\\frac{9}{23}$",
+      "$\\frac{9}{23}<\\frac{5}{19}<\\frac{7}{21}$",
+      "$\\frac{5}{19}<\\frac{9}{23}<\\frac{7}{21}$",
+      "$\\frac{7}{21}<\\frac{5}{19}<\\frac{9}{23}$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

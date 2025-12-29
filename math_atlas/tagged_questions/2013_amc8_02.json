@@ -1,0 +1,36 @@
+{
+  "id": "2013_amc8_02",
+  "metadata": {
+    "year": 2013,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/2013/problem-2"
+  },
+  "content": {
+    "question_html": "<p>A sign at the fish market says, \"$50\\%$ off, today only: half-pound packages for just <span>$</span>3 per package.\" What is the regular price for a full pound of fish, in dollars?</p>",
+    "solutions": [
+      "<p>A half-pound package costs <span>$</span>3 at the sale price, so it would cost <span>$</span>6 at the regular price. A whole pound would cost <span>$</span>12 at the regular price.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$6$",
+      "$9$",
+      "$10$",
+      "$12$",
+      "$15$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    }
+  ]
+}

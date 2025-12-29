@@ -1,0 +1,32 @@
+{
+  "id": "2001_amc8_23",
+  "metadata": {
+    "year": 2001,
+    "number": 23,
+    "url": "https://wiki.randommath.com/amc8/2001/problem-23"
+  },
+  "question_html": "Points $R, S$ and $T$ are vertices of an equilateral triangle, and points $X, Y$ and $Z$ are midpoints of its sides. How many noncongruent triangles can be drawn using any three of these six points as vertices?<br/><img src=\"https://wiki.randommath.com/images/2001_23_0.jpg\"/>",
+  "solutions": [
+    "There are four noncongruent triangles.<br/><img src=\"https://wiki.randommath.com/images/2001_23_1.jpg\"/><br/><p>The seventeen possible triangles may be divided into four congruence classes:</p><p>$\\lbrace RST \\rbrace$; $\\lbrace RXY, XTZ, YZS, XYZ \\rbrace$; $\\lbrace RXS, TXS, RZS, RZT, TYR, TYS \\rbrace$; $\\lbrace RXZ, RYZ, TXY, TZY, XYS, XZS \\rbrace$</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-117(1).jpg",
+      "local": "/images/2001_23_0.jpg",
+      "filename": "2001_23_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-116.jpg",
+      "local": "/images/2001_23_1.jpg",
+      "filename": "2001_23_1.jpg"
+    }
+  ],
+  "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "20"
+  ],
+  "correct_answer": "D"
+}

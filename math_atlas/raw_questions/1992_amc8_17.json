@@ -1,0 +1,14 @@
+{
+  "id": "1992_amc8_17",
+  "year": 1992,
+  "number": 17,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1992 AMC8 Problem 17</h1>\n<p><strong>Problem:</strong><br/>\nThe sides of a triangle have lengths <span><span><math><mrow><mn>6.5</mn><mo>,</mo><mn>10</mn></mrow>6.5,10</math></span></span>, and <span><span><math><mrow><mi>s</mi></mrow>s</math></span></span>, where <span><span><math><mrow><mi>s</mi></mrow>s</math></span></span> is a whole number. What is the smallest possible value of <span><span><math><mrow><mi>s</mi><mo>?</mo></mrow>s?</math></span></span></p>\n<div><img src=\"/images/1992_17_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>7</mn></mrow>7</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>For any triangle, the sum of the lengths of any two sides must be greater than the length of the third side. Thus <span><span><math><mrow><mn>6.5</mn><mo>+</mo><mi>s</mi></mrow>6.5+s</math></span></span> must be greater than <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span>. The smallest such whole number for <span><span><math><mrow><mi>s</mi></mrow>s</math></span></span> is <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>B</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{B}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1992/problem-17",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-047(5).jpg",
+      "local": "/images/1992_17_0.jpg",
+      "filename": "1992_17_0.jpg"
+    }
+  ]
+}

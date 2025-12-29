@@ -1,0 +1,29 @@
+{
+  "id": "2023_amc8_18",
+  "metadata": {
+    "year": 2023,
+    "number": 18,
+    "url": "https://wiki.randommath.com/amc8/2023/problem-18"
+  },
+  "question_html": "<p>Greta Grasshopper sits on a long line of lily pads in a pond. From any lily pad, Greta can jump $5$ pads to the right or $3$ pads to the left. What is the fewest number of jumps Greta must make to reach the lily pad located $2023$ pads to the right of her starting position?</p>",
+  "solutions": [
+    "<p>Assume the lily pads are labeled as if they are on a number line, with Greta Grasshopper starting on pad $0$ and ending on pad $2023$.</p><p>First note that the order in which Greta makes her jumps does not affect her final destination. Only the number of jumps to the right or left matters. For example, jumping right, then left, then right, ends at pad $5 - 3 + 5 = 7$, which is the same destination as jumping right twice, then left.</p><p>Therefore, it can be assumed that Greta takes some number of jumps to the right, followed by some number of jumps to the left. The jumps to the right must place Greta on a multiple of $5$ greater than $2023$, at a distance from $2023$ that is a multiple of $3$.</p><p>The first multiple of $5$ that is greater than $2023$ is $2025$, but its distance from $2023$, which is $2$, is not divisible by $3$. The next multiple of $5$ is $2030$, but once again its distance from $2023$, which is $7$, is not divisible by $3$. However, the next multiple of $5$ is $2035$ and its distance from $2023$ is $12$, which is divisible by 3. Therefore, the shortest path to $2023$ requires $\\frac{2035}{5}= 407$ jumps to the right, followed by $\\frac{12}{3} = 4$ jumps to the left. This gives a minimum of $407 + 4 = 411$ jumps that Greta must make to reach the $2023\\text{rd}$ pad.</p><div><img src=\"/images/2023_18_0.jpg\"/></div>",
+    "<p>Let $R$ and $L$ represent the number of Greta\u2019s jumps to the right and left, respectively. The goal is to minimize the sum $R + L$ given the condition $5R - 3L = 2023$. First check $R = 405$, which is the least value of $R$ that satisfies $5R \\geq 2023$, placing Greta to the right of the $2023\\text{rd}$ lily pad. That value of $R$ does not lead to an integer value for $L$, and neither does $R = 406$. The next value, $R = 407$, corresponds to the integer value $L = 4$, so the fewest number of jumps Greta must make to reach the $2023\\text{rd}$ pad is $R+L = 407+4 = 411$.</p>",
+    "<p>To reach the $2023\\text{rd}$ lily pad using the fewest number of jumps, Greta will make more right jumps than left jumps. Suppose each left jump is paired with a right jump, producing $P$ pairs, leaving $Q$ unpaired right jumps. Then the total number of jumps is $2P + Q$.</p><p>Each right jump will move $5$ pads to the right and each left-right pair of jumps will move $5 - 3 = 2$ pads to the right. It follows that solving the equation $2P + 5Q = 2023$ using the least value of P will minimize the total number of jumps.</p><p>Given that the quantity $2023 - 2P = 5Q$ is a multiple of $5$, the least possible value of $P$ is $4$. The corresponding value of $Q$ is $\\frac{2023 - 2 \\cdot 4}{5} = 403$. Therefore the fewest number of jumps Greta must make to reach the $2023\\text{rd}$ pad is $2P + Q = 2 \\cdot 4 + 403 = 411$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2023_18.jpg",
+      "local": "/images/2023_18_0.jpg",
+      "filename": "2023_18_0.jpg"
+    }
+  ],
+  "options": [
+    "405",
+    "407",
+    "409",
+    "411",
+    "413"
+  ],
+  "correct_answer": "D"
+}

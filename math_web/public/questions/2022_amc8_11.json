@@ -1,0 +1,41 @@
+{
+  "id": "2022_amc8_11",
+  "metadata": {
+    "year": 2022,
+    "number": 11,
+    "url": "https://wiki.randommath.com/amc8/2022/problem-11"
+  },
+  "content": {
+    "question_html": "<p>Henry the donkey has a very long piece of pasta. He takes a number of bites of pasta, each time eating $3$ inches of pasta from the middle of one piece. In the end, he has $10$ pieces of pasta whose total length is $17$ inches. What is the length, in inches, of the piece of pasta he started with?</p>",
+    "solutions": [
+      "<p>Each bite increases the number of pieces of pasta by $1$, so to end with $10$ pieces of pasta, Henry must have taken $9$ bites. Those $9$ bites led him to eat $9 \\cdot 3 = 27$ inches of pasta. There were $17$ inches of pasta remaining at the end, so the length of the piece he started with was $27 + 17 = 44$ inches.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$34$",
+      "$38$",
+      "$41$",
+      "$44$",
+      "$47$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    }
+  ]
+}

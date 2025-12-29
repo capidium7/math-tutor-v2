@@ -1,0 +1,37 @@
+{
+  "id": "2012_amc8_13",
+  "metadata": {
+    "year": 2012,
+    "number": 13,
+    "url": "https://wiki.randommath.com/amc8/2012/problem-13"
+  },
+  "content": {
+    "question_html": "<p>Jamar bought some pencils costing more than a penny each at the school bookstore and paid <span>$</span>1.43. Sharona bought some of the same pencils and paid <span>$</span>1.87. How many more pencils did Sharona buy than Jamar?</p><div><img src=\"/images/2012_13_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Since $143=11 \\times 13$ and $187=11 \\times 17$, the pencils cost $11$ cents each. That means Sharona bought $17-13=4$ pencils more than Jamar.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-213.jpg",
+        "local": "/images/2012_13_0.jpg",
+        "filename": "2012_13_0.jpg"
+      }
+    ],
+    "options": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$",
+      "$6$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "primes_factors",
+      "tag_name": "Primes & Factors"
+    }
+  ]
+}

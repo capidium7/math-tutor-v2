@@ -1,0 +1,36 @@
+{
+  "id": "1998_amc8_25",
+  "metadata": {
+    "year": 1998,
+    "number": 25,
+    "url": "https://wiki.randommath.com/amc8/1998/problem-25"
+  },
+  "content": {
+    "question_html": "<p>Three generous friends, each with some cash, redistribute their money as follows: Ami gives enough money to Jan and Toy to double the amount that each has. Jan then gives enough to Ami and Toy to double their amounts. Finally, Toy gives Ami and Jan enough to double their amounts. If Toy has <span>$</span>36 when they begin and <span>$</span>36 when they end, what is the total amount that all three friends have?</p>",
+    "solutions": [
+      "<p>Since Toy begins with <span>$</span>36 and her amount is doubled in the first two exchanges, her amounts are <span>$</span>36, <span>$</span>72, <span>$</span>144, and <span>$</span>36. This means that she gave away <span>$</span>108, and this is exactly enough to double the amounts of Ami and Jan. So, the total must be $2(108)+36=252$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "<span>$</span>108",
+      "<span>$</span>180",
+      "<span>$</span>216",
+      "<span>$</span>252",
+      "<span>$</span>288"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

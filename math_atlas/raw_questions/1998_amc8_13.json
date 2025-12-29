@@ -1,0 +1,19 @@
+{
+  "id": "1998_amc8_13",
+  "year": 1998,
+  "number": 13,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1998 AMC8 Problem 13</h1>\n<p><strong>Problem:</strong><br/>\nWhat is the ratio of the area of the shaded square to the area of the large square? (The figure is drawn to scale.)</p>\n<div><img src=\"/images/1998_13_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>6</mn></mfrac></mstyle></mrow>\\dfrac{1}{6}</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>7</mn></mfrac></mstyle></mrow>\\dfrac{1}{7}</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>8</mn></mfrac></mstyle></mrow>\\dfrac{1}{8}</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>12</mn></mfrac></mstyle></mrow>\\dfrac{1}{12}</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>16</mn></mfrac></mstyle></mrow>\\dfrac{1}{16}</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Divide the square into <span><span><math><mrow><mn>16</mn></mrow>16</math></span></span> smaller squares as shown. The shaded square is formed from <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> halfsquares, so its area is <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span>. The ratio <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> to <span><span><math><mrow><mn>16</mn></mrow>16</math></span></span> is <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>8</mn></mfrac></mstyle></mrow>\\dfrac{1}{8}</math></span></span>.</p>\n<div><img src=\"/images/1998_13_1.jpg\"/></div>\n<p><strong>Note:</strong> There are several other ways to divide the region to show this.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1998/problem-13",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-090.jpg",
+      "local": "/images/1998_13_0.jpg",
+      "filename": "1998_13_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-093.jpg",
+      "local": "/images/1998_13_1.jpg",
+      "filename": "1998_13_1.jpg"
+    }
+  ]
+}

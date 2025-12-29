@@ -1,0 +1,22 @@
+{
+  "id": "2014_amc8_10",
+  "metadata": {
+    "year": 2014,
+    "number": 10,
+    "url": "https://wiki.randommath.com/amc8/2014/problem-10"
+  },
+  "question_html": "<p>The first $\\text{AMC } 8$ was given in $1985$ and it has been given annually since that time. Samantha turned $12$ years old the year that she took the seventh $\\text{AMC } 8$. In what year was Samantha born?</p>",
+  "solutions": [
+    "<p>The seventh $\\text{AMC } 8$ was given in $1991$. So Samantha was born in $1991-12=1979$.</p>",
+    "<p>Because the seventh $\\text{AMC } 8$ was given when Samantha was $12$, the first was $6$ years earlier and she was $6$ that first year in $1985$. She was born $6$ years earlier, in $1979$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$1979$",
+    "$1980$",
+    "$1981$",
+    "$1982$",
+    "$1983$"
+  ],
+  "correct_answer": "A"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "2011_amc8_16",
+  "metadata": {
+    "year": 2011,
+    "number": 16,
+    "url": "https://wiki.randommath.com/amc8/2011/problem-16"
+  },
+  "content": {
+    "question_html": "<p>Let $A$ be the area of a triangle with sides of length $25, 25$, and $30$. Let $B$ be the area of a triangle with sides of length $25, 25$, and $40$. What is the relationship between $A$ and $B$?</p>",
+    "solutions": [
+      "<div><img src=\"/images/2011_16_0.jpg\"/></div><p>The altitude shown divides each triangle into two congruent right triangles. The hypotenuse of each right triangle is $25$. In $\\triangle A$ the horizontal leg of each right triangle is $15$, so the vertical leg is $\\sqrt{25^{2}-15^{2}}=20$. In $\\triangle B$ the horizontal leg of each right triangle is $20$, so the vertical leg is $15$. The area of $\\triangle A$ is $\\frac{1}{2}(30)(20)=300$, and the area of $\\triangle B$ is $\\frac{1}{2}(40)(15)=300$, so the two areas are equal.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-188.jpg",
+        "local": "/images/2011_16_0.jpg",
+        "filename": "2011_16_0.jpg"
+      }
+    ],
+    "options": [
+      "$A=\\frac{9}{16} B$",
+      "$A=\\frac{3}{4} B$",
+      "$A=B$",
+      "$A=\\frac{4}{3} B$",
+      "$A=\\frac{16}{9} B$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "2005_amc8_13",
+  "year": 2005,
+  "number": 13,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2005 AMC8 Problem 13</h1>\n<p><strong>Problem:</strong><br/>\nThe area of polygon <span><span><math><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi><mi>E</mi><mi>F</mi></mrow>A B C D E F</math></span></span> is <span><span><math><mrow><mn>52</mn></mrow>52</math></span></span> with <span><span><math><mrow><mi>A</mi><mi>B</mi><mo>=</mo><mn>8</mn><mo>,</mo><mi>B</mi><mi>C</mi><mo>=</mo><mn>9</mn></mrow>A B=8, B C=9</math></span></span> and <span><span><math><mrow><mi>F</mi><mi>A</mi><mo>=</mo><mn>5</mn></mrow>F A=5</math></span></span>. What is <span><span><math><mrow><mi>D</mi><mi>E</mi><mo>+</mo><mi>E</mi><mi>F</mi><mo>?</mo></mrow>D E+E F?</math></span></span></p>\n<div><img src=\"/images/2005_13_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>7</mn></mrow>7</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>9</mn></mrow>9</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>11</mn></mrow>11</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<div><img src=\"/images/2005_13_1.jpg\"/></div>\n<p>Rectangle <span><span><math><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>G</mi></mrow>A B C G</math></span></span> has area <span><span><math><mrow><mn>8</mn><mo>\u00d7</mo><mn>9</mn><mo>=</mo><mn>72</mn></mrow>8 \\times 9=72</math></span></span>, so rectangle <span><span><math><mrow><mi>F</mi><mi>E</mi><mi>D</mi><mi>G</mi></mrow>F E D G</math></span></span> has area <span><span><math><mrow><mn>72</mn><mo>\u2212</mo><mn>52</mn><mo>=</mo><mn>20</mn></mrow>72-52=20</math></span></span>. The length of <span><span><math><mrow><mover><mrow><mi>F</mi><mi>G</mi></mrow><mo>\u203e</mo></mover></mrow>\\overline{F G}</math></span></span> equals <span><span><math><mrow><mi>D</mi><mi>E</mi><mo>=</mo><mn>9</mn><mo>\u2212</mo><mn>5</mn><mo>=</mo><mn>4</mn></mrow>D E=9-5=4</math></span></span>, so the length of <span><span><math><mrow><mover><mrow><mi>E</mi><mi>F</mi></mrow><mo>\u203e</mo></mover></mrow>\\overline{E F}</math></span></span> is <span><span><math><mrow><mstyle><mfrac><mn>20</mn><mn>4</mn></mfrac></mstyle><mo>=</mo><mn>5</mn></mrow>\\dfrac{20}{4}=5</math></span></span>. Therefore, <span><span><math><mrow><mi>D</mi><mi>E</mi><mo>+</mo><mi>E</mi><mi>F</mi><mo>=</mo><mn>4</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>9</mn></mrow>D E+E F=4+5=9</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2005/problem-13",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-149(2).jpg",
+      "local": "/images/2005_13_0.jpg",
+      "filename": "2005_13_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-144.jpg",
+      "local": "/images/2005_13_1.jpg",
+      "filename": "2005_13_1.jpg"
+    }
+  ]
+}

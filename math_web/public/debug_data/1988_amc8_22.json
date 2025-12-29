@@ -1,0 +1,21 @@
+{
+  "id": "1988_amc8_22",
+  "metadata": {
+    "year": 1988,
+    "number": 22,
+    "url": "https://wiki.randommath.com/amc8/1988/problem-22"
+  },
+  "question_html": "<p>Tom's Hat Shoppe increased all original prices by $25\\%$. Now the shoppe is having a sale where all prices are $20\\%$ off these increased prices. Which statement best describes the sale price of an item?</p>",
+  "solutions": [
+    "<p>An item whose original cost was \\$100, for example, will cost \\$25 more or \\$125. The sale price of a \\$125 item will be $80\\%$ of its current price or $0.8(\\$125)=\\$100$ - - the original cost. The same kind of comparison can be made for any original cost.</p>"
+  ],
+  "images": [],
+  "options": [
+    "The sale price is $5\\%$ higher than the original price.",
+    "The sale price is higher than the original price, but by less than $5\\%$.",
+    "The sale price is higher than the original price, but by more than $5\\%$.",
+    "The sale price is lower than the original price.",
+    "The sale price is the same as the original price."
+  ],
+  "correct_answer": "E"
+}

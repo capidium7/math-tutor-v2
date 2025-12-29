@@ -1,0 +1,36 @@
+{
+  "id": "1998_amc8_22",
+  "metadata": {
+    "year": 1998,
+    "number": 22,
+    "url": "https://wiki.randommath.com/amc8/1998/problem-22"
+  },
+  "content": {
+    "question_html": "<p>Terri produces a sequence of positive integers by following three rules. She starts with a positive integer, then applies the appropriate rule to the result, and continues in this fashion.</p>\n<p><strong>Rule 1:</strong> If the integer is less than $10$, multiply it by $9$.</p>\n<p><strong>Rule 2:</strong> If the integer is even and greater than $9$, divide it by $2$.</p>\n<p><strong>Rule 3:</strong> If the integer is odd and greater than $9$, subtract $5$ from it.</p>\n<p>A sample sequence: $23, 18, 9, 81, 76, \\ldots$</p>\n<p>Find the $98^{\\text{th}}$ term of the sequence that begins $98, 49, \\ldots$.</p>",
+    "solutions": [
+      "<p>The sequence is $98, 49, 44, 22, 11, 6, 54, 27, 22, \\ldots$. After $3$ terms the cycle $(22, 11, 6, 54, 27)$ is repeated. The $98^{\\text{th}}$ term is the fifth term of the cycle, and this is $27$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$6$",
+      "$11$",
+      "$22$",
+      "$27$",
+      "$54$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "modular_arithmetic_patterns",
+      "tag_name": "Modular Arithmetic & Patterns"
+    }
+  ]
+}

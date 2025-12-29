@@ -1,0 +1,27 @@
+{
+  "id": "2013_amc8_22",
+  "metadata": {
+    "year": 2013,
+    "number": 22,
+    "url": "https://wiki.randommath.com/amc8/2013/problem-22"
+  },
+  "question_html": "<p>Toothpicks are used to make a grid that is $60$ toothpicks long and $32$ toothpicks high. How many toothpicks are used altogether?</p>\n<div><img src=\"/images/2013_22_0.jpg\"/></div>",
+  "solutions": [
+    "<p>A grid $60$ toothpicks long and $32$ toothpicks high needs $61$ columns of $32$ toothpicks and $33$ rows of $60$ toothpicks. Therefore a total of $(61 \\times 32)+(33 \\times 60)=3932$ toothpicks are needed.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-221(1).jpg",
+      "local": "/images/2013_22_0.jpg",
+      "filename": "2013_22_0.jpg"
+    }
+  ],
+  "options": [
+    "$1920$",
+    "$1952$",
+    "$1980$",
+    "$2013$",
+    "$3932$"
+  ],
+  "correct_answer": "E"
+}

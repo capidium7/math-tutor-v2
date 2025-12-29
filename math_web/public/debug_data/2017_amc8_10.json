@@ -1,0 +1,28 @@
+{
+  "id": "2017_amc8_10",
+  "metadata": {
+    "year": 2017,
+    "number": 10,
+    "url": "https://wiki.randommath.com/amc8/2017/problem-10"
+  },
+  "question_html": "<p>A box contains five cards, numbered $1, 2, 3, 4$, and $5$. Three cards are selected randomly without replacement from the box. What is the probability that $4$ is the largest value selected?</p>",
+  "solutions": [
+    "<p>There are $10$ possible equally likely outcomes:</p><div><img src=\"/images/2017_10_0.jpg\"/></div><p>The three highlighted outcomes have $4$ as the largest value selected. Hence the probability is $\\frac{3}{10}$.</p>",
+    "<p>There are $10$ ways to select $3$ cards without replacement from a box of $5$ cards. If the largest value selected is $4$, then the remaining two cards can be selected from the cards $1, 2$, and $3$ in $3$ ways. So, the probability that $4$ is the largest value selected is $\\frac{3}{10}$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2017_amc8_10.jpg",
+      "local": "/images/2017_10_0.jpg",
+      "filename": "2017_10_0.jpg"
+    }
+  ],
+  "options": [
+    "$\\frac{1}{10}$",
+    "$\\frac{1}{5}$",
+    "$\\frac{3}{10}$",
+    "$\\frac{2}{5}$",
+    "$\\frac{1}{2}$"
+  ],
+  "correct_answer": "C"
+}

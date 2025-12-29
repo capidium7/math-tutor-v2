@@ -1,0 +1,47 @@
+{
+  "id": "2011_amc8_19",
+  "metadata": {
+    "year": 2011,
+    "number": 19,
+    "url": "https://wiki.randommath.com/amc8/2011/problem-19"
+  },
+  "content": {
+    "question_html": "<p>How many rectangles are in this figure?</p><div><img src=\"/images/2011_19_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Partition the figure into non-overlapping regions as shown. The list of rectangles are $b, c, d, ab, bc, cd, cf, de, abcd, bcfg$, and $cdef$.</p><div><img src=\"/images/2011_19_1.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-206.jpg",
+        "local": "/images/2011_19_0.jpg",
+        "filename": "2011_19_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-189.jpg",
+        "local": "/images/2011_19_1.jpg",
+        "filename": "2011_19_1.jpg"
+      }
+    ],
+    "options": [
+      "$8$",
+      "$9$",
+      "$10$",
+      "$11$",
+      "$12$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    }
+  ]
+}

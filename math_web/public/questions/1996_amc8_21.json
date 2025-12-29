@@ -1,0 +1,42 @@
+{
+  "id": "1996_amc8_21",
+  "metadata": {
+    "year": 1996,
+    "number": 21,
+    "url": "https://wiki.randommath.com/amc8/1996/problem-21"
+  },
+  "content": {
+    "question_html": "<p>How many subsets containing three different numbers can be selected from the set</p>\n<p>$$\\{89, 95, 99, 132, 166, 173\\}$$</p><p>so that the sum of the three numbers is even?</p>",
+    "solutions": [
+      "<p>The sum of three numbers is even if all three numbers are even, or if two numbers are odd and one is even. Since there are only two even numbers in the set, it follows that the three numbers must include two odd numbers and one even. The possibilities are:</p>\n<p>$$ \\begin{aligned}\n    &amp; \\{89, 95, 132\\}, \\; \\{89, 99, 132\\}, \\; \\{89, 173, 132\\}, \\\\\n    &amp; \\{89, 95, 166\\}, \\; \\{89, 99, 166\\}, \\; \\{89, 173, 166\\}, \\\\\n    &amp; \\{95, 99, 132\\}, \\; \\{95, 173, 132\\}, \\; \\{99, 173, 132\\}, \\\\\n    &amp; \\{95, 99, 166\\}, \\; \\{95, 173, 166\\}, \\; \\{99, 173, 166\\}.\n\\end{aligned} $$</p><p>Thus there are $12$ possibilities.</p>",
+      "<p>Let $O$ stand for odd and $E$ stand for even. The numbers given are $O, O, O, E, E$ and $O$. There are only two ways that the sum of three numbers is even.</p>\n<p><strong>Case I:</strong> $E+E+E=E$, and</p>\n<p><strong>Case II:</strong> $O+O+E=E$.</p>\n<p>Since there are only two even numbers, Case I cannot happen. For Case II, $O+O+E$, counting choices yields $4$ choices for the first odd, $3$ remaining choices for the second odd, and $2$ choices for the even, for a total of $4 \\times 3 \\times 2 = 24$ choices. However, since $O_{1}+O_{2}+E=O_{2}+O_{1}+E$, the number of choices is reduced by a factor of $2$. Hence there are $24 / 2=12$ choices.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$6$",
+      "$8$",
+      "$10$",
+      "$12$",
+      "$24$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "modular_arithmetic_patterns",
+      "tag_name": "Modular Arithmetic & Patterns"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "combinatorics",
+      "tag_name": "Combinatorics"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

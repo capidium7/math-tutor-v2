@@ -1,0 +1,47 @@
+{
+  "id": "2010_amc8_05",
+  "metadata": {
+    "year": 2010,
+    "number": 5,
+    "url": "https://wiki.randommath.com/amc8/2010/problem-5"
+  },
+  "content": {
+    "question_html": "<p>Alice needs to replace a light bulb located $10$ centimeters below the ceiling in her kitchen. The ceiling is $2.4$ meters above the floor. Alice is $1.5$ meters tall and can reach $46$ centimeters above the top of her head. Standing on a stool, she can just reach the light bulb. What is the height of the stool, in centimeters?</p><div><img src=\"/images/2010_05_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The ceiling is $2.4-1.5=0.9$ meters $=90$ centimeters above Alice's head. She can reach $46$ centimeters above the top of her head, and the light bulb is $10$ centimeters below the ceiling, so the stool is $90-46-10=34$ centimeters high.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-192.jpg",
+        "local": "/images/2010_05_0.jpg",
+        "filename": "2010_05_0.jpg"
+      }
+    ],
+    "options": [
+      "$32$",
+      "$34$",
+      "$36$",
+      "$38$",
+      "$40$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

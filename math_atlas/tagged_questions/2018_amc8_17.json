@@ -1,0 +1,42 @@
+{
+  "id": "2018_amc8_17",
+  "metadata": {
+    "year": 2018,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/2018/problem-17"
+  },
+  "content": {
+    "question_html": "<p>Bella begins to walk from her house toward her friend Ella's house. At the same time, Ella begins to ride her bicycle toward Bella's house. They each maintain a constant speed, and Ella rides $5$ times as fast as Bella walks. The distance between their houses is $2$ miles, which is $10,560$ feet, and Bella covers $2\\frac{1}{2}$ feet with each step. How many steps will Bella take by the time she meets Ella?</p>",
+    "solutions": [
+      "<p>By the time that the two girls meet, Ella will ride $5$ times the distance that Bella walks, so Ella will ride $\\frac{5}{6}$ of the total distance, and Bella will walk $\\frac{1}{6}$ of the total distance, or $\\frac{1}{6}(10,560) = 1760$ feet. Each of her steps covers $2\\frac{1}{2} = \\frac{5}{2}$ feet, so the number of steps she will take is $1760 \\div \\frac{5}{2} = 1760 \\cdot \\frac{2}{5} = 704$.</p>",
+      "<p>Bella's rate is $2.5$ feet per step whereas Ella travels $12.5$ feet for each of Bella's steps. So together they travel 15 feet for each of Bella's steps. Hence the number of steps taken by Bella when she meets Ella is $\\frac{10,560}{15} = 704$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$704$",
+      "$845$",
+      "$1056$",
+      "$1760$",
+      "$3520$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "distance_rate_time",
+      "tag_name": "Distance, Rate & Time"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

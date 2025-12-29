@@ -1,0 +1,47 @@
+{
+  "id": "2009_amc8_19",
+  "metadata": {
+    "year": 2009,
+    "number": 19,
+    "url": "https://wiki.randommath.com/amc8/2009/problem-19"
+  },
+  "content": {
+    "question_html": "<p>Two angles of an isosceles triangle measure $70^{\\circ}$ and $x^{\\circ}$. What is the sum of the three possible values of $x$?</p>",
+    "solutions": [
+      "<p>The two angles measuring $70^{\\circ}$ and $x^{\\circ}$, in an isosceles triangle, could be positioned in three ways, as shown.</p><div><img src=\"/images/2009_19_0.jpg\"/></div><p>If $70^{\\circ}$ and $x^{\\circ}$ are the degree measures of the congruent angles, then $x=70$. If $x$ is the degree measure of the vertex, then $x$ is $180-70-70=40$. If $x$ is the degree measure of one of the base angles, but not $70$, then $x$ is $\\frac{1}{2}(180-70)=55$. The possible values of $x$ are $70, 40$ and $55$. The sum of these values is $70+40+55=165$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-178.jpg",
+        "local": "/images/2009_19_0.jpg",
+        "filename": "2009_19_0.jpg"
+      }
+    ],
+    "options": [
+      "$95$",
+      "$125$",
+      "$140$",
+      "$165$",
+      "$180$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "angles_polygons",
+      "tag_name": "Angles & Polygons"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "2006_amc8_04",
+  "year": 2006,
+  "number": 4,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2006 AMC8 Problem 4</h1>\n<p><strong>Problem:</strong><br/>\nInitially, a spinner points west. Chenille moves it clockwise <span><span><math><mrow><mn>2</mn><mstyle><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></mrow>2 \\dfrac{1}{4}</math></span></span> revolutions and then counterclockwise <span><span><math><mrow><mn>3</mn><mstyle><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle></mrow>3 \\dfrac{3}{4}</math></span></span> revolutions. In what direction does the spinner point after the two moves?</p>\n<div><img src=\"/images/2006_04_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. north <br/><br/>\nB. east <br/><br/>\nC. south <br/><br/>\nD. west <br/><br/>\nE. northwest <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Ignore the number of complete revolutions because they do not affect direction. One-fourth of the distance around the circle clockwise from west is north. Three-fourths of the distance counter clockwise around the circle from north is east. Chenille's spinner points east.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>B</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{B}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2006/problem-4",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-155.jpg",
+      "local": "/images/2006_04_0.jpg",
+      "filename": "2006_04_0.jpg"
+    }
+  ]
+}

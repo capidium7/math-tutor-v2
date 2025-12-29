@@ -1,0 +1,28 @@
+{
+  "id": "2003_amc8_20",
+  "metadata": {
+    "year": 2003,
+    "number": 20,
+    "url": "https://wiki.randommath.com/amc8/2003/problem-20"
+  },
+  "question_html": "<p>What is the measure of the acute angle formed by the hands of a clock at $4:20$ a.m.?</p><div><img src=\"/images/2003_20_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Note that in the same period of time, the hour hand moves $\\frac{1}{12}$ as far as the minute hand. At $4:00$ a.m., the minute hand is at $12$ and the hour hand is at $4$. By $4:20$ a.m., the minute hand has moved $\\frac{1}{3}$ of way around the clock to $4$, and the hour hand has moved $\\frac{1}{12} \\times \\frac{1}{3}=\\frac{1}{36}$ of the way around the clock from $4$. Therefore, the angle formed by the hands at $4:20$ a.m. is $\\frac{1}{36} \\cdot 360^{\\circ}=10^{\\circ}$.</p>",
+    "<p>As the minute hand moves $\\frac{1}{3}$ of the way around the clock face from $12$ to $4$, the hour hand will move $\\frac{1}{3}$ of the way from $4$ to $5$. So the hour hand will move $\\frac{1}{3}$ of $\\frac{1}{12}$ of $360^{\\circ}$, or $10^{\\circ}$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-133.jpg",
+      "local": "/images/2003_20_0.jpg",
+      "filename": "2003_20_0.jpg"
+    }
+  ],
+  "options": [
+    "$0^{\\circ}$",
+    "$5^{\\circ}$",
+    "$8^{\\circ}$",
+    "$10^{\\circ}$",
+    "$12^{\\circ}$"
+  ],
+  "correct_answer": "D"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "2019_amc8_24",
+  "metadata": {
+    "year": 2019,
+    "number": 24,
+    "url": "https://wiki.randommath.com/amc8/2019/problem-24"
+  },
+  "content": {
+    "question_html": "<p>In triangle $ABC$, point $D$ divides side $\\overline{AC}$ such that $AD:DC = 1:2$. Let $E$ be the midpoint of $\\overline{BD}$ and let $F$ be the point of intersection of line $BC$ and line $AE$. Given that the area of $\\triangle ABC$ is $360$, what is the area of triangle $\\triangle EBF$?</p>\n<div><img src=\"/images/2019_24_0.jpg\"/></div>",
+    "solutions": [
+      "<div><img src=\"/images/2019_24_1.jpg\"/></div><p>Let $G$ be the point on side $BC$ such that $\\overline{DG}$ is parallel to $\\overline{AF}$. Then $BF = FG$ because $\\triangle BEF$ and $\\triangle BDG$ are similar and $BE = ED$. Also $2FG = GC$ because $\\triangle ACF$ and $\\triangle DCG$ are similar and $DC = 2AD$. Thus $BC = BF + FG + GC = 4BF$. Let $[XYZ]$ denote the area of a triangle $XYZ$. Then</p><p>$$[BDC] = \\frac{2}{3}[BAC] = 240$$</p><p>because $DC = 2AD$ and the triangles have the same altitude to line $AC$. Draw segment $\\overline{FD}$. Similarly, $[BDF] = \\frac{1}{4}[BDC] = 60$. Therefore $[BEF] = \\frac{1}{2}[BDF] = 30$.</p>",
+      "<p>Because triangles $ABD$ and $DBC$ share the same altitude to line $AC$ and $AD:DC = 1:2$, the ratio of the areas $[ABD]:[DBC]$ also is $1:2$. Draw segment $\\overline{FD}$. Similarly the ratio $[AFD] : [DFC]$ is $1:2$.<br/>Let $x$ represent the area of $\\triangle EBF$. Then because $BE = ED$, the areas $[ABE]$ and $[AED]$ are equal and $[EBF] = [DEF] = x$.<br/>Given that the area of $\\triangle ABC$ is $360$, we can calculate the following areas:</p><p>$$[ABD] = \\frac{1}{3}[ABC] = \\frac{1}{3}(360) = 120$$</p><p>$$[DBC] = \\frac{2}{3}[ABC] = \\frac{2}{3}(360) = 240$$</p><p>$$[ABE] = [AED] = \\frac{1}{2}[ABD] = \\frac{1}{2}(120) = 60$$</p><p>Then using the ratio of the areas of $\\triangle AFD$ and $\\triangle DFC$ we can solve for $x$.</p><p>$$\\frac{[AFD]}{[DFC]} = \\frac{1}{2}$$</p><p>$$\\frac{[AED] + [DEF]}{[DBC] - [DBF]} = \\frac{1}{2}$$</p><p>$$\\frac{60+x}{240-2x} = \\frac{1}{2}$$</p><p>$$120+2x = 240-2x$$</p><p>$$4x = 120$$</p><p>$$x = 30.$$</p><p>Therefore the area of $\\triangle EBF$ is $30$.</p><div><img src=\"/images/2019_24_2.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2019_que_24.jpg",
+        "local": "/images/2019_24_0.jpg",
+        "filename": "2019_24_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/amc8_2019_24_1.jpg",
+        "local": "/images/2019_24_1.jpg",
+        "filename": "2019_24_1.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/amc8_2019_24_2.jpg",
+        "local": "/images/2019_24_2.jpg",
+        "filename": "2019_24_2.jpg"
+      }
+    ],
+    "options": [
+      "$24$",
+      "$30$",
+      "$32$",
+      "$36$",
+      "$40$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "2012_amc8_03",
+  "metadata": {
+    "year": 2012,
+    "number": 3,
+    "url": "https://wiki.randommath.com/amc8/2012/problem-3"
+  },
+  "question_html": "<p>On February $13$ The Oshkosh Northwester listed the length of daylight as $10$ hours and $24$ minutes, the sunrise as $6:57$ AM, and the sunset as $8:15$ PM. The length of daylight and sunrise were correct, but the sunset was wrong. When did the sun really set?</p><div><img src=\"/images/2012_03_0.jpg\"/></div>",
+  "solutions": [
+    "<p>From $6:57$ AM to $12:00$ PM (noon) is $5$ hours and $3$ minutes. Since the length of daylight is $10$ hours and $24$ minutes, there must be another $5$ hours and $21$ minutes until sunset. The correct sunset time is $5:21$ PM.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-211(2).jpg",
+      "local": "/images/2012_03_0.jpg",
+      "filename": "2012_03_0.jpg"
+    }
+  ],
+  "options": [
+    "$5:10$ PM",
+    "$5:21$ PM",
+    "$5:41$ PM",
+    "$5:57$ PM",
+    "$6:03$ PM"
+  ],
+  "correct_answer": "B"
+}

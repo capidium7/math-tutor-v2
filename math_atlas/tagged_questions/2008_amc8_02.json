@@ -1,0 +1,31 @@
+{
+  "id": "2008_amc8_02",
+  "metadata": {
+    "year": 2008,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/2008/problem-2"
+  },
+  "content": {
+    "question_html": "<p>The ten-letter code $BEST\\ OF\\ LUCK$ represents the ten digits $0-9$, in order. What $4$-digit number is represented by the code word $CLUE$?</p>",
+    "solutions": [
+      "<p>Because the key to the code starts with zero, all the letters represent numbers that are one less than their position. Using the key, $C$ is $9-1=8$, and similarly $L$ is $6$, $U$ is $7$, and $E$ is $1$.</p>\n<p>$$ \\begin{array}{ccc}\n\\text{BEST} &amp; \\text{OF} &amp; \\text{LUCK} \\\\\n0123 &amp; 45 &amp; 6789 \\\\\n\\hline\n\\text{CLUE} &amp; = &amp; 8671\n\\end{array} $$</p>"
+    ],
+    "images": [],
+    "options": [
+      "$8671$",
+      "$8672$",
+      "$9781$",
+      "$9782$",
+      "$9872$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "digits_place_value",
+      "tag_name": "Digits & Place Value"
+    }
+  ]
+}

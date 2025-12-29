@@ -1,0 +1,21 @@
+{
+  "id": "2024_amc8_25",
+  "metadata": {
+    "year": 2024,
+    "number": 25,
+    "url": "https://wiki.randommath.com/amc8/2024/problem-25"
+  },
+  "question_html": "<p>A small airplane has $4$ rows of seats with $3$ seats in each row. Eight passengers have boarded the plane and are distributed randomly among the seats. A married couple is next to board. What is the probability there will be $2$ adjacent seats in the same row for the couple?</p>",
+  "solutions": [
+    "<p>For simplicity, we can disregard the order in which passengers are seated, so we only consider the number of ways that the $12$ seats can be filled by $8$ passengers for the total number of possibilities, which is given by $\\binom{12}{8} = 495$.</p><p>Out of these $495$ possibilities, we consider the number of ways where no adjacent seats are available, then subtract this from $495$. This scenario can happen when two passengers are occupying the edge seats of one row or one passenger is seated in the middle seat of a row.</p><ul><li><p>If no passenger is in the middle seat (all $8$ passengers are on the edge seats), we have $\\binom{8}{8} = 1$ way.</p></li><li><p>If exactly $1$ passenger is in the middle seat (thus $7$ are seated on the edge seats), there are $\\binom{4}{1} = 4$ ways to choose the row with the middle seat occupied, and $\\binom{2}{1} = 2$ ways for the remaining passenger to be placed in the same row. So this gives $4 \\cdot 2 = 8$ ways.</p></li><li><p>If exactly $2$ rows have passengers in the middle seat, we have $\\binom{4}{2} = 6$ ways to choose the rows and $\\binom{4}{2} = 6$ ways to place the other $2$ passengers in those same rows, yielding $6 \\cdot 6 = 36$ ways.</p></li><li><p>If exactly $3$ rows have their middle seat occupied, there are $\\binom{4}{3} = 4$ ways to choose the rows and $\\binom{6}{3} = 20$ ways to seat the other $3$ passengers, giving $4 \\cdot 20 = 80$ ways.</p></li><li><p>If all $4$ rows have their middle seats occupied, the remaining $4$ passengers can be seated in $\\binom{8}{4} = 70$ ways.</p></li></ul><p>Adding all the possibilities, we get $1 + 8 + 36 + 80 + 70 = 195$ ways for there to be no two adjacent seats available.</p><p>Hence, the probability that the couple will be seated together is</p><p>$$\\frac{495 - 195}{495} = \\frac{300}{495} = \\frac{20}{33}.$$</p><p>Thus, $C$ is the correct answer.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$\\frac{8}{15}$",
+    "$\\frac{32}{55}$",
+    "$\\frac{20}{33}$",
+    "$\\frac{34}{55}$",
+    "$\\frac{8}{11}$"
+  ],
+  "correct_answer": "C"
+}

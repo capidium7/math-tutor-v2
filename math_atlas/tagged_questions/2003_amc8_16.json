@@ -1,0 +1,36 @@
+{
+  "id": "2003_amc8_16",
+  "metadata": {
+    "year": 2003,
+    "number": 16,
+    "url": "https://wiki.randommath.com/amc8/2003/problem-16"
+  },
+  "content": {
+    "question_html": "<p>Ali, Bonnie, Carlo and Dianna are going to drive together to a nearby theme park. The car they are using has four seats: one driver's seat, one front passenger seat and two back seats. Bonnie and Carlo are the only two who can drive the car. How many possible seating arrangements are there?</p>",
+    "solutions": [
+      "<p>There are $2$ choices for the driver. The other three can seat themselves in $3 \\times 2 \\times 1 = 6$ different ways. So the number of seating arrangements is $2 \\times 6 = 12$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$2$",
+      "$4$",
+      "$6$",
+      "$12$",
+      "$24$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "combinatorics",
+      "tag_name": "Combinatorics"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2000_amc8_25",
+  "metadata": {
+    "year": 2000,
+    "number": 25,
+    "url": "https://wiki.randommath.com/amc8/2000/problem-25"
+  },
+  "question_html": "<p>The area of rectangle $ABCD$ is $72$. If point $A$ and the midpoints of $\\overline{BC}$ and $\\overline{CD}$ are joined to form a triangle, the area of that triangle is</p><div><img src=\"/images/2000_25_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Three right triangles lie outside $\\triangle AMN$. Their areas are $\\frac{1}{4}, \\frac{1}{4}$, and $\\frac{1}{8}$ for a total of $\\frac{5}{8}$ of the rectangle. The area of $\\triangle AMN$ is $\\frac{3}{8}(72)=27$.</p>",
+    "<div><img src=\"/images/2000_25_1.jpg\"/></div><p>Let the rectangle have sides of $2a$ and $2b$ so that $4ab=72$ and $ab=18$. Three right triangles lie outside triangle $AMN$, and their areas are $\\frac{1}{2}(2a)(b)$, $\\frac{1}{2}(2b)(a)$, $\\frac{1}{2}(a)(b)$, for a total of $\\frac{5}{2}(ab)=\\frac{5}{2}(18)=45$. The area of triangle $AMN$ is $72-45=27$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-109.jpg",
+      "local": "/images/2000_25_0.jpg",
+      "filename": "2000_25_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-109.jpg",
+      "local": "/images/2000_25_1.jpg",
+      "filename": "2000_25_1.jpg"
+    }
+  ],
+  "options": [
+    "$21$",
+    "$27$",
+    "$30$",
+    "$36$",
+    "$40$"
+  ],
+  "correct_answer": "B"
+}

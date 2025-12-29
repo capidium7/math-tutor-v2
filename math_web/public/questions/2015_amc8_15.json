@@ -1,0 +1,48 @@
+{
+  "id": "2015_amc8_15",
+  "metadata": {
+    "year": 2015,
+    "number": 15,
+    "url": "https://wiki.randommath.com/amc8/2015/problem-15"
+  },
+  "content": {
+    "question_html": "<p>At Euler Middle School, $198$ students voted on two issues in a school referendum with the following results: $149$ voted in favor of the first issue and $119$ voted in favor of the second issue. If there were exactly $29$ students who voted against both issues, how many students voted in favor of both issues?</p><div><img src=\"/images/2015_15_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The sum $149+119+29=297$ counts the number of students who voted for both issues twice. So the number who voted in favor of both issues is $297-198$ or $99$.</p>",
+      "<p>In the diagram below, the left circle represents the $149$ students who voted for the first issue, and the right circle represents the $119$ students who voted for the second issue. Let $x$ be the number of students who voted for both issues. Then $149-x$ students voted for the first issue but not the second, $119-x$ students voted for the second issue but not the first and $29$ students voted against both issues. The sum of the numbers in the diagram must be $198$, so</p><p>$$ \\begin{aligned} (149 - x) + x + (119 - x) + 29 &amp;= 198 \\\\ 297 - x &amp;= 198 \\\\ x &amp;= 99. \\end{aligned} $$</p><div><img src=\"/images/2015_15_1.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-239(1).jpg",
+        "local": "/images/2015_15_0.jpg",
+        "filename": "2015_15_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2015_amc8_15.jpg",
+        "local": "/images/2015_15_1.jpg",
+        "filename": "2015_15_1.jpg"
+      }
+    ],
+    "options": [
+      "$49$",
+      "$70$",
+      "$79$",
+      "$99$",
+      "$149$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "sets_logic",
+      "tag_name": "Sets & Logic"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

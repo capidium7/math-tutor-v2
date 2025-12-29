@@ -1,0 +1,47 @@
+{
+  "id": "1995_amc8_06",
+  "metadata": {
+    "year": 1995,
+    "number": 6,
+    "url": "https://wiki.randommath.com/amc8/1995/problem-6"
+  },
+  "content": {
+    "question_html": "<p>Figures $I, II$ and $III$ are squares. The perimeter of $I$ is $12$ and the perimeter of $II$ is $24$. The perimeter of $III$ is</p>\n<div><img src=\"/images/1995_06_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Since the perimeter of $I$ is $12$, its side is $3$. Similarly, the side of $II$ is $6$. Hence the side of $III$ is $3+6=9$. Thus the perimeter of $III$ is $4 \\times 9=36$.</p>\n<div><img src=\"/images/1995_06_1.jpg\"/></div>\n<p><em>Query.</em> Is it a coincidence that the perimeter of $III$ equals the sum of the perimeters of $I$ and $II$?</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-068.jpg",
+        "local": "/images/1995_06_0.jpg",
+        "filename": "1995_06_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-071.jpg",
+        "local": "/images/1995_06_1.jpg",
+        "filename": "1995_06_1.jpg"
+      }
+    ],
+    "options": [
+      "$9$",
+      "$18$",
+      "$36$",
+      "$72$",
+      "$81$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "2005_amc8_14",
+  "metadata": {
+    "year": 2005,
+    "number": 14,
+    "url": "https://wiki.randommath.com/amc8/2005/problem-14"
+  },
+  "content": {
+    "question_html": "<p><strong>Problem:</strong><br/>The Little Twelve Basketball Conference has two divisions, with six teams in each division. Each team plays each of the other teams in its own division twice and every team in the other division once. How many conference games are scheduled?</p><div><img src=\"/images/2005_14_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Each team plays $10$ games in its own division and $6$ games against teams in the other division. So each of the $12$ teams plays $16$ conference games. Because each game involves two teams, there are $\\frac{12 \\times 16}{2} = 96$ games scheduled.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-149(1).jpg",
+        "local": "/images/2005_14_0.jpg",
+        "filename": "2005_14_0.jpg"
+      }
+    ],
+    "options": [
+      "$80$",
+      "$96$",
+      "$100$",
+      "$108$",
+      "$192$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "combinatorics",
+      "tag_name": "Combinatorics"
+    }
+  ]
+}

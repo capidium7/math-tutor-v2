@@ -1,0 +1,58 @@
+{
+  "id": "2022_amc8_15",
+  "metadata": {
+    "year": 2022,
+    "number": 15,
+    "url": "https://wiki.randommath.com/amc8/2022/problem-15"
+  },
+  "content": {
+    "question_html": "<p>L\u00e1szl\u00f3 went online to shop for black pepper and found thirty different black pepper options varying in weight and price, shown in the scatter plot below. In ounces, what is the weight of the pepper that offers the lowest price per ounce?</p><div><img src=\"/images/2022_15_0.jpg\"/></div>",
+    "solutions": [
+      "<div><img src=\"/images/2022_15_1.jpg\"/></div><p>The dashed line in the figure above passes through the peppers that cost exactly \\$1 per ounce. The peppers above the line are more expensive. The only peppers that cost less than \\$1 per ounce are the three peppers below the dashed line, labeled $A, B$ and $C$. Pepper $A$ costs about \\$2.50 for $3$ ounces, which is \\$0.83 per ounce; pepper $B$ costs a little less than \\$1 per ounce; and pepper $C$ costs about \\$4.50 for $5$ ounces, which is \\$0.90 per ounce. Thus the lowest price per ounce is offered by pepper $A$ which weighs $3$ ounces.</p>",
+      "<div><img src=\"/images/2022_15_2.jpg\"/></div><p>If a line is drawn from the origin to any of the peppers, the slope of the line corresponds to the price per ounce for that pepper. The line with the smallest slope, as shown above, is the one connecting the origin to pepper $A$, which weighs $3$ ounces.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2022_que_15.jpg",
+        "local": "/images/2022_15_0.jpg",
+        "filename": "2022_15_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/amc8_2022_15_1.jpg",
+        "local": "/images/2022_15_1.jpg",
+        "filename": "2022_15_1.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/amc8_2022_15_2.jpg",
+        "local": "/images/2022_15_2.jpg",
+        "filename": "2022_15_2.jpg"
+      }
+    ],
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "coordinate_geometry",
+      "tag_name": "Coordinate Geometry"
+    }
+  ]
+}

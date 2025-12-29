@@ -1,0 +1,31 @@
+{
+  "id": "2009_amc8_17",
+  "metadata": {
+    "year": 2009,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/2009/problem-17"
+  },
+  "content": {
+    "question_html": "<p>The positive integers $x$ and $y$ are the two smallest positive integers for which the product of $360$ and $x$ is a square and the product of $360$ and $y$ is a cube. What is the sum of $x$ and $y$?</p>",
+    "solutions": [
+      "<p>Factor $360$ into $2 \\cdot 2 \\cdot 2 \\cdot 3 \\cdot 3 \\cdot 5$. First increase the number of each factor as little as possible to form a square: $2 \\cdot 2 \\cdot 2 \\cdot 2 \\cdot 3 \\cdot 3 \\cdot 5 \\cdot 5 = (2 \\cdot 2 \\cdot 2 \\cdot 3 \\cdot 3 \\cdot 5)(2 \\cdot 5) = (360)(10)$, so $x$ is $10$. Then increase the number of each factor as little as possible to form a cube: $2 \\cdot 2 \\cdot 2 \\cdot 3 \\cdot 3 \\cdot 3 \\cdot 5 \\cdot 5 \\cdot 5 = (2 \\cdot 2 \\cdot 2 \\cdot 3 \\cdot 3 \\cdot 5)(3 \\cdot 5 \\cdot 5) = (360)(75)$, so $y$ is $75$. The sum of $x$ and $y$ is $10 + 75 = 85$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$80$",
+      "$85$",
+      "$115$",
+      "$165$",
+      "$610$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "primes_factors",
+      "tag_name": "Primes & Factors"
+    }
+  ]
+}

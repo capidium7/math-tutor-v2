@@ -1,0 +1,36 @@
+{
+  "id": "1993_amc8_02",
+  "metadata": {
+    "year": 1993,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/1993/problem-2"
+  },
+  "content": {
+    "question_html": "<p>When the fraction $\\frac{49}{84}$ is expressed in simplest form, then the sum of the numerator and the denominator will be</p>",
+    "solutions": [
+      "<p>$$\\frac{49}{84}=\\frac{7 \\times 7}{7 \\times 12}=\\frac{7}{12}.$$</p><p>The sum of the numerator and the denominator is $7+12=19$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$11$",
+      "$17$",
+      "$19$",
+      "$33$",
+      "$133$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "primes_factors",
+      "tag_name": "Primes & Factors"
+    }
+  ]
+}

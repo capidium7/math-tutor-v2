@@ -1,0 +1,21 @@
+{
+  "id": "1987_amc8_17",
+  "metadata": {
+    "year": 1987,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/1987/problem-17"
+  },
+  "question_html": "<p>Abby, Bret, Carl, and Dana are seated in a row on four seats numbered $\\#1$ to $\\#4$. Joe looks at them and says:</p><p>\"Bret is next to Carl.\"</p><p>\"Abby is between Bret and Carl.\"</p><p>However each one of Joe's statements is false. Bret is actually sitting in seat $\\#3$. Who is sitting in seat $\\#2$?</p>",
+  "solutions": [
+    "<p>Since Bret is in seat $\\#3$ and statement $(1)$ is false, Carl must be in seat $\\#1$. Then, since statement $(2)$ is false, Abby must be in seat $\\#4$ leaving Dana in seat $\\#2$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "Abby",
+    "Bret",
+    "Carl",
+    "Dana",
+    "There is not enough information to be sure."
+  ],
+  "correct_answer": "D"
+}

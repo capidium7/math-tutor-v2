@@ -1,0 +1,21 @@
+{
+  "id": "2016_amc8_17",
+  "metadata": {
+    "year": 2016,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/2016/problem-17"
+  },
+  "question_html": "<p>An ATM password at Fred's Bank is composed of four digits from $0$ to $9$, with repeated digits allowable. If no password may begin with the sequence $9,1,1$, then how many passwords are possible?</p>",
+  "solutions": [
+    "<p>If there were no restrictions, then $10^4$ passwords would be possible. Among these, $10$ passwords begin with $911$, and have $10$ options for the fourth digit. Thus $10^4 - 10 = 9990$ passwords satisfy the condition.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$30$",
+    "$7290$",
+    "$9000$",
+    "$9990$",
+    "$9999$"
+  ],
+  "correct_answer": "D"
+}

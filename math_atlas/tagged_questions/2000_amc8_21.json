@@ -1,0 +1,36 @@
+{
+  "id": "2000_amc8_21",
+  "metadata": {
+    "year": 2000,
+    "number": 21,
+    "url": "https://wiki.randommath.com/amc8/2000/problem-21"
+  },
+  "content": {
+    "question_html": "<p>Keiko tosses one penny and Ephraim tosses two pennies. The probability that Ephraim gets the same number of heads that Keiko gets is</p>",
+    "solutions": [
+      "<p>Make a complete list of equally likely outcomes:</p><p>$$\n\\begin{array}{|c|c|c|}\n\\hline\n\\text{Keiko} &amp; \\text{Ephraim} &amp; \\text{Same Number of Heads?} \\\\\n\\hline\n\\text{H} &amp; \\text{HH} &amp; \\text{No} \\\\\n\\text{H} &amp; \\text{HT} &amp; \\text{Yes} \\\\\n\\text{H} &amp; \\text{TH} &amp; \\text{Yes} \\\\\n\\text{H} &amp; \\text{TT} &amp; \\text{No} \\\\\n\\text{T} &amp; \\text{HH} &amp; \\text{No} \\\\\n\\text{T} &amp; \\text{HT} &amp; \\text{No} \\\\\n\\text{T} &amp; \\text{TH} &amp; \\text{No} \\\\\n\\text{T} &amp; \\text{TT} &amp; \\text{Yes} \\\\\n\\hline\n\\end{array}\n$$</p><p>The probability that they have the same number of heads is $\\frac{3}{8}$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{3}{8}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{3}{4}$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "probability",
+      "tag_name": "Probability"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

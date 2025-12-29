@@ -1,0 +1,22 @@
+{
+  "id": "1996_amc8_03",
+  "metadata": {
+    "year": 1996,
+    "number": 3,
+    "url": "https://wiki.randommath.com/amc8/1996/problem-3"
+  },
+  "question_html": "The $64$ whole numbers from $1$ through $64$ are written, one per square, on a checkerboard (an $8$ by $8$ array of $64$ squares). The first $8$ numbers are written in order across the first row, the next $8$ across the second row, and so on. After all $64$ numbers are written, the sum of the numbers in the four corners will be",
+  "solutions": [
+    "<p>The first row is $1, 2, 3, \\ldots, 7, 8$ and the last row is $57, 58, 59, \\ldots, 63, 64$. Thus the four corner numbers are $1, 8, 57$, and $64$, and their sum is $130$.</p>",
+    "<p>Listing the array yields:</p>\n<p>$$\\begin{array}{|c|c|c|c|c|c|c|c|}\n\\hline\n1 &amp; 2 &amp; 3 &amp; 4 &amp; 5 &amp; 6 &amp; 7 &amp; 8 \\\\\n\\hline\n9 &amp; 10 &amp; 11 &amp; 12 &amp; 13 &amp; 14 &amp; 15 &amp; 16 \\\\\n\\hline\n17 &amp; 18 &amp; 19 &amp; 20 &amp; 21 &amp; 22 &amp; 23 &amp; 24 \\\\\n\\hline\n25 &amp; 26 &amp; 27 &amp; 28 &amp; 29 &amp; 30 &amp; 31 &amp; 32 \\\\\n\\hline\n33 &amp; 34 &amp; 35 &amp; 36 &amp; 37 &amp; 38 &amp; 39 &amp; 40 \\\\\n\\hline\n41 &amp; 424 &amp; 43 &amp; 44 &amp; 45 &amp; 46 &amp; 47 &amp; 48 \\\\\n\\hline\n49 &amp; 50 &amp; 51 &amp; 52 &amp; 53 &amp; 54 &amp; 55 &amp; 56 \\\\\n\\hline\n57 &amp; 58 &amp; 59 &amp; 60 &amp; 61 &amp; 62 &amp; 63 &amp; 64 \\\\\n\\hline\n\\end{array}$$</p>\n<p>The sum of the numbers in the corners is $130$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$130$",
+    "$131$",
+    "$132$",
+    "$133$",
+    "$134$"
+  ],
+  "correct_answer": "A"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2015_amc8_13",
+  "metadata": {
+    "year": 2015,
+    "number": 13,
+    "url": "https://wiki.randommath.com/amc8/2015/problem-13"
+  },
+  "question_html": "<p>How many subsets of two elements can be removed from the set\n\\[\\{1,2,3,4,5,6,7,8,9,10,11\\}\\]\nso that the mean (average) of the nine remaining numbers is $6$?</p>",
+  "solutions": [
+    "<p>If the average of the remaining $9$ numbers is $6$, then their sum is $54$. Because the sum of the numbers in the original set is $66$, the sum of the two numbers removed must be $12$. There are five such subsets: $\\{1,11\\}, \\{2,10\\}$, $\\{3,9\\}, \\{4,8\\}$, and $\\{5,7\\}$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$5$",
+    "$6$"
+  ],
+  "correct_answer": "D"
+}

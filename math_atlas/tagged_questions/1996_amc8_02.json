@@ -1,0 +1,32 @@
+{
+  "id": "1996_amc8_02",
+  "metadata": {
+    "year": 1996,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/1996/problem-2"
+  },
+  "content": {
+    "question_html": "<p>Jos\u00e9, Thuy, and Kareem each start with the number $10$. Jos\u00e9 subtracts $1$ from the number $10$, doubles his answer, and then adds $2$. Thuy doubles the number $10$, subtracts $1$ from her answer, and then adds $2$. Kareem subtracts $1$ from the number $10$, adds $2$ to his answer, and then doubles the result. Who gets the largest final answer?</p>",
+    "solutions": [
+      "<p>Starting with $10$:</p><ul><li><p>Jos\u00e9 computes, consecutively, $9$, then $18$, and finally $20$.</p></li><li><p>Thuy computes, consecutively, $20$, then $19$, and finally $21$.</p></li><li><p>Kareem computes, consecutively, $9$, then $11$, and finally $22$.</p></li></ul><p>Thus Kareem gets the largest final answer.</p>",
+      "<p>Let the starting number be $n$.</p><p><strong>Jos\u00e9's calculation:</strong><br/>$(n-1) \\times 2 + 2 = 2n - 2 + 2 = 2n$</p><p><strong>Thuy's calculation:</strong><br/>$(n \\times 2) - 1 + 2 = 2n + 1$</p><p><strong>Kareem's calculation:</strong><br/>$(n - 1 + 2) \\times 2 = (n+1) \\times 2 = 2n + 2$</p><p>Since $2n+2 &gt; 2n+1 &gt; 2n$ for any number $n$, Kareem's result will always be the largest.</p>"
+    ],
+    "images": [],
+    "options": [
+      "Jos\u00e9",
+      "Thuy",
+      "Kareem",
+      "Jos\u00e9 and Thuy",
+      "Thuy and Kareem"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

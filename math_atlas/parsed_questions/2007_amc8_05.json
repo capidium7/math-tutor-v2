@@ -1,0 +1,21 @@
+{
+  "id": "2007_amc8_05",
+  "metadata": {
+    "year": 2007,
+    "number": 5,
+    "url": "https://wiki.randommath.com/amc8/2007/problem-5"
+  },
+  "question_html": "<p>Chandler wants to buy a <span>$</span>500 mountain bike. For his birthday, his grandparents send him <span>$</span>50, his aunt sends him <span>$</span>35 and his cousin gives him <span>$</span>15. He earns <span>$</span>16 per week for his paper route. He will use all of his birthday money and all of the money he earns from his paper route. In how many weeks will he be able to buy the mountain bike?</p>",
+  "solutions": [
+    "<p>For his birthday, Chandler gets $50+35+15=100$ dollars. Therefore, he needs $500-100=400$ dollars more. It will take Chandler $400 \\div 16=25$ weeks to earn $400$ dollars, so he can buy his bike after $25$ weeks.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$24$",
+    "$25$",
+    "$26$",
+    "$27$",
+    "$28$"
+  ],
+  "correct_answer": "B"
+}

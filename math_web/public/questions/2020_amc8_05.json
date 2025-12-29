@@ -1,0 +1,32 @@
+{
+  "id": "2020_amc8_05",
+  "metadata": {
+    "year": 2020,
+    "number": 5,
+    "url": "https://wiki.randommath.com/amc8/2020/problem-5"
+  },
+  "content": {
+    "question_html": "<p>Three fourths of a pitcher is filled with pineapple juice. The pitcher is emptied by pouring an equal amount of juice into each of $5$ cups. What percent of the total capacity of the pitcher did each cup receive?</p>",
+    "solutions": [
+      "<p>Each cup received one fifth of three fourths of the pitcher. This corresponds to a percentage of</p><p>$$\\frac{1}{5}\\cdot\\frac{3}{4} = \\frac{3}{20} =\\frac{15}{100}= 15\\%.$$</p>",
+      "<p>The juice filled up $75\\%$ of the pitcher, so each of the $5$ cups received</p><p>$$\\frac{1}{5}\\cdot 75\\% = 15\\%.$$</p>"
+    ],
+    "images": [],
+    "options": [
+      "$5$",
+      "$10$",
+      "$15$",
+      "$20$",
+      "$25$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

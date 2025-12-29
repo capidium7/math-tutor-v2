@@ -1,0 +1,36 @@
+{
+  "id": "2019_amc8_01",
+  "metadata": {
+    "year": 2019,
+    "number": 1,
+    "url": "https://wiki.randommath.com/amc8/2019/problem-1"
+  },
+  "content": {
+    "question_html": "<p>Ike and Mike go into a sandwich shop with a total of <span>$</span>30.00 to spend. Sandwiches cost <span>$</span>4.50 each and soft drinks cost <span>$</span>1.00 each. Ike and Mike plan to buy as many sandwiches as they can, and use any remaining money to buy soft drinks. Counting both sandwiches and soft drinks, how many items will they buy?</p>",
+    "solutions": [
+      "<p>Ike and Mike can buy $2$ sandwiches for <span>$</span>9.00, so they can buy $6$ sandwiches for <span>$</span>27.00. This leaves them with <span>$</span>3.00, which is not enough to buy another sandwich, but it is enough to buy $3$ soft drinks. The total number of items they will buy is $6 + 3 = 9$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$6$",
+      "$7$",
+      "$8$",
+      "$9$",
+      "$10$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

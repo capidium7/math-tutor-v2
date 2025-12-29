@@ -1,0 +1,28 @@
+{
+  "id": "1992_amc8_10",
+  "metadata": {
+    "year": 1992,
+    "number": 10,
+    "url": "https://wiki.randommath.com/amc8/1992/problem-10"
+  },
+  "question_html": "<p>An isosceles right triangle with legs of length $8$ is partitioned into $16$ congruent triangles as shown. The shaded area is</p>\n<div><img src=\"/images/1992_10_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The area of each of the small shaded triangles is $\\frac{1}{2} \\times 2 \\times 2 = 2$. There are ten of these, so the shaded area is $2 \\times 10 = 20$.</p>",
+    "<p>The area of the large triangle is $\\frac{1}{2} \\times 8 \\times 8 = 32$. Only $10$ of the $16$ small triangles are shaded. Thus the shaded area is $\\frac{10}{16}$ of $32$, or $20$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-046(1).jpg",
+      "local": "/images/1992_10_0.jpg",
+      "filename": "1992_10_0.jpg"
+    }
+  ],
+  "options": [
+    "$10$",
+    "$20$",
+    "$32$",
+    "$40$",
+    "$64$"
+  ],
+  "correct_answer": "B"
+}

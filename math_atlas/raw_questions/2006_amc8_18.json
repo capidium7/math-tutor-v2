@@ -1,0 +1,14 @@
+{
+  "id": "2006_amc8_18",
+  "year": 2006,
+  "number": 18,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2006 AMC8 Problem 18</h1>\n<p><strong>Problem:</strong><br/>\nA cube with <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span>-inch edges is made using <span><span><math><mrow><mn>27</mn></mrow>27</math></span></span> cubes with <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span>-inch edges. Nineteen of the smaller cubes are white and eight are black. If the eight black cubes are placed at the corners of the larger cube, what fraction of the surface area of the larger cube is white?</p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>9</mn></mfrac></mstyle></mrow>\\dfrac{1}{9}</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></mrow>\\dfrac{1}{4}</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mstyle><mfrac><mn>4</mn><mn>9</mn></mfrac></mstyle></mrow>\\dfrac{4}{9}</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mstyle><mfrac><mn>5</mn><mn>9</mn></mfrac></mstyle></mrow>\\dfrac{5}{9}</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mstyle><mfrac><mn>19</mn><mn>27</mn></mfrac></mstyle></mrow>\\dfrac{19}{27}</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Four black and five white squares are visible on each of the six faces of the cube. So <span><span><math><mrow><mstyle><mfrac><mn>5</mn><mn>9</mn></mfrac></mstyle></mrow>\\dfrac{5}{9}</math></span></span> of the surface will be white.</p>\n<div><img src=\"/images/2006_18_0.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>D</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{D}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2006/problem-18",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-153.jpg",
+      "local": "/images/2006_18_0.jpg",
+      "filename": "2006_18_0.jpg"
+    }
+  ]
+}

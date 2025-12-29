@@ -1,0 +1,21 @@
+{
+  "id": "2007_amc8_18",
+  "metadata": {
+    "year": 2007,
+    "number": 18,
+    "url": "https://wiki.randommath.com/amc8/2007/problem-18"
+  },
+  "question_html": "<p>The product of the two $99$-digit numbers</p>\n<p>$$303,030,303, \\ldots, 030,303 \\text { and } 505,050,505, \\ldots, 050,505$$</p><p>has thousands digit $A$ and units digit $B$. What is the sum of $A$ and $B$?</p>",
+  "solutions": [
+    "<p>To find $A$ and $B$, it is sufficient to consider only $303 \\cdot 505$, because $0$ is in the thousands place in both factors.</p>\n<p>$$\\begin{array}{r}\n\\cdots\\ 303 \\\\\n\\times\\ \\cdots\\ 505 \\\\\n\\hline\n\\cdots\\ 1515 \\\\\n\\cdots\\ 1500 \\\\\n\\hline\n\\cdots\\ 3015\n\\end{array}$$</p><p>So $A=3$ and $B=5$, and the sum is $A+B=3+5=8$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$3$",
+    "$5$",
+    "$6$",
+    "$8$",
+    "$10$"
+  ],
+  "correct_answer": "D"
+}

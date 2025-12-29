@@ -1,0 +1,36 @@
+{
+  "id": "1995_amc8_10",
+  "metadata": {
+    "year": 1995,
+    "number": 10,
+    "url": "https://wiki.randommath.com/amc8/1995/problem-10"
+  },
+  "content": {
+    "question_html": "<p>A jacket and a shirt originally sold for <span>$</span>80 and <span>$</span>40, respectively. During a sale Chris bought the <span>$</span>80 jacket at a $40\\%$ discount and the <span>$</span>40 shirt at a $55\\%$ discount. The total amount saved was what percent of the total of the original prices?</p>",
+    "solutions": [
+      "<p>For the jacket, $40\\%$ of <span>$</span>80 is a savings of <span>$</span>32. For the shirt, $55\\%$ of <span>$</span>40 is a savings of <span>$</span>22. The total savings is $32 + 22 = 54$. The total of the original prices is <span>$</span>120. Thus, $\\frac{54}{120} = 0.45 = 45\\%$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$45\\%$",
+      "$47\\frac{1}{2}\\%$",
+      "$50\\%$",
+      "$79\\frac{1}{6}\\%$",
+      "$95\\%$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+[
+  {
+    "id": "1996_amc8_10",
+    "issues": [
+      "LaTeX: Found math command outside $...$ delimiters"
+    ],
+    "detected_at": "2025-11-30T21:20:11.620674",
+    "status": "open"
+  },
+  {
+    "id": "1992_amc8_08",
+    "issues": [
+      "LaTeX: Found math command outside $...$ delimiters"
+    ],
+    "detected_at": "2025-11-30T21:20:11.654177",
+    "status": "open"
+  },
+  {
+    "id": "1995_amc8_08",
+    "issues": [
+      "LaTeX: Found math command outside $...$ delimiters"
+    ],
+    "detected_at": "2025-11-30T21:20:11.657424",
+    "status": "open"
+  },
+  {
+    "id": "2014_amc8_05",
+    "issues": [
+      "LaTeX: Found math command outside $...$ delimiters"
+    ],
+    "detected_at": "2025-11-30T21:20:11.665101",
+    "status": "open"
+  },
+  {
+    "id": "2005_amc8_11",
+    "issues": [
+      "LaTeX: Found math command outside $...$ delimiters"
+    ],
+    "detected_at": "2025-11-30T21:20:11.671742",
+    "status": "open"
+  },
+  {
+    "id": "2011_amc8_10",
+    "issues": [
+      "LaTeX: Found math command outside $...$ delimiters"
+    ],
+    "detected_at": "2025-11-30T21:20:11.695134",
+    "status": "open"
+  },
+  {
+    "id": "2024_amc8_08",
+    "issues": [
+      "Currency: Found \\$ followed by digit (should be <span>$</span>)"
+    ],
+    "detected_at": "2025-11-30T21:20:11.697659",
+    "status": "open"
+  },
+  {
+    "id": "1989_amc8_07",
+    "issues": [
+      "Currency: Found \\$ followed by digit (should be <span>$</span>)"
+    ],
+    "detected_at": "2025-11-30T21:20:11.711078",
+    "status": "open"
+  },
+  {
+    "id": "1986_amc8_15",
+    "issues": [
+      "Currency: Found \\$ followed by digit (should be <span>$</span>)"
+    ],
+    "detected_at": "2025-11-30T21:20:11.713592",
+    "status": "open"
+  },
+  {
+    "id": "1990_amc8_17",
+    "issues": [
+      "LaTeX: Found math command outside $...$ delimiters"
+    ],
+    "detected_at": "2025-11-30T21:20:11.724802",
+    "status": "open"
+  },
+  {
+    "id": "1985_amc8_21",
+    "issues": [
+      "Currency: Found \\$ followed by digit (should be <span>$</span>)"
+    ],
+    "detected_at": "2025-11-30T21:20:11.747323",
+    "status": "open"
+  },
+  {
+    "id": "2011_amc8_01",
+    "issues": [
+      "Currency: Found \\$ followed by digit (should be <span>$</span>)"
+    ],
+    "detected_at": "2025-11-30T21:20:11.750926",
+    "status": "open"
+  },
+  {
+    "id": "2022_amc8_15",
+    "issues": [
+      "Currency: Found \\$ followed by digit (should be <span>$</span>)"
+    ],
+    "detected_at": "2025-11-30T21:20:11.764692",
+    "status": "open"
+  },
+  {
+    "id": "1990_amc8_20",
+    "issues": [
+      "LaTeX: Found math command outside $...$ delimiters",
+      "Currency: Found \\$ followed by digit (should be <span>$</span>)"
+    ],
+    "detected_at": "2025-11-30T21:20:11.766069",
+    "status": "open"
+  },
+  {
+    "id": "1987_amc8_15",
+    "issues": [
+      "LaTeX: Found math command outside $...$ delimiters",
+      "Currency: Found \\$ followed by digit (should be <span>$</span>)"
+    ],
+    "detected_at": "2025-11-30T21:20:11.773564",
+    "status": "open"
+  },
+  {
+    "id": "1997_amc8_16",
+    "issues": [
+      "Currency: Found \\$ followed by digit (should be <span>$</span>)"
+    ],
+    "detected_at": "2025-11-30T21:20:11.775085",
+    "status": "open"
+  },
+  {
+    "id": "2023_amc8_14",
+    "issues": [
+      "Currency: Found \\$ followed by digit (should be <span>$</span>)"
+    ],
+    "detected_at": "2025-11-30T21:20:11.789039",
+    "status": "open"
+  },
+  {
+    "id": "2005_amc8_02",
+    "issues": [
+      "Currency: Found \\$ followed by digit (should be <span>$</span>)"
+    ],
+    "detected_at": "2025-11-30T21:20:11.815474",
+    "status": "open"
+  },
+  {
+    "id": "1995_amc8_16",
+    "issues": [
+      "LaTeX: Found math command outside $...$ delimiters"
+    ],
+    "detected_at": "2025-11-30T21:20:11.826150",
+    "status": "open"
+  },
+  {
+    "id": "1988_amc8_12",
+    "issues": [
+      "LaTeX: Found math command outside $...$ delimiters"
+    ],
+    "detected_at": "2025-11-30T21:20:11.835843",
+    "status": "open"
+  },
+  {
+    "id": "1996_amc8_23",
+    "issues": [
+      "LaTeX: Found math command outside $...$ delimiters"
+    ],
+    "detected_at": "2025-11-30T21:20:11.857911",
+    "status": "open"
+  },
+  {
+    "id": "2008_amc8_08",
+    "issues": [
+      "LaTeX: Found math command outside $...$ delimiters"
+    ],
+    "detected_at": "2025-11-30T21:20:11.863267",
+    "status": "open"
+  },
+  {
+    "id": "1987_amc8_21",
+    "issues": [
+      "LaTeX: Found math command outside $...$ delimiters"
+    ],
+    "detected_at": "2025-11-30T21:20:11.869041",
+    "status": "open"
+  },
+  {
+    "id": "1995_amc8_10",
+    "issues": [
+      "LaTeX: Found math command outside $...$ delimiters"
+    ],
+    "detected_at": "2025-11-30T21:20:11.880147",
+    "status": "open"
+  },
+  {
+    "id": "1989_amc8_19",
+    "issues": [
+      "Currency: Found \\$ followed by digit (should be <span>$</span>)"
+    ],
+    "detected_at": "2025-11-30T21:20:11.885605",
+    "status": "open"
+  },
+  {
+    "id": "1990_amc8_13",
+    "issues": [
+      "Currency: Found \\$ followed by digit (should be <span>$</span>)"
+    ],
+    "detected_at": "2025-11-30T21:20:11.893041",
+    "status": "open"
+  },
+  {
+    "id": "1988_amc8_22",
+    "issues": [
+      "Currency: Found \\$ followed by digit (should be <span>$</span>)"
+    ],
+    "detected_at": "2025-11-30T21:20:11.894451",
+    "status": "open"
+  },
+  {
+    "id": "2003_amc8_09",
+    "issues": [
+      "LaTeX: Found math command outside $...$ delimiters",
+      "Currency: Found \\$ followed by digit (should be <span>$</span>)"
+    ],
+    "detected_at": "2025-11-30T21:20:11.899093",
+    "status": "open"
+  },
+  {
+    "id": "1988_amc8_23",
+    "issues": [
+      "Currency: Found \\$ followed by digit (should be <span>$</span>)"
+    ],
+    "detected_at": "2025-11-30T21:20:11.917316",
+    "status": "open"
+  },
+  {
+    "id": "2002_amc8_09",
+    "issues": [
+      "Currency: Found \\$ followed by digit (should be <span>$</span>)"
+    ],
+    "detected_at": "2025-11-30T21:20:11.924763",
+    "status": "open"
+  },
+  {
+    "id": "1990_amc8_08",
+    "issues": [
+      "Currency: Found \\$ followed by digit (should be <span>$</span>)"
+    ],
+    "detected_at": "2025-11-30T21:20:11.934963",
+    "status": "open"
+  },
+  {
+    "id": "2002_amc8_25",
+    "issues": [
+      "LaTeX: Found math command outside $...$ delimiters"
+    ],
+    "detected_at": "2025-11-30T21:20:11.939325",
+    "status": "open"
+  }
+]

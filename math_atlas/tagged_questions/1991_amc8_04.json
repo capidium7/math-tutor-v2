@@ -1,0 +1,42 @@
+{
+  "id": "1991_amc8_04",
+  "metadata": {
+    "year": 1991,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/1991/problem-4"
+  },
+  "content": {
+    "question_html": "<p>If $991+993+995+997+999=5000-N$, then $N=$</p>",
+    "solutions": [
+      "<p>Each of the five numbers on the left side of the equation is approximately equal to 1,000 . Thus $N$ can be found by computing the difference between 1,000 and each number, so $N=9+7+5+3+1=25$.</p>",
+      "<p>Since</p><p>$$\\begin{aligned} 991 + 993 + 995 + 997 + 999 &amp;= (1000 - 9) + (1000 - 7) + (1000 - 5) + (1000 - 3) + (1000 - 1) \\\\ &amp;= 5000 - (9 + 7 + 5 + 3 + 1) \\\\ &amp;= 5000 - 25 \\end{aligned}$$</p><p>it follows that $N=25$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$5$",
+      "$10$",
+      "$15$",
+      "$20$",
+      "$25$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

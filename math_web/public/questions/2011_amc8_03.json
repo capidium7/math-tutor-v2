@@ -1,0 +1,57 @@
+{
+  "id": "2011_amc8_03",
+  "metadata": {
+    "year": 2011,
+    "number": 3,
+    "url": "https://wiki.randommath.com/amc8/2011/problem-3"
+  },
+  "content": {
+    "question_html": "<p>Extend the square pattern of $8$ black and $17$ white square tiles by attaching a border of black tiles around the square. What is the ratio of black tiles to white tiles in the extended pattern?</p><div><img src=\"/images/2011_03_0.jpg\"/></div>",
+    "solutions": [
+      "<p>There are $32$ black tiles and $17$ white tiles in the extended pattern. So the ratio is $32:17$.</p><div><img src=\"/images/2011_03_1.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-201.jpg",
+        "local": "/images/2011_03_0.jpg",
+        "filename": "2011_03_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2011_amc8_3.jpg",
+        "local": "/images/2011_03_1.jpg",
+        "filename": "2011_03_1.jpg"
+      }
+    ],
+    "options": [
+      "$8: 17$",
+      "$25: 49$",
+      "$36: 25$",
+      "$32: 17$",
+      "$36: 17$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

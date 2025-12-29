@@ -1,0 +1,22 @@
+{
+  "id": "2003_amc8_07",
+  "metadata": {
+    "year": 2003,
+    "number": 7,
+    "url": "https://wiki.randommath.com/amc8/2003/problem-7"
+  },
+  "question_html": "<p>Blake and Jenny each took four $100$-point tests. Blake averaged $78$ on the four tests. Jenny scored $10$ points higher than Blake on the first test, $10$ points lower than him on the second test, and $20$ points higher on both the third and fourth tests. What is the difference between Jenny's average and Blake's average on these four tests?</p>",
+  "solutions": [
+    "<p>Blake scored a total of $4 \\times 78=312$ points on the four tests. Jenny scored $10-10+20+20=40$ more points than Blake, so her average was $\\frac{352}{4}=88$, or $10$ points higher than Blake's.</p>",
+    "<p>The total point difference between Jenny's and Blake's tests was $10-10+20+20=40$ points. The average difference is $\\frac{40}{4}=10$ points.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$10$",
+    "$15$",
+    "$20$",
+    "$25$",
+    "$40$"
+  ],
+  "correct_answer": "A"
+}

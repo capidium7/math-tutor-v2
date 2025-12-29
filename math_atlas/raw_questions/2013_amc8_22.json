@@ -1,0 +1,14 @@
+{
+  "id": "2013_amc8_22",
+  "year": 2013,
+  "number": 22,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2013 AMC8 Problem 22</h1>\n<p><strong>Problem:</strong><br/>\nToothpicks are used to make a grid that is <span><span><math><mrow><mn>60</mn></mrow>60</math></span></span> toothpicks long and <span><span><math><mrow><mn>32</mn></mrow>32</math></span></span> toothpicks high. How many toothpicks are used altogether?</p>\n<div><img src=\"/images/2013_22_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>1920</mn></mrow>1920</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>1952</mn></mrow>1952</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>1980</mn></mrow>1980</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>2013</mn></mrow>2013</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>3932</mn></mrow>3932</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>A grid <span><span><math><mrow><mn>60</mn></mrow>60</math></span></span> toothpicks long and <span><span><math><mrow><mn>32</mn></mrow>32</math></span></span> toothpicks high needs <span><span><math><mrow><mn>61</mn></mrow>61</math></span></span> columns of <span><span><math><mrow><mn>32</mn></mrow>32</math></span></span> toothpicks and <span><span><math><mrow><mn>33</mn></mrow>33</math></span></span> rows of <span><span><math><mrow><mn>60</mn></mrow>60</math></span></span> toothpicks. Therefore a total of <span><span><math><mrow><mo>(</mo><mn>61</mn><mo>\u00d7</mo><mn>32</mn><mo>)</mo><mo>+</mo><mo>(</mo><mn>33</mn><mo>\u00d7</mo><mn>60</mn><mo>)</mo><mo>=</mo><mn>3932</mn></mrow>(61 \\times 32)+(33 \\times 60)=3932</math></span></span> toothpicks are needed.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>E</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{E}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2013/problem-22",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-221(1).jpg",
+      "local": "/images/2013_22_0.jpg",
+      "filename": "2013_22_0.jpg"
+    }
+  ]
+}

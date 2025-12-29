@@ -1,0 +1,41 @@
+{
+  "id": "2002_amc8_10",
+  "metadata": {
+    "year": 2002,
+    "number": 10,
+    "url": "https://wiki.randommath.com/amc8/2002/problem-10"
+  },
+  "content": {
+    "question_html": "<p>Juan organizes the stamps in his collection by country and by the decade in which they were issued. The prices he paid for them at a stamp shop were: Brazil and France, $6\u00a2$ each, Peru $4\u00a2$ each, and Spain $5\u00a2$ each. (Brazil and Peru are South Americal countries and France and Spain are in Europe.)</p><p></p><center>\n<strong>Number of Stamps by Decade</strong>\n<table border=\"1\" cellpadding=\"5\" cellspacing=\"0\">\n<tbody><tr>\n<td> <b>Country</b> </td>\n<td> <b>'50s</b> </td>\n<td> <b>'60s</b> </td>\n<td> <b>'70s</b> </td>\n<td> <b>'80s</b>\n</td></tr>\n<tr>\n<td> Brazil </td>\n<td> 4 </td>\n<td> 7 </td>\n<td> 12 </td>\n<td> 8\n</td></tr>\n<tr>\n<td> France </td>\n<td> 8 </td>\n<td> 4 </td>\n<td> 12 </td>\n<td> 15\n</td></tr>\n<tr>\n<td> Peru </td>\n<td> 6 </td>\n<td> 4 </td>\n<td> 6 </td>\n<td> 10\n</td></tr>\n<tr>\n<td> Spain </td>\n<td> 3 </td>\n<td> 9 </td>\n<td> 13 </td>\n<td> 9\n</td></tr></tbody></table>\n<strong>Juan's Stamp Collection</strong>\n</center>\n<p></p><p>The average price of his '70s stamps is closest to</p>",
+    "solutions": [
+      "<p>The '70s stamps cost: Brazil, $12(<span>$</span>0.06) = <span>$</span>0.72$; Peru, $6(<span>$</span>0.04) = <span>$</span>0.24$; France, $12(<span>$</span>0.06) = <span>$</span>0.72$; Spain, $13(<span>$</span>0.05) = <span>$</span>0.65$. The total is $<span>$</span>2.33 for the 43 stamps and the average price is $\\frac{<span>$</span>2.33}{43} \\approx <span>$</span>0.054 \\approx 5.4\u00a2$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$3.5\u00a2$",
+      "$4\u00a2$",
+      "$4.5\u00a2$",
+      "$5\u00a2$",
+      "$5.5\u00a2$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

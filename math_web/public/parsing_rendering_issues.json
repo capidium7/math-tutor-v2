@@ -1,0 +1,261 @@
+[
+    {
+        "id": "2018_amc8_02",
+        "type": "parsing",
+        "description": "Multiplication dots removed during parsing",
+        "details": {
+            "issues": [
+                "Original source had periods (.) as multiplication operators between parentheses",
+                "Parser was removing periods, converting to implicit multiplication",
+                "Root cause: Parsing prompt didn't instruct to preserve periods as valid multiplication notation"
+            ],
+            "fix": "Updated parse_questions.py prompt to preserve periods/dots as multiplication operators and convert to \\cdot for proper LaTeX rendering"
+        },
+        "status": "resolved",
+        "detected_at": "2025-11-30T21:19:00.000000",
+        "resolved_at": "2025-11-30T21:30:00.000000"
+    },
+    {
+        "id": "2024_amc8_08",
+        "type": "rendering",
+        "description": "Currency formatting issue",
+        "details": {
+            "issues": [
+                "Currency: Found \\$ followed by digit (should be <span>$</span>)"
+            ]
+        },
+        "status": "open",
+        "detected_at": "2025-11-29T07:31:15.736394"
+    },
+    {
+        "id": "1989_amc8_07",
+        "type": "rendering",
+        "description": "Currency formatting issue",
+        "details": {
+            "issues": [
+                "Currency: Found \\$ followed by digit (should be <span>$</span>)"
+            ]
+        },
+        "status": "open",
+        "detected_at": "2025-11-29T07:31:15.739417"
+    },
+    {
+        "id": "1986_amc8_15",
+        "type": "rendering",
+        "description": "Currency formatting issue",
+        "details": {
+            "issues": [
+                "Currency: Found \\$ followed by digit (should be <span>$</span>)"
+            ]
+        },
+        "status": "open",
+        "detected_at": "2025-11-29T07:31:15.740070"
+    },
+    {
+        "id": "1990_amc8_17",
+        "type": "rendering",
+        "description": "LaTeX syntax issue",
+        "details": {
+            "issues": [
+                "LaTeX: Found math command outside $...$ delimiters"
+            ]
+        },
+        "status": "open",
+        "detected_at": "2025-11-29T07:31:15.742388"
+    },
+    {
+        "id": "1985_amc8_21",
+        "type": "rendering",
+        "description": "Currency formatting issue",
+        "details": {
+            "issues": [
+                "Currency: Found \\$ followed by digit (should be <span>$</span>)"
+            ]
+        },
+        "status": "open",
+        "detected_at": "2025-11-29T07:31:15.746070"
+    },
+    {
+        "id": "2022_amc8_15",
+        "type": "rendering",
+        "description": "Currency formatting issue",
+        "details": {
+            "issues": [
+                "Currency: Found \\$ followed by digit (should be <span>$</span>)"
+            ]
+        },
+        "status": "open",
+        "detected_at": "2025-11-29T07:31:15.748413"
+    },
+    {
+        "id": "1990_amc8_20",
+        "type": "rendering",
+        "description": "Multiple rendering issues",
+        "details": {
+            "issues": [
+                "Currency: Found \\$ followed by digit (should be <span>$</span>)",
+                "LaTeX: Found math command outside $...$ delimiters"
+            ]
+        },
+        "status": "open",
+        "detected_at": "2025-11-29T07:31:15.749073"
+    },
+    {
+        "id": "1987_amc8_15",
+        "type": "rendering",
+        "description": "Multiple rendering issues",
+        "details": {
+            "issues": [
+                "Currency: Found \\$ followed by digit (should be <span>$</span>)",
+                "LaTeX: Found math command outside $...$ delimiters"
+            ]
+        },
+        "status": "open",
+        "detected_at": "2025-11-29T07:31:15.751157"
+    },
+    {
+        "id": "2023_amc8_14",
+        "type": "rendering",
+        "description": "Currency formatting issue",
+        "details": {
+            "issues": [
+                "Currency: Found \\$ followed by digit (should be <span>$</span>)"
+            ]
+        },
+        "status": "open",
+        "detected_at": "2025-11-29T07:31:15.754309"
+    },
+    {
+        "id": "1988_amc8_12",
+        "type": "rendering",
+        "description": "LaTeX syntax issue",
+        "details": {
+            "issues": [
+                "LaTeX: Found math command outside $...$ delimiters"
+            ]
+        },
+        "status": "open",
+        "detected_at": "2025-11-29T07:31:15.764919"
+    },
+    {
+        "id": "1987_amc8_21",
+        "type": "rendering",
+        "description": "LaTeX syntax issue",
+        "details": {
+            "issues": [
+                "LaTeX: Found math command outside $...$ delimiters"
+            ]
+        },
+        "status": "open",
+        "detected_at": "2025-11-29T07:31:15.773193"
+    },
+    {
+        "id": "1989_amc8_19",
+        "type": "rendering",
+        "description": "Currency formatting issue",
+        "details": {
+            "issues": [
+                "Currency: Found \\$ followed by digit (should be <span>$</span>)"
+            ]
+        },
+        "status": "open",
+        "detected_at": "2025-11-29T07:31:15.776769"
+    },
+    {
+        "id": "1990_amc8_13",
+        "type": "rendering",
+        "description": "Currency formatting issue",
+        "details": {
+            "issues": [
+                "Currency: Found \\$ followed by digit (should be <span>$</span>)"
+            ]
+        },
+        "status": "open",
+        "detected_at": "2025-11-29T07:31:15.778163"
+    },
+    {
+        "id": "1988_amc8_22",
+        "type": "rendering",
+        "description": "Currency formatting issue",
+        "details": {
+            "issues": [
+                "Currency: Found \\$ followed by digit (should be <span>$</span>)"
+            ]
+        },
+        "status": "open",
+        "detected_at": "2025-11-29T07:31:15.778521"
+    },
+    {
+        "id": "1988_amc8_23",
+        "type": "rendering",
+        "description": "Currency formatting issue",
+        "details": {
+            "issues": [
+                "Currency: Found \\$ followed by digit (should be <span>$</span>)"
+            ]
+        },
+        "status": "open",
+        "detected_at": "2025-11-29T07:31:15.786263"
+    },
+    {
+        "id": "1990_amc8_08",
+        "type": "rendering",
+        "description": "Currency formatting issue",
+        "details": {
+            "issues": [
+                "Currency: Found \\$ followed by digit (should be <span>$</span>)"
+            ]
+        },
+        "status": "open",
+        "detected_at": "2025-11-29T07:31:15.790616"
+    },
+    {
+        "id": "2023_amc8_09",
+        "type": "parsing",
+        "description": "Image placement issue",
+        "details": {
+            "issues": [
+                "Images incorrectly placed in question body instead of solution."
+            ]
+        },
+        "status": "open",
+        "detected_at": "2025-11-29T10:14:34.000000"
+    },
+    {
+        "id": "2023_amc8_16",
+        "type": "rendering",
+        "description": "Severe LaTeX malformation",
+        "details": {
+            "issues": [
+                "Found '20imes20' (likely missing backslash for \\times)",
+                "Multiple other parsing/rendering artifacts reported by user"
+            ]
+        },
+        "status": "resolved",
+        "detected_at": "2025-11-29T10:19:51.000000"
+    },
+    {
+        "id": "2023_amc8_20",
+        "type": "rendering",
+        "description": "LaTeX malformation",
+        "details": {
+            "issues": [
+                "Found '2imes25' (likely missing backslash for \\times)"
+            ]
+        },
+        "status": "resolved",
+        "detected_at": "2025-11-29T10:20:00.000000"
+    },
+    {
+        "id": "2023_amc8_19",
+        "type": "parsing",
+        "description": "Image placement issue",
+        "details": {
+            "issues": [
+                "Lead solution image was incorrectly placed in the problem description."
+            ]
+        },
+        "status": "resolved",
+        "detected_at": "2025-11-30T08:12:16.000000"
+    }
+]

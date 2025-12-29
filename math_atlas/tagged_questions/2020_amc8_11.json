@@ -1,0 +1,47 @@
+{
+  "id": "2020_amc8_11",
+  "metadata": {
+    "year": 2020,
+    "number": 11,
+    "url": "https://wiki.randommath.com/amc8/2020/problem-11"
+  },
+  "content": {
+    "question_html": "<p>After school, Maya and Naomi headed to the beach, $6$ miles away. Maya decided to bike while Naomi took a bus. The graph below shows their journeys, indicating the time and distance traveled. What was the difference, in miles per hour, between Naomi's and Maya's average speeds?</p>\n<div><img src=\"/images/2020_11_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Average speed equals the total distance traveled divided by the elapsed time. Maya covered the distance of $6$ miles in $30$ minutes, which is $\\frac{1}{2}$ of an hour. Her average speed was $6\\div\\frac{1}{2} = 12$ miles per hour. Naomi covered the same distance in $10$ minutes, which is $\\frac{1}{6}$ of an hour. Her average speed was $6\\div\\frac{1}{6} = 36$ miles per hour. The difference between their average speeds was $36-12 = 24$ miles per hour.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2020_que_11.jpg",
+        "local": "/images/2020_11_0.jpg",
+        "filename": "2020_11_0.jpg"
+      }
+    ],
+    "options": [
+      "$6$",
+      "$12$",
+      "$18$",
+      "$20$",
+      "$24$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "distance_rate_time",
+      "tag_name": "Distance, Rate & Time"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

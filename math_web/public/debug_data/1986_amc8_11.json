@@ -1,0 +1,21 @@
+{
+  "id": "1986_amc8_11",
+  "metadata": {
+    "year": 1986,
+    "number": 11,
+    "url": "https://wiki.randommath.com/amc8/1986/problem-11"
+  },
+  "question_html": "<p>If $A * B$ means $\\frac{A+B}{2}$, then $(3 * 5) * 8$ is</p>",
+  "solutions": [
+    "<p>$(3 * 5) * 8 = \\left(\\frac{3+5}{2}\\right) * 8 = 4 * 8 = \\frac{4+8}{2} = 6.$</p>"
+  ],
+  "images": [],
+  "options": [
+    "$6$",
+    "$8$",
+    "$12$",
+    "$16$",
+    "$30$"
+  ],
+  "correct_answer": "A"
+}

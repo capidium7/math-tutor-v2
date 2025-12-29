@@ -1,0 +1,23 @@
+{
+  "id": "1995_amc8_07",
+  "metadata": {
+    "year": 1995,
+    "number": 7,
+    "url": "https://wiki.randommath.com/amc8/1995/problem-7"
+  },
+  "question_html": "<p>At Clover View Junior High, one half of the students go home on the school bus. One fourth go home by automobile. One tenth go home on their bicycles. The rest walk home. What fractional part of the students walk home?</p>",
+  "solutions": [
+    "<p>$\\frac{1}{2}+\\frac{1}{4}+\\frac{1}{10}=\\frac{10}{20}+\\frac{5}{20}+\\frac{2}{20}=\\frac{17}{20}$. The rest, $\\frac{20}{20}-\\frac{17}{20}=\\frac{3}{20}$, walk home.</p>",
+    "<p>Since $\\frac{1}{2}$ or $50\\%$ of the students use the bus, $\\frac{1}{4}$ or $25\\%$ of the students use an auto, and $\\frac{1}{10}$ or $10\\%$ of the students use a bicycle, it follows that $100\\%-(50\\%+25\\%+10\\%)=15\\%$ or $\\frac{3}{20}$ of the students walk home.</p>",
+    "<p>Assume there are $100$ students. This yields</p>\n<p>$$ \\frac{\\frac{1}{2}}{\\frac{50}{\\text{bus}}} + \\frac{\\frac{1}{4}}{\\frac{25}{\\text{automobile}}} + \\frac{\\frac{1}{10}}{\\frac{10}{\\text{bicycle}}} + \\frac{\\frac{3}{20}}{\\frac{15}{\\text{walk}}} = 100 \\text{ total.} $$</p><p>Thus $15$ walk home, which gives $\\frac{15}{100} = \\frac{3}{20}$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$\\frac{1}{16}$",
+    "$\\frac{3}{20}$",
+    "$\\frac{1}{3}$",
+    "$\\frac{17}{20}$",
+    "$\\frac{9}{10}$"
+  ],
+  "correct_answer": "B"
+}

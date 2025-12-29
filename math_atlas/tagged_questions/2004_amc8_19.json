@@ -1,0 +1,37 @@
+{
+  "id": "2004_amc8_19",
+  "metadata": {
+    "year": 2004,
+    "number": 19,
+    "url": "https://wiki.randommath.com/amc8/2004/problem-19"
+  },
+  "content": {
+    "question_html": "<p>A whole number larger than $2$ leaves a remainder of $2$ when divided by each of the numbers $3, 4, 5$ and $6$. The smallest such number lies between which two numbers?</p>",
+    "solutions": [
+      "<p>The numbers that leave a remainder of $2$ when divided by $4$ and $5$ are $22, 42, 62$ and so on. Checking these numbers for a remainder of $2$ when divided by both $3$ and $6$ yields $62$ as the smallest.</p>",
+      "<p>The smallest whole number that is evenly divided by each of $3, 4, 5$ and $6$ is $\\operatorname{LCM}\\{3,4,5,6\\}=2^{2} \\times 3 \\times 5=60$. So the smallest whole number greater than $2$ that leaves a remainder of $2$ when divided by each of $3, 4, 5$ and $6$ is $62$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$40$ and $49$",
+      "$60$ and $79$",
+      "$100$ and $129$",
+      "$210$ and $249$",
+      "$320$ and $369$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "divisibility_remainders",
+      "tag_name": "Divisibility & Remainders"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "primes_factors",
+      "tag_name": "Primes & Factors"
+    }
+  ]
+}

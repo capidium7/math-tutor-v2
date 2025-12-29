@@ -1,0 +1,21 @@
+{
+  "id": "2004_amc8_22",
+  "metadata": {
+    "year": 2004,
+    "number": 22,
+    "url": "https://wiki.randommath.com/amc8/2004/problem-22"
+  },
+  "question_html": "At a party there are only single women and married men with their wives. The probability that a randomly selected woman is single is $\\frac{2}{5}$. What fraction of the people in the room are married men?",
+  "solutions": [
+    "<p>Because $\\frac{2}{5}$ of all the women in the room are single, there are two single women for every three married women in the room. There are also two single women for every three married men in the room. So out of every $2+3+3=8$ people, $3$ are men. The fraction of the people who are married men is $\\frac{3}{8}$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$\\frac{1}{3}$",
+    "$\\frac{3}{8}$",
+    "$\\frac{2}{5}$",
+    "$\\frac{5}{12}$",
+    "$\\frac{3}{5}$"
+  ],
+  "correct_answer": "B"
+}

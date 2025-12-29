@@ -1,0 +1,21 @@
+{
+  "id": "1987_amc8_06",
+  "metadata": {
+    "year": 1987,
+    "number": 6,
+    "url": "https://wiki.randommath.com/amc8/1987/problem-6"
+  },
+  "question_html": "<p>The smallest product one could obtain by multiplying two numbers in the set $\\{-7, -5, -1, 1, 3\\}$ is</p>",
+  "solutions": [
+    "<p>A negative product occurs when multiplying a positive number by a negative number. The minimum product will occur, then, when multiplying the smallest negative number by the largest positive number. In this case, that product is $(-7)(3)=-21$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$-35$",
+    "$-21$",
+    "$-15$",
+    "$1$",
+    "$3$"
+  ],
+  "correct_answer": "B"
+}

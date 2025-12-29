@@ -1,0 +1,48 @@
+{
+  "id": "1989_amc8_06",
+  "metadata": {
+    "year": 1989,
+    "number": 6,
+    "url": "https://wiki.randommath.com/amc8/1989/problem-6"
+  },
+  "content": {
+    "question_html": "<p>If the markings on the number line are equally spaced, what is the number $y$?</p><div><img src=\"/images/1989_06_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Since the distance between two consecutive marks is $\\frac{1}{5}$ of the total distance, $y=3 \\times\\left(\\frac{1}{5} \\times 20\\right)=3 \\times 4=12$.</p>",
+      "<p>Use a proportion: $\\frac{y}{20}=\\frac{3}{5}$, so $y=12$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-026.jpg",
+        "local": "/images/1989_06_0.jpg",
+        "filename": "1989_06_0.jpg"
+      }
+    ],
+    "options": [
+      "$3$",
+      "$10$",
+      "$12$",
+      "$15$",
+      "$16$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "coordinate_geometry",
+      "tag_name": "Coordinate Geometry"
+    }
+  ]
+}

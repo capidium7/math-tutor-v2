@@ -1,0 +1,36 @@
+{
+  "id": "1998_amc8_01",
+  "metadata": {
+    "year": 1998,
+    "number": 1,
+    "url": "https://wiki.randommath.com/amc8/1998/problem-1"
+  },
+  "content": {
+    "question_html": "<p>For $x=7$, which of the following is smallest?</p>",
+    "solutions": [
+      "<p>Only $\\frac{6}{7}(A)$ and $\\frac{6}{8}(B)$ are less than $1$. For fractions: If the numerators are equal, the smaller fraction will have a larger denominator. Therefore, $\\frac{6}{8}$ is smaller than $\\frac{6}{7}(A)$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$\\frac{6}{x}$",
+      "$\\frac{6}{x+1}$",
+      "$\\frac{6}{x-1}$",
+      "$\\frac{x}{6}$",
+      "$\\frac{x+1}{6}$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

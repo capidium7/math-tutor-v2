@@ -1,0 +1,47 @@
+{
+  "id": "1992_amc8_24",
+  "metadata": {
+    "year": 1992,
+    "number": 24,
+    "url": "https://wiki.randommath.com/amc8/1992/problem-24"
+  },
+  "content": {
+    "question_html": "<p>Four circles of radius $3$ are arranged as shown. Their centers are the vertices of a square. The area of the shaded region is closest to</p>\n<div><img src=\"/images/1992_24_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The four quarter-circles that lie inside the square have a total area equal to the area of one of the circles, $9\\pi$. The length of a side of the square is equal to two radii, $6$, and thus the square has area $36$. The difference is $36 - 9\\pi &lt; 36 - 9(3) = 9$, so it is closest to $7.7$. (The area, to one decimal place, is $7.7$.)</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-048(1).jpg",
+        "local": "/images/1992_24_0.jpg",
+        "filename": "1992_24_0.jpg"
+      }
+    ],
+    "options": [
+      "$7.7$",
+      "$12.1$",
+      "$17.2$",
+      "$18$",
+      "$27$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "circles",
+      "tag_name": "Circles"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "1994_amc8_04",
+  "year": 1994,
+  "number": 4,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1994 AMC8 Problem 4</h1>\n<h1><a>\u00b6</a> nan</h1>\n<p><strong>Problem:</strong><br/>\nWhich of the following represents the result when the figure shown at the right is rotated clockwise <span><span><math><mrow><mn>12</mn><msup><mn>0</mn><mo>\u2218</mo></msup></mrow>120^{\\circ}</math></span></span> about its center?</p>\n<div><img src=\"/images/1994_04_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <img src=\"/images/1994_04_1.jpg\"/><br/><br/>\nB. <img src=\"/images/1994_04_2.jpg\"/><br/><br/>\nC. <img src=\"/images/1994_04_3.jpg\"/><br/><br/>\nD. <img src=\"/images/1994_04_4.jpg\"/><br/><br/>\nE. <img src=\"/images/1994_04_5.jpg\"/><br/></p>\n<p><strong>Solution:</strong></p>\n<div><img src=\"/images/1994_04_6.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>B</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{B}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1994/problem-4",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/1994_amc8_4q.jpg",
+      "local": "/images/1994_04_0.jpg",
+      "filename": "1994_04_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/1994_amc8_4a.jpg",
+      "local": "/images/1994_04_1.jpg",
+      "filename": "1994_04_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/1994_amc8_4b.jpg",
+      "local": "/images/1994_04_2.jpg",
+      "filename": "1994_04_2.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/1994_amc8_4c.jpg",
+      "local": "/images/1994_04_3.jpg",
+      "filename": "1994_04_3.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/1994_amc8_4d.jpg",
+      "local": "/images/1994_04_4.jpg",
+      "filename": "1994_04_4.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/1994_amc8_4e.jpg",
+      "local": "/images/1994_04_5.jpg",
+      "filename": "1994_04_5.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-061.jpg",
+      "local": "/images/1994_04_6.jpg",
+      "filename": "1994_04_6.jpg"
+    }
+  ]
+}

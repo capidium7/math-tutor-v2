@@ -1,0 +1,27 @@
+{
+  "id": "1995_amc8_24",
+  "metadata": {
+    "year": 1995,
+    "number": 24,
+    "url": "https://wiki.randommath.com/amc8/1995/problem-24"
+  },
+  "question_html": "<p>In parallelogram $ABCD, \\overline{DE}$ is the altitude to the base $\\overline{AB}$ and $\\overline{DF}$ is the altitude to the base $\\overline{BC}$. [Note: Both pictures represent the same parallelogram.] If $DC=12, EB=4$ and $DE=6$, then $DF=$</p>\n<div><img src=\"/images/1995_24_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Since opposite sides of a parallelogram are equal, $AB=12$. Then $AE= 12-4=8$. Using the Pythagorean Theorem gives $AD=\\sqrt{8^{2}+6^{2}}=10$, and then $BC=10$ also. The area of a parallelogram is base $\\times$ altitude. Using base $AB=12$ and altitude $DE=6$ gives an area of $12 \\times 6=72$. Using base $BC=10$ and altitude $\\overline{DF}$ must also give an area of $72$. Thus $DF=72/10=7.2$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-071.jpg",
+      "local": "/images/1995_24_0.jpg",
+      "filename": "1995_24_0.jpg"
+    }
+  ],
+  "options": [
+    "$6.4$",
+    "$7$",
+    "$7.2$",
+    "$8$",
+    "$10$"
+  ],
+  "correct_answer": "C"
+}

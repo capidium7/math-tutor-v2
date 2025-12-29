@@ -1,0 +1,41 @@
+{
+  "id": "1990_amc8_22",
+  "metadata": {
+    "year": 1990,
+    "number": 22,
+    "url": "https://wiki.randommath.com/amc8/1990/problem-22"
+  },
+  "content": {
+    "question_html": "<p>Several students are seated at a large circular table. They pass around a bag containing $100$ pieces of candy. Each person receives the bag, takes one piece of candy and then passes the bag to the next person. If Chris takes the first and the last piece of candy, then the number of students at the table could be</p>",
+    "solutions": [
+      "<p>Since Chris takes the last piece of candy, each person receives the same number of the other $99$ pieces of candy. Thus the number of students at the table must be a factor of $99$. Only $(B)$ fulfills this condition.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$10$",
+      "$11$",
+      "$19$",
+      "$20$",
+      "$25$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "primes_factors",
+      "tag_name": "Primes & Factors"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "modular_arithmetic_patterns",
+      "tag_name": "Modular Arithmetic & Patterns"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "divisibility_remainders",
+      "tag_name": "Divisibility & Remainders"
+    }
+  ]
+}

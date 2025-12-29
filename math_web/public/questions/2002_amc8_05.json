@@ -1,0 +1,36 @@
+{
+  "id": "2002_amc8_05",
+  "metadata": {
+    "year": 2002,
+    "number": 5,
+    "url": "https://wiki.randommath.com/amc8/2002/problem-5"
+  },
+  "content": {
+    "question_html": "<p>Carlos Montado was born on Saturday, November $9$, $2002$. On what day of the week will Carlos be $706$ days old?</p>",
+    "solutions": [
+      "<p>Since $706$ days is $700$ plus $6$ days, it is $100$ weeks plus $6$ days. Friday is $6$ days after Saturday.</p>"
+    ],
+    "images": [],
+    "options": [
+      "Monday",
+      "Wednesday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "divisibility_remainders",
+      "tag_name": "Divisibility & Remainders"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "modular_arithmetic_patterns",
+      "tag_name": "Modular Arithmetic & Patterns"
+    }
+  ]
+}

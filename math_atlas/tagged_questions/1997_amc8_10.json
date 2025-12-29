@@ -1,0 +1,52 @@
+{
+  "id": "1997_amc8_10",
+  "metadata": {
+    "year": 1997,
+    "number": 10,
+    "url": "https://wiki.randommath.com/amc8/1997/problem-10"
+  },
+  "content": {
+    "question_html": "<p>What fraction of this square region is shaded? Stripes are equal in width, and the figure is drawn to scale.</p>\n<div><img src=\"/images/1997_10_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Of the $36$ small squares, $21$ are shaded, and $\\frac{21}{36}=\\frac{7}{12}$.</p>\n<div><img src=\"/images/1997_10_1.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-083.jpg",
+        "local": "/images/1997_10_0.jpg",
+        "filename": "1997_10_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-087.jpg",
+        "local": "/images/1997_10_1.jpg",
+        "filename": "1997_10_1.jpg"
+      }
+    ],
+    "options": [
+      "$\\frac{5}{12}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{7}{12}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{5}{6}$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "probability",
+      "tag_name": "Probability"
+    }
+  ]
+}

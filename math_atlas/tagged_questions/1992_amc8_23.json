@@ -1,0 +1,42 @@
+{
+  "id": "1992_amc8_23",
+  "metadata": {
+    "year": 1992,
+    "number": 23,
+    "url": "https://wiki.randommath.com/amc8/1992/problem-23"
+  },
+  "content": {
+    "question_html": "<p>If two dice are tossed, the probability that the product of the numbers showing on the tops of the dice is greater than $10$ is</p>",
+    "solutions": [
+      "<p>Make a table and fill in the products greater than $10$.</p>\n<div><img src=\"/images/1992_23_0.jpg\"/></div>\n<p>Since there are $17$ such products out of a possible $36$ products, the probability is $\\frac{17}{36}$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-050(4).jpg",
+        "local": "/images/1992_23_0.jpg",
+        "filename": "1992_23_0.jpg"
+      }
+    ],
+    "options": [
+      "$\\frac{3}{7}$",
+      "$\\frac{17}{36}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{5}{8}$",
+      "$\\frac{11}{12}$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "probability",
+      "tag_name": "Probability"
+    }
+  ]
+}

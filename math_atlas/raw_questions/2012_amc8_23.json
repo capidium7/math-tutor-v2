@@ -1,0 +1,14 @@
+{
+  "id": "2012_amc8_23",
+  "year": 2012,
+  "number": 23,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2012 AMC8 Problem 23</h1>\n<h1><a>\u00b6</a> nan</h1>\n<p><strong>Problem:</strong><br/>\nAn equilateral triangle and a regular hexagon have equal perimeters. If the area of the triangle is <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span>, what is the area of the hexagon?</p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>4</mn><msqrt><mn>3</mn></msqrt></mrow>4 \\sqrt{3}</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>6</mn><msqrt><mn>3</mn></msqrt></mrow>6 \\sqrt{3}</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The equilateral triangle can be divided into <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> smaller congruent equilateral triangles, each with area of <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span> and side length <span><span><math><mrow><mi>s</mi></mrow>s</math></span></span>, as shown. Then the original equilateral triangle has perimeter <span><span><math><mrow><mn>6</mn><mi>s</mi></mrow>6 s</math></span></span>. A hexagon with perimeter <span><span><math><mrow><mn>6</mn><mi>s</mi></mrow>6 s</math></span></span> can be divided into <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> congruent equilateral triangles, each with area of <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span>. Therefore the area of the hexagon is <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span>.</p>\n<div><img src=\"/images/2012_23_0.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2012/problem-23",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2012_amc8_23.jpg",
+      "local": "/images/2012_23_0.jpg",
+      "filename": "2012_23_0.jpg"
+    }
+  ]
+}

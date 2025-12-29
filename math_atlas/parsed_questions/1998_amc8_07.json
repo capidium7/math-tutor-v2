@@ -1,0 +1,21 @@
+{
+  "id": "1998_amc8_07",
+  "metadata": {
+    "year": 1998,
+    "number": 7,
+    "url": "https://wiki.randommath.com/amc8/1998/problem-7"
+  },
+  "question_html": "<p>$100 \\times 19.98 \\times 1.998 \\times 1000=$</p>",
+  "solutions": [
+    "<p>Use the associative property to group as follows: $(100 \\times 19.98) \\times (1.998 \\times 1000) = 1998 \\times 1998 = (1998)^{2}$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$(1.998)^{2}$",
+    "$(19.98)^{2}$",
+    "$(199.8)^{2}$",
+    "$(1998)^{2}$",
+    "$(19980)^{2}$"
+  ],
+  "correct_answer": "D"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2022_amc8_19",
+  "metadata": {
+    "year": 2022,
+    "number": 19,
+    "url": "https://wiki.randommath.com/amc8/2022/problem-19"
+  },
+  "content": {
+    "question_html": "<p>Mr. Ramos gave a test to his class of $20$ students. The dot plot below shows the distribution of test scores.</p><div><img src=\"/images/2022_19_0.jpg\"/></div><p>Later Mr. Ramos discovered that there was a scoring error on one of the questions. He regraded the tests, awarding some of the students $5$ extra points, which increased the median test score to $85$. What is the minimum number of students who received extra points? (Note that the median test score equals the average of the $2$ scores in the middle if the 20 test scores are arranged in increasing order.)</p>",
+    "solutions": [
+      "<p>If the $20$ scores are arranged in increasing order, the median will equal the average of the $2$ numbers in the $10\\text{th}$ and $11\\text{th}$ positions. The dot plot shows that after the initial round of grading, the middle $8$ scores were</p><p>$$\\dots 75\\ 75\\ 80\\ 80\\ |\\ 80\\ 80\\ 80\\ 85 \\dots$$</p><p>so the median was $80$. After regrading, the median increased to $85$, so the scores in the $10\\text{th}$ and $11\\text{th}$ positions must have increased by $5$ points, along with the $2$ scores of $80$ in the next $2$ positions:</p><p>$$\\dots 75\\ 75\\ 80\\ 85\\ |\\ 85\\ 85\\ 85\\ 85 \\dots$$</p><p>Other scores might have increased as well but those changes would not have affected the median. Therefore a minimum of $4$ students received extra points.</p>",
+      "<p>After the first round of grading, there were $7$ scores of $85$ or greater. As a result of the regrade, the median increased to $85$, so the middle $2$ numbers must have been $85$ and the $9$ scores to the right must have been the same or greater. Therefore a minimum of $11-7 = 4$ students received extra points.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2022_que_19.jpg",
+        "local": "/images/2022_19_0.jpg",
+        "filename": "2022_19_0.jpg"
+      }
+    ],
+    "options": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$",
+      "$6$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    }
+  ]
+}

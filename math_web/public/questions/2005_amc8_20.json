@@ -1,0 +1,52 @@
+{
+  "id": "2005_amc8_20",
+  "metadata": {
+    "year": 2005,
+    "number": 20,
+    "url": "https://wiki.randommath.com/amc8/2005/problem-20"
+  },
+  "content": {
+    "question_html": "<p>Alice and Bob play a game involving a circle whose circumference is divided by $12$ equally-spaced points. The points are numbered clockwise, from $1$ to $12$. Both start on point $12$. Alice moves clockwise and Bob, counterclockwise. In a turn of the game, Alice moves $5$ points clockwise and Bob moves $9$ points counterclockwise. The game ends when they stop on the same point. How many turns will this take?</p>",
+    "solutions": [
+      "<p>Write the points where Alice and Bob will stop after each move and compare points.</p><p>$$ \n\\begin{array}{|c|c|c|c|c|c|c|c|} \n\\hline\n\\text{Move} &amp; 0 &amp; 1 &amp; 2 &amp; 3 &amp; 4 &amp; 5 &amp; 6 \\\\ \n\\hline\n\\text{Alice} &amp; 12 &amp; 5 &amp; 10 &amp; 3 &amp; 8 &amp; 1 &amp; 6 \\\\ \n\\text{Bob} &amp; 12 &amp; 3 &amp; 6 &amp; 9 &amp; 12 &amp; 3 &amp; 6 \\\\ \n\\hline\n\\end{array}\n$$</p><p>So Alice and Bob will be together again after six moves.</p>",
+      "<p>If Bob does not move and Alice moves $9+5=14$ points or $2$ points each time, they will still be in the same relative position from each other after each turn. If Bob does not move, they will be on the same point when Alice first stops on point $12$, where she started. So Alice will have to move $2$ steps $6$ times to stop at her starting point.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$6$",
+      "$8$",
+      "$12$",
+      "$14$",
+      "$24$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "modular_arithmetic_patterns",
+      "tag_name": "Modular Arithmetic & Patterns"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "distance_rate_time",
+      "tag_name": "Distance, Rate & Time"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "circles",
+      "tag_name": "Circles"
+    }
+  ]
+}

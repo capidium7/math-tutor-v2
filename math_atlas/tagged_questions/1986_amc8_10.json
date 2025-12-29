@@ -1,0 +1,42 @@
+{
+  "id": "1986_amc8_10",
+  "metadata": {
+    "year": 1986,
+    "number": 10,
+    "url": "https://wiki.randommath.com/amc8/1986/problem-10"
+  },
+  "content": {
+    "question_html": "<p>A picture $3$ feet across is hung in the center of a wall that is $19$ feet wide. How many feet from the end of the wall is the nearest edge of the picture?</p>",
+    "solutions": [
+      "<p>Using the diagram, we see that the distance</p><p>$$\\begin{aligned} d &amp;= 9.5\\ \\text{feet} - 1.5\\ \\text{feet} \\\\ &amp;= 8\\ \\text{feet}. \\end{aligned}$$</p><div><img src=\"/images/1986_10_0.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-009(1).jpg",
+        "local": "/images/1986_10_0.jpg",
+        "filename": "1986_10_0.jpg"
+      }
+    ],
+    "options": [
+      "$1 \\frac{1}{2}$",
+      "$8$",
+      "$9 \\frac{1}{2}$",
+      "$16$",
+      "$22$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

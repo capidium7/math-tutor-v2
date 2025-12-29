@@ -1,0 +1,42 @@
+{
+  "id": "1991_amc8_06",
+  "metadata": {
+    "year": 1991,
+    "number": 6,
+    "url": "https://wiki.randommath.com/amc8/1991/problem-6"
+  },
+  "content": {
+    "question_html": "<p>Which number in the array below is both the largest in its column and the smallest in its row? (Columns go up and down, rows go right and left.)</p><p>$$ \\begin{array}{|c|c|c|c|c|} \\hline 10 &amp; 6 &amp; 4 &amp; 3 &amp; 2 \\\\ \\hline 11 &amp; 7 &amp; 14 &amp; 10 &amp; 8 \\\\ \\hline 8 &amp; 3 &amp; 4 &amp; 5 &amp; 9 \\\\ \\hline 13 &amp; 4 &amp; 15 &amp; 12 &amp; 1 \\\\ \\hline 8 &amp; 2 &amp; 5 &amp; 9 &amp; 3 \\\\ \\hline \\end{array} $$</p>",
+    "solutions": [
+      "<p>First mark the largest number in each column.</p><div><img src=\"/images/1991_06_0.jpg\"/></div><p>Determine if any of the marked numbers is the smallest in its row. Only $7$ is.</p><p><em>Note.</em> One could also begin by finding the smallest number in each row. Then a check of the columns yields the answer $7$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-038.jpg",
+        "local": "/images/1991_06_0.jpg",
+        "filename": "1991_06_0.jpg"
+      }
+    ],
+    "options": [
+      "$1$",
+      "$6$",
+      "$7$",
+      "$12$",
+      "$15$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "sets_logic",
+      "tag_name": "Sets & Logic"
+    }
+  ]
+}

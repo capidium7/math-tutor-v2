@@ -1,0 +1,43 @@
+{
+  "id": "1994_amc8_13",
+  "metadata": {
+    "year": 1994,
+    "number": 13,
+    "url": "https://wiki.randommath.com/amc8/1994/problem-13"
+  },
+  "content": {
+    "question_html": "<p>The number halfway between $\\frac{1}{6}$ and $\\frac{1}{4}$ is</p>",
+    "solutions": [
+      "<p>Since $\\frac{1}{6}=\\frac{2}{12}=\\frac{4}{24}$ and $\\frac{1}{4}=\\frac{3}{12}=\\frac{6}{24}$, it follows that the number halfway between $\\frac{1}{6}$ and $\\frac{1}{4}$ is $\\frac{5}{24}$.</p>",
+      "<p>The number halfway between any two numbers is their arithmetic mean (average):</p>\n<p>$$\\frac{\\frac{1}{6}+\\frac{1}{4}}{2}=\\frac{\\frac{4+6}{24}}{2}=\\frac{\\frac{10}{24}}{2}=\\frac{5}{24}$$</p>",
+      "<p>Estimating each fraction to three decimal places and calculating the average yields</p>\n<p>$$\\frac{\\frac{1}{6}+\\frac{1}{4}}{2} \\approx \\frac{0.167+0.250}{2}=\\frac{0.417}{2}=0.2085$$</p>\n<p>which is closest to $\\frac{5}{24} \\approx 0.2083.$</p>"
+    ],
+    "images": [],
+    "options": [
+      "$\\frac{1}{10}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{5}{24}$",
+      "$\\frac{7}{24}$",
+      "$\\frac{5}{12}$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

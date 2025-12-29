@@ -1,0 +1,31 @@
+{
+  "id": "2024_amc8_02",
+  "metadata": {
+    "year": 2024,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/2024/problem-2"
+  },
+  "content": {
+    "question_html": "<p>What is the value of this expression in decimal form?</p><p>$$\\frac{44}{11}+\\frac{110}{44}+\\frac{44}{1100}$$</p>",
+    "solutions": [
+      "<p>We can simplify the fractions by taking out the common factor $11$: $\\frac{44}{11}$ simplifies to $4$, $\\frac{110}{44}$ simplifies to $\\frac{10}{4} = \\frac{5}{2} = 2.5$, and $\\frac{44}{1100}$ simplifies to $\\frac{4}{100} = 0.04$.</p><p>Therefore, we have $4 + 2.5 + 0.04 = 6.54$.</p><p>Thus, C is the correct answer.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$6.4$",
+      "$6.504$",
+      "$6.54$",
+      "$6.9$",
+      "$6.94$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

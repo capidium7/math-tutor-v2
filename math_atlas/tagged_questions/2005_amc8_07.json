@@ -1,0 +1,52 @@
+{
+  "id": "2005_amc8_07",
+  "metadata": {
+    "year": 2005,
+    "number": 7,
+    "url": "https://wiki.randommath.com/amc8/2005/problem-7"
+  },
+  "content": {
+    "question_html": "<p><strong>Problem:</strong><br/>Bill walks $\\frac{1}{2}$ mile south, then $\\frac{3}{4}$ mile east, and finally $\\frac{1}{2}$ mile south. How many miles is he, in a direct line, from his starting point?</p><div><img src=\"/images/2005_07_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The diagram on the left shows the path of Bill's walk. As the diagram on the right illustrates, he could also have walked from $A$ to $B$ by first walking $1$ mile south then $\\frac{3}{4}$ mile east.</p><div><img src=\"/images/2005_07_1.jpg\"/></div><p>By the Pythagorean Theorem,</p><p>$$(AB)^{2}=1^{2}+(\\frac{3}{4})^{2}=1+\\frac{9}{16}=\\frac{25}{16},$$</p><p>so $AB=\\frac{5}{4}=1\\frac{1}{4}$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-147.jpg",
+        "local": "/images/2005_07_0.jpg",
+        "filename": "2005_07_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-143.jpg",
+        "local": "/images/2005_07_1.jpg",
+        "filename": "2005_07_1.jpg"
+      }
+    ],
+    "options": [
+      "$1$",
+      "$1\\frac{1}{4}$",
+      "$1\\frac{1}{2}$",
+      "$1\\frac{3}{4}$",
+      "$2$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "coordinate_geometry",
+      "tag_name": "Coordinate Geometry"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

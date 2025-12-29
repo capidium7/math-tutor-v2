@@ -1,0 +1,21 @@
+{
+  "id": "1988_amc8_14",
+  "metadata": {
+    "year": 1988,
+    "number": 14,
+    "url": "https://wiki.randommath.com/amc8/1988/problem-14"
+  },
+  "question_html": "<p><strong>Problem:</strong><br/> $\\theta$ and $\\Delta$ are whole numbers and $\\theta \\times \\Delta = 36$. The largest possible value of $\\theta + \\Delta$ is</p>",
+  "solutions": [
+    "<p>The factor pairs for $36$ are $1 \\times 36, 2 \\times 18, 3 \\times 12, 4 \\times 9$, and $6 \\times 6$. The largest sum of such a pair is $37$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$12$",
+    "$13$",
+    "$15$",
+    "$20$",
+    "$37$"
+  ],
+  "correct_answer": "E"
+}

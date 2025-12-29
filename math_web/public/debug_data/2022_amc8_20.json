@@ -1,0 +1,33 @@
+{
+  "id": "2022_amc8_20",
+  "metadata": {
+    "year": 2022,
+    "number": 20,
+    "url": "https://wiki.randommath.com/amc8/2022/problem-20"
+  },
+  "question_html": "<p>The grid below is to be filled with integers in such a way that the sum of the numbers in each row and the sum of the numbers in each column are the same. Four numbers are missing. The number $x$ in the lower left corner is larger than the other three missing numbers. What is the smallest possible value of $x$?</p>\n<p>$$ \\begin{array}{|c|c|c|} \\hline -2 &amp; 9 &amp; 5 \\\\ \\hline &amp; &amp; -1 \\\\ \\hline x &amp; &amp; 8 \\\\ \\hline \\end{array} $$</p>",
+  "solutions": [
+    "<p>Let $y, z$, and $w$ be the other missing numbers, as shown in the figure below.</p>\n<div><img src=\"/images/2022_20_0.jpg\"/></div>\n<p>The sum of the numbers in each row and column is $12$. It follows that $x + y = 14$, $y + z = 13$, $z + w = 3$, and $x + w = 4$. It is given that $x$ is larger than the other missing numbers. The sum $x + y$ equals $14$, so $x \\geq 8$. If $x = 8$, then the values $y = 6$, $z = 7$, and $w = -4$ satisfy the requirements of the problem. Therefore $x = 8$ is the smallest integer that can be placed in the lower left corner.</p>",
+    "<p>Let $x$ be the number in the lower left corner. The sum of the numbers in each row and column is $12$, so the remaining entries can be expressed in terms of $x$, as shown below.</p>\n<div><img src=\"/images/2022_20_1.jpg\"/></div>\n<p>Note that it is always the case that $x &gt; x - 1$ and $14 - x &gt; 4 - x$. This means that the only condition that must be satisfied is $x &gt; 14 - x$, which implies that $2x &gt; 14$, and hence $x &gt; 7$. Therefore $x = 8$ is the smallest integer that can be placed in the lower left corner.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2022_20_1.jpg",
+      "local": "/images/2022_20_0.jpg",
+      "filename": "2022_20_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2022_20_2.jpg",
+      "local": "/images/2022_20_1.jpg",
+      "filename": "2022_20_1.jpg"
+    }
+  ],
+  "options": [
+    "$-1$",
+    "$5$",
+    "$6$",
+    "$8$",
+    "$9$"
+  ],
+  "correct_answer": "D"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "2015_amc8_23",
+  "metadata": {
+    "year": 2015,
+    "number": 23,
+    "url": "https://wiki.randommath.com/amc8/2015/problem-23"
+  },
+  "content": {
+    "question_html": "<p>Tom has twelve slips of paper which he wants to put into five cups labeled $A$, $B, C, D, E$. He wants the sum of the numbers on the slips in each cup to be an integer. Furthermore, he wants the five integers to be consecutive and increasing from $A$ to $E$. The numbers on the papers are $2,2,2,2.5,2.5,3,3,3,3,3.5,4$, and $4.5$. If a slip with $2$ goes into cup $E$ and a slip with $3$ goes into cup $B$, then the slip with $3.5$ must go into what cup?</p>",
+    "solutions": [
+      "<p>The sum of the numbers is $35$. So the $5$ consecutive numbers in the cups must be $5,6,7,8$, and $9$. It is impossible to get a sum of $5$ or $7$ using the slip with $3.5$. Cup $B$ needs a sum of $6$, but it already has a slip with $3$ on it so the slip with a $3.5$ can't go there. Cup $E$ needs a sum of $9$, but with a slip with $2$ in it the slip with $3.5$ can't go there. The only place the slip with $3.5$ on it can go is Cup $D$. One possibility is:</p><p>Cup $A$. $2,3$</p><p>Cup $B$. $3,3$</p><p>Cup $C$. $2.5,4.5$</p><p>Cup $D$. $2,2.5,3.5$</p><p>Cup $E$. $2,3,4$</p>"
+    ],
+    "images": [],
+    "options": [
+      "$A$",
+      "$B$",
+      "$C$",
+      "$D$",
+      "$E$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "2014_amc8_08",
+  "metadata": {
+    "year": 2014,
+    "number": 8,
+    "url": "https://wiki.randommath.com/amc8/2014/problem-8"
+  },
+  "question_html": "<p>Eleven members of the Middle School Math Club each paid the same amount for a guest speaker to talk about problem solving at their math club meeting. They paid their guest speaker <span>$</span>$\\underline{1} \\ \\underline{A} \\ \\underline{2}$. What is the missing digit $A$ of this $3$-digit number?</p>\n<div><img src=\"/images/2014_08_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The multiples of $11$ between $102$ and $192$ are $110, 121, 132, 143, 154, 165, 176$, and $187$. Only $132$ satisfies the condition, so $A=3$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-227.jpg",
+      "local": "/images/2014_08_0.jpg",
+      "filename": "2014_08_0.jpg"
+    }
+  ],
+  "options": [
+    "$0$",
+    "$1$",
+    "$2$",
+    "$3$",
+    "$4$"
+  ],
+  "correct_answer": "D"
+}

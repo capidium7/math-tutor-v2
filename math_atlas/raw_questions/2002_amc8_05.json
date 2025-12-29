@@ -1,0 +1,8 @@
+{
+  "id": "2002_amc8_05",
+  "year": 2002,
+  "number": 5,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2002 AMC8 Problem 5</h1>\n<p><strong>Problem:</strong><br/>\nCarlos Montado was born on Saturday, November <span><span><math><mrow><mn>9</mn></mrow>9</math></span></span>, <span><span><math><mrow><mn>2002</mn></mrow>2002</math></span></span>. On what day of the week will Carlos be <span><span><math><mrow><mn>706</mn></mrow>706</math></span></span> days old?</p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. Monday <br/><br/>\nB. Wednesday <br/><br/>\nC. Friday <br/><br/>\nD. Saturday <br/><br/>\nE. Sunday <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Since <span><span><math><mrow><mn>706</mn></mrow>706</math></span></span> days is <span><span><math><mrow><mn>700</mn></mrow>700</math></span></span> plus <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> days, it is <span><span><math><mrow><mn>100</mn></mrow>100</math></span></span> weeks plus <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> days. Friday is <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> days after Saturday.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2002/problem-5",
+  "saved_images": []
+}

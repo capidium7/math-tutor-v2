@@ -1,0 +1,27 @@
+{
+  "id": "1990_amc8_18",
+  "metadata": {
+    "year": 1990,
+    "number": 18,
+    "url": "https://wiki.randommath.com/amc8/1990/problem-18"
+  },
+  "question_html": "<p>Each corner of a rectangular prism is cut off. Two (of the eight) cuts are shown. How many edges does the new figure have?</p>\n<div><img src=\"/images/1990_18_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The original prism had $12$ edges. Each \"cut-off\" corner yields $3$ additional edges, so the new figure has a total of $12+8 \\times 3=36$ edges.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-034(2).jpg",
+      "local": "/images/1990_18_0.jpg",
+      "filename": "1990_18_0.jpg"
+    }
+  ],
+  "options": [
+    "$24$",
+    "$30$",
+    "$36$",
+    "$42$",
+    "$48$"
+  ],
+  "correct_answer": "C"
+}

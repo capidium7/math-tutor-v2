@@ -1,0 +1,21 @@
+{
+  "id": "1989_amc8_22",
+  "metadata": {
+    "year": 1989,
+    "number": 22,
+    "url": "https://wiki.randommath.com/amc8/1989/problem-22"
+  },
+  "question_html": "<p>The letters $A,J,H,S,M,E$ and the digits $1,9,8,9$ are \"cycled\" separately as follows and put in a numbered list:</p><p>$$ \\begin{aligned} &amp; AJHSME \\ 1989 \\\\ 1.\\quad &amp; JHSMEA \\ 9891 \\\\ 2.\\quad &amp; HSMEAJ \\ 8919 \\\\ 3.\\quad &amp; SMEAJH \\ 9198 \\\\ &amp; \\dots \\end{aligned} $$</p><p>What is the number of the line on which $AJHSME \\ 1989$ will appear for the first time?</p>",
+  "solutions": [
+    "<p>The $6$ letters will go through a complete cycle every $6$ lines and the $4$ numbers every $4$ lines. The letters and numbers together will go through a complete cycle every $\\text{LCM}(6,4)=12$ times. Thus $AJHSME \\ 1989$ occurs for the first time on the $12$th line.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$6$",
+    "$10$",
+    "$12$",
+    "$18$",
+    "$24$"
+  ],
+  "correct_answer": "C"
+}

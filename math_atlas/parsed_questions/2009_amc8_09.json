@@ -1,0 +1,27 @@
+{
+  "id": "2009_amc8_09",
+  "metadata": {
+    "year": 2009,
+    "number": 9,
+    "url": "https://wiki.randommath.com/amc8/2009/problem-9"
+  },
+  "question_html": "<p>Construct a square on one side of an equilateral triangle. On one non-adjacent side of the square, construct a regular pentagon, as shown. On a non-adjacent side of the pentagon, construct a regular hexagon. Continue to construct regular polygons in the same way, until you construct an octagon. How many sides does the resulting polygon have?</p><div><img src=\"/images/2009_09_0.jpg\"/></div>",
+  "solutions": [
+    "<p>One side of the triangle and one side of the octagon will each touch one other polygon. Two sides of the other polygons will touch other polygons. Make a table and add the appropriate number of sides.</p><p>$$ \\begin{array}{|l|c|c|c|c|c|c|} \\hline \\text{Number of sides} &amp; 3 &amp; 4 &amp; 5 &amp; 6 &amp; 7 &amp; 8 \\\\ \\hline \\text{Number of sides that touch other polygons} &amp; 1 &amp; 2 &amp; 2 &amp; 2 &amp; 2 &amp; 1 \\\\ \\hline \\text{Number of sides that don\u2019t} &amp; 2 &amp; 2 &amp; 3 &amp; 4 &amp; 5 &amp; 7 \\\\ \\hline \\end{array} $$</p><p>The resulting polygon has $2+2+3+4+5+7=23$ sides.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-185.jpg",
+      "local": "/images/2009_09_0.jpg",
+      "filename": "2009_09_0.jpg"
+    }
+  ],
+  "options": [
+    "$21$",
+    "$23$",
+    "$25$",
+    "$27$",
+    "$29$"
+  ],
+  "correct_answer": "B"
+}

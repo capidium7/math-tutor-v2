@@ -1,0 +1,36 @@
+{
+  "id": "2013_amc8_10",
+  "metadata": {
+    "year": 2013,
+    "number": 10,
+    "url": "https://wiki.randommath.com/amc8/2013/problem-10"
+  },
+  "content": {
+    "question_html": "<p>What is the ratio of the least common multiple of $180$ and $594$ to the greatest common factor of $180$ and $594$?</p>",
+    "solutions": [
+      "<p>Because the prime factorizations of $180$ and $594$ are $2^{2} \\cdot 3^{2} \\cdot 5$ and $2 \\cdot 3^{3} \\cdot 11$, respectively, the least common multiple of $180$ and $594$ is $2^{2} \\cdot 3^{3} \\cdot 5 \\cdot 11$, and their greatest common factor is $2 \\cdot 3^{2}$. The ratio of their least common multiple to their greatest common factor is $\\dfrac{2^{2} \\cdot 3^{3} \\cdot 5 \\cdot 11}{2 \\cdot 3^{2}}=2 \\cdot 3 \\cdot 5 \\cdot 11=330$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$110$",
+      "$165$",
+      "$330$",
+      "$625$",
+      "$660$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "primes_factors",
+      "tag_name": "Primes & Factors"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    }
+  ]
+}

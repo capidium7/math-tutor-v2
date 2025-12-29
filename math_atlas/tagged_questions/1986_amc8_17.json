@@ -1,0 +1,31 @@
+{
+  "id": "1986_amc8_17",
+  "metadata": {
+    "year": 1986,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/1986/problem-17"
+  },
+  "content": {
+    "question_html": "<p>Let $o$ be an odd whole number and let $n$ be any whole number. Which of the following statements about the whole number $(o^{2}+ no)$ Is always true?</p>",
+    "solutions": [
+      "<p>The number $o^{2}$ is always odd. Now $(no)$ is odd if $n$ is odd and even if $n$ is even. Thus the sum $(o^{2}+ no)$ is even if $n$ is odd, since the sum of two odd numbers is even; the sum is odd if $n$ is even, since the sum of an odd number and an even number is odd.</p>"
+    ],
+    "images": [],
+    "options": [
+      "it is always odd",
+      "it is always even",
+      "it is even only if $n$ is even",
+      "it is odd only if $n$ is odd",
+      "it is odd only if $n$ is even"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "modular_arithmetic_patterns",
+      "tag_name": "Modular Arithmetic & Patterns"
+    }
+  ]
+}

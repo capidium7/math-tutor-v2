@@ -1,0 +1,21 @@
+{
+  "id": "1986_amc8_02",
+  "metadata": {
+    "year": 1986,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/1986/problem-2"
+  },
+  "question_html": "<p>Which of the following numbers has the largest reciprocal?</p>",
+  "solutions": [
+    "<p>A large positive number has a small reciprocal and vice-versa. The smallest positive number $\\frac{1}{3}$ has the largest reciprocal, $\\frac{1}{\\frac{1}{3}}=3$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$\\frac{1}{3}$",
+    "$\\frac{2}{5}$",
+    "$1$",
+    "$5$",
+    "$1986$"
+  ],
+  "correct_answer": "A"
+}

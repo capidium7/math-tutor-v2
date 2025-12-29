@@ -1,0 +1,19 @@
+{
+  "id": "2001_amc8_24",
+  "year": 2001,
+  "number": 24,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2001 AMC8 Problem 24</h1>\n<p><strong>Problem:</strong><br/>\nEach half of this figure is composed of <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> red triangles, <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> blue triangles and <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span> white triangles. When the upper half is folded down over the centerline, <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> pairs of red triangles coincide, as do <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> pairs of blue triangles. There are <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> red-white pairs. How many white pairs coincide?</p>\n<div><img src=\"/images/2001_24_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>7</mn></mrow>7</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>9</mn></mrow>9</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>All six red triangles are accounted for, so the two unmatched upper blue triangles must coincide with lower white triangles. Since one lower white triangle is matched with a red triangle and two are matched with blue triangles, there are five left and these must match with upper white triangles.</p>\n<p><span><span><span><math><mrow><mtext>OR</mtext></mrow>\\textbf{OR}\n</math></span></span></span></p><p>It may be helpful to construct a diagram such as this:</p>\n<div><img src=\"/images/2001_24_1.jpg\"/></div>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2001/problem-24",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-117.jpg",
+      "local": "/images/2001_24_0.jpg",
+      "filename": "2001_24_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-116(1).jpg",
+      "local": "/images/2001_24_1.jpg",
+      "filename": "2001_24_1.jpg"
+    }
+  ]
+}

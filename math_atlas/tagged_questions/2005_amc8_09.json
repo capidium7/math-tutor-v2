@@ -1,0 +1,42 @@
+{
+  "id": "2005_amc8_09",
+  "metadata": {
+    "year": 2005,
+    "number": 9,
+    "url": "https://wiki.randommath.com/amc8/2005/problem-9"
+  },
+  "content": {
+    "question_html": "<p>In quadrilateral $ABCD$, sides $\\overline{AB}$ and $\\overline{BC}$ both have length $10$ , sides $\\overline{CD}$ and $\\overline{DA}$ both have length $17$, and the measure of angle $ADC$ is $60^{\\circ}$. What is the length of diagonal $\\overline{AC}$?</p><div><img src=\"/images/2005_09_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Triangle $ACD$ is an isosceles triangle with a $60^{\\circ}$ angle, so it is also equilateral. Therefore, the length of $\\overline{AC}$ is $17$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-148(2).jpg",
+        "local": "/images/2005_09_0.jpg",
+        "filename": "2005_09_0.jpg"
+      }
+    ],
+    "options": [
+      "$13.5$",
+      "$14$",
+      "$15.5$",
+      "$17$",
+      "$18.5$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "angles_polygons",
+      "tag_name": "Angles & Polygons"
+    }
+  ]
+}

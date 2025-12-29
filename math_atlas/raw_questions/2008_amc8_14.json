@@ -1,0 +1,24 @@
+{
+  "id": "2008_amc8_14",
+  "year": 2008,
+  "number": 14,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2008 AMC8 Problem 14</h1>\n<p><strong>Problem:</strong><br/>\nThree <span><span><math><mrow><mtext>A</mtext></mrow>\\text{A}</math></span></span>s, three <span><span><math><mrow><mtext>B</mtext></mrow>\\text{B}</math></span></span>s and three <span><span><math><mrow><mtext>C</mtext></mrow>\\text{C}</math></span></span>s are placed in the nine spaces so that each row and column contain one of each letter. If <span><span><math><mrow><mtext>A</mtext></mrow>\\text{A}</math></span></span> is placed in the upper left corner, how many arrangements are possible?</p>\n<div><img src=\"/images/2008_14_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>There are only two possible spaces for the <span><span><math><mrow><mtext>B</mtext></mrow>\\text{B}</math></span></span> in row <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span> and only two possible spaces for the <span><span><math><mrow><mi>A</mi></mrow>\\mathrm{A}</math></span></span> in row <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span>. Once these are placed, the entries in the remaining spaces are determined.</p>\n<p>The four arrangements are:</p>\n<div><img src=\"/images/2008_14_1.jpg\"/></div>\n<p><span><span><span><math><mrow><mtext>OR</mtext></mrow>\\textbf{OR}\n</math></span></span></span></p><p>The <span><span><math><mrow><mtext>A</mtext></mrow>\\text{A}</math></span></span>s can be placed either</p>\n<div><img src=\"/images/2008_14_2.jpg\"/></div>\n<p>In each case, the letter next to the top <span><span><math><mrow><mi>A</mi></mrow>\\mathrm{A}</math></span></span> can be <span><span><math><mrow><mi>B</mi></mrow>\\mathrm{B}</math></span></span> or <span><span><math><mrow><mi>C</mi></mrow>\\mathrm{C}</math></span></span>. At that point the rest of the grid is completely determined. So there are <span><span><math><mrow><mn>2</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>4</mn></mrow>2+2=4</math></span></span> possible arrangements.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2008/problem-14",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-175(2).jpg",
+      "local": "/images/2008_14_0.jpg",
+      "filename": "2008_14_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2008_amc8_14.jpg",
+      "local": "/images/2008_14_1.jpg",
+      "filename": "2008_14_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2008_amc8_14b.jpg",
+      "local": "/images/2008_14_2.jpg",
+      "filename": "2008_14_2.jpg"
+    }
+  ]
+}

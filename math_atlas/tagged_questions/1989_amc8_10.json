@@ -1,0 +1,31 @@
+{
+  "id": "1989_amc8_10",
+  "metadata": {
+    "year": 1989,
+    "number": 10,
+    "url": "https://wiki.randommath.com/amc8/1989/problem-10"
+  },
+  "content": {
+    "question_html": "<p>What is the number of degrees in the smaller angle between the hour hand and the minute hand on a clock that reads seven o'clock?</p>",
+    "solutions": [
+      "<p>The numerals on a clock face divide it into twelve equal sections of $30^{\\textbf{\\circ}}$. The smaller of the two regions determined by the hands at $7:00$ p.m. covers five of these sections, so the desired angle is $150^{\\circ}$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$50^{\\circ}$",
+      "$120^{\\circ}$",
+      "$135^{\\circ}$",
+      "$150^{\\circ}$",
+      "$165^{\\circ}$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "angles_polygons",
+      "tag_name": "Angles & Polygons"
+    }
+  ]
+}

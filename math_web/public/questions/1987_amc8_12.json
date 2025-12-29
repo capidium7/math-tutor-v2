@@ -1,0 +1,43 @@
+{
+  "id": "1987_amc8_12",
+  "metadata": {
+    "year": 1987,
+    "number": 12,
+    "url": "https://wiki.randommath.com/amc8/1987/problem-12"
+  },
+  "content": {
+    "question_html": "<p>What fraction of the large $12$ by $18$ rectangular region is shaded?</p><div><img src=\"/images/1987_12_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The large rectangular region can be subdivided into $24$ congruent rectangular regions of which $2$ are shaded.</p>",
+      "<p>$\\frac{1}{3}$ of $\\frac{1}{4}=\\frac{1}{12}$ of the rectangular region is shaded.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-015.jpg",
+        "local": "/images/1987_12_0.jpg",
+        "filename": "1987_12_0.jpg"
+      }
+    ],
+    "options": [
+      "$\\frac{1}{108}$",
+      "$\\frac{1}{18}$",
+      "$\\frac{1}{12}$",
+      "$\\frac{2}{9}$",
+      "$\\frac{1}{3}$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

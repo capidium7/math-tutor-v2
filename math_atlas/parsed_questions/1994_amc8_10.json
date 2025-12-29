@@ -1,0 +1,22 @@
+{
+  "id": "1994_amc8_10",
+  "metadata": {
+    "year": 1994,
+    "number": 10,
+    "url": "https://wiki.randommath.com/amc8/1994/problem-10"
+  },
+  "question_html": "<p>For how many positive integer values of $N(N&gt;0)$ is the expression $\\frac{36}{N+2}$ an integer?</p>",
+  "solutions": [
+    "<p>Since $N$ is a positive integer, $N+2$ must be a positive integer divisor of $36$. There are $9$ positive integer divisors of $36$:</p><p>$$36, 18, 12, 9, 6, 4, 3, 2, 1.$$</p><p>Express these numbers in the form $N+2$:</p><p>$$34+2, 16+2, 10+2, 7+2, 4+2, 2+2, 1+2, 0+2, -1+2.$$</p><p>Of these, seven have a positive value for $N$.</p>",
+    "<p>Given $N&gt;0$, it follows that $N+2&gt;2$. Since $N+2$ must be a divisor of $36$, there are $7$ such divisors greater than $2: 3,4,6,9,12,18,36$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$7$",
+    "$8$",
+    "$9$",
+    "$10$",
+    "$12$"
+  ],
+  "correct_answer": "A"
+}

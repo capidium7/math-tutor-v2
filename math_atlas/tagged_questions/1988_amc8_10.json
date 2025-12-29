@@ -1,0 +1,37 @@
+{
+  "id": "1988_amc8_10",
+  "metadata": {
+    "year": 1988,
+    "number": 10,
+    "url": "https://wiki.randommath.com/amc8/1988/problem-10"
+  },
+  "content": {
+    "question_html": "<p>Chris' birthday is on a Thursday this year. What day of the week will it be $60$ days after her birthday?</p>",
+    "solutions": [
+      "<p>$60$ days is $8$ weeks and $4$ days, so the desired day is four days after a Thursday, that is, a Monday.</p>",
+      "<p>$60$ days is $9$ weeks less $3$ days, so the desired day is three days before a Thursday, also a Monday.</p>"
+    ],
+    "images": [],
+    "options": [
+      "Monday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "modular_arithmetic_patterns",
+      "tag_name": "Modular Arithmetic & Patterns"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "divisibility_remainders",
+      "tag_name": "Divisibility & Remainders"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "1985_amc8_02",
+  "metadata": {
+    "year": 1985,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/1985/problem-2"
+  },
+  "content": {
+    "question_html": "<p>$90+91+92+93+94+95+96+97+98+99=$</p>",
+    "solutions": [
+      "<p>By estimating, we see that the desired sum is between $10 \\times 90=900$ and $10 \\times 100=1000$, so it must be $945$.</p>",
+      "<p>Pair the numbers as shown. The sum of each pair is $189$, so the desired sum is $5 \\times 189= 945$.</p><div><img src=\"/images/1985_02_0.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-002.jpg",
+        "local": "/images/1985_02_0.jpg",
+        "filename": "1985_02_0.jpg"
+      }
+    ],
+    "options": [
+      "$845$",
+      "$945$",
+      "$1005$",
+      "$1025$",
+      "$1045$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    }
+  ]
+}

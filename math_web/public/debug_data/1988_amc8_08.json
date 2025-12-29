@@ -1,0 +1,21 @@
+{
+  "id": "1988_amc8_08",
+  "metadata": {
+    "year": 1988,
+    "number": 8,
+    "url": "https://wiki.randommath.com/amc8/1988/problem-8"
+  },
+  "question_html": "Betty used a calculator to find the product $0.075 \\times 2.56$. She forgot to enter the decimal points. The calculator showed $19200$. If Betty had entered the decimal points correctly, the answer would have been",
+  "solutions": [
+    "<p>Although one could solve this problem by counting decimal places in the product, it is more insightful to realize that the answer is approximately $0.1(2)=0.2$, so (B) is correct.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$.0192$",
+    "$.192$",
+    "$1.92$",
+    "$19.2$",
+    "$192$"
+  ],
+  "correct_answer": "B"
+}

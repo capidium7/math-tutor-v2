@@ -1,0 +1,46 @@
+{
+  "id": "2001_amc8_25",
+  "metadata": {
+    "year": 2001,
+    "number": 25,
+    "url": "https://wiki.randommath.com/amc8/2001/problem-25"
+  },
+  "content": {
+    "question_html": "<p>There are $24$ four-digit whole numbers that use each of the four digits $2, 4, 5$ and 7 exactly once. Only one of these four-digit numbers is a multiple of another one. Which of the following is it?</p>",
+    "solutions": [
+      "<p>Six of the $24$ numbers are in the $2000s$, six in the $4000s$, six in the $5000s$ and six in the $7000s$. Doubling and tripling numbers in the $2000s$ produce possible solutions, but any multiple of those in the other sets is larger than $8000$.</p>\n<p>Units digits of the numbers are $2, 4, 5$ and $7$, so their doubles will end in $4, 8, 0$ and $4$, respectively. Choice $(A)$ $5724$ ends in $4$ but $5724/2 = 2862$, not one of the $24$ numbers. Likewise, choice $(C)$ $7254$ produces $7254 / 2 = 3627$, also not one of the numbers. When the units digits are tripled the resulting units digits are $6, 2, 5$ and $1$ and choices $(B)$ $7245$, $(D)$ $7425$ and $(E)$ $7542$ are possibilities. Division by $3$ yields $2415, 2475$ and $2514$ respectively. Only the second of these numbers is one of the $24$ given numbers. Choice $(D)$ is correct.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$5724$",
+      "$7245$",
+      "$7254$",
+      "$7425$",
+      "$7542$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "divisibility_remainders",
+      "tag_name": "Divisibility & Remainders"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "digits_place_value",
+      "tag_name": "Digits & Place Value"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

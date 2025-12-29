@@ -1,0 +1,14 @@
+{
+  "id": "2020_amc8_06",
+  "year": 2020,
+  "number": 6,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2020 AMC8 Problem 6</h1>\n<p><strong>Problem:</strong><br/>\nAaron, Darren, Karen, Maren, and Sharon rode on a small train that has five cars that seat one person each. Maren sat in the last car. Aaron sat directly behind Sharon. Darren sat in one of the cars in front of Aaron. At least one person sat between Karen and Darren. Who sat in the middle car?</p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. Aaron<br/><br/>\nB. Darren<br/><br/>\nC. Karen<br/><br/>\nD. Maren<br/><br/>\nE. Sharon<br/></p>\n<p><strong>Solution:</strong></p>\n<p>It is given that Maren sat in the last car, Aaron sat directly behind Sharon, and Darren sat in one of the cars in front of Aaron. Based on these three conditions, the possible seating arrangements are:</p>\n<div><img src=\"/images/2020_06_0.jpg\"/></div><div>\n</div><p>The last condition states that Karen and Darren did not sit in adjacent cars, which eliminates the second and third possibilities. That leaves the first arrangement as the only one that satisfies all of the conditions, with Karen sitting in the fourth car and Aaron in the middle car.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>A</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{A}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2020/problem-6",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2020_6.jpg",
+      "local": "/images/2020_06_0.jpg",
+      "filename": "2020_06_0.jpg"
+    }
+  ]
+}

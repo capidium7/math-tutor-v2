@@ -1,0 +1,33 @@
+{
+  "id": "2018_amc8_19",
+  "metadata": {
+    "year": 2018,
+    "number": 19,
+    "url": "https://wiki.randommath.com/amc8/2018/problem-19"
+  },
+  "question_html": "<p>In a sign pyramid a cell gets a \"+\" if the two cells below it have the same sign, and it gets a \"-\" if the two cells below it have different signs. The diagram below illustrates a sign pyramid with four levels. How many possible ways are there to fill the four cells in the bottom row to produce a \"+\" at the top of the pyramid?</p>\n<div><img src=\"/images/2018_19_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Think of the $+$ sign as $+1$, and the $-$ sign as $-1$. Let $a, b, c,$ and $d$ denote the values of the four cells at the bottom of the pyramid, in that order. Then the cells in the second row from the bottom have values $a\\cdot b$, $b\\cdot c$ and $c\\cdot d$, and the cells in the row above this are $a\\cdot b\\cdot b\\cdot c = a\\cdot c$ and $b\\cdot c\\cdot c\\cdot d = b\\cdot d$ (because both $1$ and $-1$ squared are $1$.) Finally, the top cell has value $a\\cdot b\\cdot c\\cdot d$. This value is $+1$ if all four variables are $+1$ or all four are $-1$, giving two ways; or, if two of the variables are $+1$ and two are $-1$, giving 6 additional ways ($++--$, $+-+-$, $+--+$, $-++-$, $-+-+$, and $--++$). Thus there are a total of 8 ways to fill the fourth row.</p>",
+    "<p>In order to produce a $+$ at the top of the pyramid, the second row must contain either $++$ or $--$. Each leads to two possible arrangements for the third row. Consider the following cases.</p>\n<div><img src=\"/images/2018_19_1.jpg\"/></div>\n<p>Thus, there are eight possible ways to fill the fourth row</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2018_que_19.jpg",
+      "local": "/images/2018_19_0.jpg",
+      "filename": "2018_19_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2018_19.jpg",
+      "local": "/images/2018_19_1.jpg",
+      "filename": "2018_19_1.jpg"
+    }
+  ],
+  "options": [
+    "$2$",
+    "$4$",
+    "$8$",
+    "$12$",
+    "$16$"
+  ],
+  "correct_answer": "C"
+}

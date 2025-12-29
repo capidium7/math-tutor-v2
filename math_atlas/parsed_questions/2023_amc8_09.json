@@ -1,0 +1,37 @@
+{
+  "id": "2023_amc8_09",
+  "metadata": {
+    "year": 2023,
+    "number": 9,
+    "url": "https://wiki.randommath.com/amc8/2023/problem-9"
+  },
+  "question_html": "<p>Malaika is skiing on a mountain. The graph below shows her elevation, in meters, above the base of the mountain as she skis along a trail. In total, how many seconds does she spend at an elevation between $4$ and $7$ meters?</p><div><img src=\"https://wiki.randommath.com/images/2023_09_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Draw horizontal lines corresponding to the elevations of $4$ meters and $7$ meters.</p><div><img src=\"https://wiki.randommath.com/images/2023_09_1.jpg\"/></div><p>The lines show that Malaika\u2019s elevation was between $4$ meters and $7$ meters over the following time intervals.</p><div><img src=\"https://wiki.randommath.com/images/2023_09_2.jpg\"/></div><p>Therefore Malaika spent $2+4+2=8$ seconds between the elevations of $4$ and $7$ meters.</p><p><strong>Answer:</strong> $\\boxed{B}$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2023_que_9.jpg",
+      "local": "/images/2023_09_0.jpg",
+      "filename": "2023_09_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2023_9_1.jpg",
+      "local": "/images/2023_09_1.jpg",
+      "filename": "2023_09_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2023_9_2.jpg",
+      "local": "/images/2023_09_2.jpg",
+      "filename": "2023_09_2.jpg"
+    }
+  ],
+  "options": [
+    "6",
+    "8",
+    "10",
+    "12",
+    "14"
+  ],
+  "correct_answer": "B"
+}

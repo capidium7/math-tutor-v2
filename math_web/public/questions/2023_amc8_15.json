@@ -1,0 +1,43 @@
+{
+  "id": "2023_amc8_15",
+  "metadata": {
+    "year": 2023,
+    "number": 15,
+    "url": "https://wiki.randommath.com/amc8/2023/problem-15"
+  },
+  "content": {
+    "question_html": "<p>Visvam walks half a mile to get to school each day. His route consists of $10$ city blocks of equal length and he takes one minute to walk each block. Today, after walking $5$ blocks, Visvam discovers that he has to make a detour, walking $3$ blocks of equal length instead of $1$ block to reach the next corner. From the time he starts his detour, at what speed, in miles per hour, must Visvam walk in order to arrive at school at his usual time?</p><div><img src=\"/images/2023_15_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Viswam normally walks $\\frac{1}{2}$ mile in $10$ minutes, which equals $\\frac{1}{6}$ of an hour, so his usual speed is $\\frac{1}{2}\\div\\frac{1}{6} = 3$ miles per hour. When he starts his detour, he normally would have $10 - 5 = 5$ blocks to go. Because of the detour, he actually has $5 + (3 - 1) = 7$ blocks to go, so Viswam\u2019s speed must be $\\frac{7}{5}\\cdot3 = \\frac{21}{5} = 4.2$ miles per hour to arrive at school at his usual time.</p>",
+      "<p>Viswam normally takes $10$ minutes to get to school. His detour starts when he is halfway to school, so from that time he has $5 \\text{ minutes} = \\frac{1}{12}$ of an hour to get there. He must walk $5 + (3 - 1) = 7$ blocks, and because $10$ blocks is $\\frac{1}{2}$ mile, $7$ blocks is $\\frac{7}{10}\\cdot\\frac{1}{2} = \\frac{7}{20}$ of a mile.</p><p>Therefore, to arrive at school at his usual time, Viswam\u2019s speed must be $\\frac{7}{20}\\div\\frac{1}{12} = \\frac{84}{20} = 4.2$ miles per hour.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2023_que_15.jpg",
+        "local": "/images/2023_15_0.jpg",
+        "filename": "2023_15_0.jpg"
+      }
+    ],
+    "options": [
+      "$4$",
+      "$4.2$",
+      "$4.5$",
+      "$4.8$",
+      "$5$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "distance_rate_time",
+      "tag_name": "Distance, Rate & Time"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

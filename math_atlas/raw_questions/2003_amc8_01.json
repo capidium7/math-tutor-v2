@@ -1,0 +1,14 @@
+{
+  "id": "2003_amc8_01",
+  "year": 2003,
+  "number": 1,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2003 AMC8 Problem 1</h1>\n<p><strong>Problem:</strong><br/>\nJamie counted the number of edges of a cube, Jimmy counted the number of corners, and Judy counted the number of faces. They then added the three numbers. What was the resulting sum?</p>\n<div><img src=\"/images/2003_01_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>12</mn></mrow>12</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>16</mn></mrow>16</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>20</mn></mrow>20</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>22</mn></mrow>22</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>26</mn></mrow>26</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>A cube has <span><span><math><mrow><mn>12</mn></mrow>12</math></span></span> edges, <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span> corners and <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> faces. The sum is <span><span><math><mrow><mn>26</mn></mrow>26</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>E</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{E}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2003/problem-1",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-129.jpg",
+      "local": "/images/2003_01_0.jpg",
+      "filename": "2003_01_0.jpg"
+    }
+  ]
+}

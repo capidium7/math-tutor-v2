@@ -1,0 +1,28 @@
+{
+  "id": "2002_amc8_24",
+  "metadata": {
+    "year": 2002,
+    "number": 24,
+    "url": "https://wiki.randommath.com/amc8/2002/problem-24"
+  },
+  "question_html": "<p>Miki has a dozen oranges of the same size and a dozen pears of the same size. Miki uses her juicer to extract $8$ ounces of pear juice from $3$ pears and $8$ ounces of orange juice from $2$ oranges. She makes a pear-orange juice blend from an equal number of pears and oranges. What percent of the blend is pear juice?</p><div><img src=\"/images/2002_24_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Use $6$ pears to make $16 \\text{ oz}$ of pear juice and $6$ oranges to make $24 \\text{ oz}$ of orange juice for a total of $40 \\text{ oz}$ of juice. The percent of pear juice is $\\frac{16}{40}=\\frac{4}{10}=40\\%$.</p>",
+    "<p>Miki can make $8 \\text{ oz}$ of orange juice with $2$ oranges, so she can make $4 \\text{ oz}$ of orange juice with $1$ orange. She can make $8 \\text{ oz}$ of pear juice from $3$ pears, so she can make $\\frac{8}{3} \\text{ oz}$ of pear juice from $1$ pear. With $1$ orange and $1$ pear, she can make $4+\\frac{8}{3}=\\frac{20}{3} \\text{ oz}$ of the blend, of which $\\frac{8}{3} \\text{ oz}$ is pear juice. As a percent, $\\frac{\\frac{8}{3}}{\\frac{20}{3}}=\\frac{8}{20}=\\frac{4}{10}=40\\%$ of the blend is pear juice.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-125(3).jpg",
+      "local": "/images/2002_24_0.jpg",
+      "filename": "2002_24_0.jpg"
+    }
+  ],
+  "options": [
+    "$30$",
+    "$40$",
+    "$50$",
+    "$60$",
+    "$70$"
+  ],
+  "correct_answer": "B"
+}

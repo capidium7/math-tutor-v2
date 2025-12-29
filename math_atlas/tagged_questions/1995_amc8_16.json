@@ -1,0 +1,41 @@
+{
+  "id": "1995_amc8_16",
+  "metadata": {
+    "year": 1995,
+    "number": 16,
+    "url": "https://wiki.randommath.com/amc8/1995/problem-16"
+  },
+  "content": {
+    "question_html": "<p>Students from three middle schools worked on a summer project.</p>\n<p>Seven students from Allen School worked for $3$ days.</p>\n<p>Four students from Balboa School worked for $5$ days.</p>\n<p>Five students from Carver School worked for $9$ days.</p>\n<p>The total amount paid for the students' work was <span>$</span>774. Assuming each student received the same amount for a day's work, how much did the students from Balboa School earn altogether?</p>",
+    "solutions": [
+      "<p>Tabulate the data:</p>\n<p>$$\n\\begin{aligned}\n    &amp; \\text{Allen School: } &amp; &amp; 7 \\text{ students for } 3 \\text{ days } = 21 \\text{ worker days} \\\\\n    &amp; \\text{Balboa School: } &amp; &amp; 4 \\text{ students for } 5 \\text{ days } = 20 \\text{ worker days} \\\\\n    &amp; \\text{Carver School: } &amp; &amp; 5 \\text{ students for } 9 \\text{ days } = 45 \\text{ worker days} \\\\\n    &amp; \\text{Total: } &amp; &amp; 86 \\text{ worker days}\n\\end{aligned}\n$$</p><p>Hence, $<span>$</span>774 \\div 86 = <span>$</span>9$ per worker day. Thus the students from Balboa School earned $<span>$</span>9$ per worker day for $20$ worker days, for a total of $<span>$</span>180$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "<span>$</span>9.00",
+      "<span>$</span>48.38",
+      "<span>$</span>180.00",
+      "<span>$</span>193.50",
+      "<span>$</span>258.00"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

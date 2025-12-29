@@ -1,0 +1,8 @@
+{
+  "id": "1989_amc8_03",
+  "year": 1989,
+  "number": 3,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1989 AMC8 Problem 3</h1>\n<h1><a>\u00b6</a> nan</h1>\n<p><strong>Problem:</strong><br/>\nWhich of the following numbers is the largest?</p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mi>.</mi><mn>99</mn></mrow>.99</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mi>.</mi><mn>9099</mn></mrow>.9099</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>9</mn></mrow>9</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mi>.</mi><mn>909</mn></mrow>.909</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mi>.</mi><mn>9009</mn></mrow>.9009</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>We can compare the five numbers in the set by annexing zeroes so each one has four decimal places. The numbers, then, are <span><span><math><mrow><mi>.</mi><mn>9900</mn><mo>,</mo><mi>.</mi><mn>9099</mn><mo>,</mo><mi>.</mi><mn>9000</mn><mo>,</mo><mi>.</mi><mn>9090</mn></mrow>.9900, .9099, .9000, .9090</math></span></span>, .9009$ so that <span><span><math><mrow><mi>.</mi><mn>99</mn><mo>=</mo><mi>.</mi><mn>9900</mn></mrow>.99=.9900</math></span></span> is the largest.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>A</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{A}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1989/problem-3",
+  "saved_images": []
+}

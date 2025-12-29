@@ -1,0 +1,41 @@
+{
+  "id": "1991_amc8_23",
+  "metadata": {
+    "year": 1991,
+    "number": 23,
+    "url": "https://wiki.randommath.com/amc8/1991/problem-23"
+  },
+  "content": {
+    "question_html": "<p>The Pythagoras High School band has $100$ female and $80$ male members. The Pythagoras High School orchestra has $80$ female and $100$ male members. There are $60$ females who are members in both band and orchestra. Altogether, there are $230$ students who are in either band or orchestra or both. The number of males in the band who are NOT in the orchestra is</p>",
+    "solutions": [
+      "<p>There are $100$ females in the band, $80$ in the orchestra, and $60$ in both. Thus, there are $(100+80)-60=120$ females in at least one of the groups. Since the total is $230$, then there are $230-120=110$ males in at least one of the groups. There are $80$ males in band and $100$ males in orchestra, thus to find the number of males in both, $(80+100)-?=110$. There are $70$ in both. Finally, the number of males in band who are not in orchestra is $80-70=10$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$10$",
+      "$20$",
+      "$30$",
+      "$50$",
+      "$70$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "sets_logic",
+      "tag_name": "Sets & Logic"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2002_amc8_19",
+  "metadata": {
+    "year": 2002,
+    "number": 19,
+    "url": "https://wiki.randommath.com/amc8/2002/problem-19"
+  },
+  "content": {
+    "question_html": "<p>How many whole numbers between $99$ and $999$ contain exactly one $0$?</p>",
+    "solutions": [
+      "<p>Numbers with exactly one zero have the form _0_ or __0, where the blanks are not zeros. There are $(9 \\cdot 1 \\cdot 9) + (9 \\cdot 9 \\cdot 1) = 81 + 81 = 162$ such numbers.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$72$",
+      "$90$",
+      "$144$",
+      "$162$",
+      "$180$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "digits_place_value",
+      "tag_name": "Digits & Place Value"
+    }
+  ]
+}

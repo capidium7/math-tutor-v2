@@ -1,0 +1,42 @@
+{
+  "id": "2020_amc8_14",
+  "metadata": {
+    "year": 2020,
+    "number": 14,
+    "url": "https://wiki.randommath.com/amc8/2020/problem-14"
+  },
+  "content": {
+    "question_html": "<p>There are $20$ cities in the County of Newton. Their populations are shown in the bar chart below. The average population of all the cities is indicated by the horizontal dashed line. Which of the following is closest to the total population of all $20$ cities?</p>\n<div><img src=\"/images/2020_14_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The total population of all the cities equals the number of cities multiplied by the average city population. There are $20$ cities, and the dashed line shows that the average population is between $4500$ and $5000$. It follows that the total population of the $20$ cities is between $20 \\cdot 4500 = 90,000$ and $20 \\cdot 5000 = 100,000$. Only choice (D) $95,000$ is within $5000$ of the actual total population.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2020_que_14.jpg",
+        "local": "/images/2020_14_0.jpg",
+        "filename": "2020_14_0.jpg"
+      }
+    ],
+    "options": [
+      "$65,000$",
+      "$75,000$",
+      "$85,000$",
+      "$95,000$",
+      "$105,000$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "2022_amc8_25",
+  "metadata": {
+    "year": 2022,
+    "number": 25,
+    "url": "https://wiki.randommath.com/amc8/2022/problem-25"
+  },
+  "question_html": "<p>A cricket randomly hops between $4$ leaves, on each turn hopping to one of the other $3$ leaves with equal probability. After $4$ hops, what is the probability that the cricket has returned to the leaf where it started?</p>\n<div><img src=\"/images/2022_25_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Suppose the cricket starts at leaf $S$. Consider the two $4$-hop sequence patterns that start and end at $S$, shown below, with each blank representing a non-$S$ leaf. For each pattern, the number of sequences is listed. Note that there are $3$ ways to move from $S$ to a non-$S$ leaf, and there are $2$ ways to move from one non-$S$ leaf to another non-$S$ leaf.</p>\n<div><img src=\"/images/2022_25_1.jpg\"/></div>\n<p>In all there are $3^4 = 81$ possible $4$-hop sequences starting at $S$. The probability that the cricket is back at $S$ after $4$ hops is $\\frac{12 + 9}{81} = \\frac{21}{81} = \\frac{7}{27}$.</p>",
+    "<p>Suppose the cricket starts at leaf $S$. Consider its position after $3$ hops and how it can return to $S$ on the $4$th hop. There are $3^3 = 27$ possible sequences of $3$ hops, and the only sequences that end at $S$ are those that visit two of the other leaves. There are $3$ choices for the first leaf and $2$ choices for the second leaf, so after $3$ hops, the cricket is at $S$ with probability $\\frac{3 \\cdot 2}{27} = \\frac{2}{9}$, which implies that it is not at $S$ with probability $1 - \\frac{2}{9} = \\frac{7}{9}$. On the 4th hop the cricket cannot go from $S$ to $S$, but it goes from any other leaf to S with probability $\\frac{1}{3}$. Therefore the cricket returns to $S$ after $4$ hops with probability $\\frac{7}{9} \\cdot \\frac{1}{3} = \\frac{7}{27}$.</p>",
+    "<p>Suppose the cricket starts at leaf $S$. The number of ways to reach each leaf after each hop can be found by adding the counts at adjacent leaves.</p>\n<div><img src=\"/images/2022_25_2.jpg\"/></div>\n<p>For example, there are $6$ ways to reach leaf $S$ in $3$ hops because there are $2$ ways to reach each of the non-$S$ leaves in $2$ hops. In all there are $21 + 3 \\cdot 20 = 81$ possible sequences of $4$ hops. The probability that the cricket is back at $S$ after $4$ hops is $\\frac{21}{81} = \\frac{7}{27}$.</p>",
+    "<p>A recurrence relation can be used to solve this problem. Let $p_n$ and $q_n$ represent the probability that after $n$ hops the cricket is at $S$ or not at $S$, respectively, with $p_0 = 1$ and $q_0 = 0$. Then for $n \\ge 1$, $p_n = \\frac{1}{3}q_{n-1}$ and $q_n = 1 - p_n$. Applying this recurrence leads to the desired probability $p_4 = \\frac{7}{27}$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2022_q25.jpg",
+      "local": "/images/2022_25_0.jpg",
+      "filename": "2022_25_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2022_25_1.jpg",
+      "local": "/images/2022_25_1.jpg",
+      "filename": "2022_25_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2022_25_2.jpg",
+      "local": "/images/2022_25_2.jpg",
+      "filename": "2022_25_2.jpg"
+    }
+  ],
+  "options": [
+    "$\\frac{2}{9}$",
+    "$\\frac{19}{80}$",
+    "$\\frac{20}{81}$",
+    "$\\frac{1}{4}$",
+    "$\\frac{7}{27}$"
+  ],
+  "correct_answer": "E"
+}

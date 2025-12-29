@@ -1,0 +1,21 @@
+{
+  "id": "2004_amc8_01",
+  "metadata": {
+    "year": 2004,
+    "number": 1,
+    "url": "https://wiki.randommath.com/amc8/2004/problem-1"
+  },
+  "question_html": "<p>On a map, a $12$-centimeter length represents $72$ kilometers. How many kilometers does a $17$-centimeter length represent?</p>",
+  "solutions": [
+    "<p>If $12$ centimeters represents $72$ kilometers, then $1$ centimeter represents $6$ kilometers. So $17$ centimeters represents $17 \\times 6=102$ kilometers.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$6$",
+    "$102$",
+    "$204$",
+    "$864$",
+    "$1224$"
+  ],
+  "correct_answer": "B"
+}

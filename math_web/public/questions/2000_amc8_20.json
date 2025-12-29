@@ -1,0 +1,41 @@
+{
+  "id": "2000_amc8_20",
+  "metadata": {
+    "year": 2000,
+    "number": 20,
+    "url": "https://wiki.randommath.com/amc8/2000/problem-20"
+  },
+  "content": {
+    "question_html": "<p>You have nine coins: a collection of pennies, nickels, dimes, and quarters having a total value of <span>$</span>1.02, with at least one coin of each type. How many dimes must you have?</p>",
+    "solutions": [
+      "<p>Since the total value is <span>$</span>1.02, you must have either $2$ or $7$ pennies. It is impossible to have $7$ pennies, since the two remaining coins cannot have a value of $95$ cents. With $2$ pennies the remaining $7$ coins have a value of <span>$</span>1.00. Either $2$ or $3$ of these must be quarters. If you have $2$ quarters, the other $5$ coins would be dimes, and you would have no nickels. The only possible solution is $3$ quarters, $1$ dime, $3$ nickels and $2$ pennies.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "divisibility_remainders",
+      "tag_name": "Divisibility & Remainders"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

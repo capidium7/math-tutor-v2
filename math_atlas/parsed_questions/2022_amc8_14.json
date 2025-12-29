@@ -1,0 +1,21 @@
+{
+  "id": "2022_amc8_14",
+  "metadata": {
+    "year": 2022,
+    "number": 14,
+    "url": "https://wiki.randommath.com/amc8/2022/problem-14"
+  },
+  "question_html": "<p>In how many ways can the letters in $BEEKEEPER$ be rearranged so that two or more $E's$ do not appear together?</p>",
+  "solutions": [
+    "<p>The word $BEEKEEPER$ has $9$ letters, $5$ of which are $Es$. This means the $Es$ must alternate, starting from the first letter:</p><p>$$\\underline{E} \\; \\_ \\; \\underline{E} \\; \\_ \\; \\underline{E} \\; \\_ \\; \\underline{E} \\; \\_ \\; \\underline{E}$$</p><p>The remaining $4$ letters, $B, K, P,$ and $R$, must be placed in the blank spaces. There are $4$ possible letters that can go in the first space, leaving $3$ remaining letters to go in the second space, $2$ for the third space, and $1$ for the last space. Thus there are $4! = 4 \\cdot 3 \\cdot 2 \\cdot 1 = 24$ possible arrangements.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$1$",
+    "$4$",
+    "$12$",
+    "$24$",
+    "$120$"
+  ],
+  "correct_answer": "D"
+}

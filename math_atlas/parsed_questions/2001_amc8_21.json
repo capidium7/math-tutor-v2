@@ -1,0 +1,21 @@
+{
+  "id": "2001_amc8_21",
+  "metadata": {
+    "year": 2001,
+    "number": 21,
+    "url": "https://wiki.randommath.com/amc8/2001/problem-21"
+  },
+  "question_html": "<p>The mean of a set of five different positive integers is $15$. The median is $18$. The maximum possible value of the largest of these five integers is</p>",
+  "solutions": [
+    "<p>The sum of all five numbers is $5(15)=75$. Let the numbers be $W, X, 18, Y$ and $Z$ in increasing order. For $Z$ to be as large as possible, make $W, X$ and $Y$ as small as possible. The smallest possible values are $W=1, X=2$ and $Y=19$. Then the sum of $W, X, 18$ and $Y$ is $40$, and the difference, $75-40=35$, is the largest possible value of $Z$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$19$",
+    "$24$",
+    "$32$",
+    "$35$",
+    "$40$"
+  ],
+  "correct_answer": "D"
+}

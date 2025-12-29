@@ -1,0 +1,21 @@
+{
+  "id": "2012_amc8_16",
+  "metadata": {
+    "year": 2012,
+    "number": 16,
+    "url": "https://wiki.randommath.com/amc8/2012/problem-16"
+  },
+  "question_html": "<p>Each of the digits $0, 1, 2, 3, 4, 5, 6, 7, 8$, and $9$ is used only once to make two five-digit numbers so that they have the largest possible sum. Which of the following could be one of the numbers?</p>",
+  "solutions": [
+    "<p>The sum will be as large as possible when the largest digits are placed in the most significant places. The $8$ and $9$ should be in the ten-thousands place, the $6$ and $7$ in the thousands place, the $4$ and $5$ in the hundreds place, the $2$ and $3$ in the tens place, and the $0$ and $1$ in the units place. The only choice that fits that description is $87431$. (In this case the other number is $96520$, giving the largest sum of $183951$.)</p>"
+  ],
+  "images": [],
+  "options": [
+    "$76531$",
+    "$86724$",
+    "$87431$",
+    "$96240$",
+    "$97403$"
+  ],
+  "correct_answer": "C"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2008_amc8_23",
+  "metadata": {
+    "year": 2008,
+    "number": 23,
+    "url": "https://wiki.randommath.com/amc8/2008/problem-23"
+  },
+  "question_html": "<p>In square $ABCE, AF=2FE$ and $CD=2DE$. What is the ratio of the area of $\\triangle BFD$ to the area of square $ABCE?$</p><div><img src=\"/images/2008_23_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Because the answer is a ratio, it does not depend on the side length of the square. Let $AF=2$ and $FE=1$. That means square $ABCE$ has side length $3$ and area $3^{2}=9$ square units. The area of $\\triangle BAF$ is equal to the area of $\\triangle BCD=\\frac{1}{2} \\cdot 3 \\cdot 2=3$ square units. Triangle $DEF$ is an isosceles right triangle with leg lengths $DE=FE=1$. The area of $\\triangle DEF$ is $\\frac{1}{2} \\cdot 1 \\cdot 1=\\frac{1}{2}$ square units. The area of $\\triangle BFD$ is equal to the area of the square minus the areas of the three right triangles: $9-\\left(3+3+\\frac{1}{2}\\right)=\\frac{5}{2}$. So the ratio of the area of $\\triangle BFD$ to the area of square $ABCE$ is $\\frac{\\frac{5}{2}}{9}=\\frac{5}{18}$.</p><div><img src=\"/images/2008_23_1.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-178.jpg",
+      "local": "/images/2008_23_0.jpg",
+      "filename": "2008_23_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-171.jpg",
+      "local": "/images/2008_23_1.jpg",
+      "filename": "2008_23_1.jpg"
+    }
+  ],
+  "options": [
+    "$\\frac{1}{6}$",
+    "$\\frac{2}{9}$",
+    "$\\frac{5}{18}$",
+    "$\\frac{1}{3}$",
+    "$\\frac{7}{20}$"
+  ],
+  "correct_answer": "C"
+}

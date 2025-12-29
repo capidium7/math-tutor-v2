@@ -1,0 +1,39 @@
+{
+  "id": "1992_amc8_20",
+  "year": 1992,
+  "number": 20,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1992 AMC8 Problem 20</h1>\n<p><strong>Problem:</strong><br/>\nWhich pattern of identical squares could NOT be folded along the lines shown to form a cube?</p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. </p><div><img src=\"/images/1992_20_0.jpg\"/></div><br/><div>\nB. </div><div><img src=\"/images/1992_20_1.jpg\"/></div><br/><div>\nC. </div><div><img src=\"/images/1992_20_2.jpg\"/></div><br/><div>\nD. </div><div><img src=\"/images/1992_20_3.jpg\"/></div><br/><div>\nE. </div><div><img src=\"/images/1992_20_4.jpg\"/></div><p></p>\n<p><strong>Solution:</strong></p>\n<p>Any attempt to fold the squares would result in square <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span> being superimposed on square <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span>. Have students cut and fold the other four patterns into cubes.</p>\n<div><img src=\"/images/1992_20_5.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>D</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{D}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1992/problem-20",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-047.jpg",
+      "local": "/images/1992_20_0.jpg",
+      "filename": "1992_20_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-047(1).jpg",
+      "local": "/images/1992_20_1.jpg",
+      "filename": "1992_20_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-047(6).jpg",
+      "local": "/images/1992_20_2.jpg",
+      "filename": "1992_20_2.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-047(3).jpg",
+      "local": "/images/1992_20_3.jpg",
+      "filename": "1992_20_3.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-047(2).jpg",
+      "local": "/images/1992_20_4.jpg",
+      "filename": "1992_20_4.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-049.jpg",
+      "local": "/images/1992_20_5.jpg",
+      "filename": "1992_20_5.jpg"
+    }
+  ]
+}

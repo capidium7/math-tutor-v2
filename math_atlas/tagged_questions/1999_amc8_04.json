@@ -1,0 +1,47 @@
+{
+  "id": "1999_amc8_04",
+  "metadata": {
+    "year": 1999,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/1999/problem-4"
+  },
+  "content": {
+    "question_html": "<p>The diagram shows the miles traveled by bikers Alberto and Bjorn. After four hours about how many more miles has Alberto biked then Bjorn?</p><div><img src=\"/images/1999_04_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Four hours after starting, Alberto has gone about $60$ miles and Bjorn has gone about $45$ miles. Therefore, Alberto has biked about $15$ more miles.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-097.jpg",
+        "local": "/images/1999_04_0.jpg",
+        "filename": "1999_04_0.jpg"
+      }
+    ],
+    "options": [
+      "$15$",
+      "$20$",
+      "$25$",
+      "$30$",
+      "$35$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "distance_rate_time",
+      "tag_name": "Distance, Rate & Time"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

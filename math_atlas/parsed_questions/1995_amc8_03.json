@@ -1,0 +1,21 @@
+{
+  "id": "1995_amc8_03",
+  "metadata": {
+    "year": 1995,
+    "number": 3,
+    "url": "https://wiki.randommath.com/amc8/1995/problem-3"
+  },
+  "question_html": "<p>Which of the following operations has the same effect on a number as multiplying by $\\frac{3}{4}$ and then dividing by $\\frac{3}{5}$?</p>",
+  "solutions": [
+    "<p>Since $\\frac{3}{4} \\div \\frac{3}{5} = \\frac{3}{4} \\times \\frac{5}{3} = \\frac{5}{4}$, multiplying by $\\frac{5}{4}$ has the same effect.</p>"
+  ],
+  "images": [],
+  "options": [
+    "dividing by $\\frac{4}{3}$",
+    "dividing by $\\frac{9}{20}$",
+    "multiplying by $\\frac{9}{20}$",
+    "dividing by $\\frac{5}{4}$",
+    "multiplying by $\\frac{5}{4}$"
+  ],
+  "correct_answer": "E"
+}

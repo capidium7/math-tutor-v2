@@ -1,0 +1,22 @@
+{
+  "id": "1988_amc8_12",
+  "metadata": {
+    "year": 1988,
+    "number": 12,
+    "url": "https://wiki.randommath.com/amc8/1988/problem-12"
+  },
+  "question_html": "<p>Suppose the estimated $20$ billion dollar cost to send a person to the planet Mars is shared equally by the $250$ million people in the U.S. Then each person's share is</p>",
+  "solutions": [
+    "<p>The cost per person $=\\frac{\\text{ total cost }}{\\text{ number of people }}$. Thus $\\frac{\\$ 20 \\text{ billion }}{250 \\text{ million }}=\\frac{2 \\times 10^{10}}{2.5 \\times 10^{8}}=.8 \\times 10^{2}=\\$ 80$.</p>",
+    "<p>Since $\\frac{1000000000}{250000000}=4$, the cost per person is $(\\$ 4)(20)$ or $\\$ 80$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$\\$ 40$",
+    "$\\$ 50$",
+    "$\\$ 80$",
+    "$\\$ 100$",
+    "$\\$ 125$"
+  ],
+  "correct_answer": "C"
+}

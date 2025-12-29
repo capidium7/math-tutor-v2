@@ -1,0 +1,14 @@
+{
+  "id": "1989_amc8_14",
+  "year": 1989,
+  "number": 14,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1989 AMC8 Problem 14</h1>\n<p><strong>Problem:</strong><br/>\nWhen placing each of the digits <span><span><math><mrow><mn>2</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>6</mn><mo>,</mo><mn>9</mn></mrow>2,4,5,6,9</math></span></span> in exactly one of the boxes of this subtraction problem, what is the smallest difference that is possible?</p>\n<div><img src=\"/images/1989_14_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>58</mn></mrow>58</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>123</mn></mrow>123</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>149</mn></mrow>149</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>171</mn></mrow>171</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>176</mn></mrow>176</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The smallest difference occurs when the minuend is as small as possible and the subtrahend is as large as possible. Thus <span><span><math><mrow><mn>245</mn><mo>\u2212</mo><mn>96</mn><mo>=</mo><mn>149</mn></mrow>245-96=149</math></span></span> is the smallest difference.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1989/problem-14",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-027(6).jpg",
+      "local": "/images/1989_14_0.jpg",
+      "filename": "1989_14_0.jpg"
+    }
+  ]
+}

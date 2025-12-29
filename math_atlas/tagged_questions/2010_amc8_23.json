@@ -1,0 +1,62 @@
+{
+  "id": "2010_amc8_23",
+  "metadata": {
+    "year": 2010,
+    "number": 23,
+    "url": "https://wiki.randommath.com/amc8/2010/problem-23"
+  },
+  "content": {
+    "question_html": "<p>Semicircles $POQ$ and $ROS$ pass through the center of circle $O$. What is the ratio of the combined areas of the two semicircles to the area of the circle $O$?</p>\n<div><img src=\"/images/2010_23_0.jpg\"/></div>",
+    "solutions": [
+      "<p>By the Pythagorean Theorem, the radius $OQ$ of circle $O$ is $\\sqrt{2}$. Given the coordinates $P, Q, R$, and $S$, the diameters $\\overline{PQ}$ and $\\overline{RS}$ of the semicircles have length $2$. So the areas of the two semicircles will equal the area of a circle of radius $1$. Thus the desired ratio is $\\frac{\\pi \\cdot 1^{2}}{\\pi(\\sqrt{2})^{2}}=\\frac{1}{2}$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-196.jpg",
+        "local": "/images/2010_23_0.jpg",
+        "filename": "2010_23_0.jpg"
+      }
+    ],
+    "options": [
+      "$\\frac{\\sqrt{2}}{4}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{\\pi}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{\\sqrt{2}}{2}$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "circles",
+      "tag_name": "Circles"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "coordinate_geometry",
+      "tag_name": "Coordinate Geometry"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "probability",
+      "tag_name": "Probability"
+    }
+  ]
+}

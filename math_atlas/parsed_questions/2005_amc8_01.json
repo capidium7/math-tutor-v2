@@ -1,0 +1,21 @@
+{
+  "id": "2005_amc8_01",
+  "metadata": {
+    "year": 2005,
+    "number": 1,
+    "url": "https://wiki.randommath.com/amc8/2005/problem-1"
+  },
+  "question_html": "Connie multiplies a number by $2$ and gets $60$ as her answer. However, she should have divided the number by $2$ to get the correct answer. What is the correct answer?",
+  "solutions": [
+    "<p>If multiplying a number by $2$ results in $60$, then the number must be $30$. If $30$ is divided by $2$, the correct answer is $15$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$7.5$",
+    "$15$",
+    "$30$",
+    "$120$",
+    "$240$"
+  ],
+  "correct_answer": "B"
+}

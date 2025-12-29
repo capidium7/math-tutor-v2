@@ -1,0 +1,33 @@
+{
+  "id": "1998_amc8_21",
+  "metadata": {
+    "year": 1998,
+    "number": 21,
+    "url": "https://wiki.randommath.com/amc8/1998/problem-21"
+  },
+  "question_html": "<p>A $4 \\times 4 \\times 4$ cubical box contains $64$ identical small cubes that exactly fill the box. How many of these small cubes touch a side or the bottom of the box?</p>",
+  "solutions": [
+    "<p>The $2 \\times 2 \\times 3$ core contains all of the small cubes that do not touch a side or the bottom. These $12$ cubes are subtracted from $64$ to leave $52$.</p><div><img src=\"/images/1998_21_0.jpg\"/></div>",
+    "<div><img src=\"/images/1998_21_1.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/1998_amc8_21a.jpg",
+      "local": "/images/1998_21_0.jpg",
+      "filename": "1998_21_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/1998_amc8_21b.jpg",
+      "local": "/images/1998_21_1.jpg",
+      "filename": "1998_21_1.jpg"
+    }
+  ],
+  "options": [
+    "$48$",
+    "$52$",
+    "$60$",
+    "$64$",
+    "$80$"
+  ],
+  "correct_answer": "B"
+}

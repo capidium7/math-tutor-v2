@@ -1,0 +1,33 @@
+{
+  "id": "1999_amc8_21",
+  "metadata": {
+    "year": 1999,
+    "number": 21,
+    "url": "https://wiki.randommath.com/amc8/1999/problem-21"
+  },
+  "question_html": "<p>The degree measure of angle $A$ is</p><div><img src=\"/images/1999_21_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Since $\\angle 1$ forms a straight line with angle $100^{\\circ}, \\angle 1=80^{\\circ}$. Since $\\angle 2$ forms a straight line with angle $110^{\\circ}, \\angle 2=70^{\\circ}$. Angle $3$ is the third angle in a triangle with $\\angle E=40^{\\circ}$ and $\\angle 2=A$ $70^{\\circ}$, so $\\angle 3=180^{\\circ}-40^{\\circ}-70^{\\circ}=70^{\\circ}$.Angle $4=$ $110^{\\circ}$ since it forms a straight angle with $\\angle 3$. Then $\\angle 5$ forms a straight angle with $\\angle 4$, so $\\angle 5=70^{\\circ}$. (Or $\\angle 3=\\angle 5$ because they are vertical angles.) Therefore, $\\angle A=180^{\\circ}-\\angle 1-\\angle 5=180^{\\circ}-80^{\\circ}-$ $70^{\\circ}=30^{\\circ}$.</p><div><img src=\"/images/1999_21_1.jpg\"/></div>",
+    "<p>The angle sum in $\\triangle C E F$ is $180^{\\circ}$, so $\\angle C=180^{\\circ}-$ $40^{\\circ}-100^{\\circ}=40^{\\circ}$. In $\\triangle A C G, \\angle G=110^{\\circ}$ and $\\angle C=40^{\\circ}$, so $\\angle A=180^{\\circ}-110^{\\circ}-40^{\\circ}=30^{\\circ}$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-101.jpg",
+      "local": "/images/1999_21_0.jpg",
+      "filename": "1999_21_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-101.jpg",
+      "local": "/images/1999_21_1.jpg",
+      "filename": "1999_21_1.jpg"
+    }
+  ],
+  "options": [
+    "$20$",
+    "$30$",
+    "$35$",
+    "$40$",
+    "$45$"
+  ],
+  "correct_answer": "B"
+}

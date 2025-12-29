@@ -1,0 +1,23 @@
+{
+  "id": "1996_amc8_13",
+  "metadata": {
+    "year": 1996,
+    "number": 13,
+    "url": "https://wiki.randommath.com/amc8/1996/problem-13"
+  },
+  "question_html": "<p>In the fall of $1996$, a total of $800$ students participated in an annual school clean-up day. The organizers of the event expect that in each of the years $1997, 1998$, and $1999$, participation will increase by $50\\%$ over the previous year. The number of participants the organizers expect in the fall of $1999$ is</p>",
+  "solutions": [
+    "<p>Since $50\\%$ of $800$ is $400$, the organizers expect $800+400=1200$ participants in $1997$. Since $50\\%$ of $1200$ is $600, 1200+600=1800$ are expected in $1998$. Since $50\\%$ of $1800$ is $900, 1800+900=2700$ are expected in $1999$.</p>",
+    "<p>Make a table.</p><p>$$ \\begin{array}{|c|c|} \\hline \\text{YEAR} &amp; \\text{NUMBER OF PARTICIPANTS} \\\\ \\hline 1996 &amp; 800 \\\\ \\hline 1997 &amp; 800 + (0.5 \\times 800) = 1200 \\\\ \\hline 1998 &amp; 1200 + (0.5 \\times 1200) = 1800 \\\\ \\hline 1999 &amp; 1800 + (0.5 \\times 1800) = 2700 \\\\ \\hline \\end{array} $$</p>",
+    "<p>An increase of $50\\%$ means there will be $100\\% + 50\\%$ or $1.5$ times as many participants in each successive year. Thus in $1999$, three years from $1996$, there will be $800 \\times 1.5^{3}=2700$ participants.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$1200$",
+    "$1500$",
+    "$2000$",
+    "$2400$",
+    "$2700$"
+  ],
+  "correct_answer": "E"
+}

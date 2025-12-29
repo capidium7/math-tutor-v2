@@ -1,0 +1,47 @@
+{
+  "id": "2014_amc8_09",
+  "metadata": {
+    "year": 2014,
+    "number": 9,
+    "url": "https://wiki.randommath.com/amc8/2014/problem-9"
+  },
+  "content": {
+    "question_html": "<p>In $\\triangle ABC, D$ is a point on side $\\overline{AC}$ such that $BD=DC$ and $\\angle BCD$ measures $70^{\\circ}$. What is the degree measure of $\\angle ADB?$</p>\n<div><img src=\"/images/2014_09_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Triangle $BCD$ is isosceles, so $\\angle BCD=\\angle CBD=70^{\\circ}$ and $\\angle BDC=180^{\\circ}-2 \\cdot 70^{\\circ}=40^{\\circ}$. Hence $\\angle ADB=180^{\\circ}-40^{\\circ}=140^{\\circ}$.</p>\n<div><img src=\"/images/2014_09_1.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-227(1).jpg",
+        "local": "/images/2014_09_0.jpg",
+        "filename": "2014_09_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-198.jpg",
+        "local": "/images/2014_09_1.jpg",
+        "filename": "2014_09_1.jpg"
+      }
+    ],
+    "options": [
+      "$100$",
+      "$120$",
+      "$135$",
+      "$140$",
+      "$150$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "angles_polygons",
+      "tag_name": "Angles & Polygons"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    }
+  ]
+}

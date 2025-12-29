@@ -1,0 +1,41 @@
+{
+  "id": "2016_amc8_21",
+  "metadata": {
+    "year": 2016,
+    "number": 21,
+    "url": "https://wiki.randommath.com/amc8/2016/problem-21"
+  },
+  "content": {
+    "question_html": "<p>A box contains $3$ red chips and $2$ green chips. Chips are drawn randomly, one at a time without replacement, until all $3$ of the reds are drawn or until both green chips are drawn. What is the probability that the $3$ reds are drawn?</p>",
+    "solutions": [
+      "<p>Consider drawing all five chips and listing the $10$ possible outcomes: $RRRGG$, $RRGRG$, $RGRRG$, $GRRRG$, $GGRRR$, $GRGRR$, $RGGRR$, $GRRGR$, $RGRGR$, $RRGGR$.</p><p>All $10$ of these outcomes are equally likely. The outcomes that end in $G$ correspond to the outcomes where the $3$ reds are drawn and the outcomes that end in $R$ correspond to the outcomes where the $2$ greens are drawn. The probability that the $3$ reds are drawn is $\\frac{4}{10}=\\frac{2}{5}$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$\\frac{3}{10}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{2}{3}$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "probability",
+      "tag_name": "Probability"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "combinatorics",
+      "tag_name": "Combinatorics"
+    }
+  ]
+}

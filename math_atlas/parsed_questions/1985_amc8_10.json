@@ -1,0 +1,27 @@
+{
+  "id": "1985_amc8_10",
+  "metadata": {
+    "year": 1985,
+    "number": 10,
+    "url": "https://wiki.randommath.com/amc8/1985/problem-10"
+  },
+  "question_html": "<p>The fraction halfway between $\\frac{1}{5}$ and $\\frac{1}{3}$ (on the number line) is</p><div><img src=\"/images/1985_10_0.jpg\"/></div>",
+  "solutions": [
+    "<p>$\\frac{\\frac{1}{3}+\\frac{1}{5}}{2} = \\frac{\\frac{8}{15}}{2}=\\frac{4}{15}$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-003.jpg",
+      "local": "/images/1985_10_0.jpg",
+      "filename": "1985_10_0.jpg"
+    }
+  ],
+  "options": [
+    "$\\frac{1}{4}$",
+    "$\\frac{2}{15}$",
+    "$\\frac{4}{15}$",
+    "$\\frac{53}{200}$",
+    "$\\frac{8}{15}$"
+  ],
+  "correct_answer": "C"
+}

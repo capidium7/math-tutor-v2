@@ -1,0 +1,31 @@
+{
+  "id": "1990_amc8_08",
+  "metadata": {
+    "year": 1990,
+    "number": 8,
+    "url": "https://wiki.randommath.com/amc8/1990/problem-8"
+  },
+  "content": {
+    "question_html": "<p>A dress originally priced at \\$80 was put on sale at $25\\%$ off. If $10\\%$ tax was added to the sale price, then the total selling price of the dress was</p>",
+    "solutions": [
+      "<p>The sale price was $\\frac{3}{4}(\\$80)=\\$60$. Thus the tax was \\$6 and the total selling price was \\$66.</p>"
+    ],
+    "images": [],
+    "options": [
+      "\\$45",
+      "\\$52",
+      "\\$54",
+      "\\$66",
+      "\\$68"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

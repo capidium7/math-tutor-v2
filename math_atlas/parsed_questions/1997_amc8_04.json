@@ -1,0 +1,21 @@
+{
+  "id": "1997_amc8_04",
+  "metadata": {
+    "year": 1997,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/1997/problem-4"
+  },
+  "question_html": "<p>Julie is preparing a speech for her class. Her speech must last between one-half hour and three-quarters of an hour. The ideal rate of speech is $150$ words per minute. If Julie speaks at the ideal rate, which of the following number of words would be an appropriate length for her speech?</p>",
+  "solutions": [
+    "<p>For one-half hour: $30\\ \\text{min} \\times 150\\ \\text{words}/\\text{min} = 4500$ words.</p>\n<p>For three-quarters of an hour: $45\\ \\text{min} \\times 150\\ \\text{words}/\\text{min} = 6750$ words.</p>\n<p>Only $5650$ falls in this interval.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$2250$",
+    "$3000$",
+    "$4200$",
+    "$4350$",
+    "$5650$"
+  ],
+  "correct_answer": "E"
+}

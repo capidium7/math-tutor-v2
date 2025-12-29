@@ -1,0 +1,36 @@
+{
+  "id": "2004_amc8_11",
+  "metadata": {
+    "year": 2004,
+    "number": 11,
+    "url": "https://wiki.randommath.com/amc8/2004/problem-11"
+  },
+  "content": {
+    "question_html": "<p>The numbers $-2, 4, 6, 9$ and $12$ are rearranged according to these rules:</p>\n<p>The largest isn't first, but it is in one of the first three places.</p>\n<p>The smallest isn't last, but it is in one of the last three places.</p>\n<p>The median isn't first or last.</p>\n<p>What is the average of the first and last numbers?</p>",
+    "solutions": [
+      "<p>The largest, smallest and median occupy the three middle places, so the other two numbers, $9$ and $4$, are in the first and last places. The average of $9$ and $4$ is $\\frac{9+4}{2} = 6.5$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$3.5$",
+      "$5$",
+      "$6.5$",
+      "$7.5$",
+      "$8$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "sets_logic",
+      "tag_name": "Sets & Logic"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "1985_amc8_20",
+  "metadata": {
+    "year": 1985,
+    "number": 20,
+    "url": "https://wiki.randommath.com/amc8/1985/problem-20"
+  },
+  "content": {
+    "question_html": "<p>In a certain year, January had exactly four Tuesdays and four Saturdays. On what day did January $1$ fall that year?</p>",
+    "solutions": [
+      "<p>January has $31$ days. Had January $1$ fallen on a Monday or Tuesday, then there would have been five Tuesdays - $2, 9, 16, 23, 30$ or $1, 8, 15, 22, 29$. Likewise, had January $1$ fallen on a Friday or Saturday, there would have been five Saturdays. Thus $(C)$ is correct.</p>"
+    ],
+    "images": [],
+    "options": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Friday",
+      "Saturday"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "modular_arithmetic_patterns",
+      "tag_name": "Modular Arithmetic & Patterns"
+    }
+  ]
+}

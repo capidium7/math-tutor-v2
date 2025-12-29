@@ -1,0 +1,38 @@
+{
+  "id": "2019_amc8_11",
+  "metadata": {
+    "year": 2019,
+    "number": 11,
+    "url": "https://wiki.randommath.com/amc8/2019/problem-11"
+  },
+  "content": {
+    "question_html": "<p>The eighth grade class at Lincoln Middle School has $93$ students. Each student takes a math class or a foreign language class or both. There are $70$ eighth graders taking a math class, and there are $54$ eight graders taking a foreign language class. How many eight graders take only a math class and not a foreign language class?</p>",
+    "solutions": [
+      "<p>The total enrollment in math classes and foreign language classes is $70+54=124$ students. There are $93$ students, so there must be $124-93=31$ students who are counted twice because they are taking both a math class and a foreign language class. There are therefore $70-31=39$ students taking only a math class and not a foreign language class.</p>",
+      "<p>In the Venn diagram below, the circle on the left represents the students taking a math class and the circle on the right represents the students taking a foreign language class. Let $x$ represent the number of students taking both a math class and a foreign language class. Then $70-x$ students take only a math class and $54-x$ students take only a foreign language class. Because $(70-x)+ x + (54-x) = 93$, it follows that $x = 31$. There are therefore $70 - 31 = 39$ students who take only a math class and not a foreign language class.</p><div><img src=\"/images/2019_11_0.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/amc8_2019_11.jpg",
+        "local": "/images/2019_11_0.jpg",
+        "filename": "2019_11_0.jpg"
+      }
+    ],
+    "options": [
+      "$16$",
+      "$23$",
+      "$31$",
+      "$39$",
+      "$70$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "sets_logic",
+      "tag_name": "Sets & Logic"
+    }
+  ]
+}

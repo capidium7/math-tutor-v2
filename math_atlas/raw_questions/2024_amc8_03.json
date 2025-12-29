@@ -1,0 +1,19 @@
+{
+  "id": "2024_amc8_03",
+  "year": 2024,
+  "number": 3,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2024 AMC8 Problem 3</h1>\n<p><strong>Problem:</strong><br/>\nFour squares of side length <span><span><math><mrow><mn>4</mn><mo>,</mo><mn>7</mn><mo>,</mo><mn>9</mn></mrow>4, 7, 9</math></span></span> and <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span> units are arranged in increasing size order so that their left edges and bottom edges align. The squares alternate in color, as shown in the figure. What is the area of the visible colored region in square units?</p>\n<div><img src=\"/images/2024_03_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>42</mn></mrow>42</math></span></span><br/><br/>\nB. <span><span><math><mrow><mn>45</mn></mrow>45</math></span></span><br/><br/>\nC. <span><span><math><mrow><mn>49</mn></mrow>49</math></span></span><br/><br/>\nD. <span><span><math><mrow><mn>50</mn></mrow>50</math></span></span><br/><br/>\nE. <span><span><math><mrow><mn>52</mn></mrow>52</math></span></span><br/></p>\n<p><strong>Solution:</strong></p>\n<div><img src=\"/images/2024_03_1.jpg\"/></div>\n<p>The visible colored region includes the area of the square with side length <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span> subtracted by the area of the square with side length <span><span><math><mrow><mn>9</mn></mrow>9</math></span></span> plus the area of the square with side length <span><span><math><mrow><mn>7</mn></mrow>7</math></span></span> minus the area of the square with side length <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span>. Hence, we get</p>\n<p><span><span><span><math><mrow><mn>100</mn><mo>\u2212</mo><mn>81</mn><mo>+</mo><mn>49</mn><mo>\u2212</mo><mn>16</mn><mo>=</mo><mn>52.</mn></mrow>100 - 81 + 49 - 16 = 52.\n</math></span></span></span></p><p>Thus, <span><span><math><mrow><mi>E</mi></mrow>E</math></span></span> is the correct answer.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>E</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{E}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2024/problem-3",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_que_3.jpg",
+      "local": "/images/2024_03_0.jpg",
+      "filename": "2024_03_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_sol_3.jpg",
+      "local": "/images/2024_03_1.jpg",
+      "filename": "2024_03_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "2023_amc8_09",
+  "year": 2023,
+  "number": 9,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2023 AMC8 Problem 9</h1>\n<p><strong>Problem:</strong><br/>\nMalaika is skiing on a mountain. The graph below shows her elevation, in meters, above the base of the mountain as she skis along a trail. In total, how many seconds does she spend at an elevation between <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> and <span><span><math><mrow><mn>7</mn></mrow>7</math></span></span> meters?</p>\n<div><img src=\"/images/2023_09_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span><br/><br/>\nB. <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span><br/><br/>\nC. <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span><br/><br/>\nD. <span><span><math><mrow><mn>12</mn></mrow>12</math></span></span><br/><br/>\nE. <span><span><math><mrow><mn>14</mn></mrow>14</math></span></span><br/></p>\n<p><strong>Solution:</strong></p>\n<p>Draw horizontal lines corresponding to the elevations of <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> meters and <span><span><math><mrow><mn>7</mn></mrow>7</math></span></span> meters.</p>\n<div><img src=\"/images/2023_09_1.jpg\"/></div><div>\n</div><p>The lines show that Malaika\u2019s elevation was between <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> meters and <span><span><math><mrow><mn>7</mn></mrow>7</math></span></span> meters over the follow- ing time intervals.</p>\n<div><img src=\"/images/2023_09_2.jpg\"/></div><div>\n</div><p>Therefore Malaika spent <span><span><math><mrow><mn>2</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>8</mn></mrow>2 + 4 + 2 = 8</math></span></span> seconds between the elevations of <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> and <span><span><math><mrow><mn>7</mn></mrow>7</math></span></span> meters.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>B</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{B}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2023/problem-9",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2023_que_9.jpg",
+      "local": "/images/2023_09_0.jpg",
+      "filename": "2023_09_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2023_9_1.jpg",
+      "local": "/images/2023_09_1.jpg",
+      "filename": "2023_09_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2023_9_2.jpg",
+      "local": "/images/2023_09_2.jpg",
+      "filename": "2023_09_2.jpg"
+    }
+  ]
+}

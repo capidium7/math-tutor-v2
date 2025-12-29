@@ -1,0 +1,14 @@
+{
+  "id": "2007_amc8_01",
+  "year": 2007,
+  "number": 1,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2007 AMC8 Problem 1</h1>\n<p><strong>Problem:</strong><br/>\nTheresa's parents have agreed to buy her tickets to see her favorite band if she spends an average of <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span> hours per week helping around the house for <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> weeks. For the first <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> weeks she helps around the house for <span><span><math><mrow><mn>8</mn><mo>,</mo><mn>11</mn><mo>,</mo><mn>7</mn><mo>,</mo><mn>12</mn></mrow>8,11,7,12</math></span></span> and <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span> hours. How many hours must she work during the final week to earn the tickets?</p>\n<div><img src=\"/images/2007_01_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>9</mn></mrow>9</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>11</mn></mrow>11</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>12</mn></mrow>12</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>13</mn></mrow>13</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The first <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> weeks Theresa works a total of <span><span><math><mrow><mn>8</mn><mo>+</mo><mn>11</mn><mo>+</mo><mn>7</mn><mo>+</mo><mn>12</mn><mo>+</mo><mn>10</mn><mo>=</mo><mn>48</mn></mrow>8+11+7+12+10=48</math></span></span> hours. She has promised to work <span><span><math><mrow><mn>6</mn><mo>\u00d7</mo><mn>10</mn><mo>=</mo><mn>60</mn></mrow>6 \\times 10=60</math></span></span> hours. She must work <span><span><math><mrow><mn>60</mn><mo>\u2212</mo><mn>48</mn><mo>=</mo><mn>12</mn></mrow>60-48=12</math></span></span> hours during the final week.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>D</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{D}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2007/problem-1",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-164(1).jpg",
+      "local": "/images/2007_01_0.jpg",
+      "filename": "2007_01_0.jpg"
+    }
+  ]
+}

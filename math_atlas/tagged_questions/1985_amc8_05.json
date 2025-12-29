@@ -1,0 +1,43 @@
+{
+  "id": "1985_amc8_05",
+  "metadata": {
+    "year": 1985,
+    "number": 5,
+    "url": "https://wiki.randommath.com/amc8/1985/problem-5"
+  },
+  "content": {
+    "question_html": "<p>The bar graph shows the grades in a mathematics class for the last grading period. If $\\text{A, B, C}$ and $\\text{D}$ are satisfactory grades, what fraction of the grades shown in the graph are satisfactory?</p>\n<div><img src=\"/images/1985_05_0.jpg\"/></div>",
+    "solutions": [
+      "<p>By reading the graph, there are $5 \\text{ A's}, 4 \\text{ B's}, 3 \\text{ C's}, 3 \\text{ D's}$, and $5 \\text{ F's}$. Thus the fraction of satisfactory grades is $\\frac{5+4+3+3}{20} = \\frac{15}{20} = \\frac{3}{4}$.</p>",
+      "<p>By reading the graph, $\\frac{5}{20}=\\frac{1}{4}$ of the grades are not satisfactory so $1-\\frac{1}{4}=\\frac{3}{4}$ of the grades are satisfactory.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-002(1).jpg",
+        "local": "/images/1985_05_0.jpg",
+        "filename": "1985_05_0.jpg"
+      }
+    ],
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{4}{5}$",
+      "$\\frac{9}{10}$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

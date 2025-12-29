@@ -1,0 +1,19 @@
+{
+  "id": "1997_amc8_17",
+  "year": 1997,
+  "number": 17,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1997 AMC8 Problem 17</h1>\n<p><strong>Problem:</strong><br/>\nA cube has eight vertices (corners) and twelve edges. A segment, such as <span><span><math><mrow><mi>x</mi></mrow>\\mathrm{x}</math></span></span>, which joins two vertices not joined by an edge is called a diagonal. Segment y is also a diagonal. How many diagonals does a cube have?</p>\n<div><img src=\"/images/1997_17_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>12</mn></mrow>12</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>14</mn></mrow>14</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>16</mn></mrow>16</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>There are two diagonals, such as <span><span><math><mrow><mi>x</mi></mrow>x</math></span></span>, in each of the six faces for a total of twelve face diagonals. There are also four space diagonals, such as <span><span><math><mrow><mi>y</mi></mrow>y</math></span></span>, which are within the cube. This makes a total of <span><span><math><mrow><mn>16</mn></mrow>16</math></span></span>.</p>\n<div><img src=\"/images/1997_17_1.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>E</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{E}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1997/problem-17",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-084.jpg",
+      "local": "/images/1997_17_0.jpg",
+      "filename": "1997_17_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-088.jpg",
+      "local": "/images/1997_17_1.jpg",
+      "filename": "1997_17_1.jpg"
+    }
+  ]
+}

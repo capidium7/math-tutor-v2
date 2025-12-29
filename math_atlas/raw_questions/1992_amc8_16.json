@@ -1,0 +1,39 @@
+{
+  "id": "1992_amc8_16",
+  "year": 1992,
+  "number": 16,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1992 AMC8 Problem 16</h1>\n<p><strong>Problem:</strong><br/>\nWhich cylinder has twice the volume of the cylinder shown below?</p>\n<div><img src=\"/images/1992_16_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A.  <img src=\"/images/1992_16_1.jpg\"/></p>\n<p>B. <img src=\"/images/1992_16_2.jpg\"/></p>\n<p>C. <img src=\"/images/1992_16_3.jpg\"/></p>\n<p>D. <img src=\"/images/1992_16_4.jpg\"/></p>\n<p>E. None of the above<br/></p>\n<p><strong>Solution:</strong></p>\n<p>Cylinder <span><span><math><mrow><mo>(</mo><mi>B</mi><mo>)</mo></mrow>(B)</math></span></span> can be obtained by stacking one copy of the given cylinder on top of another. The formula for the volume of a cylinder with radius <span><span><math><mrow><mi>r</mi></mrow>r</math></span></span> and height <span><span><math><mrow><mi>h</mi></mrow>h</math></span></span> is <span><span><math><mrow><mi>V</mi><mo>=</mo><mi>\u03c0</mi><msup><mi>r</mi><mn>2</mn></msup><mi>h</mi></mrow>V=\\pi r^{2} h</math></span></span>. Use this to show that none of the other cylinders has twice the volume of the given cylinder:</p>\n<p><span><span><span><math><mrow><menclose><mtable><mtr><mtd><mstyle><mtext>Cylinder</mtext></mstyle></mtd><mtd><mstyle><mtext>Volume</mtext></mstyle></mtd></mtr><mtr><mtd><mstyle><mtext>Given:</mtext></mstyle></mtd><mtd><mstyle><mrow><mi>\u03c0</mi><mo>\u00d7</mo><mn>1</mn><msup><mn>0</mn><mn>2</mn></msup><mo>\u00d7</mo><mn>5</mn><mo>=</mo><mn>500</mn><mi>\u03c0</mi></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle><mtext>(A):</mtext></mstyle></mtd><mtd><mstyle><mrow><mi>\u03c0</mi><mo>\u00d7</mo><mn>2</mn><msup><mn>0</mn><mn>2</mn></msup><mo>\u00d7</mo><mn>5</mn><mo>=</mo><mn>2000</mn><mi>\u03c0</mi></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle><mtext>(C):</mtext></mstyle></mtd><mtd><mstyle><mrow><mi>\u03c0</mi><mo>\u00d7</mo><msup><mn>5</mn><mn>2</mn></msup><mo>\u00d7</mo><mn>20</mn><mo>=</mo><mn>500</mn><mi>\u03c0</mi></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle><mtext>(D):</mtext></mstyle></mtd><mtd><mstyle><mrow><mi>\u03c0</mi><mo>\u00d7</mo><mn>2</mn><msup><mn>0</mn><mn>2</mn></msup><mo>\u00d7</mo><mn>10</mn><mo>=</mo><mn>4000</mn><mi>\u03c0</mi></mrow></mstyle></mtd></mtr></mtable></menclose></mrow>\\begin{array}{|c|c|}\n\\hline\n\\text{Cylinder} &amp; \\text{Volume} \\\\\n\\hline\n\\text{Given:} &amp; \\pi \\times 10^2 \\times 5 = 500 \\pi \\\\\n\\text{(A):} &amp; \\pi \\times 20^2 \\times 5 = 2000 \\pi \\\\\n\\text{(C):} &amp; \\pi \\times 5^2 \\times 20 = 500 \\pi \\\\\n\\text{(D):} &amp; \\pi \\times 20^2 \\times 10 = 4000 \\pi \\\\\n\\hline\n\\end{array}\n</math></span></span></span></p><div><img src=\"/images/1992_16_5.jpg\"/></div>\n<p>Note. If the radius remains the same and the height is doubled, then the volume will double, as in <span><span><math><mrow><mo>(</mo><mi>B</mi><mo>)</mo></mrow>(B)</math></span></span>. Doubling the radius while the height remains the same will multiply the volume by <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span>, as in <span><span><math><mrow><mo>(</mo><mi>A</mi><mo>)</mo></mrow>(A)</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>B</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{B}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1992/problem-16",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/1992_amc8_16q.jpg",
+      "local": "/images/1992_16_0.jpg",
+      "filename": "1992_16_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/1992_amc8_16a.jpg",
+      "local": "/images/1992_16_1.jpg",
+      "filename": "1992_16_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/1992_amc8_16b.jpg",
+      "local": "/images/1992_16_2.jpg",
+      "filename": "1992_16_2.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/1992_amc8_16c.jpg",
+      "local": "/images/1992_16_3.jpg",
+      "filename": "1992_16_3.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/1992_amc8_16d.jpg",
+      "local": "/images/1992_16_4.jpg",
+      "filename": "1992_16_4.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-048.jpg",
+      "local": "/images/1992_16_5.jpg",
+      "filename": "1992_16_5.jpg"
+    }
+  ]
+}

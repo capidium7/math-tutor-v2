@@ -1,0 +1,14 @@
+{
+  "id": "1990_amc8_03",
+  "year": 1990,
+  "number": 3,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1990 AMC8 Problem 3</h1>\n<p><strong>Problem:</strong><br/>\nWhat fraction of the square is shaded?</p>\n<div><img src=\"/images/1990_03_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>3</mn></mfrac></mstyle></mrow>\\dfrac{1}{3}</math></span></span> <br/></p>\n<p>B. <span><span><math><mrow><mstyle><mfrac><mn>2</mn><mn>5</mn></mfrac></mstyle></mrow>\\dfrac{2}{5}</math></span></span> <br/></p>\n<p>C. <span><span><math><mrow><mstyle><mfrac><mn>5</mn><mn>12</mn></mfrac></mstyle></mrow>\\dfrac{5}{12}</math></span></span> <br/></p>\n<p>D. <span><span><math><mrow><mstyle><mfrac><mn>3</mn><mn>7</mn></mfrac></mstyle></mrow>\\dfrac{3}{7}</math></span></span> <br/></p>\n<p>E. <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></mrow>\\dfrac{1}{2}</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Each shaded piece above or below the diagonal is matched by an identical unshaded piece meaning <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></mrow>\\dfrac{1}{2}</math></span></span> of the total area is shaded.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>E</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{E}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1990/problem-3",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-032(1).jpg",
+      "local": "/images/1990_03_0.jpg",
+      "filename": "1990_03_0.jpg"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2023_amc8_22",
+  "metadata": {
+    "year": 2023,
+    "number": 22,
+    "url": "https://wiki.randommath.com/amc8/2023/problem-22"
+  },
+  "content": {
+    "question_html": "<p>In a sequence of positive integers, each term after the second is the product of the previous two terms. The sixth term in the sequence is $4000$. What is the first term?</p>",
+    "solutions": [
+      "<p>Denote the first term of the sequence by $a$ and the second term by $b$. Then the first six terms are</p><p>$$a, b, ab, ab^2, a^2b^3, a^3b^5.$$</p><p>The sixth term is $a^3b^5 = 4000 = 5^3 2^5$. It follows that $b=2$ and the first term of the sequence is $a=5$. The first six terms of the sequence are $5, 2, 10, 20, 200$ and $4000$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "1",
+      "2",
+      "4",
+      "5",
+      "10"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "primes_factors",
+      "tag_name": "Primes & Factors"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "2012_amc8_22",
+  "metadata": {
+    "year": 2012,
+    "number": 22,
+    "url": "https://wiki.randommath.com/amc8/2012/problem-22"
+  },
+  "content": {
+    "question_html": "<p>Let $R$ be a set of nine distinct integers. Six of the elements of the set are $2, 3, 4, 6, 9$, and $14$. What is the number of possible values of the median of $R$?</p>",
+    "solutions": [
+      "<p>If nine distinct integers are written in increasing order, the median, which is the middle number, would be in the fifth place. If all of the remaining integers are greater than $9$, then the median is $9$. If all of the remaining integers are less than $3$, then the median is $3$. All the integers from $3$ to $9$ are possible medians, as shown in the following table.</p><p>$$ \\begin{array}{|c|c|} \\hline \\text{Include in } R &amp; \\text{Median of } R \\\\ \\hline {-1,\\,0,\\,1} &amp; 3 \\\\ \\hline {0,\\,1,\\,5} &amp; 4 \\\\ \\hline {1,\\,5,\\,7} &amp; 5 \\\\ \\hline {5,\\,7,\\,8} &amp; 6 \\\\ \\hline {7,\\,8,\\,10} &amp; 7 \\\\ \\hline {8,\\,10,\\,11} &amp; 8 \\\\ \\hline {10,\\,11,\\,12} &amp; 9 \\\\ \\hline \\end{array} $$</p><p>So, $3, 4, 5, 6, 7, 8$, and $9$ are the possible medians, and their count is $7$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$4$",
+      "$5$",
+      "$6$",
+      "$7$",
+      "$8$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "sets_logic",
+      "tag_name": "Sets & Logic"
+    }
+  ]
+}

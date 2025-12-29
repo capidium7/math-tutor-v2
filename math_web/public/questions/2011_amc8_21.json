@@ -1,0 +1,41 @@
+{
+  "id": "2011_amc8_21",
+  "metadata": {
+    "year": 2011,
+    "number": 21,
+    "url": "https://wiki.randommath.com/amc8/2011/problem-21"
+  },
+  "content": {
+    "question_html": "<p>Students guess that Norb's age is $24, 28, 30, 32, 36, 38, 41, 44, 47$, and $49$. Norb says, \"At least half of you guessed too low, two of you are off by one and my age is a prime number.\" How old is Norb?</p>",
+    "solutions": [
+      "<p>Because half are too low, Norb is at least $37$. Because two are off by one, he must be between $36$ and $38$ or between $47$ and $49$. Because $37$ is prime and $48$ is not, Norb is $37$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$29$",
+      "$31$",
+      "$37$",
+      "$43$",
+      "$48$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "primes_factors",
+      "tag_name": "Primes & Factors"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "sets_logic",
+      "tag_name": "Sets & Logic"
+    }
+  ]
+}

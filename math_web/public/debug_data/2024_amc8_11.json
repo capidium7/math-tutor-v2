@@ -1,0 +1,27 @@
+{
+  "id": "2024_amc8_11",
+  "metadata": {
+    "year": 2024,
+    "number": 11,
+    "url": "https://wiki.randommath.com/amc8/2024/problem-11"
+  },
+  "question_html": "<p>The coordinates of $\\triangle ABC$ are $A(5, 7)$, $B(11, 7)$, and $C(3, y)$, with $y &gt; 7$. The area of $\\triangle ABC$ is 12. What is the value of $y$?</p><div><img src=\"/images/2024_11_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Consider the base of the triangle to be $\\overline{AB}$ which has length $11 - 5 = 6$. Given that the area of the triangle is $12$, its height must be of length $\\frac{2 \\times (12)}{6} = 4$. Since $y &gt; 7$, then $y$ must be $7 + 4 = 11$.</p><p>Thus, $D$ is the correct answer.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_que_11.jpg",
+      "local": "/images/2024_11_0.jpg",
+      "filename": "2024_11_0.jpg"
+    }
+  ],
+  "options": [
+    "$8$",
+    "$9$",
+    "$10$",
+    "$11$",
+    "$12$"
+  ],
+  "correct_answer": "D"
+}

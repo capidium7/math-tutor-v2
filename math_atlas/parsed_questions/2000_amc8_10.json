@@ -1,0 +1,21 @@
+{
+  "id": "2000_amc8_10",
+  "metadata": {
+    "year": 2000,
+    "number": 10,
+    "url": "https://wiki.randommath.com/amc8/2000/problem-10"
+  },
+  "question_html": "<p><strong>Problem:</strong><br/>Ara and Shea were once the same height. Since then Shea has grown $20\\%$ while Ara has grown half as many inches as Shea. Shea is now $60$ inches tall. How tall, in inches, is Ara now?</p>",
+  "solutions": [
+    "<p>Shea is $60$ inches tall. This is $1.2$ times the common starting height, so the starting height was $\\frac{60}{1.2}=50$ inches. Shea has grown $60-50=10$ inches. Therefore, Ara grew $5$ inches and is now $55$ inches tall.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$48$",
+    "$51$",
+    "$52$",
+    "$54$",
+    "$55$"
+  ],
+  "correct_answer": "E"
+}

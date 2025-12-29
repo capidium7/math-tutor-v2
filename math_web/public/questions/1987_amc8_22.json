@@ -1,0 +1,52 @@
+{
+  "id": "1987_amc8_22",
+  "metadata": {
+    "year": 1987,
+    "number": 22,
+    "url": "https://wiki.randommath.com/amc8/1987/problem-22"
+  },
+  "content": {
+    "question_html": "<p>$ABCD$ is a rectangle, $D$ is the center of the circle, and $B$ is on the circle. If $AD=4$ and $CD=3$, then the area of the shaded region is between</p><div><img src=\"/images/1987_22_0.jpg\"/></div>",
+    "solutions": [
+      "<p>By the Pythagorean Theorem, $AC=5$. Since $AC=BD$, the radius of the circle is $5$. The area of the shaded region, then, is $\\frac{1}{4} \\cdot \\pi \\cdot 5^{2}-3 \\cdot 4$ (a quarter circle with a rectangle deleted) $=\\frac{25 \\pi}{4}-12$. This quantity is clearly greater than $\\frac{76}{4}-12=7$ and less than $\\frac{25\\left(3 \\frac{1}{5}\\right)}{4}-12=8$ since $3&lt;\\pi&lt;3 \\frac{1}{5}$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/1987_amc8_22.jpg",
+        "local": "/images/1987_22_0.jpg",
+        "filename": "1987_22_0.jpg"
+      }
+    ],
+    "options": [
+      "$4$ and $5$",
+      "$5$ and $6$",
+      "$6$ and $7$",
+      "$7$ and $8$",
+      "$8$ and $9$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "circles",
+      "tag_name": "Circles"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

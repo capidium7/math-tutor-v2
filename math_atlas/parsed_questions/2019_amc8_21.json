@@ -1,0 +1,27 @@
+{
+  "id": "2019_amc8_21",
+  "metadata": {
+    "year": 2019,
+    "number": 21,
+    "url": "https://wiki.randommath.com/amc8/2019/problem-21"
+  },
+  "question_html": "<p>What is the area of the triangle formed by the lines</p><p>$y=5, \\quad y=1+x, \\quad \\text{and} \\quad y=1-x?$</p>",
+  "solutions": [
+    "<p>These three lines enclose a triangle whose vertices are $(0, 1), (4,5), \\text{ and } (-4,5)$. The base of this triangle on the line $y=5$ has length $8$, and its altitude on the $y\\text{-axis}$ has length $4$. Thus the area of the triangle is $\\frac{1}{2}\\cdot8\\cdot4 = 16$.</p><div><img src=\"/images/2019_21_0.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2019_21.jpg",
+      "local": "/images/2019_21_0.jpg",
+      "filename": "2019_21_0.jpg"
+    }
+  ],
+  "options": [
+    "$4$",
+    "$8$",
+    "$10$",
+    "$12$",
+    "$16$"
+  ],
+  "correct_answer": "E"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2002_amc8_25",
+  "metadata": {
+    "year": 2002,
+    "number": 25,
+    "url": "https://wiki.randommath.com/amc8/2002/problem-25"
+  },
+  "question_html": "<p>Loki, Moe, Nick and Ott are good friends. Ott had no money, but the others did. Moe gave Ott one-fifth of his money, Loki gave Ott one-fourth of his money and Nick gave Ott one-third of his money. Each gave Ott the same amount of money. What fractional part of the group's money does Ott now have?</p>",
+  "solutions": [
+    "<p>Only the fraction of each friend's money is important, so we can assume any convenient amount is given to Ott. Suppose that each friend gave Ott <span>$</span>1. If this is so, then Moe had <span>$</span>5 orignally and now has <span>$</span>4, Loki had <span>$</span>4 and now has <span>$</span>3, and Nick had <span>$</span>3, and now has <span>$</span>2. The four friends now have $4+3+2+3=12$, so Ott has $\\frac{3}{12}=\\frac{1}{4}$ of the group's money. This same reasoning applies to any amount of money.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$\\frac{1}{10}$",
+    "$\\frac{1}{4}$",
+    "$\\frac{1}{3}$",
+    "$\\frac{2}{5}$",
+    "$\\frac{1}{2}$"
+  ],
+  "correct_answer": "B"
+}

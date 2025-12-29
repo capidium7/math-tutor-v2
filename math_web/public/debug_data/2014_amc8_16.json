@@ -1,0 +1,27 @@
+{
+  "id": "2014_amc8_16",
+  "metadata": {
+    "year": 2014,
+    "number": 16,
+    "url": "https://wiki.randommath.com/amc8/2014/problem-16"
+  },
+  "question_html": "<p>The \"Middle School Eight\" basketball conference has $8$ teams. Every season, each team plays every other conference team twice (home and away), and each team also plays $4$ games against non-conference opponents. What is the total number of games in a season involving \"Middle School Eight\" teams?</p>\n<div><img src=\"/images/2014_16_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Each team plays $4$ non-conference games for a total of $32$ games against non-conference opponents. Each team plays $7$ conference games at home for a total of $56$ games within the conference. The total number of games is $32+56=88$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-229.jpg",
+      "local": "/images/2014_16_0.jpg",
+      "filename": "2014_16_0.jpg"
+    }
+  ],
+  "options": [
+    "$60$",
+    "$88$",
+    "$96$",
+    "$144$",
+    "$160$"
+  ],
+  "correct_answer": "B"
+}

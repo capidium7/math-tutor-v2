@@ -1,0 +1,21 @@
+{
+  "id": "1999_amc8_01",
+  "metadata": {
+    "year": 1999,
+    "number": 1,
+    "url": "https://wiki.randommath.com/amc8/1999/problem-1"
+  },
+  "question_html": "<p>$(6 \\ ? \\ 3) + 4 - (2 - 1) = 5$. To make this statement true, the question mark between the $6$ and the $3$ should be replaced by</p>",
+  "solutions": [
+    "<p>$$\\begin{aligned}\n    &amp; (6 \\, ? \\, 3) + 4 - (2 - 1) = 5 &amp; \\\\\n    &amp; (6 \\, ? \\, 3) + 4 - 1 = 5 &amp; \\text{(subtract: } 2 - 1 = 1\\text{)} \\\\\n    &amp; (6 \\, ? \\, 3) + 3 = 5 &amp; \\text{(subtract: } 4 - 1 = 3\\text{)} \\\\\n    &amp; (6 \\, ? \\, 3) = 2 &amp; \\text{(subtract 3 from both sides)} \\\\\n    &amp; (6 \\div 3) = 2 &amp;\n\\end{aligned}$$</p><p>The other operations produce the following result:</p><p>$$\\begin{aligned}\n    &amp; (6 + 3) + 4 - (2 - 1) = 9 + 4 - 1 = 12 &amp; \\\\\n    &amp; (6 - 3) + 4 - (2 - 1) = 3 + 4 - 1 = 6 &amp; \\\\\n    &amp; (6 \\times 3) + 4 - (2 - 1) = 18 + 4 - 1 = 21 &amp;\n\\end{aligned}$$</p>"
+  ],
+  "images": [],
+  "options": [
+    "$\\div$",
+    "$\\times$",
+    "$+$",
+    "$-$",
+    "None of these"
+  ],
+  "correct_answer": "A"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "2015_amc8_10",
+  "metadata": {
+    "year": 2015,
+    "number": 10,
+    "url": "https://wiki.randommath.com/amc8/2015/problem-10"
+  },
+  "content": {
+    "question_html": "<p>How many integers between $1000$ and $9999$ have four distinct digits?</p>",
+    "solutions": [
+      "<p>The thousands position can be filled by the digits $1$ through $9$ ($0$ is excluded). Without repetition, the hundreds position can be filled with any of the remaining $9$ digits (including $0$). Similarly without repetition, the tens position and ones position can be filled with the remaining $8$ and $7$ digits, respectively. Thus there are $9 \\cdot 9 \\cdot 8 \\cdot 7 = 4536$ integers between $1000$ and $9999$ that have distinct digits.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$3024$",
+      "$4536$",
+      "$5040$",
+      "$6480$",
+      "$6561$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "combinatorics",
+      "tag_name": "Combinatorics"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "digits_place_value",
+      "tag_name": "Digits & Place Value"
+    }
+  ]
+}

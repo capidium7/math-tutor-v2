@@ -1,0 +1,33 @@
+{
+  "id": "2011_amc8_20",
+  "metadata": {
+    "year": 2011,
+    "number": 20,
+    "url": "https://wiki.randommath.com/amc8/2011/problem-20"
+  },
+  "question_html": "<p>Quadrilateral $ABCD$ is a trapezoid, $AD=15, AB=50, BC=20$, and the altitude is $12$. What is the area of the trapezoid?</p><div><img src=\"/images/2011_20_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Let $E$ and $F$ be the feet of the perpendiculars from $A$ and $B$ to $\\overline{DC}$. In right $\\triangle AED$, $DE^2=15^2-12^2=225-144=81$, so $DE=9$. In right $\\triangle BFC, FC^2=20^2-12^2=400-144=256$, so $FC=16$.</p><div><img src=\"/images/2011_20_1.jpg\"/></div><p>Right $\\triangle AED$ has area $\\frac{1}{2} \\cdot 9 \\cdot 12=54$, right $\\triangle BFC$ has area $\\frac{1}{2} \\cdot 16 \\cdot 12=96$, and rectangle $ABFE$ has area $50 \\cdot 12=600$. The trapezoid $ABCD$ has area $54+96+600=750$.</p>",
+    "<p>Begin as in the first solution and note that $DC=DE+EF+FC=9+50+16=$ 75. Then the area of trapezoid is $\\frac{1}{2}(AB+DC) \\cdot AE=\\frac{1}{2}(50+75) \\cdot 12=125 \\cdot 6=750$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-206(1).jpg",
+      "local": "/images/2011_20_0.jpg",
+      "filename": "2011_20_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-190.jpg",
+      "local": "/images/2011_20_1.jpg",
+      "filename": "2011_20_1.jpg"
+    }
+  ],
+  "options": [
+    "$600$",
+    "$650$",
+    "$700$",
+    "$750$",
+    "$800$"
+  ],
+  "correct_answer": "D"
+}

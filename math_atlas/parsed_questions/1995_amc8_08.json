@@ -1,0 +1,23 @@
+{
+  "id": "1995_amc8_08",
+  "metadata": {
+    "year": 1995,
+    "number": 8,
+    "url": "https://wiki.randommath.com/amc8/1995/problem-8"
+  },
+  "question_html": "An American traveling in Italy wishes to exchange American money (dollars) for Italian money (lire). If $3000$ lire $= <span>$</span>1.60$, how many lire will the traveler receive in exchange for <span>$</span>1.00?",
+  "solutions": [
+    "<p>$<span>$</span>1.00 = <span>$</span>1.00 \\times \\frac{3000 \\text{ lire}}{<span>$</span>1.60} = 1875$ lire.</p>",
+    "<p>$\\frac{<span>$</span>1.00}{<span>$</span>1.60} = \\frac{5}{8}$, so $<span>$</span>1.00$ is $\\frac{5}{8}$ of $<span>$</span>1.60$. Thus, the number of lire is $\\frac{5}{8}$ of $3000$ or $1875$ lire.</p>",
+    "<p>Use the proportion $\\frac{3000 \\text{ lire}}{160 \\text{ cents}} = \\frac{x \\text{ lire}}{100 \\text{ cents}}$. Solving for $x$ gives $1875$ lire.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$180$",
+    "$480$",
+    "$1800$",
+    "$1875$",
+    "$4875$"
+  ],
+  "correct_answer": "D"
+}

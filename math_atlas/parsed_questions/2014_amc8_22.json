@@ -1,0 +1,22 @@
+{
+  "id": "2014_amc8_22",
+  "metadata": {
+    "year": 2014,
+    "number": 22,
+    "url": "https://wiki.randommath.com/amc8/2014/problem-22"
+  },
+  "question_html": "<p>A $2$-digit number is such that the product of the digits plus the sum of the digits is equal to the number. What is the units digit of the number?</p>",
+  "solutions": [
+    "<p>Test ten consecutive numbers with unit's digits $0$ through $9$. For $10$ through $19$ we find that adding the product of the digits and the sum of the digits yields the sequence $1,3,5,7,9,11,13,15,17$, and $19$. In this sequence only $19$ meets the desired condition. It is easy to verify that $29,39, \\ldots, 99$ also meet the desired condition.</p>",
+    "<p>With $a$ as the tens digit and $b$ as the units digit, the number is $10a+b$. So $a+b+ab=10a+b, a+ab=10a, ab=9a$ and $b=9$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$1$",
+    "$3$",
+    "$5$",
+    "$7$",
+    "$9$"
+  ],
+  "correct_answer": "E"
+}

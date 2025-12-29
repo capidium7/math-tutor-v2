@@ -1,0 +1,31 @@
+{
+  "id": "2008_amc8_10",
+  "metadata": {
+    "year": 2008,
+    "number": 10,
+    "url": "https://wiki.randommath.com/amc8/2008/problem-10"
+  },
+  "content": {
+    "question_html": "<p>The average age of the $6$ people in Room $A$ is $40$. The average age of the $4$ people in Room $B$ is $25$. If the two groups are combined, what is the average age of all the people?</p>",
+    "solutions": [
+      "<p>The sum of the ages of the $6$ people in Room $A$ is $6 \\times 40 = 240$. The sum of the ages of the $4$ people in Room $B$ is $4 \\times 25 = 100$. The sum of the ages of the $10$ people in the combined group is $100 + 240 = 340$, so the average age of all the people is $\\frac{340}{10} = 34$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$32.5$",
+      "$33$",
+      "$33.5$",
+      "$34$",
+      "$35$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "1988_amc8_19",
+  "metadata": {
+    "year": 1988,
+    "number": 19,
+    "url": "https://wiki.randommath.com/amc8/1988/problem-19"
+  },
+  "question_html": "<p>What is the $100$th number in the arithmetic sequence: $1, 5, 9, 13, 17, 21, 25, \u2026$?</p>",
+  "solutions": [
+    "<p>Adding $3$ to each term in the original arithmetic sequence yields the sequence $4, 8, 12, 16, 20, \u2026$ in which the one-hundredth term is $400$. Subtracting $3$ from each term shows that $397$ is the one-hundredth term of the original sequence.</p>",
+    "<p>We may obtain the $100$th term in the sequence by adding $4$ to the first term $1$ a total of $99$ times. Thus the $100$th term is $1+99(4)=397$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$397$",
+    "$399$",
+    "$401$",
+    "$403$",
+    "$405$"
+  ],
+  "correct_answer": "A"
+}

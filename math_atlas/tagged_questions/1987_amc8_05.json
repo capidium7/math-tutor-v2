@@ -1,0 +1,42 @@
+{
+  "id": "1987_amc8_05",
+  "metadata": {
+    "year": 1987,
+    "number": 5,
+    "url": "https://wiki.randommath.com/amc8/1987/problem-5"
+  },
+  "content": {
+    "question_html": "<p>The area of the rectangular region is</p><div><img src=\"/images/1987_05_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The area is $(.4 \\text{ m})(.22 \\text{ m}) = .088 \\text{ m}^2$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-014.jpg",
+        "local": "/images/1987_05_0.jpg",
+        "filename": "1987_05_0.jpg"
+      }
+    ],
+    "options": [
+      "$0.088 \\text{ m}^2$",
+      "$.62 \\text{ m}^2$",
+      "$.88 \\text{ m}^2$",
+      "$1.24 \\text{ m}^2$",
+      "$4.22 \\text{ m}^2$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

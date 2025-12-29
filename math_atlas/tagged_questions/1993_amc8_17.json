@@ -1,0 +1,47 @@
+{
+  "id": "1993_amc8_17",
+  "metadata": {
+    "year": 1993,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/1993/problem-17"
+  },
+  "content": {
+    "question_html": "<p>Square corners, $5$ units on a side, are removed from a $20$ unit by $30$ unit rectangular sheet of cardboard. The sides are then folded to form an open box. The surface area, in square units, of the interior of the box is</p><div><img src=\"/images/1993_17_0.jpg\"/></div>",
+    "solutions": [
+      "<div><img src=\"/images/1993_17_1.jpg\"/></div><p>The interior (or exterior) has the same surface area as one side of the sheet of cardboard after the corners have been removed. The area of the sheet is $30 \\times 20=600$ and the area of each of the square corners removed is $5 \\times 5=25$, so the answer is $600-(4 \\times 25)=500$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-055(2).jpg",
+        "local": "/images/1993_17_0.jpg",
+        "filename": "1993_17_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-056(2).jpg",
+        "local": "/images/1993_17_1.jpg",
+        "filename": "1993_17_1.jpg"
+      }
+    ],
+    "options": [
+      "$300$",
+      "$500$",
+      "$550$",
+      "$600$",
+      "$1000$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "3d_geometry_spatial",
+      "tag_name": "3D Geometry & Spatial Visualization"
+    }
+  ]
+}

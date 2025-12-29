@@ -1,0 +1,21 @@
+{
+  "id": "1993_amc8_08",
+  "metadata": {
+    "year": 1993,
+    "number": 8,
+    "url": "https://wiki.randommath.com/amc8/1993/problem-8"
+  },
+  "question_html": "<p>To control her blood pressure, Jill's grandmother takes one half of a pill every other day. If one supply of medicine contains $60$ pills, then the supply of medicine will last approximately</p>",
+  "solutions": [
+    "<p>Since she takes one half of a pill every other day, one pill will last $4$ days. Hence $60$ pills will last $60 \\times 4 = 240$ days, or about $8$ months.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$1$ month",
+    "$4$ month",
+    "$6$ month",
+    "$8$ month",
+    "$1$ year"
+  ],
+  "correct_answer": "D"
+}

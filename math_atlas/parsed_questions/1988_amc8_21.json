@@ -1,0 +1,21 @@
+{
+  "id": "1988_amc8_21",
+  "metadata": {
+    "year": 1988,
+    "number": 21,
+    "url": "https://wiki.randommath.com/amc8/1988/problem-21"
+  },
+  "question_html": "<p>A fifth number, $n$, is added to the set of numbers $\\{3,6,9,10\\}$ to make the mean of the set of five numbers equal to its median. The number of possible values for $n$ is</p>",
+  "solutions": [
+    "<p>There are three possible values for the new number, $n$. It is either less than $6$, between $6$ and $9$, or greater than $9$. If the five elements are listed in increasing order, these three possibilities in the table below are: one of the first two, the middle one, and one of the last two. Since the median is the middle number in a set of five elements, there are three values for the median: $6$, $n$, or $9$.</p><p>$$\\begin{array}{|c|c|c|c|c|c|} \\hline n &amp; 3 &amp; 6 &amp; 9 &amp; 10 &amp; 6 \\\\ \\hline 3 &amp; n &amp; 6 &amp; 9 &amp; 10 &amp; 6 \\\\ \\hline 3 &amp; 6 &amp; n &amp; 9 &amp; 10 &amp; n \\\\ \\hline 3 &amp; 6 &amp; 9 &amp; n &amp; 10 &amp; 9 \\\\ \\hline 3 &amp; 6 &amp; 9 &amp; 10 &amp; n &amp; 9 \\\\ \\hline \\end{array}$$</p><p><em>Query:</em> Can you find the values of $n$ and which of the two alternatives occurs in the first and third cases?</p>"
+  ],
+  "images": [],
+  "options": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$4$",
+    "more than $4$"
+  ],
+  "correct_answer": "C"
+}

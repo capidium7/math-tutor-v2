@@ -1,0 +1,32 @@
+{
+  "id": "1997_amc8_17",
+  "metadata": {
+    "year": 1997,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/1997/problem-17"
+  },
+  "question_html": "<p>A cube has eight vertices (corners) and twelve edges. A segment, such as $x$, which joins two vertices not joined by an edge is called a diagonal. Segment y is also a diagonal. How many diagonals does a cube have?</p><div><img src=\"/images/1997_17_0.jpg\"/></div>",
+  "solutions": [
+    "<p>There are two diagonals, such as $x$, in each of the six faces for a total of twelve face diagonals. There are also four space diagonals, such as $y$, which are within the cube. This makes a total of $16$.</p><div><img src=\"/images/1997_17_1.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-084.jpg",
+      "local": "/images/1997_17_0.jpg",
+      "filename": "1997_17_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-088.jpg",
+      "local": "/images/1997_17_1.jpg",
+      "filename": "1997_17_1.jpg"
+    }
+  ],
+  "options": [
+    "$6$",
+    "$8$",
+    "$12$",
+    "$14$",
+    "$16$"
+  ],
+  "correct_answer": "E"
+}

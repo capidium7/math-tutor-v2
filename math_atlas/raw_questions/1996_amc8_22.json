@@ -1,0 +1,19 @@
+{
+  "id": "1996_amc8_22",
+  "year": 1996,
+  "number": 22,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1996 AMC8 Problem 22</h1>\n<p><strong>Problem:</strong><br/>\nThe horizontal and vertical distances between adjacent points equal <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span> unit. The area of triangle <span><span><math><mrow><mi>A</mi><mi>B</mi><mi>C</mi></mrow>A B C</math></span></span> is</p>\n<div><img src=\"/images/1996_22_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>1</mn><mi>/</mi><mn>4</mn></mrow>1 / 4</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>1</mn><mi>/</mi><mn>2</mn></mrow>1 / 2</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>3</mn><mi>/</mi><mn>4</mn></mrow>3 / 4</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>5</mn><mi>/</mi><mn>4</mn></mrow>5 / 4</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>From the total area of <span><span><math><mrow><mn>12</mn></mrow>12</math></span></span>, subtract the areas of the four surrounding polygons whose areas are indicated in the diagram. Thus the area of the remaining triangle <span><span><math><mrow><mi>A</mi><mi>B</mi><mi>C</mi></mrow>A B C</math></span></span> is</p>\n<p><span><span><span><math><mrow><mn>12</mn><mo>\u2212</mo><mn>6</mn><mo>\u2212</mo><mn>3</mn><mo>\u2212</mo><mn>0.5</mn><mo>\u2212</mo><mn>2</mn><mo>=</mo><mn>0.5</mn><mo>=</mo><mn>1</mn><mi>/</mi><mn>2.</mn></mrow>12-6-3-0.5-2=0.5=1/2.\n</math></span></span></span></p><div><img src=\"/images/1996_22_1.jpg\"/></div>\n<p><strong>Note.</strong> Points whose coordinates are integers are called lattice points. According to Pick's Theorem, if there are <span><span><math><mrow><mi>I</mi></mrow>I</math></span></span> lattice points in the interior of a triangle and <span><span><math><mrow><mi>B</mi></mrow>B</math></span></span> lattice points on the boundary, then the area of the triangle is <span><span><math><mrow><mi>I</mi><mo>+</mo><mi>B</mi><mi>/</mi><mn>2</mn><mo>\u2212</mo><mn>1</mn></mrow>I+B / 2-1</math></span></span>. In this problem, <span><span><math><mrow><mi>I</mi><mo>=</mo><mn>0</mn></mrow>I=0</math></span></span> and <span><span><math><mrow><mi>B</mi><mo>=</mo><mn>3</mn></mrow>B=3</math></span></span>. Therefore the area of the triangle is <span><span><math><mrow><mn>0</mn><mo>+</mo><mn>3</mn><mi>/</mi><mn>2</mn><mo>\u2212</mo><mn>1</mn><mo>=</mo><mn>1</mn><mi>/</mi><mn>2</mn></mrow>0+3 / 2-1=1 / 2</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>B</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{B}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1996/problem-22",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-078.jpg",
+      "local": "/images/1996_22_0.jpg",
+      "filename": "1996_22_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-083.jpg",
+      "local": "/images/1996_22_1.jpg",
+      "filename": "1996_22_1.jpg"
+    }
+  ]
+}

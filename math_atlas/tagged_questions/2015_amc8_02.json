@@ -1,0 +1,62 @@
+{
+  "id": "2015_amc8_02",
+  "metadata": {
+    "year": 2015,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/2015/problem-2"
+  },
+  "content": {
+    "question_html": "<p>Point $O$ is the center of the regular octagon $ABCDEFGH$, and $X$ is the midpoint of side $\\overline{AB}$. What fraction of the area of the octagon is shaded?</p><div><img src=\"/images/2015_02_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The octagon can be divided into $8$ congruent triangles, $3$ of which are $\\triangle BOC, \\triangle COD$, and $\\triangle DOE$. The area of $\\triangle XOB$ is half the area of one of these, so the fraction of the area of the octagon that is shaded is $3 \\cdot \\frac{1}{8} + \\frac{1}{2} \\cdot \\frac{1}{8} = \\frac{7}{16}$.</p><div><img src=\"/images/2015_02_1.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-236(1).jpg",
+        "local": "/images/2015_02_0.jpg",
+        "filename": "2015_02_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2015_amc8_2.jpg",
+        "local": "/images/2015_02_1.jpg",
+        "filename": "2015_02_1.jpg"
+      }
+    ],
+    "options": [
+      "$\\frac{11}{32}$",
+      "$\\frac{3}{8}$",
+      "$\\frac{13}{32}$",
+      "$\\frac{7}{16}$",
+      "$\\frac{15}{32}$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "angles_polygons",
+      "tag_name": "Angles & Polygons"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "probability",
+      "tag_name": "Probability"
+    }
+  ]
+}

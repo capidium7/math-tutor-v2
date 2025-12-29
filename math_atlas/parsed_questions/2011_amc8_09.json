@@ -1,0 +1,27 @@
+{
+  "id": "2011_amc8_09",
+  "metadata": {
+    "year": 2011,
+    "number": 9,
+    "url": "https://wiki.randommath.com/amc8/2011/problem-9"
+  },
+  "question_html": "<p>Carmen takes a long bike ride on a hilly highway. The graph indicates the miles traveled during the time of her ride. What is Carmen's average speed for her entire ride in miles per hour?</p>\n<div><img src=\"/images/2011_09_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Carmen covers $35$ miles in $7$ hours, making her average speed $\\frac{35}{7}=5 \\text{ mph}$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2011_amc8_9.jpg",
+      "local": "/images/2011_09_0.jpg",
+      "filename": "2011_09_0.jpg"
+    }
+  ],
+  "options": [
+    "$2$",
+    "$2.5$",
+    "$4$",
+    "$4.5$",
+    "$5$"
+  ],
+  "correct_answer": "E"
+}

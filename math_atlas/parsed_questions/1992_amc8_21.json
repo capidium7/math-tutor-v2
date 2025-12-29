@@ -1,0 +1,27 @@
+{
+  "id": "1992_amc8_21",
+  "metadata": {
+    "year": 1992,
+    "number": 21,
+    "url": "https://wiki.randommath.com/amc8/1992/problem-21"
+  },
+  "question_html": "<p>Northside's Drum and Bugle Corps raised money for a trip. The drummers and bugle players kept separate sales records. According to the double bar graph, in what month did one group's sales exceed the other's by the greatest percent?</p><div><img src=\"/images/1992_21_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Compute the ratios for each month:</p><p>$$\\begin{array}{|c|c|c|c|c|c|} \\hline \\text{Month} &amp; \\text{Drums} &amp; \\text{Bugles} &amp; \\text{Diff.} &amp; \\text{Diff.: Lower} &amp; \\%\\ \\text{exc.} \\\\ \\hline \\text{Jan:} &amp; 7 &amp; 9 &amp; 2 &amp; 2:7 &amp; 29\\% \\\\ \\hline \\text{Feb:} &amp; 5 &amp; 3 &amp; 2 &amp; 2:3 &amp; 67\\% \\\\ \\hline \\text{Mar:} &amp; 9 &amp; 6 &amp; 3 &amp; 3:6 &amp; 50\\% \\\\ \\hline \\text{Apr:} &amp; 9 &amp; 12 &amp; 3 &amp; 3:9 &amp; 33\\% \\\\ \\hline \\text{May:} &amp; 8 &amp; 10 &amp; 2 &amp; 2:8 &amp; 25\\% \\\\ \\hline \\end{array}$$</p><p>Thus the percent is greatest in February.</p><p><em>Note.</em> Students can estimate the required ratio by visually comparing the difference between the columns to the shorter column.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-048(2).jpg",
+      "local": "/images/1992_21_0.jpg",
+      "filename": "1992_21_0.jpg"
+    }
+  ],
+  "options": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+  ],
+  "correct_answer": "B"
+}

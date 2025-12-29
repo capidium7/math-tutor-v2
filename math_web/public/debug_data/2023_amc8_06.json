@@ -1,0 +1,27 @@
+{
+  "id": "2023_amc8_06",
+  "metadata": {
+    "year": 2023,
+    "number": 6,
+    "url": "https://wiki.randommath.com/amc8/2023/problem-6"
+  },
+  "question_html": "<p>The digits $2, 0, 2,$ and $3$ are placed in the expression below, one digit per box. What is the maximum possible value of the expression?</p>\n<div><img src=\"/images/2023_06_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Consider the placement of the digit $0$. If $0$ is inserted into one of the larger boxes, then the resulting product will be $0$. The product will have a greater value if the digit $0$ is used as an exponent, leading to one of these three expressions:</p>\n<p>$$3^0 \\times 2^2 = 1 \\cdot 4 = 4,$$</p>\n<p>$$2^0 \\times 2^3 = 1 \\cdot 8 = 8,$$</p>\n<p>$$2^0 \\times 3^2 = 1 \\cdot 9 = 9.$$</p>\n<p>Therefore the maximum possible value of the given expression is $9$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2023_que_6.jpg",
+      "local": "/images/2023_06_0.jpg",
+      "filename": "2023_06_0.jpg"
+    }
+  ],
+  "options": [
+    "0",
+    "8",
+    "9",
+    "16",
+    "18"
+  ],
+  "correct_answer": "C"
+}

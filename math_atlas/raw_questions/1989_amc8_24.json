@@ -1,0 +1,19 @@
+{
+  "id": "1989_amc8_24",
+  "year": 1989,
+  "number": 24,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1989 AMC8 Problem 24</h1>\n<p><strong>Problem:</strong><br/>\nSuppose a square piece of paper is folded in half vertically. The folded paper is then cut in half along the dashed line. Three rectangles are formed-a large one and two small ones. What is the ratio of the perimeter of one of the small rectangles to the perimeter of the large rectangle?</p>\n<div><img src=\"/images/1989_24_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></mrow>\\dfrac{1}{2}</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mstyle><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></mrow>\\dfrac{2}{3}</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mstyle><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle></mrow>\\dfrac{3}{4}</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mstyle><mfrac><mn>4</mn><mn>5</mn></mfrac></mstyle></mrow>\\dfrac{4}{5}</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mstyle><mfrac><mn>5</mn><mn>6</mn></mfrac></mstyle></mrow>\\dfrac{5}{6}</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<div><img src=\"/images/1989_24_1.jpg\"/></div>\n<p>If we let the side of the original square be <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> units, then the large rectangle and one of the small rectangles formed have the dimensions shown. Therefore the ratio of the perimeters is</p>\n<p><span><span><span><math><mrow><mfrac><mrow><mn>1</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>1</mn></mrow><mrow><mn>2</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>2</mn></mrow></mfrac><mo>=</mo><mfrac><mn>10</mn><mn>12</mn></mfrac><mo>=</mo><mfrac><mn>5</mn><mn>6</mn></mfrac><mi>.</mi></mrow>\\dfrac{1+4+4+1}{2+4+4+2} = \\dfrac{10}{12} = \\dfrac{5}{6}.\n</math></span></span></span></p><p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>E</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{E}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1989/problem-24",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-029.jpg",
+      "local": "/images/1989_24_0.jpg",
+      "filename": "1989_24_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-030.jpg",
+      "local": "/images/1989_24_1.jpg",
+      "filename": "1989_24_1.jpg"
+    }
+  ]
+}

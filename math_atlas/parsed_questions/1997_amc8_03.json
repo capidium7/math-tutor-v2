@@ -1,0 +1,21 @@
+{
+  "id": "1997_amc8_03",
+  "metadata": {
+    "year": 1997,
+    "number": 3,
+    "url": "https://wiki.randommath.com/amc8/1997/problem-3"
+  },
+  "question_html": "<p>Which of the following numbers is the largest?</p>",
+  "solutions": [
+    "<p>Write each decimal to four places:</p><p>$$\\begin{array}{c}\n0.9700 \\\\\n0.9790 \\\\\n0.9709 \\\\\n0.9070 \\\\\n0.9089\n\\end{array}$$</p><p>and $0.9790$ is seen to be the largest.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$0.97$",
+    "$0.979$",
+    "$0.9709$",
+    "$0.907$",
+    "$0.9089$"
+  ],
+  "correct_answer": "B"
+}

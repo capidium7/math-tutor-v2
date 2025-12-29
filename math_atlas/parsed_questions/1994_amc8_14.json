@@ -1,0 +1,24 @@
+{
+  "id": "1994_amc8_14",
+  "metadata": {
+    "year": 1994,
+    "number": 14,
+    "url": "https://wiki.randommath.com/amc8/1994/problem-14"
+  },
+  "question_html": "<p>Two children at a time can play pairball. For $90$ minutes, with only two children playing at one time, five children take turns so that each one plays the same amount of time. The number of minutes each child plays is</p>",
+  "solutions": [
+    "<p>Two children are playing at the same time, so there are $2 \\times 90 = 180$ minutes of playing time. This must be divided equally $5$ ways, so each child gets $180/5 = 36$ minutes.</p>",
+    "<p>If pairball were played by one person at a time, each child would get $1/5$ of $90$, or $18$ minutes of playing time. Since two players are required, each child gets double this, or $36$ minutes.</p>",
+    "<p>There are $10$ ways to pair the children, so each session lasts $90/10 = 9$ minutes. Each child is paired with four other children, so each child will play for $4 \\times 9 = 36$ minutes.</p>\n<p><em>Query.</em> What are the $10$ ways to pair the five children?</p>",
+    "<p>At any given time, $2$ children are playing and $3$ are not, so $2/5$ of the children are playing at any given time. This implies that each child plays $2/5$ of the time. Thus, each child plays $\\frac{2}{5} \\times 90 = 36$ minutes.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$9$",
+    "$10$",
+    "$18$",
+    "$20$",
+    "$36$"
+  ],
+  "correct_answer": "E"
+}

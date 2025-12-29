@@ -1,0 +1,27 @@
+{
+  "id": "1993_amc8_25",
+  "metadata": {
+    "year": 1993,
+    "number": 25,
+    "url": "https://wiki.randommath.com/amc8/1993/problem-25"
+  },
+  "question_html": "A checkerboard consists of one-inch squares. A square card, $1.5$ inches on a side, is placed on the board so that it covers part or all of the area of each of $n$ squares. The maximum possible value of $n$ is",
+  "solutions": [
+    "<p>Using the Pythagorean Theorem, the length of the diagonal of the card is $\\sqrt{(1.5)^{2}+(1.5)^{2}}=\\sqrt{4.5} \\approx 2.1$. This is longer than $2$, the length of two adjacent squares. The figure shows $12$ squares being touched.</p><div><img src=\"/images/1993_25_0.jpg\"/></div><p><em>Query.</em> Is $12$ the maximum number of squares that can be touched?</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-058.jpg",
+      "local": "/images/1993_25_0.jpg",
+      "filename": "1993_25_0.jpg"
+    }
+  ],
+  "options": [
+    "$4$ or $5$",
+    "$6$ or $7$",
+    "$8$ or $9$",
+    "$10$ or $11$",
+    "$12$ or more"
+  ],
+  "correct_answer": "E"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "1994_amc8_11",
+  "metadata": {
+    "year": 1994,
+    "number": 11,
+    "url": "https://wiki.randommath.com/amc8/1994/problem-11"
+  },
+  "content": {
+    "question_html": "<p>Last summer $100$ students attended basketball camp. Of those attending, $52$ were boys and $48$ were girls. Also, $40$ students were from Jones Middle School and $60$ were from Clay Middle School. Twenty o\u00ed the girls were from Jones Middle School. How many of the boys were from Clay Middle School?</p>",
+    "solutions": [
+      "<p>Since the total number of girls was $48$ and there were $20$ girls from Jones, it follows that there were $48-20=28$ girls from Clay. The total number of students from Clay was $60$. Thus, there were $60-28=32$ boys from Clay.</p>",
+      "<p>Complete a table starting with the given information:</p><p>$$ \\begin{array}{lccccccccccc}\n    &amp; \\underline{B} &amp; \\underline{G} &amp; \\underline{\\text{Tot}} &amp; &amp; \\underline{B} &amp; \\underline{G} &amp; \\underline{\\text{Tot}} &amp; &amp; \\underline{\\underline{B}} &amp; \\underline{\\mathbf{G}} &amp; \\underline{\\text{Tot}} \\\\\n    \\text{JMS:} &amp; 20 &amp; 40 &amp; 60 &amp; &amp; \\underline{20} &amp; 40 &amp; 60 &amp; &amp; \\underline{20} &amp; 40 &amp; 60 \\\\\n    \\text{CMS:} &amp; &amp; 60 &amp; 60 &amp; &amp; &amp; 60 &amp; 60 &amp; &amp; \\underline{32} &amp; &amp; 60 \\\\\n    \\text{Total:} &amp; 52 &amp; 48 &amp; 100 &amp; &amp; 52 &amp; 48 &amp; 100 &amp; &amp; 52 &amp; 48 &amp; 100 \\\\\n\\end{array} $$</p><p>There were 32 boys from Clay Middle School.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$20$",
+      "$32$",
+      "$40$",
+      "$48$",
+      "$52$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "sets_logic",
+      "tag_name": "Sets & Logic"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    }
+  ]
+}

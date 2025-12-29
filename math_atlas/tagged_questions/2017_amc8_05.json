@@ -1,0 +1,41 @@
+{
+  "id": "2017_amc8_05",
+  "metadata": {
+    "year": 2017,
+    "number": 5,
+    "url": "https://wiki.randommath.com/amc8/2017/problem-5"
+  },
+  "content": {
+    "question_html": "<p>What is the value of the expression $\\frac{1 \\cdot 2 \\cdot 3 \\cdot 4 \\cdot 5 \\cdot 6 \\cdot 7 \\cdot 8}{1+2+3+4+5+6+7+8}$?</p>",
+    "solutions": [
+      "<p>The sum $1+2+3+\\cdots+8=36$, so the desired quotient is</p><p>$$\\frac{1 \\cdot 2 \\cdot 3 \\cdot 4 \\cdot 5 \\cdot 6 \\cdot 7 \\cdot 8}{36}=4 \\cdot 5 \\cdot 7 \\cdot 8=1120.$$</p>"
+    ],
+    "images": [],
+    "options": [
+      "$1020$",
+      "$1120$",
+      "$1220$",
+      "$2240$",
+      "$3360$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "primes_factors",
+      "tag_name": "Primes & Factors"
+    }
+  ]
+}

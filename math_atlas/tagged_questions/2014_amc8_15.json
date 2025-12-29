@@ -1,0 +1,47 @@
+{
+  "id": "2014_amc8_15",
+  "metadata": {
+    "year": 2014,
+    "number": 15,
+    "url": "https://wiki.randommath.com/amc8/2014/problem-15"
+  },
+  "content": {
+    "question_html": "<p>The circumference of the circle with center $O$ is divided into $12$ equal arcs, marked the letters $A$ through $L$ as seen below. What is the number of degrees in the sum of angles $x$ and $y$</p>\n<div><img src=\"/images/2014_15_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Angle $AOE$ is $\\frac{4}{12}$ of $360^{\\circ}$ or $120^{\\circ}$ degrees, while $\\angle GOI$ is $\\frac{2}{12}$ of $360^{\\circ}$ or $60^{\\circ}$. Both triangles are isosceles, so the equal base angles are $\\frac{60^{\\circ}}{2}$ and $\\frac{120^{\\circ}}{2}$ respectively. The sum of angles $x$ and $y$ then is $(60^{\\circ}+120^{\\circ}) / 2=90^{\\circ}$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-229(1).jpg",
+        "local": "/images/2014_15_0.jpg",
+        "filename": "2014_15_0.jpg"
+      }
+    ],
+    "options": [
+      "$75$",
+      "$80$",
+      "$90$",
+      "$120$",
+      "$150$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "circles",
+      "tag_name": "Circles"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "angles_polygons",
+      "tag_name": "Angles & Polygons"
+    }
+  ]
+}

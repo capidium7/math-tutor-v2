@@ -1,0 +1,21 @@
+{
+  "id": "2023_amc8_03",
+  "metadata": {
+    "year": 2023,
+    "number": 3,
+    "url": "https://wiki.randommath.com/amc8/2023/problem-3"
+  },
+  "question_html": "<p>Wind chill is a measure of how cold people feel when exposed to wind outside. A good estimate for wind chill can be found using this calculation:</p><p>$$(\\text{wind chill}) = (\\text{air temperature}) - 0.7 \\times (\\text{wind speed}),$$</p><p>Where $W$ represents the wind chill, $T$ represents air temperature measured in degrees Fahrenheit ($^\\circ F$), and $S$ represents wind speed measured in miles per hour (mph). Suppose the air temperature is $36^\\circ F$ and the wind speed is $18$ mph. Which of the following is closest to the approximate wind chill?</p>",
+  "solutions": [
+    "<p>Applying the given formula</p><p>$$\\text{wind chill} = (\\text{air temperature}) - 0.7 \\times (\\text{wind speed})$$</p><p>and substituting the temperature of $36^\\circ \\text{F}$ and wind speed of $18$ mph leads to the approximation</p><p>$$\\begin{aligned} \\text{wind chill} &amp;= 36 - 0.7 \\times 18 \\\\ &amp;= 36 - 12.6 \\\\ &amp;= 23.4 \\end{aligned}$$</p><p>which is closest to choice (B) 23.</p>"
+  ],
+  "images": [],
+  "options": [
+    "18",
+    "23",
+    "28",
+    "32",
+    "35"
+  ],
+  "correct_answer": "B"
+}

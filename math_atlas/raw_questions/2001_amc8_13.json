@@ -1,0 +1,14 @@
+{
+  "id": "2001_amc8_13",
+  "year": 2001,
+  "number": 13,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2001 AMC8 Problem 13</h1>\n<p><strong>Problem:</strong><br/>\nOf the <span><span><math><mrow><mn>36</mn></mrow>36</math></span></span> students in Richelle's class, <span><span><math><mrow><mn>12</mn></mrow>12</math></span></span> prefer chocolate pie, <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span> prefer apple, and <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> prefer blueberry. Half of the remaining students prefer cherry pie and half prefer lemon. For Richelle's pie graph showing this data, how many degrees should she use for</p>\n<div><img src=\"/images/2001_13_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>20</mn></mrow>20</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>30</mn></mrow>30</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>50</mn></mrow>50</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>72</mn></mrow>72</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Since <span><span><math><mrow><mn>12</mn><mo>+</mo><mn>8</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>26</mn></mrow>12+8+6=26</math></span></span>, there are <span><span><math><mrow><mn>36</mn><mo>\u2212</mo><mn>26</mn><mo>=</mo><mn>10</mn></mrow>36-26=10</math></span></span> children who prefer cherry or lemon pie. These ten are divided into equal parts of <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> each.</p>\n<p><span><span><span><math><mrow><mfrac><mn>5</mn><mn>36</mn></mfrac><mo>\u00d7</mo><mn>36</mn><msup><mn>0</mn><mo>\u2218</mo></msup><mo>=</mo><mn>5</mn><mo>\u00d7</mo><mn>1</mn><msup><mn>0</mn><mo>\u2218</mo></msup><mo>=</mo><mn>5</mn><msup><mn>0</mn><mo>\u2218</mo></msup><mi>.</mi></mrow>\\dfrac{5}{36} \\times 360^{\\circ}=5 \\times 10^{\\circ}=50^{\\circ}.\n</math></span></span></span></p><p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>D</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{D}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2001/problem-13",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-115(1).jpg",
+      "local": "/images/2001_13_0.jpg",
+      "filename": "2001_13_0.jpg"
+    }
+  ]
+}

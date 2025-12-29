@@ -1,0 +1,52 @@
+{
+  "id": "2012_amc8_23",
+  "metadata": {
+    "year": 2012,
+    "number": 23,
+    "url": "https://wiki.randommath.com/amc8/2012/problem-23"
+  },
+  "content": {
+    "question_html": "<p>An equilateral triangle and a regular hexagon have equal perimeters. If the area of the triangle is $4$, what is the area of the hexagon?</p>",
+    "solutions": [
+      "<p>The equilateral triangle can be divided into $4$ smaller congruent equilateral triangles, each with area of $1$ and side length $s$, as shown. Then the original equilateral triangle has perimeter $6s$. A hexagon with perimeter $6s$ can be divided into $6$ congruent equilateral triangles, each with area of $1$. Therefore the area of the hexagon is $6$.</p><div><img src=\"/images/2012_23_0.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2012_amc8_23.jpg",
+        "local": "/images/2012_23_0.jpg",
+        "filename": "2012_23_0.jpg"
+      }
+    ],
+    "options": [
+      "$4$",
+      "$5$",
+      "$6$",
+      "$4\\sqrt{3}$",
+      "$6\\sqrt{3}$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "angles_polygons",
+      "tag_name": "Angles & Polygons"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    }
+  ]
+}

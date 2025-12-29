@@ -1,0 +1,36 @@
+{
+  "id": "1993_amc8_04",
+  "metadata": {
+    "year": 1993,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/1993/problem-4"
+  },
+  "content": {
+    "question_html": "<p>$1000 \\times 1993 \\times 0.1993 \\times 10 = $</p>",
+    "solutions": [
+      "<p>$$\\begin{aligned}\n    1000 \\times 1993 \\times 0.1993 \\times 10 &amp; = ((1000 \\times 10) \\times 0.1993) \\times 1993 \\\\\n                                            &amp; = (10,000 \\times 0.1993) \\times 1993 \\\\\n                                            &amp; = 1993 \\times 1993 \\\\\n                                            &amp; = (1993)^{2}.\n\\end{aligned}$$</p>"
+    ],
+    "images": [],
+    "options": [
+      "$1.993 \\times 10^{3}$",
+      "$1993.1993$",
+      "$(199.3)^{2}$",
+      "$1,993,001.993$",
+      "$(1993)^{2}$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "1985_amc8_19",
+  "metadata": {
+    "year": 1985,
+    "number": 19,
+    "url": "https://wiki.randommath.com/amc8/1985/problem-19"
+  },
+  "question_html": "<p>If the length and width of a rectangle are each increased by $10\\%$, then the perimeter of the rectangle is increased by</p>",
+  "solutions": [
+    "<p>If $2(\\ell+w)$ is the original perimeter, then the new perimeter is $2(1.1 \\ell+1.1 w)=2.2(\\ell+w)$ which is $10\\%$ more than $2(\\ell+w)$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$1\\%$",
+    "$10\\%$",
+    "$20\\%$",
+    "$21\\%$",
+    "$40\\%$"
+  ],
+  "correct_answer": "B"
+}

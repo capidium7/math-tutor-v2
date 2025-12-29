@@ -1,0 +1,8 @@
+{
+  "id": "1988_amc8_10",
+  "year": 1988,
+  "number": 10,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1988 AMC8 Problem 10</h1>\n<p><strong>Problem:</strong><br/>\nChris' birthday is on a Thursday this year. What day of the week will it be <span><span><math><mrow><mn>60</mn></mrow>60</math></span></span> days after her birthday?</p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. Monday <br/><br/>\nB. Wednesday <br/><br/>\nC. Thursday <br/><br/>\nD. Friday <br/><br/>\nE. Saturday <br/></p>\n<p><strong>Solution:</strong></p>\n<p><span><span><math><mrow><mn>60</mn></mrow>60</math></span></span> days is <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span> weeks and <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> days, so the desired day is four days after a Thursday, that is, a Monday.</p>\n<p><span><span><span><math><mrow><mtext>OR</mtext></mrow>\\textbf{OR}\n</math></span></span></span></p><p><span><span><math><mrow><mn>60</mn></mrow>60</math></span></span> days is <span><span><math><mrow><mn>9</mn></mrow>9</math></span></span> weeks less <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> days, so the desired day is three days before a Thursday, also a Monday.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>A</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{A}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1988/problem-10",
+  "saved_images": []
+}

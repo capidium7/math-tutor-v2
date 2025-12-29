@@ -1,0 +1,21 @@
+{
+  "id": "1990_amc8_04",
+  "metadata": {
+    "year": 1990,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/1990/problem-4"
+  },
+  "question_html": "<p>Which of the following could not be the unit's digit [one's digit] of the square of a whole number?</p>",
+  "solutions": [
+    "<p>The unit's digit of the square of a whole number is determined by the square of its unit's digit. The possible squares of unit digits are:</p><p>$$\\begin{aligned} 0^2 &amp;= 0, \\quad &amp;1^2 &amp;= 1, \\quad &amp;2^2 &amp;= 4, \\quad &amp;3^2 &amp;= 9, \\quad &amp;4^2 &amp;= 16, \\\\ 5^2 &amp;= 25, \\quad &amp;6^2 &amp;= 36, \\quad &amp;7^2 &amp;= 49, \\quad &amp;8^2 &amp;= 64, \\quad &amp;9^2 &amp;= 81 \\end{aligned}$$</p><p>Note that $2,3,7$, or $8$ will never occur as the unit's digit of a square.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$1$",
+    "$4$",
+    "$5$",
+    "$6$",
+    "$8$"
+  ],
+  "correct_answer": "E"
+}

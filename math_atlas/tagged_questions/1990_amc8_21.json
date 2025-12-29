@@ -1,0 +1,36 @@
+{
+  "id": "1990_amc8_21",
+  "metadata": {
+    "year": 1990,
+    "number": 21,
+    "url": "https://wiki.randommath.com/amc8/1990/problem-21"
+  },
+  "content": {
+    "question_html": "<p>A list of $8$ numbers is formed by beginning with two given numbers. Each new number in the list is the product of the two previous numbers. Find the first number if the last three are shown:</p><p>$$?, \\_, \\_, \\_, \\_, 16, 64, 1024$$</p>",
+    "solutions": [
+      "<p>Working backward from $1024$, divide each number [e.g. $1024$] by the preceding number [e.g. $64$] to get the previous number [e.g. $16$] in the list. Thus $64 \\div 16 = 4, 4 \\div 4 = 1$, and so on:</p><p>$$\\frac{1}{4}, 4, 1, 4, 4, 16, 64, 1024.$$</p>"
+    ],
+    "images": [],
+    "options": [
+      "$\\frac{1}{64}$",
+      "$\\frac{1}{4}$",
+      "$1$",
+      "$2$",
+      "$4$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

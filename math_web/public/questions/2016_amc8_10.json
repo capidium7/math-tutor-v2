@@ -1,0 +1,36 @@
+{
+  "id": "2016_amc8_10",
+  "metadata": {
+    "year": 2016,
+    "number": 10,
+    "url": "https://wiki.randommath.com/amc8/2016/problem-10"
+  },
+  "content": {
+    "question_html": "<p>Suppose that $a * b$ means $3a - b$. What is the value of $x$ if</p><p>$2 * (5 * x) = 1?$</p>",
+    "solutions": [
+      "<p>Since $2 * (5 * x) = 1$, it follows that $6 - (5 * x) = 1$, and so $5 * x = 5$. Applying the formula again, $15 - x = 5$, and therefore $x = 10$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$\\frac{1}{10}$",
+      "$2$",
+      "$\\frac{10}{3}$",
+      "$10$",
+      "$14$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

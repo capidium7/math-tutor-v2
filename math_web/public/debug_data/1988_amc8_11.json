@@ -1,0 +1,21 @@
+{
+  "id": "1988_amc8_11",
+  "metadata": {
+    "year": 1988,
+    "number": 11,
+    "url": "https://wiki.randommath.com/amc8/1988/problem-11"
+  },
+  "question_html": "<p>$\\sqrt{164}$ is</p>",
+  "solutions": [
+    "<p>$10^{2}=100, 11^{2}=121, 12^{2}=144, 13^{2}=169$ so $(E)$ is correct.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$42$",
+    "less than $10$",
+    "between $10$ and $11$",
+    "between $11$ and $12$",
+    "between $12$ and $13$"
+  ],
+  "correct_answer": "E"
+}

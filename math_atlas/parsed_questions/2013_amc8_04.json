@@ -1,0 +1,27 @@
+{
+  "id": "2013_amc8_04",
+  "metadata": {
+    "year": 2013,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/2013/problem-4"
+  },
+  "question_html": "<p>Eight friends ate at a restaurant and agreed to share the bill equally. Because Judi forgot her money, each of her seven friends paid an extra <span>$</span>2.50 to cover her portion of the total bill. What was the total bill?</p><div><img src=\"/images/2013_04_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Judi's share of the bill was 7(<span>$</span>2.50) = <span>$</span>17.50, so the total bill was 8(<span>$</span>17.50) = <span>$</span>140.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-217.jpg",
+      "local": "/images/2013_04_0.jpg",
+      "filename": "2013_04_0.jpg"
+    }
+  ],
+  "options": [
+    "<span>$</span>120",
+    "<span>$</span>128",
+    "<span>$</span>140",
+    "<span>$</span>144",
+    "<span>$</span>160"
+  ],
+  "correct_answer": "C"
+}

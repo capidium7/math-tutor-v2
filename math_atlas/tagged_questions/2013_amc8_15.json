@@ -1,0 +1,36 @@
+{
+  "id": "2013_amc8_15",
+  "metadata": {
+    "year": 2013,
+    "number": 15,
+    "url": "https://wiki.randommath.com/amc8/2013/problem-15"
+  },
+  "content": {
+    "question_html": "<p>If $3^p + 3^4 = 90, 2^r + 44 = 76$, and $5^3 + 6^s = 1421$, what is the product of $p, r$, and $s$?</p>",
+    "solutions": [
+      "<p>From the first equation, $3^p + 81 = 90$, so $3^p = 9$, and $p = 2$. From the second equation, $2^r = 32$, so $r = 5$. From the third equation, $6^s + 125 = 1421$, so $6^s = 1296$, and $s = 4$. The product of $p, r$, and $s$ is $2 \\cdot 5 \\cdot 4 = 40$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$27$",
+      "$40$",
+      "$50$",
+      "$70$",
+      "$90$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

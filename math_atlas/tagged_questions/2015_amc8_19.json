@@ -1,0 +1,48 @@
+{
+  "id": "2015_amc8_19",
+  "metadata": {
+    "year": 2015,
+    "number": 19,
+    "url": "https://wiki.randommath.com/amc8/2015/problem-19"
+  },
+  "content": {
+    "question_html": "<p>A triangle with vertices at $A=(1,3), B=(5,1)$, and $C=(4,4)$ is plotted on a $6 \times 5$ grid. What fraction of the grid is covered by the triangle?</p><div><img src=\"/images/2015_19_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The triangle is inscribed in a $4 \times 3$ rectangle with vertices at $(1,1),(1,4),(5,4)$, and $(5,1)$. Three triangular regions are inside the $4 \times 3$ rectangle but outside $\\triangle ABC$. The area of the lower-left triangle is $\\frac{1}{2} \\cdot 4 \\cdot 2=4$ square units. The area of the upper-left triangle is $\\frac{1}{2} \\cdot 1 \\cdot 3=\\frac{3}{2}$ square units. The area of the third triangle is also $\\frac{1}{2} \\cdot 1 \\cdot 3=\\frac{3}{2}$ square units. So the area of $\\triangle ABC$ is $12-4-\\frac{3}{2}-\\frac{3}{2}=5$ square units. The area of the $6 \\times 5$ grid is $30$ square units. Thus, the fraction covered by the triangle is $\\frac{5}{30}=\\frac{1}{6}$.</p><div><img src=\"/images/2015_19_1.jpg\"/></div>",
+      "<p>Pick's Theorem says that the area of a polygonal region whose vertices are at lattice points (points whose coordinates are integers) is given by $A=I+\\frac{1}{2} B-1$ where $I$ is the number of lattice points in the interior of the region and $B$ is the number of lattice points on the boundary. Referring to the figure above, there are $B=4$ lattice points on the boundary of $\\triangle ABC$ at $(1,3),(3,2),(5,1)$, and $(4,4)$. There are $I=4$ points with integer coordinates in the interior of $\\triangle ABC$ at $(2,3)$, $(3,3),(4,2)$, and $(4,3)$. Then the area of $\\triangle ABC$ is $I+\\frac{1}{2} B-1=4+2-1=5$ square units. As before, the fraction of the rectangle covered by the triangle is $\\frac{5}{30}=\\frac{1}{6}$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-240.jpg",
+        "local": "/images/2015_19_0.jpg",
+        "filename": "2015_19_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-203.jpg",
+        "local": "/images/2015_19_1.jpg",
+        "filename": "2015_19_1.jpg"
+      }
+    ],
+    "options": [
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{2}$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "coordinate_geometry",
+      "tag_name": "Coordinate Geometry"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    }
+  ]
+}

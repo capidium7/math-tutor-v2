@@ -1,0 +1,53 @@
+{
+  "id": "2008_amc8_20",
+  "metadata": {
+    "year": 2008,
+    "number": 20,
+    "url": "https://wiki.randommath.com/amc8/2008/problem-20"
+  },
+  "content": {
+    "question_html": "<p>The students in Mr. Neatkin's class took a penmanship test. Two-thirds of the boys and $\\frac{3}{4}$ of the girls passed the test, and an equal number of boys and girls passed the test. What is the minimum possible number of students in the class?</p>",
+    "solutions": [
+      "<p>Because $\\frac{2}{3}$ of the boys passed, the number of boys in the class is a multiple of $3$. Because $\\frac{3}{4}$ of the girls passed, the number of girls in the class is a multiple of $4$. Set up a chart and compare the number of boys who passed with the number of girls who passed to find when they are equal.</p><p>$$ \\begin{array}{|c|c|} \\hline \\text{Total boys} &amp; \\text{Boys passed} \\\\ \\hline 3 &amp; 2 \\\\ \\hline 6 &amp; 4 \\\\ \\hline 9 &amp; 6 \\\\ \\hline \\end{array} \\qquad \\begin{array}{|c|c|} \\hline \\text{Total girls} &amp; \\text{Girls passed} \\\\ \\hline 4 &amp; 3 \\\\ \\hline 8 &amp; 6 \\\\ \\hline \\end{array} $$</p><p>The first time the number of boys who passed equals the number of girls who passed is when they are both $6$. The minimum possible number of students is $9+8=17$.</p>",
+      "<p>Because $\\frac{2}{3}$ of the boys passed, the number of boys who passed must be a multiple of $2$. Because $\\frac{3}{4}$ of the girls passed, the number of girls who passed must be a multiple of $3$. Because the same number of boys and girls passed, the smallest possible number is $6$, the least common multiple of $2$ and $3$. If $6$ of $9$ boys and $6$ of $8$ girls passed, there are $17$ students in the class, and that is the minimum number possible.</p>",
+      "<p>Let $G=$ the number of girls and $B=$ the number of boys. Then $\\frac{2}{3} B=\\frac{3}{4} G$, so $8 B=9 G$. Because $8$ and $9$ are relatively prime, the minimum number of boys and girls is $9$ boys and $8$ girls, for a total of $9+8=17$ students.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$12$",
+      "$17$",
+      "$24$",
+      "$27$",
+      "$36$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "primes_factors",
+      "tag_name": "Primes & Factors"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "divisibility_remainders",
+      "tag_name": "Divisibility & Remainders"
+    }
+  ]
+}

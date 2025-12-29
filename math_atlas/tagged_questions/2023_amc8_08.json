@@ -1,0 +1,41 @@
+{
+  "id": "2023_amc8_08",
+  "metadata": {
+    "year": 2023,
+    "number": 8,
+    "url": "https://wiki.randommath.com/amc8/2023/problem-8"
+  },
+  "content": {
+    "question_html": "<p>Lola, Lolo, Tiya, and Tiyo participated in a ping pong tournament. Each player competed against each of the other three players exactly twice. Shown below are the win-loss records for the players. The numbers $1$ and $0$ represent a win or loss, respectively. For example, Lola won five matches and lost the fourth match. What was Tiyo's win-loss record?</p>\n<p>$$\\begin{array}{|c|c|}\n\\hline\n\\textbf{Player} &amp; \\textbf{Result} \\\\\n\\hline\n\\text{Lola} &amp; 111011 \\\\\n\\hline\n\\text{Lolo} &amp; 101010 \\\\\n\\hline\n\\text{Tiya} &amp; 010100 \\\\\n\\hline\n\\text{Tiyo} &amp; ?????? \\\\\n\\hline\n\\end{array}$$</p>",
+    "solutions": [
+      "<p>There are exactly $2$ wins and $2$ losses in each round. Summing the scores for each round for Lola, Lolo, and Tiya gives $222121$. Therefore Tiyo must have won the fourth and sixth games for a record of $000101$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$000101$",
+      "$001001$",
+      "$010000$",
+      "$010101$",
+      "$011000$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "sets_logic",
+      "tag_name": "Sets & Logic"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

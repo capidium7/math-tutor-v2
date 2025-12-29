@@ -1,0 +1,37 @@
+{
+  "id": "1989_amc8_17",
+  "metadata": {
+    "year": 1989,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/1989/problem-17"
+  },
+  "content": {
+    "question_html": "<p>The number $N$ is between $9$ and $17$. The average of $6, 10$, and $N$ could be</p>",
+    "solutions": [
+      "<p>Since $N$ is between $9$ and $17$, the average $\\frac{6+10+N}{3}$ must lie between $\\frac{6+10+9}{3}=8 \\frac{1}{3}$ and $\\frac{6+10+17}{3}=11$. Only $10$ lies in this range.</p>",
+      "<p>The average of $6=10-4, 10$, and $14=10+4$ is clearly $10$.</p><p>Since $9 &lt; 14 &lt; 17$, a possible average is $10$. Since the question has only one answer, it must be $10$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$8$",
+      "$10$",
+      "$12$",
+      "$14$",
+      "$16$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

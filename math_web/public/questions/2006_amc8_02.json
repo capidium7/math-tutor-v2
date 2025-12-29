@@ -1,0 +1,31 @@
+{
+  "id": "2006_amc8_02",
+  "metadata": {
+    "year": 2006,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/2006/problem-2"
+  },
+  "content": {
+    "question_html": "On the <span>AMC 8</span> contest Billy answers $13$ questions correctly, answers $7$ questions incorrectly and doesn't answer the last $5$. What is his score?",
+    "solutions": [
+      "<p>On the <span>AMC 8</span> a student's score is the number of problems answered correctly. So Billy's score is $13$. Because there is no penalty for guessing, if he wants to increase his score, he probably should fill in the last five answers.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$1$",
+      "$6$",
+      "$13$",
+      "$19$",
+      "$26$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

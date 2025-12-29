@@ -1,0 +1,14 @@
+{
+  "id": "2009_amc8_20",
+  "year": 2009,
+  "number": 20,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2009 AMC8 Problem 20</h1>\n<p><strong>Problem:</strong><br/>\nHow many non-congruent triangles have vertices at three of the eight points in the array shown below?</p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>7</mn></mrow>7</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>9</mn></mrow>9</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>With the points labeled as shown, one set of non-congruent triangles is <span><span><math><mrow><mi>A</mi><mi>X</mi><mi>Y</mi><mo>,</mo><mi>A</mi><mi>X</mi><mi>Z</mi><mo>,</mo><mi>A</mi><mi>X</mi><mi>W</mi><mo>,</mo><mi>A</mi><mi>Y</mi><mi>Z</mi><mo>,</mo><mi>A</mi><mi>Y</mi><mi>W</mi><mo>,</mo><mi>A</mi><mi>Z</mi><mi>W</mi><mo>,</mo><mi>B</mi><mi>X</mi><mi>Z</mi></mrow>A X Y, A X Z, A X W, A Y Z, A Y W, A Z W, B X Z</math></span></span> and <span><span><math><mrow><mi>B</mi><mi>X</mi><mi>W</mi></mrow>B X W</math></span></span>.</p>\n<div><img src=\"/images/2009_20_0.jpg\"/></div>\n<p>Every other possible triangle is congruent to one of the <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span> listed triangles.</p>\n<p><span><span><math><mrow><mtext>CHALLENGE</mtext></mrow>\\text{CHALLENGE}</math></span></span>: Find the <span><span><math><mrow><mn>48</mn></mrow>48</math></span></span> distinct triangles possible and group them into sets of congruent triangles.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>D</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{D}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2009/problem-20",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-179.jpg",
+      "local": "/images/2009_20_0.jpg",
+      "filename": "2009_20_0.jpg"
+    }
+  ]
+}

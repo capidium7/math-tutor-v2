@@ -1,0 +1,22 @@
+{
+  "id": "2016_amc8_03",
+  "metadata": {
+    "year": 2016,
+    "number": 3,
+    "url": "https://wiki.randommath.com/amc8/2016/problem-3"
+  },
+  "question_html": "<p>Four students take an exam. Three of their scores are $70, 80$, and $90$. If the average of their four scores is $70$, then what is the remaining score?</p>",
+  "solutions": [
+    "<p>The given scores $70, 80$, and $90$ are a total of $30$ above the stated average. Thus the remaining score is $30$ points below the average, and $70-30=40$.</p>",
+    "<p>Let $x$ be the missing score. Then the sum $70+80+90+x=70 \\cdot 4=280$. So $x$ must be $40$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$40$",
+    "$50$",
+    "$55$",
+    "$60$",
+    "$70$"
+  ],
+  "correct_answer": "A"
+}

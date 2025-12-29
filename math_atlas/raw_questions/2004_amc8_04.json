@@ -1,0 +1,8 @@
+{
+  "id": "2004_amc8_04",
+  "year": 2004,
+  "number": 4,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2004 AMC8 Problem 4</h1>\n<p><strong>Problem:</strong><br/>\nMs. Hamilton's eighth-grade class wants to participate in the annual three-person-team basketball tournament.</p>\n<p>Lance, Sally, Joy and Fred are chosen for the team. In how many ways can the three starters be chosen?</p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>When three players start, one is the alternate. Because any of the four players might be the alternate, there are four ways to select a starting team: Lance-Sally-Joy, Lance-Sally-Fred, Lance-Joy-Fred and Sally-Joy-Fred.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>B</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{B}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2004/problem-4",
+  "saved_images": []
+}

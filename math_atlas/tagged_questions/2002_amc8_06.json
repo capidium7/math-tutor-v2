@@ -1,0 +1,52 @@
+{
+  "id": "2002_amc8_06",
+  "metadata": {
+    "year": 2002,
+    "number": 6,
+    "url": "https://wiki.randommath.com/amc8/2002/problem-6"
+  },
+  "content": {
+    "question_html": "<p>A birdbath is designed to overflow so that it will be self-cleaning. Water flows in at the rate of $20$ milliliters per minute and drains at the rate of $18$ milliliters per minute. One of these graphs shows the volume of water in the birdbath during the filling time and continuing into the overflow time. Which one is it?</p>\n<div><img src=\"/images/2002_06_0.jpg\"/></div>\n<div><img src=\"/images/2002_06_1.jpg\"/></div>",
+    "solutions": [
+      "<p>Initially, volume increases with time as shown by graphs $A, C$, and $E$. But once the birdbath is full, the volume remains constant as the birdbath overflows. Only graph $A$ shows both features.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-121.jpg",
+        "local": "/images/2002_06_0.jpg",
+        "filename": "2002_06_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-121(1).jpg",
+        "local": "/images/2002_06_1.jpg",
+        "filename": "2002_06_1.jpg"
+      }
+    ],
+    "options": [
+      "$A$",
+      "$B$",
+      "$C$",
+      "$D$",
+      "$E$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "distance_rate_time",
+      "tag_name": "Distance, Rate & Time"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "2017_amc8_15",
+  "year": 2017,
+  "number": 15,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2017 AMC8 Problem 15</h1>\n<p><strong>Problem:</strong><br/>\nIn the arrangement of letters and numerals below, by how many different paths can one spell <span><span><math><mrow><mtext>AMC</mtext><mn>8</mn><mo>?</mo></mrow>\\text{AMC} 8?</math></span></span> Beginning at the <span><span><math><mrow><mi>A</mi></mrow>A</math></span></span> in the middle, a path allows only moves from one letter to an adjacent (above, below, left, or right, but not diagonal) letter. One example of such a path is traced in the picture.</p>\n<div><img src=\"/images/2017_15_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>9</mn></mrow>9</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>12</mn></mrow>12</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>24</mn></mrow>24</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>36</mn></mrow>36</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Starting at <span><span><math><mrow><mi>A</mi></mrow>A</math></span></span>, there are <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> choices for the <span><span><math><mrow><mi>M</mi></mrow>M</math></span></span>, each of which is followed by <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> choices for the <span><span><math><mrow><mi>C</mi></mrow>C</math></span></span>, each of which is followed by <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> choices for the <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span>. So all together, there are <span><span><math><mrow><mn>4</mn><mo>\u22c5</mo><mn>3</mn><mo>\u22c5</mo><mn>2</mn><mo>=</mo><mn>24</mn></mrow>4 \\cdot 3 \\cdot 2=24</math></span></span> paths.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>D</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{D}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2017/problem-15",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2017_amc8_15.jpg",
+      "local": "/images/2017_15_0.jpg",
+      "filename": "2017_15_0.jpg"
+    }
+  ]
+}

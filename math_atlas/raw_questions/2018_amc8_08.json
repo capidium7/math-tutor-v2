@@ -1,0 +1,14 @@
+{
+  "id": "2018_amc8_08",
+  "year": 2018,
+  "number": 8,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2018 AMC8 Problem 8</h1>\n<p><strong>Problem:</strong><br/>\nMr. Garcia asked the members of his health class how many days last week they exercised for at least <span><span><math><mrow><mn>30</mn></mrow>30</math></span></span> minutes. The results are summarized in the following bar graph, where the heights of the bars represent the number of students.  What was the mean number of days of exercise last week, rounded to the nearest hundredth, reported by the students in Mr. Garcia's class?</p>\n<div><img src=\"/images/2018_08_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>3.50</mn></mrow>3.50</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>3.57</mn></mrow>3.57</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>4.36</mn></mrow>4.36</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>4.50</mn></mrow>4.50</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>5.00</mn></mrow>5.00</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The number of students surveyed was <span><span><math><mrow><mn>1</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>6</mn><mo>+</mo><mn>8</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>25</mn></mrow>1+3+2+6+8+3+2 = 25</math></span></span>, and the number of days of days of exercise reported was <span><span><math><mrow><mn>1</mn><mo>\u22c5</mo><mn>1</mn><mo>+</mo><mn>3</mn><mo>\u22c5</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>\u22c5</mo><mn>3</mn><mo>+</mo><mn>6</mn><mo>\u22c5</mo><mn>4</mn><mo>+</mo><mn>8</mn><mo>\u22c5</mo><mn>5</mn><mo>+</mo><mn>3</mn><mo>\u22c5</mo><mn>6</mn><mo>+</mo><mn>2</mn><mo>\u22c5</mo><mn>7</mn><mo>=</mo><mn>109</mn></mrow>1\\cdot1+ 3\\cdot2 + 2\\cdot3 + 6\\cdot4 + 8\\cdot5 + 3\\cdot6 + 2\\cdot7 = 109</math></span></span>. So the mean number of days exercise was <span><span><math><mrow><mn>109</mn><mo>\u00f7</mo><mn>25</mn></mrow>109 \\div 25</math></span></span> = <span><span><math><mrow><mn>4</mn><mo>\u22c5</mo><mn>36</mn></mrow>4\\cdot36</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2018/problem-8",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2018_que_8.jpg",
+      "local": "/images/2018_08_0.jpg",
+      "filename": "2018_08_0.jpg"
+    }
+  ]
+}

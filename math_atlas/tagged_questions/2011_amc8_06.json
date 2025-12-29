@@ -1,0 +1,31 @@
+{
+  "id": "2011_amc8_06",
+  "metadata": {
+    "year": 2011,
+    "number": 6,
+    "url": "https://wiki.randommath.com/amc8/2011/problem-6"
+  },
+  "content": {
+    "question_html": "<p>In a town of $351$ adults, every adult owns a car, a motorcycle, or both. If $331$ adults own cars, and $45$ adults own motorcycles, how many of the car owners do not own a motorcycle?</p>",
+    "solutions": [
+      "<p>In a population of $351$ people, $45$ people own a motorcycle. Therefore there are $351-45=306$ car owners who do not own a motorcycle.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$20$",
+      "$25$",
+      "$45$",
+      "$306$",
+      "$351$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "sets_logic",
+      "tag_name": "Sets & Logic"
+    }
+  ]
+}

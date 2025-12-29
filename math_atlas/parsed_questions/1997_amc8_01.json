@@ -1,0 +1,21 @@
+{
+  "id": "1997_amc8_01",
+  "metadata": {
+    "year": 1997,
+    "number": 1,
+    "url": "https://wiki.randommath.com/amc8/1997/problem-1"
+  },
+  "question_html": "<p>$$\\frac{1}{10}+\\frac{9}{100}+\\frac{9}{1000}+\\frac{7}{10000}=$$</p>",
+  "solutions": [
+    "<p>In decimal form:</p>\n<p>$$\\begin{array}{ll}\n   &amp; 0.1 \\\\\n+  &amp; 0.09 \\\\\n+  &amp; 0.009 \\\\\n+  &amp; 0.0007 \\\\\n\\hline\n   &amp; 0.1997 \\\\\n\\end{array}$$</p>"
+  ],
+  "images": [],
+  "options": [
+    "$0.0026$",
+    "$0.0197$",
+    "$0.1997$",
+    "$0.26$",
+    "$1.997$"
+  ],
+  "correct_answer": "C"
+}

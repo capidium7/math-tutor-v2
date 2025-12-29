@@ -1,0 +1,32 @@
+{
+  "id": "1998_amc8_06",
+  "metadata": {
+    "year": 1998,
+    "number": 6,
+    "url": "https://wiki.randommath.com/amc8/1998/problem-6"
+  },
+  "question_html": "<p>Dots are spaced one unit part, horizontally and vertically. The number of square units enclosed by the polygon is</p>\n<div><img src=\"/images/1998_06_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Slide triangle $A$ down to fill in triangle $B$. The resulting $2 \\times 3$ rectangle has area $6$.</p>\n<div><img src=\"/images/1998_06_1.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-089(1).jpg",
+      "local": "/images/1998_06_0.jpg",
+      "filename": "1998_06_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-092(1).jpg",
+      "local": "/images/1998_06_1.jpg",
+      "filename": "1998_06_1.jpg"
+    }
+  ],
+  "options": [
+    "$5$",
+    "$6$",
+    "$7$",
+    "$8$",
+    "$9$"
+  ],
+  "correct_answer": "B"
+}

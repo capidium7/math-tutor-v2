@@ -1,0 +1,36 @@
+{
+  "id": "2001_amc8_04",
+  "metadata": {
+    "year": 2001,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/2001/problem-4"
+  },
+  "content": {
+    "question_html": "<p>The digits $1,2,3,4$ and $9$ are each used once to form the smallest possible even five-digit number. The digit in the tens place is</p>",
+    "solutions": [
+      "<p>To make the number as small as possible, the smaller digits are placed in the higher-value positions. To make the number even, the larger even digit $4$ must be the units digit. The smallest possible even number is $12394$ and $9$ is in the tens place.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$",
+      "$9$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "digits_place_value",
+      "tag_name": "Digits & Place Value"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

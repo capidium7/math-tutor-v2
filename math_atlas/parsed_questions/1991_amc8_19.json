@@ -1,0 +1,21 @@
+{
+  "id": "1991_amc8_19",
+  "metadata": {
+    "year": 1991,
+    "number": 19,
+    "url": "https://wiki.randommath.com/amc8/1991/problem-19"
+  },
+  "question_html": "<p>The average (arithmetic mean) of $10$ different positive whole numbers is $10$. The largest possible value of any of these numbers is</p>",
+  "solutions": [
+    "<p>Since the mean is $10$, it follows that the sum of the numbers is $10 \\times 10 = 100$. Taking the smallest possible values for the $9$ smaller numbers would give the largest possible value of the tenth number. Thus, the largest possible number is $100 - (1+2+3+4+5+6+7+8+9) = 100 - 45 = 55$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$10$",
+    "$50$",
+    "$55$",
+    "$90$",
+    "$91$"
+  ],
+  "correct_answer": "C"
+}

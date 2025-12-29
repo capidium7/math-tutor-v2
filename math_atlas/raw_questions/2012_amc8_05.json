@@ -1,0 +1,14 @@
+{
+  "id": "2012_amc8_05",
+  "year": 2012,
+  "number": 5,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2012 AMC8 Problem 5</h1>\n<p><strong>Problem:</strong><br/>\nIn the diagram, all angles are right angles and the lengths of the sides are given in centimeters. Note the diagram is not drawn to scale. What is <span><span><math><mrow><mi>X</mi></mrow>X</math></span></span>, in centimeters?</p>\n<div><img src=\"/images/2012_05_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The vertical sides on the left add up to <span><span><math><mrow><mn>5</mn><mo>+</mo><mi>X</mi></mrow>5+X</math></span></span> while the vertical sides on the right add up to <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span>. Therefore <span><span><math><mrow><mi>X</mi><mo>=</mo><mn>5</mn></mrow>X=5</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>E</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{E}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2012/problem-5",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-212(1).jpg",
+      "local": "/images/2012_05_0.jpg",
+      "filename": "2012_05_0.jpg"
+    }
+  ]
+}

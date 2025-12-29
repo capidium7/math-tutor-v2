@@ -1,0 +1,33 @@
+{
+  "id": "2007_amc8_13",
+  "metadata": {
+    "year": 2007,
+    "number": 13,
+    "url": "https://wiki.randommath.com/amc8/2007/problem-13"
+  },
+  "question_html": "<p>Sets $A$ and $B$, shown in the Venn diagram, have the same number of elements. Their union has $2007$ elements and their intersection has $1001$ elements. Find the number of elements in $A$.</p><div><img src=\"/images/2007_13_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Let $C$ denote the set of elements that are in $A$ but not in $B$. Let $D$ denote the set of elements that are in $B$ but not in $A$. Because sets $A$ and $B$ have the same number of elements, the number of elements in $C$ is the same as the number of elements in $D$. This number is half the number of elements in the union of $A$ and $B$ minus the intersection of $A$ and $B$. That is, the number of elements in each of $C$ and $D$ is</p><p>$$\\frac{1}{2}(2007-1001)=\\frac{1}{2} \\cdot 1006=503.$$</p><p>Adding the number of elements in $A$ and $B$ to the number in $A$ but not in $B$ gives $1001+503=1504$ elements in $A$.</p><div><img src=\"/images/2007_13_1.jpg\"/></div>",
+    "<p>Let $x$ be the number of elements each in $A$ and $B$. Then $2x-1001=2007$, $2x=3008$ and $x=1504$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-166(1).jpg",
+      "local": "/images/2007_13_0.jpg",
+      "filename": "2007_13_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-159(1).jpg",
+      "local": "/images/2007_13_1.jpg",
+      "filename": "2007_13_1.jpg"
+    }
+  ],
+  "options": [
+    "$503$",
+    "$1006$",
+    "$1504$",
+    "$1507$",
+    "$1510$"
+  ],
+  "correct_answer": "C"
+}

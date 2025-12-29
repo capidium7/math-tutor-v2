@@ -1,0 +1,52 @@
+{
+  "id": "2012_amc8_17",
+  "metadata": {
+    "year": 2012,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/2012/problem-17"
+  },
+  "content": {
+    "question_html": "<p>A square with an integer side length is cut into $10$ squares, all of which have integer side length and at least $8$ of which have area $1$. What is the smallest possible value of the length of the side of the original square?</p>",
+    "solutions": [
+      "<p>The area of the original square is a square number that is more than $8$, so $16$ is the least possible value for the area of the original square. Its side has length $4$. Two possible ways of cutting the square are shown below:</p><div><img src=\"/images/2012_17_0.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-192.jpg",
+        "local": "/images/2012_17_0.jpg",
+        "filename": "2012_17_0.jpg"
+      }
+    ],
+    "options": [
+      "$3$",
+      "$4$",
+      "$5$",
+      "$6$",
+      "$7$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "divisibility_remainders",
+      "tag_name": "Divisibility & Remainders"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "3d_geometry_spatial",
+      "tag_name": "3D Geometry & Spatial Visualization"
+    }
+  ]
+}

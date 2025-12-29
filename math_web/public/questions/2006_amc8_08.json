@@ -1,0 +1,41 @@
+{
+  "id": "2006_amc8_08",
+  "metadata": {
+    "year": 2006,
+    "number": 8,
+    "url": "https://wiki.randommath.com/amc8/2006/problem-8"
+  },
+  "content": {
+    "question_html": "<p>The table shows some of the results of a survey by radio station $KAMC$. What percentage of the males surveyed listen to the station?</p><p>$$\\begin{array}{|c|c|c|c|}\n\\hline\n &amp; \\textbf{Listen} &amp; \\textbf{Don't Listen} &amp; \\textbf{Total} \\\\\n\\hline\n\\text{Male} &amp; ? &amp; 26 &amp; ? \\\\\n\\hline\n\\text{Female} &amp; 58 &amp; ? &amp; 96 \\\\\n\\hline\n\\text{Total} &amp; 136 &amp; 64 &amp; 200 \\\\\n\\hline\n\\end{array}$$</p>",
+    "solutions": [
+      "<p>Because $200-96=104$ of those surveyed were male, $104-26=78$ of those surveyed are male listeners.</p><p>$$\\begin{array}{|c|c|c|c|}\n\\hline\n        &amp; \\text{Listen} &amp; \\text{Don't Listen} &amp; \\text{Total} \\\\\n\\hline\n\\text{Male}   &amp; 78   &amp; 26         &amp; 104 \\\\\n\\hline\n\\text{Female} &amp; 58   &amp; 38         &amp; 96  \\\\\n\\hline\n\\text{Total}  &amp; 136  &amp; 64         &amp; 200 \\\\\n\\hline\n\\end{array}$$</p><p>The percentage of males surveyed who listen to $KAMC$ is $\\frac{78}{104} \\times 100\\% = 75\\%$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$39$",
+      "$48$",
+      "$52$",
+      "$55$",
+      "$75$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

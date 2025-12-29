@@ -1,0 +1,53 @@
+{
+  "id": "2005_amc8_17",
+  "metadata": {
+    "year": 2005,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/2005/problem-17"
+  },
+  "content": {
+    "question_html": "<p>The results of a cross-country team's training run are graphed below. Which student has the greatest average speed?</p><div><img src=\"/images/2005_17_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Evelyn covered more distance in less time than Briana, Debra and Angela, so her average speed is greater than any of their average speeds. Evelyn went almost as far as Carla in less than half the time that it took Carla, so Evelyn's average speed is also greater than Carla's.</p>",
+      "<p>The ratio of distance to time, or average speed, is indicated by the slope of the line from the origin to each runner's point in the graph. Therefore, the line from the origin with the greatest slope will correspond to the runner with the greatest average speed. Because Evelyn's line has the greatest slope, she has the greatest average speed.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-149(3).jpg",
+        "local": "/images/2005_17_0.jpg",
+        "filename": "2005_17_0.jpg"
+      }
+    ],
+    "options": [
+      "Angela",
+      "Briana",
+      "Carla",
+      "Debra",
+      "Evelyn"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "distance_rate_time",
+      "tag_name": "Distance, Rate & Time"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "coordinate_geometry",
+      "tag_name": "Coordinate Geometry"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    }
+  ]
+}

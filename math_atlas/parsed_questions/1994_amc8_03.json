@@ -1,0 +1,23 @@
+{
+  "id": "1994_amc8_03",
+  "metadata": {
+    "year": 1994,
+    "number": 3,
+    "url": "https://wiki.randommath.com/amc8/1994/problem-3"
+  },
+  "question_html": "<p>Each day Maria must work $8$ hours. This does not include the $45$ minutes she takes for lunch. If she begins working at $7:25$ A.M. and takes her lunch break at noon, then her working day will end at</p>",
+  "solutions": [
+    "<p>Maria's working day ends $8$ hours and $45$ minutes later than $7:25$ A.M. Eight hours later than $7:25$ A.M. is $3:25$ P.M. Forty-five minutes later than $3:25$ P.M. is $4:10$ P.M.</p>",
+    "<p>$$7:25 \\, \\text{A.M. begin} + 8:00 \\, \\text{work time} + 0:45 \\, \\text{lunch time} = 15:70 = 16:10 = 4:10 \\, \\text{P.M. end}.$$</p>",
+    "<p>Maria's total time at work including lunch is $15$ minutes less than $9$ hours. Nine hours later than $7:25$ A.M. is $4:25$ P.M. Fifteen minutes before $4:25$ P.M. is $4:10$ P.M.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$3:40$ P.M.",
+    "$3:55$ P.M.",
+    "$4:10$ P.M.",
+    "$4:25$ P.M.",
+    "$4:40$ P.M."
+  ],
+  "correct_answer": "C"
+}

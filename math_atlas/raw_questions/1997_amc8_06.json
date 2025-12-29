@@ -1,0 +1,14 @@
+{
+  "id": "1997_amc8_06",
+  "year": 1997,
+  "number": 6,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1997 AMC8 Problem 6</h1>\n<p><strong>Problem:</strong><br/>\nIn the number <span><span><math><mrow><mn>74982.1035</mn></mrow>74982.1035</math></span></span> the value of the place occupied by the digit <span><span><math><mrow><mn>9</mn></mrow>9</math></span></span> is how many times as great as the value of the place occupied by the digit <span><span><math><mrow><mn>3</mn><mo>?</mo></mrow>3?</math></span></span></p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>1</mn><mo>,</mo><mn>000</mn></mrow>1,000</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>10</mn><mo>,</mo><mn>000</mn></mrow>10,000</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>100</mn><mo>,</mo><mn>000</mn></mrow>100,000</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>1</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn></mrow>1,000,000</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>10</mn><mo>,</mo><mn>000</mn><mo>,</mo><mn>000</mn></mrow>10,000,000</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Each shift of one place represents a multiple of <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span>:</p>\n<div><img src=\"/images/1997_06_0.jpg\"/></div>\n<p>Five shifts are needed and <span><span><math><mrow><mn>10</mn><mo>\u00d7</mo><mn>10</mn><mo>\u00d7</mo><mn>10</mn><mo>\u00d7</mo><mn>10</mn><mo>\u00d7</mo><mn>10</mn><mo>=</mo><mn>1</mn><msup><mn>0</mn><mn>5</mn></msup><mo>=</mo><mn>100000</mn></mrow>10 \\times 10 \\times 10 \\times 10 \\times 10=10^{5}=100000</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1997/problem-6",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-086(1).jpg",
+      "local": "/images/1997_06_0.jpg",
+      "filename": "1997_06_0.jpg"
+    }
+  ]
+}

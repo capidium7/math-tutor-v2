@@ -1,0 +1,27 @@
+{
+  "id": "2000_amc8_15",
+  "metadata": {
+    "year": 2000,
+    "number": 15,
+    "url": "https://wiki.randommath.com/amc8/2000/problem-15"
+  },
+  "question_html": "<p>Triangle $ABC, ADE$, and $EFG$ are all equilateral. Points $D$ and $G$ are midpoints of $\\overline{AC}$ and $\\overline{AE}$, respectively. If $AB=4$, what is the perimeter of figure $ABCDEFG?$</p><div><img src=\"/images/2000_15_0.jpg\"/></div>",
+  "solutions": [
+    "<p>We have</p><p>$$AB + BC + CD + DE + EF + FG + GA = 4 + 4 + 2 + 2 + 1 + 1 + 1 = 15$$</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-107.jpg",
+      "local": "/images/2000_15_0.jpg",
+      "filename": "2000_15_0.jpg"
+    }
+  ],
+  "options": [
+    "$12$",
+    "$13$",
+    "$15$",
+    "$18$",
+    "$21$"
+  ],
+  "correct_answer": "C"
+}

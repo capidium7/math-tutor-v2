@@ -1,0 +1,21 @@
+{
+  "id": "2007_amc8_10",
+  "metadata": {
+    "year": 2007,
+    "number": 10,
+    "url": "https://wiki.randommath.com/amc8/2007/problem-10"
+  },
+  "question_html": "<p>For any positive integer $n$, define $\\boxed{n}$ to be the sum of the positive factors of $n$. For example, $\\boxed{6} = 1+2+3+6=12$. Find $\\boxed{\\boxed{11}}$.</p>",
+  "solutions": [
+    "<p>First calculate $\\boxed{11} = 1+11=12$. So</p><p>$$\\boxed{\\boxed{11}} = \\boxed{12} = 1+2+3+4+6+12=28$$</p>"
+  ],
+  "images": [],
+  "options": [
+    "$13$",
+    "$20$",
+    "$24$",
+    "$28$",
+    "$30$"
+  ],
+  "correct_answer": "D"
+}

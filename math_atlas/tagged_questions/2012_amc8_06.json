@@ -1,0 +1,42 @@
+{
+  "id": "2012_amc8_06",
+  "metadata": {
+    "year": 2012,
+    "number": 6,
+    "url": "https://wiki.randommath.com/amc8/2012/problem-6"
+  },
+  "content": {
+    "question_html": "<p>A rectangular photograph is placed in a frame that forms a border two inches wide on all sides of the photograph. The photograph measures $8$ inches high and $10$ inches wide. What is the area of the border, in square inches?</p><div><img src=\"/images/2012_06_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The width of the frame is $10+2+2=14$ inches, and its height is $8+2+2=12$ inches. It encloses an area of $14 \\times 12=168$ square inches. The photograph occupies $10 \\times 8=80$ square inches of that area, so the area of the border itself is $168-80=88$ square inches.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-212.jpg",
+        "local": "/images/2012_06_0.jpg",
+        "filename": "2012_06_0.jpg"
+      }
+    ],
+    "options": [
+      "$36$",
+      "$40$",
+      "$64$",
+      "$72$",
+      "$88$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

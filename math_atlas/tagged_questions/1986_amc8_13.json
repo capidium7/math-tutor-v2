@@ -1,0 +1,42 @@
+{
+  "id": "1986_amc8_13",
+  "metadata": {
+    "year": 1986,
+    "number": 13,
+    "url": "https://wiki.randommath.com/amc8/1986/problem-13"
+  },
+  "content": {
+    "question_html": "<p>The perimeter of the polygon shown is</p>\n<div><img src=\"/images/1986_13_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Since $\\mathrm{XY}=\\mathrm{ZW}$ and $\\mathrm{XZ}=\\mathrm{YW}$, the perimeter of polygon $\\text{ABYXZC}$ is equal to the perimeter of rectangle $\\text{ABWC}$, or $2(8+6)=28$.</p>\n<div><img src=\"/images/1986_13_1.jpg\"/></div>\n<p>Note that the solution to the problem does not depend on the position of the point $\\text{X}$ inside the rectangle.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-009.jpg",
+        "local": "/images/1986_13_0.jpg",
+        "filename": "1986_13_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-009.jpg",
+        "local": "/images/1986_13_1.jpg",
+        "filename": "1986_13_1.jpg"
+      }
+    ],
+    "options": [
+      "$14$",
+      "$20$",
+      "$28$",
+      "$48$",
+      "cannot be determined from the Information given"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    }
+  ]
+}

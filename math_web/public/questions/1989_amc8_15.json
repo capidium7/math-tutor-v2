@@ -1,0 +1,43 @@
+{
+  "id": "1989_amc8_15",
+  "metadata": {
+    "year": 1989,
+    "number": 15,
+    "url": "https://wiki.randommath.com/amc8/1989/problem-15"
+  },
+  "content": {
+    "question_html": "<p>The area of the shaded region $BEDC$ in parallelogram $ABCD$ is</p><div><img src=\"/images/1989_15_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The shaded area is the difference of the area of the parallelogram and the area of the unshaded triangle. The area of the parallelogram is $10 \\times 8=80$. The base of the triangle is $10-6=4$ and its height is $8$, so its area is $\\frac{1}{2} \\times 4 \\times 8=16$. Thus the shaded area is $80-16=64$.</p>",
+      "<p>The shaded region is a trapezoid with bases $10$ and $6$, and height $8$. Its area is $\\frac{1}{2}(8)(10+6)=64$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-027(5).jpg",
+        "local": "/images/1989_15_0.jpg",
+        "filename": "1989_15_0.jpg"
+      }
+    ],
+    "options": [
+      "$24$",
+      "$48$",
+      "$60$",
+      "$64$",
+      "$80$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    }
+  ]
+}

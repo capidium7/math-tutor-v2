@@ -1,0 +1,22 @@
+{
+  "id": "1992_amc8_19",
+  "metadata": {
+    "year": 1992,
+    "number": 19,
+    "url": "https://wiki.randommath.com/amc8/1992/problem-19"
+  },
+  "question_html": "<p>The distance between the $5^{\\text{th}}$ and $26^{\\text{th}}$ exits on an interstate highway is $118$ miles. If any two exits are at least $5$ miles apart, then what is the largest number of miles there can be between two consecutive exits that are between the $5^{\\text{th}}$ and $26^{\\text{th}}$ exits?</p>",
+  "solutions": [
+    "<p>There are $21$ segments between the $5^{\\text{th}}$ and $26^{\\text{th}}$ exits. Using the minimum length of $5$ miles, $20$ segments would yield $20 \\times 5 = 100$ miles. This leaves $118 - 100 = 18$ miles for the other segment.</p>",
+    "<p>There are $21$ segments between the $5^{\\text{th}}$ and $26^{\\text{th}}$ exits. If each segment were its minimal $5$ miles length, then the total distance between the $5^{\\text{th}}$ and $26^{\\text{th}}$ exits would be $105$ miles. Since $118 - 105 = 13$, all $13$ additional miles could occur between one pair of consecutive exits. Such a pair would be $5 + 13 = 18$ miles apart.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$8$",
+    "$13$",
+    "$18$",
+    "$47$",
+    "$98$"
+  ],
+  "correct_answer": "C"
+}

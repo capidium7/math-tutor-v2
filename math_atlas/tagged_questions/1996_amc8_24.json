@@ -1,0 +1,36 @@
+{
+  "id": "1996_amc8_24",
+  "metadata": {
+    "year": 1996,
+    "number": 24,
+    "url": "https://wiki.randommath.com/amc8/1996/problem-24"
+  },
+  "content": {
+    "question_html": "<p>The measure of angle $ABC$ is $50^{\\circ}$, $\\overline{AD}$ bisects angle $BAC$, and $\\overline{DC}$ bisects angle $BCA$. The measure of angle $ADC$ is</p>",
+    "solutions": [
+      "<p>Since the sum of the measures of the angles of a triangle is $180^{\\circ}$, in triangle $ABC$ it follows that</p><p>$$\\angle BAC+\\angle BCA=180^{\\circ}-50^{\\circ}=130^{\\circ}$$</p><p>The measures of angles $DAC$ and $DCA$ are half that of angles $BAC$ and $BCA$, respectively, so</p><p>$$\\angle DAC+\\angle DCA=\\frac{130^{\\circ}}{2}=65^{\\circ}$$</p><p>In triangle $ACD$, we have $\\angle ADC=180^{\\circ}-65^{\\circ}=115^{\\circ}$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$90^{\\circ}$",
+      "$100^{\\circ}$",
+      "$115^{\\circ}$",
+      "$122.5^{\\circ}$",
+      "$125^{\\circ}$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "angles_polygons",
+      "tag_name": "Angles & Polygons"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    }
+  ]
+}

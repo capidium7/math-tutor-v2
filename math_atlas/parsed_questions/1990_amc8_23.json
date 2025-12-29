@@ -1,0 +1,27 @@
+{
+  "id": "1990_amc8_23",
+  "metadata": {
+    "year": 1990,
+    "number": 23,
+    "url": "https://wiki.randommath.com/amc8/1990/problem-23"
+  },
+  "question_html": "<p>The graph relates the distance traveled [in miles] to the time elapsed [in hours] on a trip taken by an experimental airplane. During which hour was the average speed of this airplane the largest?</p>\n<div><img src=\"/images/1990_23_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The rate will the largest when the graph is the \"steepest\". During the second hour the distance traveled is about $500$ miles, so the average speed during that hour is about $500 \\text{ mph}$. For the other hours, the speeds are less than $350 \\text{ mph}$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-035(4).jpg",
+      "local": "/images/1990_23_0.jpg",
+      "filename": "1990_23_0.jpg"
+    }
+  ],
+  "options": [
+    "first $(0-1)$",
+    "second $(1-2)$",
+    "third $(2-3)$",
+    "ninth $(8-9)$",
+    "last $(11-12)$"
+  ],
+  "correct_answer": "B"
+}

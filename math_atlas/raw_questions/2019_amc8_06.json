@@ -1,0 +1,19 @@
+{
+  "id": "2019_amc8_06",
+  "year": 2019,
+  "number": 6,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2019 AMC8 Problem 6</h1>\n<h1><a>\u00b6</a> nan</h1>\n<p><strong>Problem:</strong><br/>\nThere are <span><span><math><mrow><mn>81</mn></mrow>81</math></span></span> grid points (uniformly spaced) in the square shown in the diagram below, including the points on the edges. Point <span><span><math><mrow><mi>P</mi></mrow>P</math></span></span> is in the center of the square. Given that point <span><span><math><mrow><mi>Q</mi></mrow>Q</math></span></span> is randomly chosen among the other <span><span><math><mrow><mn>80</mn></mrow>80</math></span></span> points, what is the probability that the line <span><span><math><mrow><mi>P</mi><mi>Q</mi></mrow>PQ</math></span></span> is a line of symmetry for the square?</p>\n<div><img src=\"/images/2019_06_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>5</mn></mfrac></mstyle></mrow>\\dfrac{1}{5}</math></span></span><br/></p>\n<p>B. <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></mrow>\\dfrac{1}{4}</math></span></span><br/></p>\n<p>C. <span><span><math><mrow><mstyle><mfrac><mn>2</mn><mn>5</mn></mfrac></mstyle></mrow>\\dfrac{2}{5}</math></span></span><br/></p>\n<p>D. <span><span><math><mrow><mstyle><mfrac><mn>9</mn><mn>20</mn></mfrac></mstyle></mrow>\\dfrac{9}{20}</math></span></span><br/></p>\n<p>E. <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></mrow>\\dfrac{1}{2}</math></span></span><br/></p>\n<p><strong>Solution:</strong></p>\n<p>The square has <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> lines of symmetry, each containing <span><span><math><mrow><mi>P</mi></mrow>P</math></span></span> and <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span> more grid points. The probability that <span><span><math><mrow><mi>Q</mi></mrow>Q</math></span></span> is chosen so that line <span><span><math><mrow><mi>P</mi><mi>Q</mi></mrow>PQ</math></span></span> is a line of symmetry is therefore <span><span><math><mrow><mstyle><mfrac><mrow><mn>4</mn><mo>\u22c5</mo><mn>8</mn></mrow><mn>80</mn></mfrac></mstyle><mo>=</mo><mstyle><mfrac><mn>32</mn><mn>80</mn></mfrac></mstyle><mo>=</mo><mstyle><mfrac><mn>2</mn><mn>5</mn></mfrac></mstyle></mrow>\\dfrac{4\\cdot8}{80} = \\dfrac{32}{80}=\\dfrac{2}{5}</math></span></span>.</p>\n<div><img src=\"/images/2019_06_1.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2019/problem-6",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2019_que_6.jpg",
+      "local": "/images/2019_06_0.jpg",
+      "filename": "2019_06_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2019_6.jpg",
+      "local": "/images/2019_06_1.jpg",
+      "filename": "2019_06_1.jpg"
+    }
+  ]
+}

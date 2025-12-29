@@ -1,0 +1,31 @@
+{
+  "id": "1992_amc8_02",
+  "metadata": {
+    "year": 1992,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/1992/problem-2"
+  },
+  "content": {
+    "question_html": "<p>Which of the following is not equal to $\\frac{5}{4}$?</p>",
+    "solutions": [
+      "<p>$1\\frac{1}{5} = \\frac{6}{5} \\neq \\frac{5}{4}$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$\\frac{10}{8}$",
+      "$1 \\frac{1}{4}$",
+      "$1 \\frac{3}{12}$",
+      "$1 \\frac{1}{5}$",
+      "$1 \\frac{10}{40}$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

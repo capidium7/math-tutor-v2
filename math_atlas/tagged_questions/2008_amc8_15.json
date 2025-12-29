@@ -1,0 +1,42 @@
+{
+  "id": "2008_amc8_15",
+  "metadata": {
+    "year": 2008,
+    "number": 15,
+    "url": "https://wiki.randommath.com/amc8/2008/problem-15"
+  },
+  "content": {
+    "question_html": "<p>In Theresa's first $8$ basketball games, she scored $7, 4, 3, 6$, $8, 3, 1$ and $5$ points. In her ninth game, she scored fewer than $10$ points and her points-per-game average for the nine games was an integer. Similarly in her tenth game, she scored fewer than $10$ points and her points-per-game average for the $10$ games was also an integer. What is the product of the number of points she scored in the ninth and tenth games?</p><div><img src=\"/images/2008_15_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The sum of the points Theresa scored in the first $8$ games is $37$. After the ninth game, her point total must be a multiple of $9$ between $37$ and $37+9=46$, inclusive. The only such point total is $45=37+8$, so in the ninth game she scored $8$ points. Similarly, the next point total must be a multiple of $10$ between $45$ and $45+9=54$. The only such point total is $50=45+5$, so in the tenth game she scored $5$ points. The product of the number of points scored in Theresa's ninth and tenth games is $8 \\cdot 5=40$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-176(2).jpg",
+        "local": "/images/2008_15_0.jpg",
+        "filename": "2008_15_0.jpg"
+      }
+    ],
+    "options": [
+      "$35$",
+      "$40$",
+      "$48$",
+      "$56$",
+      "$72$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "divisibility_remainders",
+      "tag_name": "Divisibility & Remainders"
+    }
+  ]
+}

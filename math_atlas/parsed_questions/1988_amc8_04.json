@@ -1,0 +1,21 @@
+{
+  "id": "1988_amc8_04",
+  "metadata": {
+    "year": 1988,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/1988/problem-4"
+  },
+  "question_html": "<p>The figure consists of alternating light and dark squares. The number of dark squares exceeds the number of light squares by</p>",
+  "solutions": [
+    "<p>In each row, including the first, there is one more dark square than light square. Since there are $8$ rows, there must be $8$ more dark squares than light squares.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$7$",
+    "$8$",
+    "$9$",
+    "$10$",
+    "$11$"
+  ],
+  "correct_answer": "B"
+}

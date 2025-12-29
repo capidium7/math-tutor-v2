@@ -1,0 +1,22 @@
+{
+  "id": "1989_amc8_07",
+  "metadata": {
+    "year": 1989,
+    "number": 7,
+    "url": "https://wiki.randommath.com/amc8/1989/problem-7"
+  },
+  "question_html": "<p>If the value of $20$ quarters and $10$ dimes equals the value of $10$ quarters and $n$ dimes, then $n=$</p>",
+  "solutions": [
+    "<p>The value of $20$ quarters and $10$ dimes is $\\$5.00+\\$1.00=\\$6.00$. Since the value of $10$ quarters is $\\$2.50$, the remaining $\\$3.50$ must consist of $35$ dimes.</p>",
+    "<p>We can think of the $20-10=10$ quarters as being \"traded in\" for dimes. The value of $10$ quarters, $\\$2.50$, is 25 dimes. Combining them with the original $10$ dimes gives a total of $35$ dimes.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$10$",
+    "$20$",
+    "$30$",
+    "$35$",
+    "$45$"
+  ],
+  "correct_answer": "D"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "1987_amc8_25",
+  "metadata": {
+    "year": 1987,
+    "number": 25,
+    "url": "https://wiki.randommath.com/amc8/1987/problem-25"
+  },
+  "question_html": "<p>Ten balls numbered $1$ to $10$ are in a jar. Jack reaches into the jar and randomly removes one of the balls. Then Jill reaches into the jar and randomly removes a different ball. The probability that the sum of the two numbers on the balls removed is even is</p>",
+  "solutions": [
+    "<p>Since Jack and Jill cannot remove the same number, there are $10 \\cdot 9=90$ ways they can remove the two balls from the jar as shown by the unshaded squares on the grid. Those squares representing an even sum are labeled \"$E$\". There are $40$ such squares - $4$ in each column (or row) since the two numbers must both be odd or both be even. The probability is $\\frac{40}{90}=\\frac{4}{9}$.</p><div><img src=\"/images/1987_25_0.jpg\"/></div>",
+    "<p>There are $10$ ways to select the first number but only $4$ ways to select the second since it must have the same parity (both odd or both even) as the first. Thus the probability is $\\frac{10 \\cdot 4}{10 \\cdot 9}=\\frac{4}{9}$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-018.jpg",
+      "local": "/images/1987_25_0.jpg",
+      "filename": "1987_25_0.jpg"
+    }
+  ],
+  "options": [
+    "$\\frac{4}{9}$",
+    "$\\frac{9}{19}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{10}{19}$",
+    "$\\frac{5}{9}$"
+  ],
+  "correct_answer": "A"
+}

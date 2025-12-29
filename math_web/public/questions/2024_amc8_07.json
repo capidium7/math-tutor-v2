@@ -1,0 +1,52 @@
+{
+  "id": "2024_amc8_07",
+  "metadata": {
+    "year": 2024,
+    "number": 7,
+    "url": "https://wiki.randommath.com/amc8/2024/problem-7"
+  },
+  "content": {
+    "question_html": "<p>A $3 \\times 7$ rectangle is covered without overlap by three shapes of tiles: $2 \\times 2$, $1 \\times 4$, and $1 \\times 1$, shown below. What is the minimum possible number of $1 \\times 1$ tiles used?</p><div><img src=\"/images/2024_07_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Notice that if we only fill the $3 \\times 7$ rectangle using $2 \\times 2$ and $1 \\times 4$ tiles, then we will always be filling the rectangle in multiples of $4$. From the answer choices, it will suffice to consider the cases where we are able to fill $16$ or $20$ tiles out of the $21$ tiles of the rectangle, since the former will leave us $5$ spaces for the $1 \\times 1$ tiles while the latter will leave us with one. The other options are not possible since those numbers of tiles cannot be arrived at by subtracting any multiple of $4$ from $21$. By attempting to place the $2 \\times 2$ and $1 \\times 4$ tiles, we can immediately notice that it's not possible to fill $20$ tiles in the rectangle, and we can easily find cases where we are left with five tiles.</p><div><img src=\"/images/2024_07_1.jpg\"/></div><p>Thus, $E$ is the correct answer.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_que_7.jpg",
+        "local": "/images/2024_07_0.jpg",
+        "filename": "2024_07_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_sol_7.jpg",
+        "local": "/images/2024_07_1.jpg",
+        "filename": "2024_07_1.jpg"
+      }
+    ],
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "divisibility_remainders",
+      "tag_name": "Divisibility & Remainders"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

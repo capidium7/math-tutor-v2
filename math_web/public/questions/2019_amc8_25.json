@@ -1,0 +1,44 @@
+{
+  "id": "2019_amc8_25",
+  "metadata": {
+    "year": 2019,
+    "number": 25,
+    "url": "https://wiki.randommath.com/amc8/2019/problem-25"
+  },
+  "content": {
+    "question_html": "<p>Alice has $24$ apples. In how many ways can she share them with Becky and Chris so that each of the three people has at least two apples?</p>",
+    "solutions": [
+      "<p>Make a table of possibilities focusing on Alice.</p><div><img src=\"/images/2019_25_0.jpg\"/></div><p>There are $1 + 2 + \\dots + 18 + 19 = \\frac{19(20)}{2} = 190$ ways for Alice to share the apples.</p>",
+      "<p>Apply the sticks and stones counting method. Imagine $24$ stones in a row to represent the apples and $23$ sticks separating them.</p><p>$\\bigcirc \\mid \\bigcirc \\mid \\bigcirc \\mid \\bigcirc \\mid \\bigcirc \\mid \\bigcirc \\mid \\bigcirc \\mid \\bigcirc \\mid \\bigcirc \\mid \\bigcirc \\mid \\bigcirc \\mid \\bigcirc \\mid \\bigcirc \\mid \\bigcirc \\mid \\bigcirc \\mid \\bigcirc \\mid \\bigcirc \\mid \\bigcirc \\mid \\bigcirc \\mid \\bigcirc \\mid \\bigcirc \\mid \\bigcirc \\mid \\bigcirc \\mid \\bigcirc$</p><p>To divide the apples into three groups, two of the sticks must be selected. The sticks at either end cannot be selected because each person must receive at least two apples. The number of ways to choose $2$ of the remaining $21$ sticks, denoted by ${}_{21}C_{2}$, is $\\frac{21\\cdot20}{2} = 210$. We also cannot select two adjacent sticks for the same reason. With the first and last sticks excluded, there are $20$ pairs of adjacent sticks. Therefore, there are ${}_{21}C_{2} - 20 = 210 - 20 = 190$ ways to select the sticks and thereby distribute the apples.</p>",
+      "<p>Imagine first giving each of the girls two apples. Now there are $18$ apples remaining. Each way to distribute these apples among the three girls can be modeled by an arrangement of $18$ stones and $2$ sticks. For example,</p><p>$\\bigcirc \\bigcirc \\bigcirc \\bigcirc \\bigcirc \\bigcirc \\bigcirc \\mid \\mid \\bigcirc \\bigcirc \\bigcirc \\bigcirc \\bigcirc \\bigcirc \\bigcirc \\bigcirc \\bigcirc \\bigcirc \\bigcirc$</p><p>corresponds to giving $7$ more apples to Alice, none to Becky, and $11$ more to Chris. The number of arrangements of $18$ stones and $2$ sticks is ${}_{20}C_{2} = \\frac{20!}{18!2!} = 190$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/amc8_2019_25.jpg",
+        "local": "/images/2019_25_0.jpg",
+        "filename": "2019_25_0.jpg"
+      }
+    ],
+    "options": [
+      "$105$",
+      "$114$",
+      "$190$",
+      "$210$",
+      "$380$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "combinatorics",
+      "tag_name": "Combinatorics"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

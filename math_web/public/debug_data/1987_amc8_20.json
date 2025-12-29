@@ -1,0 +1,21 @@
+{
+  "id": "1987_amc8_20",
+  "metadata": {
+    "year": 1987,
+    "number": 20,
+    "url": "https://wiki.randommath.com/amc8/1987/problem-20"
+  },
+  "question_html": "If a whole number $n$ is not prime, then the whole number $n-2$ is not prime.\" A value of $n$ which shows this statement to be false is",
+  "solutions": [
+    "<p>To show the statement is false, we must find a value of $n$ so that $n$ is not prime and $n-2$ is prime. Such a value is $n=9$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$9$",
+    "$12$",
+    "$13$",
+    "$16$",
+    "$23$"
+  ],
+  "correct_answer": "A"
+}

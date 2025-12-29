@@ -1,0 +1,36 @@
+{
+  "id": "2006_amc8_11",
+  "metadata": {
+    "year": 2006,
+    "number": 11,
+    "url": "https://wiki.randommath.com/amc8/2006/problem-11"
+  },
+  "content": {
+    "question_html": "<p>How many two-digit numbers have digits whose sum is a perfect square?</p>",
+    "solutions": [
+      "<p>The sum of the digits of a two-digit number is at most $9+9=18$. This means the only possible perfect square sums are $1, 4, 9$ and $16$. Each square has the following two-digit possibilities:</p><p>$$\\begin{aligned}\n1: &amp;\\ 10 \\\\\n4: &amp;\\ 40, 31, 22, 13 \\\\\n9: &amp;\\ 90, 81, 72, 63, 54, 45, 36, 27, 18 \\\\\n16: &amp;\\ 97, 88, 79\n\\end{aligned}$$</p><p>There are $17$ two-digit numbers in all.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$13$",
+      "$16$",
+      "$17$",
+      "$18$",
+      "$19$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "digits_place_value",
+      "tag_name": "Digits & Place Value"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

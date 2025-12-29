@@ -1,0 +1,43 @@
+{
+  "id": "2020_amc8_16",
+  "metadata": {
+    "year": 2020,
+    "number": 16,
+    "url": "https://wiki.randommath.com/amc8/2020/problem-16"
+  },
+  "content": {
+    "question_html": "<p>Suppose Each of the points $A,B,C,D,E,$ and $F$ in the figure below represents a different digit from $1$ to $6$. Each of the five lines shown passes through some of these points. The digits along each line are added to produce five sums, one for each line. The total of the five sums is $47$. What is the digit represented by $B$?</p><div><img src=\"/images/2020_16_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The total of the five sum is</p><p>$$(A+B+C) + (A+F+E) + (B+D) + (B+F) + (C+D+E) = 2A + 3B + 2C + 2D + 2E + 2F$$</p><p>$$= 2(A + B + C + D + E + F) + B,$$</p><p>which equals $47$. The expression $A+B+C+D+E+F$ equals $21$, the sum of the digits from $1$ to $6$, so $2\\cdot21 + B = 47$. Therefore $B = 47-42 = 5$.</p>",
+      "<p>Note that every point lies on exactly two lines except for $B$, which lies on three lines. Because the sum of the digits from $1$ to $6$ is $21$, this gives a total sum of $2\\cdot21 + B = 47$. Therefore $B = 47-42 = 5$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2020_que_16.jpg",
+        "local": "/images/2020_16_0.jpg",
+        "filename": "2020_16_0.jpg"
+      }
+    ],
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "digits_place_value",
+      "tag_name": "Digits & Place Value"
+    }
+  ]
+}

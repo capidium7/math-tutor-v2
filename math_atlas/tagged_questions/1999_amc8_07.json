@@ -1,0 +1,41 @@
+{
+  "id": "1999_amc8_07",
+  "metadata": {
+    "year": 1999,
+    "number": 7,
+    "url": "https://wiki.randommath.com/amc8/1999/problem-7"
+  },
+  "content": {
+    "question_html": "<p>The third exit on a highway is located at milepost $40$ and the tenth exit is at milepost $160$. There is a service center on the highway located three-fourths of the way from the third exit to the tenth exit. At what milepost would you expect to find this service center?</p>",
+    "solutions": [
+      "<p>There are $160 - 40 = 120$ miles between the third and tenth exits, so the service center is at milepost $40 + (\\frac{3}{4})120 = 40 + 90 = 130$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$90$",
+      "$100$",
+      "$110$",
+      "$120$",
+      "$130$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "coordinate_geometry",
+      "tag_name": "Coordinate Geometry"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "2001_amc8_06",
+  "metadata": {
+    "year": 2001,
+    "number": 6,
+    "url": "https://wiki.randommath.com/amc8/2001/problem-6"
+  },
+  "content": {
+    "question_html": "<p>Six trees are equally spaced along one side of a straight road. The distance from the first tree to the fourth is $60$ feet. What is the distance in feet between the first and last trees?</p>",
+    "solutions": [
+      "<p>There are three spaces between the first tree and the fourth tree, so the distance between adjacent trees is $20$ feet. There are $6$ trees with five of these $20$-foot spaces, so the distance between the first and last trees is $100$ feet.</p><div><img src=\"/images/2001_06_0.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-111.jpg",
+        "local": "/images/2001_06_0.jpg",
+        "filename": "2001_06_0.jpg"
+      }
+    ],
+    "options": [
+      "$90$",
+      "$100$",
+      "$105$",
+      "$120$",
+      "$140$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

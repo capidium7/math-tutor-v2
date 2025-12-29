@@ -1,0 +1,47 @@
+{
+  "id": "2008_amc8_12",
+  "metadata": {
+    "year": 2008,
+    "number": 12,
+    "url": "https://wiki.randommath.com/amc8/2008/problem-12"
+  },
+  "content": {
+    "question_html": "<p>A ball is dropped from a height of $3$ meters. On its first bounce it rises to a height of $2$ meters. It keeps falling and bouncing to $\\frac{2}{3}$ of the height it reached in the previous bounce. On which bounce will it not rise to a height of $0.5$ meters?</p><div><img src=\"/images/2008_12_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The table gives the height of each bounce.</p><div><img src=\"/images/2008_12_1.jpg\"/></div><p>Because $\\frac{16}{27} &gt; \\frac{16}{32} = \\frac{1}{2}$ and $\\frac{32}{81} &lt; \\frac{32}{64} = \\frac{1}{2}$, the ball first rises to less than $0.5$ meters on the fifth bounce.</p><p><strong>Note:</strong> Because all the fractions have odd denominators, it is easier to double the numerators than to halve the denominators. So compare $\\frac{16}{27}$ and $\\frac{32}{81}$ to their numerators' fractional equivalents of $\\frac{1}{2}, \\frac{16}{32}$ and $\\frac{32}{64}$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-175(1).jpg",
+        "local": "/images/2008_12_0.jpg",
+        "filename": "2008_12_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-168(3).jpg",
+        "local": "/images/2008_12_1.jpg",
+        "filename": "2008_12_1.jpg"
+      }
+    ],
+    "options": [
+      "$3$",
+      "$4$",
+      "$5$",
+      "$6$",
+      "$7$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

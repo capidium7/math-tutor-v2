@@ -1,0 +1,27 @@
+{
+  "id": "2010_amc8_18",
+  "metadata": {
+    "year": 2010,
+    "number": 18,
+    "url": "https://wiki.randommath.com/amc8/2010/problem-18"
+  },
+  "question_html": "<p>A decorative window is made up of a rectangle with semicircles on either end. The ratio of $AD$ to $AB$ is $3:2$ and $AB=30$ inches. What is the ratio of the area of the rectangle to the combined areas of the semicircles?</p>\n<div><img src=\"/images/2010_18_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The given ratio implies that $AD=\\frac{3}{2} AB=\\frac{3}{2} \\cdot 30=45$ inches, so the area of the rectangle is $AB \\cdot AD=30 \\cdot 45$ square inches. The $2$ semicircles make $1$ circle with radius $=15$ inches. The area of the circle is $15^{2} \\pi$ square inches. The ratio of the areas is $\\frac{30 \\cdot 45}{15 \\cdot 15 \\pi}=\\frac{6}{\\pi}$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-195(1).jpg",
+      "local": "/images/2010_18_0.jpg",
+      "filename": "2010_18_0.jpg"
+    }
+  ],
+  "options": [
+    "$2:3$",
+    "$3:2$",
+    "$6:\\pi$",
+    "$9:\\pi$",
+    "$30:\\pi$"
+  ],
+  "correct_answer": "C"
+}

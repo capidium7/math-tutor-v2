@@ -1,0 +1,8 @@
+{
+  "id": "1995_amc8_02",
+  "year": 1995,
+  "number": 2,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1995 AMC8 Problem 2</h1>\n<p><strong>Problem:</strong><br/>\nJose is <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> years younger than Zack. Zack is <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> years older than Inez. Inez is <span><span><math><mrow><mn>15</mn></mrow>15</math></span></span> years old. How old is Jose?</p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>11</mn></mrow>11</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>14</mn></mrow>14</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>16</mn></mrow>16</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>22</mn></mrow>22</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Zack must be <span><span><math><mrow><mn>15</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>18</mn></mrow>15+3=18</math></span></span> years old, so Jose must be <span><span><math><mrow><mn>18</mn><mo>\u2212</mo><mn>4</mn><mo>=</mo><mn>14</mn></mrow>18-4=14</math></span></span> years old.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1995/problem-2",
+  "saved_images": []
+}

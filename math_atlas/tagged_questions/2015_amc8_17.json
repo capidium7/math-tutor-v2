@@ -1,0 +1,53 @@
+{
+  "id": "2015_amc8_17",
+  "metadata": {
+    "year": 2015,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/2015/problem-17"
+  },
+  "content": {
+    "question_html": "<p>Jeremy's father drives him to school in rush hour traffic in $20$ minutes. One day there is no traffic, so his father can drive him $18$ miles per hour faster and gets him to school in $12$ minutes. How far in miles is it to school?</p>\n<div><img src=\"/images/2015_17_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Because the new time is $\\frac{12}{20}=\\frac{3}{5}$ of the original time, the new speed must be $\\frac{5}{3}=1 \\frac{2}{3}$ of the original speed. Then the additional $18$ miles per hour must be $\\frac{2}{3}$ of the original speed, which is then $27 \\mathrm{mph}$. In $20$ minutes, Jeremy's father travels $\\frac{1}{3} \\cdot 27=9$ miles.</p>",
+      "<p>Let $r$ be Jeremy's original speed in miles per hour. Twenty minutes is $\\frac{20}{60}=\\frac{1}{3}$ of an hour and twelve minutes is $\\frac{12}{60}=\\frac{1}{5}$ of an hour. Then $\\frac{1}{3} r=\\frac{1}{5}(r+18)$, so $5 r=3 r+54$, and $r=27$. Thus the distance to the school is $\\frac{1}{3} r=9$ miles.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-239.jpg",
+        "local": "/images/2015_17_0.jpg",
+        "filename": "2015_17_0.jpg"
+      }
+    ],
+    "options": [
+      "$4$",
+      "$6$",
+      "$8$",
+      "$9$",
+      "$12$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "distance_rate_time",
+      "tag_name": "Distance, Rate & Time"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

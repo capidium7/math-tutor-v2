@@ -1,0 +1,19 @@
+{
+  "id": "2019_amc8_12",
+  "year": 2019,
+  "number": 12,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2019 AMC8 Problem 12</h1>\n<p><strong>Problem:</strong><br/>\nThe faces of a cube are painted in six different colors: <span><span><math><mrow><mi>r</mi><mi>e</mi><mi>d</mi><mo>(</mo><mi>R</mi><mo>)</mo></mrow>red(R)</math></span></span>, <span><span><math><mrow><mi>w</mi><mi>h</mi><mi>i</mi><mi>t</mi><mi>e</mi><mo>(</mo><mi>W</mi><mo>)</mo></mrow>white(W)</math></span></span>, <span><span><math><mrow><mi>g</mi><mi>r</mi><mi>e</mi><mi>e</mi><mi>n</mi><mo>(</mo><mi>G</mi><mo>)</mo></mrow>green(G)</math></span></span>, <span><span><math><mrow><mi>b</mi><mi>r</mi><mi>o</mi><mi>w</mi><mi>n</mi><mo>(</mo><mi>B</mi><mo>)</mo></mrow>brown(B)</math></span></span>, <span><span><math><mrow><mi>a</mi><mi>q</mi><mi>u</mi><mi>a</mi><mo>(</mo><mi>A</mi><mo>)</mo></mrow>aqua(A)</math></span></span>, and <span><span><math><mrow><mi>p</mi><mi>u</mi><mi>r</mi><mi>p</mi><mi>l</mi><mi>e</mi><mo>(</mo><mi>P</mi><mo>)</mo></mrow>purple(P)</math></span></span>. Three views of the cube are shown below. What is the color of the face opposite the yellow face?</p>\n<div><img src=\"/images/2019_12_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. red<br/><br/>\nB. white<br/><br/>\nC. green<br/><br/>\nD. brown<br/><br/>\nE. purple<br/></p>\n<p><strong>Solution:</strong></p>\n<p>The second view is a <span><span><math><mrow><mn>9</mn><msup><mn>0</mn><mn>0</mn></msup></mrow>90^0</math></span></span> rotation of the first view on the axis through the brown face, implying that the green and white faces are opposite each other. The third view is a <span><span><math><mrow><mn>9</mn><msup><mn>0</mn><mn>0</mn></msup></mrow>90^0</math></span></span> rotation of the first view on the axis through the green and white faces. Hence the purple face is opposite the brown face. Then the only face not seen is the aqua face, the back face in the first view and the bottom face in the third view. Thus the red face is opposite the aqua face.</p>\n<p><span><span><span><math><mrow><mi>O</mi><mi>R</mi></mrow>OR\n</math></span></span></span></p><p>Using the information from the diagrams in the problem, a net for the cube is shown in the following figure. The only face in the net not labeled must be aqua. Refolding the net to make a cube, the red face will be opposite the aqua face.</p>\n<div><img src=\"/images/2019_12_1.jpg\"/></div>\n<p><span><span><span><math><mrow><mi>O</mi><mi>R</mi></mrow>OR\n</math></span></span></span></p><p>Using the information from the diagrams in the problem, there are four colors, brown, green,white, and purple, adjacent to the red face. The remaining color, aqua, must be opposite the<br/>\nred face.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>A</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{A}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2019/problem-12",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2019_q12.jpg",
+      "local": "/images/2019_12_0.jpg",
+      "filename": "2019_12_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2019_12.jpg",
+      "local": "/images/2019_12_1.jpg",
+      "filename": "2019_12_1.jpg"
+    }
+  ]
+}

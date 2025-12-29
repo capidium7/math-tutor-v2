@@ -1,0 +1,42 @@
+{
+  "id": "2008_amc8_21",
+  "metadata": {
+    "year": 2008,
+    "number": 21,
+    "url": "https://wiki.randommath.com/amc8/2008/problem-21"
+  },
+  "content": {
+    "question_html": "<p>Jerry cuts a wedge from a $6$-cm cylinder of bologna as shown by the dashed curve. Which answer choice is closest to the volume of his wedge in cubic centimeters?</p>\n<div><img src=\"/images/2008_21_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Using the formula for the volume of a cylinder, the bologna has volume $\\pi r^{2} h=\\pi \\times 4^{2} \\times 6=96 \\pi$. The cut divides the bologna in half. The half-cylinder will have volume $\\frac{96 \\pi}{2}=48 \\pi \\approx 151\\text{ cm}^{3}$.</p>\n<p><strong>Note:</strong> The value of $\\pi$ is slightly greater than $3$, so to estimate the volume multiply $48(3)=144\\text{ cm}^{3}$. The product is slightly less than and closer to answer $C$ than any other answer.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-177.jpg",
+        "local": "/images/2008_21_0.jpg",
+        "filename": "2008_21_0.jpg"
+      }
+    ],
+    "options": [
+      "$48$",
+      "$75$",
+      "$151$",
+      "$192$",
+      "$603$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "3d_geometry_spatial",
+      "tag_name": "3D Geometry & Spatial Visualization"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "2016_amc8_05",
+  "metadata": {
+    "year": 2016,
+    "number": 5,
+    "url": "https://wiki.randommath.com/amc8/2016/problem-5"
+  },
+  "content": {
+    "question_html": "<p>The number $N$ is a two-digit number.</p><ul><li><p>When $N$ is divided by $9$, the remainder is $1$.</p></li><li><p>When $N$ is divided by $10$, the remainder is $3$.</p></li></ul><p>What is the remainder when $N$ is divided by $11$?</p>",
+    "solutions": [
+      "<p>The two-digit numbers that leave a remainder of $3$ when divided by $10$ are: $13, 23, 33, 43, 53, 63, 73, 83, 93$. The two-digit numbers that leave a remainder of $1$ when divided $9$ are: $10, 19, 28, 37, 46, 55, 64, 73, 82, 91$. Among these two sets, $73$ is the only common number. When $73$ is divided by $11$ the remainder is $7$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$0$",
+      "$2$",
+      "$4$",
+      "$5$",
+      "$7$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "divisibility_remainders",
+      "tag_name": "Divisibility & Remainders"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "digits_place_value",
+      "tag_name": "Digits & Place Value"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

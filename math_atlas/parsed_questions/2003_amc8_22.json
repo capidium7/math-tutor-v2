@@ -1,0 +1,27 @@
+{
+  "id": "2003_amc8_22",
+  "metadata": {
+    "year": 2003,
+    "number": 22,
+    "url": "https://wiki.randommath.com/amc8/2003/problem-22"
+  },
+  "question_html": "<p>The following figures are composed of squares and circles. Which figure has a shaded region with largest area?</p>\n<div><img src=\"/images/2003_22_0.jpg\"/></div>",
+  "solutions": [
+    "<p>For Figure $\\text{A}$, the area of the square is $2^{2} = 4 \\text{ cm}^{2}$. The diameter of the circle is $2 \\text{ cm}$, so the radius is $1 \\text{ cm}$ and the area of the circle is $\\pi \\text{ cm}^{2}$. So the area of the shaded region is $4 - \\pi \\text{ cm}^{2}$.</p>\n<p>For Figure $\\text{B}$, the area of the square is also $4 \\text{ cm}^{2}$. The radius of each of the four circles is $\\frac{1}{2} \\text{ cm}$, and the area of each circle is $(\\frac{1}{2})^{2} \\pi = \\frac{1}{4} \\pi \\text{ cm}^{2}$. The combined area of all four circles is $\\pi \\text{ cm}^{2}$. So the shaded regions in Figure $\\text{A}$ and Figure $\\text{B}$ have the same area.</p>\n<p>For Figure $\\text{C}$, the radius of the circle is $1 \\text{ cm}$, so the area of the circle is $\\pi \\text{ cm}^{2}$. Because the diagonal of the inscribed square is the hypotenuse of a right triangle with legs of equal lengths, use the Pythagorean Theorem to determine the length $s$ of one side of the inscribed square. That is, $s^{2} + s^{2} = 2^{2} = 4$. So $s^{2} = 2 \\text{ cm}^{2}$, the area of the square. Therefore, the area of the shaded region is $\\pi - 2 \\text{ cm}^{2}$. Because $\\pi - 2 &gt; 1$ and $4 - \\pi &lt; 1$, the shaded region in Figure $\\text{C}$ has the largest area.</p>\n<p>Note that the second figure consists of four small copies of the first figure. Because each of the four small squares has sides half the length of the sides of the big square, the area of each of the four small figures is $\\frac{1}{4}$ the area of Figure $\\text{A}$. Because there are four such small figures in Figure $\\text{B}$, the shaded regions in Figure $\\text{A}$ and Figure $\\text{B}$ have the same area.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-133(2).jpg",
+      "local": "/images/2003_22_0.jpg",
+      "filename": "2003_22_0.jpg"
+    }
+  ],
+  "options": [
+    "$A$ only",
+    "$B$ only",
+    "$C$ only",
+    "both $A$ and $B$",
+    "all are equal"
+  ],
+  "correct_answer": "C"
+}

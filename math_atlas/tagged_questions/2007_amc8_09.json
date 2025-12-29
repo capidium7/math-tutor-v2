@@ -1,0 +1,42 @@
+{
+  "id": "2007_amc8_09",
+  "metadata": {
+    "year": 2007,
+    "number": 9,
+    "url": "https://wiki.randommath.com/amc8/2007/problem-9"
+  },
+  "content": {
+    "question_html": "<p>To complete the grid below, each of the digits $1$ through $4$ must occur once in each row and once in each column. What number will occupy the lower right-hand square?</p><div><img src=\"/images/2007_09_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The number in the last column of the second row must be $1$ because there are already a $2$ and a $3$ in the second row and a $4$ in the last column. By similar reasoning, the number above the $1$ must be $3$. So the number in the lower right-hand square must be $2$. This is not the only way to find the solution.</p><p>$$\\begin{array}{|c|c|c|c|}\n\\hline\n1 &amp; &amp; 2 &amp; 3 \\\\\n\\hline\n2 &amp; 3 &amp; &amp; 1 \\\\\n\\hline\n  &amp; &amp; &amp; 4 \\\\\n\\hline\n  &amp; &amp; &amp; 2 \\\\\n\\hline\n\\end{array}$$</p><p>The completed square is</p><p>$$\\begin{array}{|c|c|c|c|}\n\\hline\n1 &amp; 4 &amp; 2 &amp; 3 \\\\\n\\hline\n2 &amp; 3 &amp; 4 &amp; 1 \\\\\n\\hline\n3 &amp; 2 &amp; 1 &amp; 4 \\\\\n\\hline\n4 &amp; 1 &amp; 3 &amp; 2 \\\\\n\\hline\n\\end{array}$$</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-165(2).jpg",
+        "local": "/images/2007_09_0.jpg",
+        "filename": "2007_09_0.jpg"
+      }
+    ],
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$",
+      "cannot be determined"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "sets_logic",
+      "tag_name": "Sets & Logic"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

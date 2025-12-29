@@ -1,0 +1,41 @@
+{
+  "id": "1996_amc8_15",
+  "metadata": {
+    "year": 1996,
+    "number": 15,
+    "url": "https://wiki.randommath.com/amc8/1996/problem-15"
+  },
+  "content": {
+    "question_html": "The remainder when the product $1492 \\cdot 1776 \\cdot 1812 \\cdot 1996$ is divided by $5$ is",
+    "solutions": [
+      "<p>The last digit of a product is determined by the product of the last digits of the factors. Since $2 \\cdot 6 \\cdot 2 \\cdot 6=144$, the last digit of the product is $4$. Since multiples of $5$ end in $0$ or $5$, any number with last digit $4$ leaves a remainder of $4$ when divided by $5$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "divisibility_remainders",
+      "tag_name": "Divisibility & Remainders"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "digits_place_value",
+      "tag_name": "Digits & Place Value"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "modular_arithmetic_patterns",
+      "tag_name": "Modular Arithmetic & Patterns"
+    }
+  ]
+}

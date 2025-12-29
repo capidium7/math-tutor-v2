@@ -1,0 +1,37 @@
+{
+  "id": "1997_amc8_15",
+  "metadata": {
+    "year": 1997,
+    "number": 15,
+    "url": "https://wiki.randommath.com/amc8/1997/problem-15"
+  },
+  "question_html": "<p>Each side of the large square in the figure is trisected (divided into three equal parts). The corners of an inscribed square are at these trisection points, as shown. The ratio of the area of the inscribed square to the area of the large square is</p><div><img src=\"/images/1997_15_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Taking the side of the large square to be $3$ inches gives an area of $9$ square inches. Each of the four right triangles has an area of $\\frac{1}{2}(2)(1)=1$ sq. inch. The area of the inscribed square is the area of the large square minus the area of the four right triangles, that is, $9-4(1)=5$ sq. inches. The desired ratio is $\\frac{5}{9}$.</p><div><img src=\"/images/1997_15_1.jpg\"/></div><div><img src=\"/images/1997_15_2.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-084(1).jpg",
+      "local": "/images/1997_15_0.jpg",
+      "filename": "1997_15_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-088(1).jpg",
+      "local": "/images/1997_15_1.jpg",
+      "filename": "1997_15_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-088(2).jpg",
+      "local": "/images/1997_15_2.jpg",
+      "filename": "1997_15_2.jpg"
+    }
+  ],
+  "options": [
+    "$\\frac{\\sqrt{3}}{3}$",
+    "$\\frac{5}{9}$",
+    "$\\frac{2}{3}$",
+    "$\\frac{\\sqrt{5}}{3}$",
+    "$\\frac{7}{9}$"
+  ],
+  "correct_answer": "B"
+}

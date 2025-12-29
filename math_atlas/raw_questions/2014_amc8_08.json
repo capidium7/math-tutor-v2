@@ -1,0 +1,14 @@
+{
+  "id": "2014_amc8_08",
+  "year": 2014,
+  "number": 8,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2014 AMC8 Problem 8</h1>\n<p><strong>Problem:</strong><br/>\nEleven members of the Middle School Math Club each paid the same amount for a guest speaker to talk about problem solving at their math club meeting. They paid their guest speaker <span><span><math><mrow><mi>$</mi><munder><mn>1</mn><mo>\u203e</mo></munder><mtext>\u00a0</mtext><munder><mi>A</mi><mo>\u203e</mo></munder><mtext>\u00a0</mtext><munder><mn>2</mn><mo>\u203e</mo></munder></mrow>\\$ \\underline{1} \\ \\underline{A} \\ \\underline{2}</math></span></span>. What is the missing digit <span><span><math><mrow><mi>A</mi></mrow>A</math></span></span> of this <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span>-digit number?</p>\n<div><img src=\"/images/2014_08_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>0</mn></mrow>0</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The multiples of <span><span><math><mrow><mn>11</mn></mrow>11</math></span></span> between <span><span><math><mrow><mn>102</mn></mrow>102</math></span></span> and <span><span><math><mrow><mn>192</mn></mrow>192</math></span></span> are <span><span><math><mrow><mn>110</mn><mo>,</mo><mn>121</mn><mo>,</mo><mn>132</mn><mo>,</mo><mn>143</mn><mo>,</mo><mn>154</mn><mo>,</mo><mn>165</mn><mo>,</mo><mn>176</mn></mrow>110, 121, 132, 143, 154,165,176</math></span></span>, and <span><span><math><mrow><mn>187</mn></mrow>187</math></span></span>. Only <span><span><math><mrow><mn>132</mn></mrow>132</math></span></span> satisfies the condition, so <span><span><math><mrow><mi>A</mi><mo>=</mo><mn>3</mn></mrow>A=3</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>D</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{D}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2014/problem-8",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-227.jpg",
+      "local": "/images/2014_08_0.jpg",
+      "filename": "2014_08_0.jpg"
+    }
+  ]
+}

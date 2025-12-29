@@ -1,0 +1,52 @@
+{
+  "id": "2024_amc8_17",
+  "metadata": {
+    "year": 2024,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/2024/problem-17"
+  },
+  "content": {
+    "question_html": "<p>A chess king is said to attack all the squares one step away from it, horizontally, vertically, or diagonally. For instance, a king on the center square of a $3 \\times 3$ grid attacks all $8$ other squares, as shown below. Suppose a white king and a black king are placed on different squares of a $3 \\times 3$ grid so that they do not attack each other. In how many ways can this be done?</p><div><img src=\"/images/2024_17_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Firstly, we note that a king cannot be on the center square as it will attack any other piece on the $3 \\times 3$ grid. To solve this problem, we can simply consider some possible cases: one where a king is in the corner and another when one king is on an edge (but not a corner). When one king is placed in any corner, then the other king can be placed in $5$ other squares without them attacking each other.</p><div><img src=\"/images/2024_17_1.jpg\"/></div><p>Since there are four corners, we have $5 \\times 4 = 20$ possibilities for this case. Another possible case is when one king is on an edge that is not a corner.</p><div><img src=\"/images/2024_17_2.jpg\"/></div><p>In this scenario, the other king can be in $3$ other squares without the two kings attacking each other. There are $4$ edges in the grid, so we have $4 \\times 3 = 12$ possibilities for this case. Adding the number of possibilities, we get $20 + 12 = 32$ total number of ways.</p><p>Thus, $E$ is the correct answer.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_que_17.jpg",
+        "local": "/images/2024_17_0.jpg",
+        "filename": "2024_17_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_sol_17_1.jpg",
+        "local": "/images/2024_17_1.jpg",
+        "filename": "2024_17_1.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_sol_17_2.jpg",
+        "local": "/images/2024_17_2.jpg",
+        "filename": "2024_17_2.jpg"
+      }
+    ],
+    "options": [
+      "$20$",
+      "$24$",
+      "$27$",
+      "$28$",
+      "$32$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "combinatorics",
+      "tag_name": "Combinatorics"
+    }
+  ]
+}

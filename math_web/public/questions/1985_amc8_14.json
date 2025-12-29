@@ -1,0 +1,31 @@
+{
+  "id": "1985_amc8_14",
+  "metadata": {
+    "year": 1985,
+    "number": 14,
+    "url": "https://wiki.randommath.com/amc8/1985/problem-14"
+  },
+  "content": {
+    "question_html": "<p>The difference between a $6.5\\%$ sales tax and a $6\\%$ sales tax on an item priced at <span>$</span>20 before tax is</p>",
+    "solutions": [
+      "<p>The difference is $0.5\\%$ of <span>$</span>20$, which is $0.005 \\times 20 = 0.10$, so <span>$</span>0.10$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "<span>$</span>.01",
+      "<span>$</span>.10",
+      "<span>$</span>.50",
+      "<span>$</span>1",
+      "<span>$</span>10"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

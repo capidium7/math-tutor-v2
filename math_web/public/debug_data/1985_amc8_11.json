@@ -1,0 +1,27 @@
+{
+  "id": "1985_amc8_11",
+  "metadata": {
+    "year": 1985,
+    "number": 11,
+    "url": "https://wiki.randommath.com/amc8/1985/problem-11"
+  },
+  "question_html": "<p>A piece of paper containing six joined squares labeled as shown in the diagram is folded along the edges of the squares to form a cube. The label of the face opposite the face labeled $X$ is</p>\n<div><img src=\"/images/1985_11_0.jpg\"/></div>",
+  "solutions": [
+    "<p>If face $X$ is placed on the bottom of the cube, then faces $U, V, W$ and $Z$ are the sides and face $Y$ is the top.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-003(2).jpg",
+      "local": "/images/1985_11_0.jpg",
+      "filename": "1985_11_0.jpg"
+    }
+  ],
+  "options": [
+    "$Z$",
+    "$U$",
+    "$V$",
+    "$W$",
+    "$Y$"
+  ],
+  "correct_answer": "E"
+}

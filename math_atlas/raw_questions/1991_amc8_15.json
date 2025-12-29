@@ -1,0 +1,14 @@
+{
+  "id": "1991_amc8_15",
+  "year": 1991,
+  "number": 15,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1991 AMC8 Problem 15</h1>\n<p><strong>Problem:</strong><br/>\nAll six sides of a rectangular solid were rectangles. A one-foot cube was cut out of the rectangular solid as shown. The total number of square feet in the surface of the new solid is how many more or less than that of the original solid?</p>\n<div><img src=\"/images/1991_15_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> less <br/><br/>\nB. <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span> less <br/><br/>\nC. the same <br/><br/>\nD. <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span> more <br/><br/>\nE. <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> more <br/></p>\n<p><strong>Solution:</strong></p>\n<p>When the one-foot cube is removed, three square feet of surface area are \"removed\", but three new square feet of surface area are \"uncovered\". Thus, the original surface area is unchanged.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1991/problem-15",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-040.jpg",
+      "local": "/images/1991_15_0.jpg",
+      "filename": "1991_15_0.jpg"
+    }
+  ]
+}

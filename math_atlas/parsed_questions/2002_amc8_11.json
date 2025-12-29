@@ -1,0 +1,29 @@
+{
+  "id": "2002_amc8_11",
+  "metadata": {
+    "year": 2002,
+    "number": 11,
+    "url": "https://wiki.randommath.com/amc8/2002/problem-11"
+  },
+  "question_html": "<p><strong>Problem:</strong><br/>\nA sequence of squares is made of identical square tiles. The edge of each square is one tile length longer than the edge of the previous square.</p>\n<div><img src=\"/images/2002_11_0.jpg\"/></div>\n<p>The first three squares are shown. How many more tiles does the seventh square require than the sixth?</p>",
+  "solutions": [
+    "<p>To build the second square from the first, add $3$ tiles. To build the third from the second, add $5$ tiles. The pattern of adding an odd number of tiles continues. For the fourth square, add $7$; for the fifth, add $9$; for the sixth, add $11$ and for the seventh, add $13$.</p>",
+    "<p>The number of additional tiles needed is $7^{2}-6^{2}=49-36=13$.</p>",
+    "<p>To build the second square from the first, add $2+1=3$ tiles. To build the third from the second, add $3+2=5$ tiles. The pattern continues and $7+6=13$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2002_amc8_11.jpg",
+      "local": "/images/2002_11_0.jpg",
+      "filename": "2002_11_0.jpg"
+    }
+  ],
+  "options": [
+    "$11$",
+    "$12$",
+    "$13$",
+    "$14$",
+    "$15$"
+  ],
+  "correct_answer": "C"
+}

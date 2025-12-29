@@ -1,0 +1,14 @@
+{
+  "id": "2000_amc8_08",
+  "year": 2000,
+  "number": 8,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2000 AMC8 Problem 8</h1>\n<p><strong>Problem:</strong><br/>\nThree dice with faces numbered <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span> through <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> are stacked as shown. Seven of the eighteen faces are visible, leaving eleven faces hidden(back, bottom, between). The total number of dots NOT visible in this view is</p>\n<div><img src=\"/images/2000_08_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>21</mn></mrow>21</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>22</mn></mrow>22</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>31</mn></mrow>31</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>41</mn></mrow>41</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>53</mn></mrow>53</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The numbers on one die total <span><span><math><mrow><mn>1</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>5</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>21</mn></mrow>1+2+3+4+5+6=21</math></span></span>, so the numbers on the three dice total <span><span><math><mrow><mn>63</mn></mrow>63</math></span></span>. Numbers <span><span><math><mrow><mn>1</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>6</mn></mrow>1,1,2,3,4,5,6</math></span></span> are visible, and these total <span><span><math><mrow><mn>22</mn></mrow>22</math></span></span>. This leaves <span><span><math><mrow><mn>63</mn><mo>\u2212</mo><mn>22</mn><mo>=</mo><mn>41</mn></mrow>63-22=41</math></span></span> not seen.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>D</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{D}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2000/problem-8",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-106(1).jpg",
+      "local": "/images/2000_08_0.jpg",
+      "filename": "2000_08_0.jpg"
+    }
+  ]
+}

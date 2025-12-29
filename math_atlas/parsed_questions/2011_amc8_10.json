@@ -1,0 +1,27 @@
+{
+  "id": "2011_amc8_10",
+  "metadata": {
+    "year": 2011,
+    "number": 10,
+    "url": "https://wiki.randommath.com/amc8/2011/problem-10"
+  },
+  "question_html": "<p>The taxi fare in Gotham City is <span>$</span>2.40 for the first $\\frac{1}{2}$ mile and additional mileage charged at the rate <span>$</span>0.20 for each additional $0.1$ mile. You plan to give the driver a <span>$</span>2 tip. How many miles can you ride for <span>$</span>10?</p><div><img src=\"/images/2011_10_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Including a <span>$</span>2 tip, a $0.5$ mile ride would cost <span>$</span>4.40. The remaining <span>$</span>5.60 would take you an additional $0.1 \\times \\frac{5.60}{0.2}=2.80$ miles, so the total distance is $0.5+2.8=3.3$ miles.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-203.jpg",
+      "local": "/images/2011_10_0.jpg",
+      "filename": "2011_10_0.jpg"
+    }
+  ],
+  "options": [
+    "$3.0$",
+    "$3.25$",
+    "$3.3$",
+    "$3.5$",
+    "$3.75$"
+  ],
+  "correct_answer": "C"
+}

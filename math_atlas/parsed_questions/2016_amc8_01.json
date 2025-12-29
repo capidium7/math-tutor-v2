@@ -1,0 +1,27 @@
+{
+  "id": "2016_amc8_01",
+  "metadata": {
+    "year": 2016,
+    "number": 1,
+    "url": "https://wiki.randommath.com/amc8/2016/problem-1"
+  },
+  "question_html": "<p>The longest professional tennis match ever played lasted a total of $11$ hours and $5$ minutes. How many minutes was this?</p><div><img src=\"/images/2016_01_0.jpg\"/></div>",
+  "solutions": [
+    "<p>There are $60$ minutes in $1$ hour, so $11$ hours plus $5$ minutes is equal to $11 \\cdot 60 +$ $5=665$ minutes.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-246.jpg",
+      "local": "/images/2016_01_0.jpg",
+      "filename": "2016_01_0.jpg"
+    }
+  ],
+  "options": [
+    "$605$",
+    "$655$",
+    "$665$",
+    "$1005$",
+    "$1105$"
+  ],
+  "correct_answer": "C"
+}

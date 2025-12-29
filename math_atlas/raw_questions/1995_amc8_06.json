@@ -1,0 +1,19 @@
+{
+  "id": "1995_amc8_06",
+  "year": 1995,
+  "number": 6,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1995 AMC8 Problem 6</h1>\n<p><strong>Problem:</strong><br/>\nFigures <span><span><math><mrow><mi>I</mi><mo>,</mo><mi>I</mi><mi>I</mi></mrow>I, I I</math></span></span> and <span><span><math><mrow><mi>I</mi><mi>I</mi><mi>I</mi></mrow>I I I</math></span></span> are squares. The perimeter of <span><span><math><mrow><mi>I</mi></mrow>I</math></span></span> is <span><span><math><mrow><mn>12</mn></mrow>12</math></span></span> and the perimeter of <span><span><math><mrow><mi>I</mi><mi>I</mi></mrow>I I</math></span></span> is <span><span><math><mrow><mn>24</mn></mrow>24</math></span></span>. The perimeter of <span><span><math><mrow><mi>I</mi><mi>I</mi><mi>I</mi></mrow>I I I</math></span></span> is</p>\n<div><img src=\"/images/1995_06_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>9</mn></mrow>9</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>18</mn></mrow>18</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>36</mn></mrow>36</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>72</mn></mrow>72</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>81</mn></mrow>81</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Since the perimeter of <span><span><math><mrow><mi>I</mi></mrow>I</math></span></span> is <span><span><math><mrow><mn>12</mn></mrow>12</math></span></span>, its side is <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span>. Similarly, the side of <span><span><math><mrow><mi>I</mi><mi>I</mi></mrow>I I</math></span></span> is <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span>. Hence the side of <span><span><math><mrow><mi>I</mi><mi>I</mi><mi>I</mi></mrow>I I I</math></span></span> is <span><span><math><mrow><mn>3</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>9</mn></mrow>3+6=9</math></span></span>. Thus the perimeter of <span><span><math><mrow><mi>I</mi><mi>I</mi><mi>I</mi></mrow>I I I</math></span></span> is <span><span><math><mrow><mn>4</mn><mo>\u00d7</mo><mn>9</mn><mo>=</mo><mn>36</mn></mrow>4 \\times 9=36</math></span></span>.</p>\n<div><img src=\"/images/1995_06_1.jpg\"/></div>\n<p><em>Query.</em> Is it a coincidence that the perimeter of <span><span><math><mrow><mi>I</mi><mi>I</mi><mi>I</mi></mrow>I I I</math></span></span> equals the sum of the perimeters of <span><span><math><mrow><mi>I</mi></mrow>I</math></span></span> and <span><span><math><mrow><mi>I</mi><mi>I</mi><mo>?</mo></mrow>I I?</math></span></span></p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1995/problem-6",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-068.jpg",
+      "local": "/images/1995_06_0.jpg",
+      "filename": "1995_06_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-071.jpg",
+      "local": "/images/1995_06_1.jpg",
+      "filename": "1995_06_1.jpg"
+    }
+  ]
+}

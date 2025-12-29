@@ -1,0 +1,33 @@
+{
+  "id": "2001_amc8_24",
+  "metadata": {
+    "year": 2001,
+    "number": 24,
+    "url": "https://wiki.randommath.com/amc8/2001/problem-24"
+  },
+  "question_html": "Each half of this figure is composed of $3$ red triangles, $5$ blue triangles and $8$ white triangles. When the upper half is folded down over the centerline, $2$ pairs of red triangles coincide, as do $3$ pairs of blue triangles. There are $2$ red-white pairs. How many white pairs coincide?<div><img src=\"/images/2001_24_0.jpg\"/></div>",
+  "solutions": [
+    "<p>All six red triangles are accounted for, so the two unmatched upper blue triangles must coincide with lower white triangles. Since one lower white triangle is matched with a red triangle and two are matched with blue triangles, there are five left and these must match with upper white triangles.</p>",
+    "<p>It may be helpful to construct a diagram such as this:</p><div><img src=\"/images/2001_24_1.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-117.jpg",
+      "local": "/images/2001_24_0.jpg",
+      "filename": "2001_24_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-116(1).jpg",
+      "local": "/images/2001_24_1.jpg",
+      "filename": "2001_24_1.jpg"
+    }
+  ],
+  "options": [
+    "$4$",
+    "$5$",
+    "$6$",
+    "$7$",
+    "$9$"
+  ],
+  "correct_answer": "B"
+}

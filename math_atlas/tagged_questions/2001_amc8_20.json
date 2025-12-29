@@ -1,0 +1,31 @@
+{
+  "id": "2001_amc8_20",
+  "metadata": {
+    "year": 2001,
+    "number": 20,
+    "url": "https://wiki.randommath.com/amc8/2001/problem-20"
+  },
+  "content": {
+    "question_html": "<p><strong>Problem:</strong><br/>\nKaleana shows her test score to Quay, Marty and Shana, but the others keep theirs hidden. Quay thinks, \"At least two of us have the same score.\" Marty thinks, \"I didn't get the lowest score.\" Shana thinks, \"I didn't get the highest score.\" List the scores from lowest to highest for Marty $(M)$, Quay $(Q)$ and Shana $(S)$.</p>",
+    "solutions": [
+      "<p>Quay indicates that she has the same score as Kaleana. Marty's statement indicates that her score is higher than Kaleana's, and Shana's statement indicates that her score is lower than Kaleana's. The sequence $S,Q,M$ is the correct one.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$S,Q,M$",
+      "$Q,M,S$",
+      "$Q,S,M$",
+      "$M,S,Q$",
+      "$S,M,Q$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "sets_logic",
+      "tag_name": "Sets & Logic"
+    }
+  ]
+}

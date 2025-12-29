@@ -1,0 +1,14 @@
+{
+  "id": "2011_amc8_10",
+  "year": 2011,
+  "number": 10,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2011 AMC8 Problem 10</h1>\n<p><strong>Problem:</strong><br/>\nThe taxi fare in Gotham City is <span><span><math><mrow><mi>$</mi><mn>2.40</mn></mrow>\\$ 2.40</math></span></span> for the first <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></mrow>\\dfrac{1}{2}</math></span></span> mile and additional mileage charged at the rate <span><span><math><mrow><mi>$</mi><mn>0.20</mn></mrow>\\$ 0.20</math></span></span> for each additional <span><span><math><mrow><mn>0.1</mn></mrow>0.1</math></span></span> mile. You plan to give the driver a <span><span><math><mrow><mi>$</mi><mn>2</mn></mrow>\\$ 2</math></span></span> tip. How many miles can you ride for <span><span><math><mrow><mi>$</mi><mn>10</mn><mo>?</mo></mrow>\\$ 10?</math></span></span></p>\n<div><img src=\"/images/2011_10_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>3.0</mn></mrow>3.0</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>3.25</mn></mrow>3.25</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>3.3</mn></mrow>3.3</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>3.5</mn></mrow>3.5</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>3.75</mn></mrow>3.75</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Including a <span><span><math><mrow><mi>$</mi><mn>2</mn></mrow>\\$ 2</math></span></span> tip, a <span><span><math><mrow><mn>0.5</mn></mrow>0.5</math></span></span> mile ride would cost <span><span><math><mrow><mi>$</mi><mn>4.40</mn></mrow>\\$ 4.40</math></span></span>. The remaining <span><span><math><mrow><mi>$</mi><mn>5.60</mn></mrow>\\$ 5.60</math></span></span> would take you an additional <span><span><math><mrow><mn>0.1</mn><mo>\u00d7</mo><mstyle><mfrac><mn>5.60</mn><mn>0.2</mn></mfrac></mstyle><mo>=</mo><mn>2.80</mn></mrow>0.1 \\times \\dfrac{5.60}{0.2}=2.80</math></span></span> miles, so the total distance is <span><span><math><mrow><mn>0.5</mn><mo>+</mo><mn>2.8</mn><mo>=</mo><mn>3.3</mn></mrow>0.5+2.8=3.3</math></span></span> miles.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2011/problem-10",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-203.jpg",
+      "local": "/images/2011_10_0.jpg",
+      "filename": "2011_10_0.jpg"
+    }
+  ]
+}

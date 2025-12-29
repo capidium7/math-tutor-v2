@@ -1,0 +1,14 @@
+{
+  "id": "2008_amc8_13",
+  "year": 2008,
+  "number": 13,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2008 AMC8 Problem 13</h1>\n<p><strong>Problem:</strong><br/>\nMr. Harman needs to know the combined weight in pounds of three boxes he wants to mail. However, the only available scale is not accurate for weights less than <span><span><math><mrow><mn>100</mn></mrow>100</math></span></span> pounds or more than <span><span><math><mrow><mn>150</mn></mrow>150</math></span></span> pounds. So the boxes are weighed in pairs in every possible way. The results are <span><span><math><mrow><mn>122</mn><mo>,</mo><mn>125</mn></mrow>122,125</math></span></span> and <span><span><math><mrow><mn>127</mn></mrow>127</math></span></span> pounds. What is the combined weight in pounds of the three boxes?</p>\n<div><img src=\"/images/2008_13_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>160</mn></mrow>160</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>170</mn></mrow>170</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>187</mn></mrow>187</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>195</mn></mrow>195</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>354</mn></mrow>354</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Because each box is weighed two times, once with each of the other two boxes, the total <span><span><math><mrow><mn>122</mn><mo>+</mo><mn>125</mn><mo>+</mo><mn>127</mn><mo>=</mo><mn>374</mn></mrow>122+125+127=374</math></span></span> pounds is twice the combined weight of the three boxes. The combined weight is <span><span><math><mrow><mstyle><mfrac><mn>374</mn><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>187</mn></mrow>\\dfrac{374}{2}=187</math></span></span> pounds.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2008/problem-13",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-175.jpg",
+      "local": "/images/2008_13_0.jpg",
+      "filename": "2008_13_0.jpg"
+    }
+  ]
+}

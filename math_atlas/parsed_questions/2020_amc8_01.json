@@ -1,0 +1,22 @@
+{
+  "id": "2020_amc8_01",
+  "metadata": {
+    "year": 2020,
+    "number": 1,
+    "url": "https://wiki.randommath.com/amc8/2020/problem-1"
+  },
+  "question_html": "<p>Luka is making lemonade to sell at a school fundraiser. His recipe requires $4$ times as much water as sugar and twice as much sugar as lemon juice. He uses $3$ cups of lemon juice. How many cups of water does he need?</p>",
+  "solutions": [
+    "<p>The recipe requires twice as much sugar as lemon juice, so Luka needs $2\\cdot3 = 6$ cups of sugar. The recipe requires $4$ times as much water as sugar, so Luka needs $4\\cdot6 = 24$ cups of water.</p>",
+    "<p>The recipe requires $4$ times as much water as sugar and twice as much sugar as lemon juice. This means that Luka needs $4\\cdot2 = 8$ times as much water as lemon juice. The amount of water he needs is $8\\cdot3 = 24$ cups.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$6$",
+    "$8$",
+    "$12$",
+    "$18$",
+    "$24$"
+  ],
+  "correct_answer": "E"
+}

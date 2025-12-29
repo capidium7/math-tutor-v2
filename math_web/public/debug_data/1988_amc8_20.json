@@ -1,0 +1,28 @@
+{
+  "id": "1988_amc8_20",
+  "metadata": {
+    "year": 1988,
+    "number": 20,
+    "url": "https://wiki.randommath.com/amc8/1988/problem-20"
+  },
+  "question_html": "<p>The glass gauge on a cylindrical coffee maker shows there are $45$ cups left when the coffee maker is $36\\%$ full. How many cups of coffee does it hold when it is full?</p>\n<div><img src=\"/images/1988_20_0.jpg\"/></div>",
+  "solutions": [
+    "<p>If $n$ is the number of cups of coffee the coffeemaker will hold when it is full, then we can label the gauge as shown and write the two equivalent ratios:</p>\n<p>$$\\frac{45}{n}=\\frac{36}{100} \\text{ or } n=125 \\text{ cups}.$$</p>",
+    "<p>If $36\\%$ is $45 \\text{ cups}$, then $4\\%$ is $\\frac{1}{9}(45)$ or $5$ cups so that $100\\%$ is $25(5)$ or $125$ cups.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-022(1).jpg",
+      "local": "/images/1988_20_0.jpg",
+      "filename": "1988_20_0.jpg"
+    }
+  ],
+  "options": [
+    "$80$",
+    "$100$",
+    "$125$",
+    "$130$",
+    "$262$"
+  ],
+  "correct_answer": "C"
+}

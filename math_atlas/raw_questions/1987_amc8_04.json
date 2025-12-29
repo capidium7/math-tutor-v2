@@ -1,0 +1,8 @@
+{
+  "id": "1987_amc8_04",
+  "year": 1987,
+  "number": 4,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1987 AMC8 Problem 4</h1>\n<p><strong>Problem:</strong><br/>\nMartians measure angles in clerts. There are <span><span><math><mrow><mn>500</mn></mrow>500</math></span></span> clerts in a a full circle. How many clerts are there in a right angle?</p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>90</mn></mrow>90</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>100</mn></mrow>100</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>125</mn></mrow>125</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>180</mn></mrow>180</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>250</mn></mrow>250</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>A right angle is <span><span><math><mrow><mn>1</mn><mi>/</mi><mn>4</mn></mrow>1 / 4</math></span></span> of a full circle, so there are <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle><mo>(</mo><mn>500</mn><mo>)</mo><mo>=</mo><mn>125</mn></mrow>\\dfrac{1}{4}(500)=125</math></span></span> clerts in a right angle.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1987/problem-4",
+  "saved_images": []
+}

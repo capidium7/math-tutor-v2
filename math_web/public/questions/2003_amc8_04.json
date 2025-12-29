@@ -1,0 +1,44 @@
+{
+  "id": "2003_amc8_04",
+  "metadata": {
+    "year": 2003,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/2003/problem-4"
+  },
+  "content": {
+    "question_html": "<p>A group of children riding on bicycles and tricycles rode past Billy Bob's house. Billy Bob counted $7$ children and $19$ wheels. How many tricycles were there?</p><div><img src=\"/images/2003_04_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The following chart shows that the answer must be $5$ tricycles.</p><p>$$ \\begin{array}{|c|c|c|} \\hline \\text{Bicycles} &amp; \\text{Tricycles} &amp; \\text{Wheels} \\\\ \\hline 0 &amp; 7 &amp; 21 \\\\ 1 &amp; 6 &amp; 20 \\\\ 2 &amp; 5 &amp; 19 \\\\ 3 &amp; 4 &amp; 18 \\\\ \\hline \\end{array} $$</p>",
+      "<p>Let $b$ equal the number of bicycles and $t$ equal the number of tricycles. Then the number of vehicles is $b + t = 7$, and the number of wheels is $2b + 3t = 19$. Because $b = 7 - t$, it follows that</p><p>$$ \\begin{aligned} 2(7 - t) + 3t &amp;= 19 \\\\ 14 - 2t + 3t &amp;= 19 \\\\ 14 + t &amp;= 19 \\\\ t &amp;= 5. \\end{aligned} $$</p>",
+      "<p>If each child had a bicycle, there would be $14$ wheels. Since there are $19$ wheels, $5$ of the vehicles must be tricycles.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-129(2).jpg",
+        "local": "/images/2003_04_0.jpg",
+        "filename": "2003_04_0.jpg"
+      }
+    ],
+    "options": [
+      "$2$",
+      "$4$",
+      "$5$",
+      "$6$",
+      "$7$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "1992_amc8_04",
+  "metadata": {
+    "year": 1992,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/1992/problem-4"
+  },
+  "question_html": "<p>During the softball season, Judy had $35$ hits. Among her hits were $1$ home run, $1$ triple and $5$ doubles. The rest of her hits were singles. What percent of her hits were singles?</p>",
+  "solutions": [
+    "<p>Judy had a total of $35$ hits, of which $35-(1+1+5)=28$ were singles. Thus $\\frac{28}{35}=\\frac{4}{5}$ or $80\\%$ were singles.</p>",
+    "<p>Out of $35$ hits, $1+1+5=7$ were not singles, so $\\frac{7}{35}=\\frac{1}{5}$ or $20\\%$ were not singles. Thus $100\\% - 20\\% = 80\\%$ were singles.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$28\\%$",
+    "$35\\%$",
+    "$70\\%$",
+    "$75\\%$",
+    "$80\\%$"
+  ],
+  "correct_answer": "E"
+}

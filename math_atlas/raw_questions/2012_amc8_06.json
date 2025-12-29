@@ -1,0 +1,14 @@
+{
+  "id": "2012_amc8_06",
+  "year": 2012,
+  "number": 6,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2012 AMC8 Problem 6</h1>\n<p><strong>Problem:</strong><br/>\nA rectangular photograph is placed in a frame that forms a border two inches wide on all sides of the photograph. The photograph measures <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span> inches high and <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span> inches wide. What is the area of the border, in square inches?</p>\n<div><img src=\"/images/2012_06_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>36</mn></mrow>36</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>40</mn></mrow>40</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>64</mn></mrow>64</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>72</mn></mrow>72</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>88</mn></mrow>88</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The width of the frame is <span><span><math><mrow><mn>10</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>14</mn></mrow>10+2+2=14</math></span></span> inches, and its height is <span><span><math><mrow><mn>8</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>12</mn></mrow>8+2+2=12</math></span></span> inches. It encloses an area of <span><span><math><mrow><mn>14</mn><mo>\u00d7</mo><mn>12</mn><mo>=</mo><mn>168</mn></mrow>14 \\times 12=168</math></span></span> square inches. The photograph occupies <span><span><math><mrow><mn>10</mn><mo>\u00d7</mo><mn>8</mn><mo>=</mo><mn>80</mn></mrow>10 \\times 8=80</math></span></span> square inches of that area, so the area of the border itself is <span><span><math><mrow><mn>168</mn><mo>\u2212</mo><mn>80</mn><mo>=</mo><mn>88</mn></mrow>168-80=88</math></span></span> square inches.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>E</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{E}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2012/problem-6",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-212.jpg",
+      "local": "/images/2012_06_0.jpg",
+      "filename": "2012_06_0.jpg"
+    }
+  ]
+}

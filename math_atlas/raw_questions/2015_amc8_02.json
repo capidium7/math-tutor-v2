@@ -1,0 +1,19 @@
+{
+  "id": "2015_amc8_02",
+  "year": 2015,
+  "number": 2,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2015 AMC8 Problem 2</h1>\n<p><strong>Problem:</strong><br/>\nPoint <span><span><math><mrow><mi>O</mi></mrow>O</math></span></span> is the center of the regular octagon <span><span><math><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi><mi>E</mi><mi>F</mi><mi>G</mi><mi>H</mi></mrow>A B C D E F G H</math></span></span>, and <span><span><math><mrow><mi>X</mi></mrow>X</math></span></span> is the midpoint of side <span><span><math><mrow><mover><mrow><mi>A</mi><mi>B</mi></mrow><mo>\u203e</mo></mover></mrow>\\overline{A B}</math></span></span>. What fraction of the area of the octagon is shaded?</p>\n<div><img src=\"/images/2015_02_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mstyle><mfrac><mn>11</mn><mn>32</mn></mfrac></mstyle></mrow>\\dfrac{11}{32}</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mstyle><mfrac><mn>3</mn><mn>8</mn></mfrac></mstyle></mrow>\\dfrac{3}{8}</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mstyle><mfrac><mn>13</mn><mn>32</mn></mfrac></mstyle></mrow>\\dfrac{13}{32}</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mstyle><mfrac><mn>7</mn><mn>16</mn></mfrac></mstyle></mrow>\\dfrac{7}{16}</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mstyle><mfrac><mn>15</mn><mn>32</mn></mfrac></mstyle></mrow>\\dfrac{15}{32}</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The octagon can be divided into <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span> congruent triangles, <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> of which are <span><span><math><mrow><mi>\u25b3</mi><mi>B</mi><mi>O</mi><mi>C</mi><mo>,</mo><mi>\u25b3</mi><mi>C</mi><mi>O</mi><mi>D</mi></mrow>\\triangle B O C, \\triangle C O D</math></span></span>, and <span><span><math><mrow><mi>\u25b3</mi><mi>D</mi><mi>O</mi><mi>E</mi></mrow>\\triangle D O E</math></span></span>. The area of <span><span><math><mrow><mi>\u25b3</mi><mi>X</mi><mi>O</mi><mi>B</mi></mrow>\\triangle X O B</math></span></span> is half the area of one of these, so the fraction of the area of the octagon that is shaded is <span><span><math><mrow><mn>3</mn><mo>\u22c5</mo><mstyle><mfrac><mn>1</mn><mn>8</mn></mfrac></mstyle><mo>+</mo><mstyle><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mo>\u22c5</mo><mstyle><mfrac><mn>1</mn><mn>8</mn></mfrac></mstyle><mo>=</mo><mstyle><mfrac><mn>7</mn><mn>16</mn></mfrac></mstyle></mrow>3 \\cdot \\dfrac{1}{8}+\\dfrac{1}{2} \\cdot \\dfrac{1}{8}=\\dfrac{7}{16}</math></span></span>.</p>\n<div><img src=\"/images/2015_02_1.jpg\"/></div><div>\n</div><p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>D</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{D}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2015/problem-2",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-236(1).jpg",
+      "local": "/images/2015_02_0.jpg",
+      "filename": "2015_02_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2015_amc8_2.jpg",
+      "local": "/images/2015_02_1.jpg",
+      "filename": "2015_02_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "1999_amc8_25",
+  "metadata": {
+    "year": 1999,
+    "number": 25,
+    "url": "https://wiki.randommath.com/amc8/1999/problem-25"
+  },
+  "content": {
+    "question_html": "<p>Points $B, D$, and $J$ are midpoints of the sides of right triangle $ACG$. Points $K, E, I$ are midpoints of the sides of triangle $JDG$, etc. If the dividing and shading process is done $100$ times(the first three are shown) and $AC = CG = 6$, then the total area of the shaded triangles is nearest</p>\n<div><img src=\"/images/1999_25_0.jpg\"/></div>",
+    "solutions": [
+      "<p>At each stage the area of the shaded triangle is one-third of the trapezoidal region not containing the smaller triangle being divided in the next step. Thus, the total area of the shaded triangles comes closer and closer to one-third of the area of the triangular region $ACG$ and this is $\\frac{1}{3} \\cdot \\frac{1}{2} \\cdot 6 \\cdot 6 = 6$. The shaded areas for the first six stages are: $4.5$, $5.625$, $5.906$, $5.976$, $5.994$, and $5.998$.</p>\n<p>These are the calculations for the first three steps.</p>\n<p>$$\\begin{aligned}\n    &amp; \\frac{1}{2} \\cdot \\frac{6}{2} \\cdot \\frac{6}{2} = 4.5 \\\\\n    &amp; \\frac{1}{2} \\cdot \\frac{6}{2} \\cdot \\frac{6}{2} + \\frac{1}{2} \\cdot \\frac{6}{4} \\cdot \\frac{6}{4} = 4.5 + 1.125 = 5.625 \\\\\n    &amp; \\frac{1}{2} \\cdot \\frac{6}{2} \\cdot \\frac{6}{2} + \\frac{1}{2} \\cdot \\frac{6}{4} \\cdot \\frac{6}{4} + \\frac{1}{2} \\cdot \\frac{6}{8} \\cdot \\frac{6}{8} = 5.625 + 0.281 = 5.906\n\\end{aligned}$$</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-101(2).jpg",
+        "local": "/images/1999_25_0.jpg",
+        "filename": "1999_25_0.jpg"
+      }
+    ],
+    "options": [
+      "$6$",
+      "$7$",
+      "$8$",
+      "$9$",
+      "$10$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    }
+  ]
+}

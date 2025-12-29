@@ -1,0 +1,43 @@
+{
+  "id": "2009_amc8_01",
+  "metadata": {
+    "year": 2009,
+    "number": 1,
+    "url": "https://wiki.randommath.com/amc8/2009/problem-1"
+  },
+  "content": {
+    "question_html": "<p>Bridget bought a bag of apples at the grocery store. She gave half of the apples to Ann. Then she gave Cassie $3$ apples, keeping $4$ apples for herself. How many apples did Bridget buy?</p><div><img src=\"/images/2009_01_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Work backwards. Bridget had $7$ apples before she gave Cassie $3$ apples. These $7$ apples were half of Bridget's $14$ original apples.</p>",
+      "<p>Let $B=$ Bridget's original number of apples.</p><p>$$ \n\\begin{aligned}\n\\frac{B}{2} - 3 &amp;= 4 \\\\ \n\\frac{B}{2} &amp;= 7 \\\\ \nB &amp;= 14\n\\end{aligned}\n$$</p><p>So Bridget originally had $14$ apples.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-183.jpg",
+        "local": "/images/2009_01_0.jpg",
+        "filename": "2009_01_0.jpg"
+      }
+    ],
+    "options": [
+      "$3$",
+      "$4$",
+      "$7$",
+      "$11$",
+      "$14$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

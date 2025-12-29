@@ -1,0 +1,22 @@
+{
+  "id": "1991_amc8_21",
+  "metadata": {
+    "year": 1991,
+    "number": 21,
+    "url": "https://wiki.randommath.com/amc8/1991/problem-21"
+  },
+  "question_html": "<p>For every $3^{\\circ}$ rise in itemperature, the volume of a certain gas expands by $4$ cubic centimeters. If the volume of the gas is $24$ cubic centimeters when the itemperature is $32^{\\circ}$, what was the volume of the gas in cubic centimeters when the itemperature was $20^{\\circ}$?</p>",
+  "solutions": [
+    "<p>The rate of change is $4$ cubic centimeters per $3^{\\circ}$. The temperature change is $32^{\\circ}-20^{\\circ}=12^{\\circ}$. The corresponding change in volume is $12 \\times \\frac{4}{3}=16$ cubic centimeters. Thus the initial volume of the gas was $24-16=8$.</p>",
+    "<p>Work backwards, changing the volume of the gas by $4$ cubic cm each time the temperature changes by $3^{\\circ}$:</p><p>$$\\begin{array}{|c|c|} \\hline \\text{Temperature} &amp; \\text{Volume} \\\\ \\hline 32^\\circ &amp; 24\\ \\text{cm}^3 \\\\ \\hline 29^\\circ &amp; 20\\ \\text{cm}^3 \\\\ \\hline 26^\\circ &amp; 16\\ \\text{cm}^3 \\\\ \\hline 23^\\circ &amp; 12\\ \\text{cm}^3 \\\\ \\hline 20^\\circ &amp; 8\\ \\text{cm}^3 \\\\ \\hline \\end{array}$$</p><p>Thus the initial volume of the gas was $8$ cubic centimeters.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$8$",
+    "$12$",
+    "$15$",
+    "$16$",
+    "$40$"
+  ],
+  "correct_answer": "A"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "2007_amc8_06",
+  "metadata": {
+    "year": 2007,
+    "number": 6,
+    "url": "https://wiki.randommath.com/amc8/2007/problem-6"
+  },
+  "content": {
+    "question_html": "<p>The average cost of a long-distance call in the USA in $1985$ was $41$ cents per minute, and the average cost of a long-distance call in the USA in $2005$ was $7$ cents per minute. Find the approximate percent decrease in the cost per minute of a longdistance call.</p><div><img src=\"/images/2007_06_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The difference in the cost of a long-distance call per minute from $1985$ to $2005$ was $41-7=34$ cents. The percent decrease is $100 \\times \\frac{34}{41} \\approx 100 \\times \\frac{32}{40}= 100 \\times \\frac{8}{10} = 80\\%$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-164.jpg",
+        "local": "/images/2007_06_0.jpg",
+        "filename": "2007_06_0.jpg"
+      }
+    ],
+    "options": [
+      "$7$",
+      "$17$",
+      "$34$",
+      "$41$",
+      "$80$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

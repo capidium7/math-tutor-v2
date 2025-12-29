@@ -1,0 +1,19 @@
+{
+  "id": "2007_amc8_11",
+  "year": 2007,
+  "number": 11,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2007 AMC8 Problem 11</h1>\n<p><strong>Problem:</strong><br/>\nTiles <span><span><math><mrow><mi>I</mi><mo>,</mo><mi>I</mi><mi>I</mi><mo>,</mo><mi>I</mi><mi>I</mi><mi>I</mi></mrow>I, II, III</math></span></span> and <span><span><math><mrow><mi>I</mi><mi>V</mi></mrow>IV</math></span></span> are translated so one tile coincides with each of the rectangles <span><span><math><mrow><mi>A</mi><mo>,</mo><mi>B</mi><mo>,</mo><mi>C</mi></mrow>A, B, C</math></span></span> and <span><span><math><mrow><mi>D</mi></mrow>D</math></span></span>. In the final arrangement, the two numbers on any side common to two adjacent tiles must be the same. Which of the tiles is translated to Rectangle <span><span><math><mrow><mi>C</mi><mo>?</mo></mrow>C?</math></span></span></p>\n<div><img src=\"/images/2007_11_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mi>I</mi></mrow>I</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mi>I</mi><mi>I</mi></mrow>II</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mi>I</mi><mi>I</mi><mi>I</mi></mrow>III</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mi>I</mi><mi>V</mi></mrow>IV</math></span></span> <br/><br/>\nE. cannot be determined <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Because Tile <span><span><math><mrow><mi>I</mi><mi>I</mi><mi>I</mi></mrow>III</math></span></span> has a <span><span><math><mrow><mn>0</mn></mrow>0</math></span></span> on the bottom edge and there is no <span><span><math><mrow><mn>0</mn></mrow>0</math></span></span> on any other tile, Tile <span><span><math><mrow><mi>I</mi><mi>I</mi><mi>I</mi></mrow>III</math></span></span> must be placed on <span><span><math><mrow><mi>C</mi></mrow>C</math></span></span> or <span><span><math><mrow><mi>D</mi></mrow>D</math></span></span>. Because Tile <span><span><math><mrow><mi>I</mi><mi>I</mi><mi>I</mi></mrow>III</math></span></span> has a <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> on the right edge and there is no <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> on any other tile, Tile <span><span><math><mrow><mi>I</mi><mi>I</mi><mi>I</mi></mrow>III</math></span></span> must be placed on the right, on <span><span><math><mrow><mi>D</mi></mrow>D</math></span></span>. Because Tile <span><span><math><mrow><mi>I</mi><mi>I</mi><mi>I</mi></mrow>III</math></span></span> has a <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span> on the left edge and only Tile <span><span><math><mrow><mi>I</mi><mi>V</mi></mrow>IV</math></span></span> has a <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span> on the right edge, Tile <span><span><math><mrow><mi>I</mi><mi>V</mi></mrow>IV</math></span></span> must be placed to the left of Tile <span><span><math><mrow><mi>I</mi><mi>I</mi><mi>I</mi></mrow>III</math></span></span>, that is, on <span><span><math><mrow><mi>C</mi></mrow>C</math></span></span>.</p>\n<div><img src=\"/images/2007_11_1.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>D</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{D}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2007/problem-11",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2007_amc8_11.jpg",
+      "local": "/images/2007_11_0.jpg",
+      "filename": "2007_11_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-158.jpg",
+      "local": "/images/2007_11_1.jpg",
+      "filename": "2007_11_1.jpg"
+    }
+  ]
+}

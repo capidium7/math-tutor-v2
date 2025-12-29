@@ -1,0 +1,38 @@
+{
+  "id": "1991_amc8_03",
+  "metadata": {
+    "year": 1991,
+    "number": 3,
+    "url": "https://wiki.randommath.com/amc8/1991/problem-3"
+  },
+  "content": {
+    "question_html": "<p>Two hundred thousand times two hundred thousand equals</p>",
+    "solutions": [
+      "<p>Using arithmetic notation</p><p>$$ \\begin{array}{r} 200,000 \\\\ \\times \\qquad \\ 200,000 \\\\ \\hline 40,000,000,000 \\end{array} $$</p>",
+      "<p>Using scientific notation $(2 \\times 10^{5})(2 \\times 10^{5})=4 \\times 10^{10}=40 \\times 10^{9}=40$ billion.</p>",
+      "<p>Two hundred times two hundred is forty thousand. A thousand thousands is a million. The answer is forty thousand millions, or forty billion.</p>"
+    ],
+    "images": [],
+    "options": [
+      "four hundred thousand",
+      "four million",
+      "forty thousand",
+      "four hundred million",
+      "forty billion"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "digits_place_value",
+      "tag_name": "Digits & Place Value"
+    }
+  ]
+}

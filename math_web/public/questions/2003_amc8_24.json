@@ -1,0 +1,82 @@
+{
+  "id": "2003_amc8_24",
+  "metadata": {
+    "year": 2003,
+    "number": 24,
+    "url": "https://wiki.randommath.com/amc8/2003/problem-24"
+  },
+  "content": {
+    "question_html": "<p><strong>Problem:</strong><br/>A ship travels from point $A$ to point $B$ along a semicircular path, centered at Island $X$. Then it travels along a straight path from $B$ to $C$. Which of these graphs best shows the ship's distance from Island $X$ as it moves along its course?</p><div><img src=\"/images/2003_24_0.jpg\"/></div>",
+    "solutions": [
+      "<p>All points along the semicircular part of the course are the same distance from $X$, so the first part of the graph is a horizontal line. As the ship moves from $B$ to $D$, its distance from $X$ decreases, then it increases as the ship moves from $D$ to $C$. Only graph $B$ has these features.</p><div><img src=\"/images/2003_24_6.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2003_amc8_24.jpg",
+        "local": "/images/2003_24_0.jpg",
+        "filename": "2003_24_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024-12-03_210330.jpg",
+        "local": "/images/2003_24_1.jpg",
+        "filename": "2003_24_1.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024-12-03_210339.jpg",
+        "local": "/images/2003_24_2.jpg",
+        "filename": "2003_24_2.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024-12-03_210348.jpg",
+        "local": "/images/2003_24_3.jpg",
+        "filename": "2003_24_3.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024-12-03_210355.jpg",
+        "local": "/images/2003_24_4.jpg",
+        "filename": "2003_24_4.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024-12-03_210409.jpg",
+        "local": "/images/2003_24_5.jpg",
+        "filename": "2003_24_5.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-132(1).jpg",
+        "local": "/images/2003_24_6.jpg",
+        "filename": "2003_24_6.jpg"
+      }
+    ],
+    "options": [
+      "<div><img src=\"/images/2003_24_1.jpg\"/></div>",
+      "<div><img src=\"/images/2003_24_2.jpg\"/></div>",
+      "<div><img src=\"/images/2003_24_3.jpg\"/></div>",
+      "<div><img src=\"/images/2003_24_4.jpg\"/></div>",
+      "<div><img src=\"/images/2003_24_5.jpg\"/></div>"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "circles",
+      "tag_name": "Circles"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "coordinate_geometry",
+      "tag_name": "Coordinate Geometry"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    }
+  ]
+}

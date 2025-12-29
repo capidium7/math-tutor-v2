@@ -1,0 +1,32 @@
+{
+  "id": "1993_amc8_14",
+  "metadata": {
+    "year": 1993,
+    "number": 14,
+    "url": "https://wiki.randommath.com/amc8/1993/problem-14"
+  },
+  "question_html": "<p>The nine squares in the table shown are to be filled so that every row and every column contains each of the numbers $1,2,3$. Then $A+B=$</p><div><img src=\"/images/1993_14_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Only $3$'s can complete the $2$ by $2$ square whose diagonal is given. If two entries in a row or column are known, the third is determined. Use this to complete the table:</p><div><img src=\"/images/1993_14_1.jpg\"/></div><p>Thus, $A+B=4$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-055.jpg",
+      "local": "/images/1993_14_0.jpg",
+      "filename": "1993_14_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/1993_amc8_14.jpg",
+      "local": "/images/1993_14_1.jpg",
+      "filename": "1993_14_1.jpg"
+    }
+  ],
+  "options": [
+    "$2$",
+    "$3$",
+    "$4$",
+    "$5$",
+    "$6$"
+  ],
+  "correct_answer": "C"
+}

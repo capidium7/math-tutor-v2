@@ -1,0 +1,21 @@
+{
+  "id": "2017_amc8_21",
+  "metadata": {
+    "year": 2017,
+    "number": 21,
+    "url": "https://wiki.randommath.com/amc8/2017/problem-21"
+  },
+  "question_html": "<p>Suppose $a, b$, and $c$ are nonzero real numbers, and $a+b+c=0$. What are the possible value(s) for $\\frac{a}{|a|}+\\frac{b}{|b|}+\\frac{c}{|c|}+\\frac{a b c}{|a b c|}?$</p>",
+  "solutions": [
+    "<p>Since $a+b+c=0$, then these three numbers cannot be all positive or all negative. The value of $\\frac{X}{|X|}=1$ for $X$ positive and $-1$ for $X$ negative.</p><p><strong>Case I.</strong> When there are two positive numbers and one negative number,</p><p>$$\\frac{a}{|a|}+\\frac{b}{|b|}+\\frac{c}{|c|}=1,$$</p><p>and $\\frac{a b c}{|a b c|}=-1$, so</p><p>$$\\frac{a}{|a|}+\\frac{b}{|b|}+\\frac{c}{|c|}+\\frac{a b c}{|a b c|}=0.$$</p><p><strong>Case II.</strong> When there are two negative numbers and one positive number,</p><p>$$\\frac{a}{|a|}+\\frac{b}{|b|}+\\frac{c}{|c|}=-1,$$</p><p>and $\\frac{a b c}{|a b c|}=1$, so</p><p>$$\\frac{a}{|a|}+\\frac{b}{|b|}+\\frac{c}{|c|}+\\frac{a b c}{|a b c|}=0.$$</p><p>Therefore the only possible value of $\\frac{a}{|a|}+\\frac{b}{|b|}+\\frac{c}{|c|}+\\frac{a b c}{|a b c|}$ is $0$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$0$",
+    "$1$ and $-1$",
+    "$2$ and $-2$",
+    "$0, 2$, and $-2$",
+    "$0, 1$, and $-1$"
+  ],
+  "correct_answer": "A"
+}

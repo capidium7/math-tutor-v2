@@ -1,0 +1,41 @@
+{
+  "id": "2001_amc8_03",
+  "metadata": {
+    "year": 2001,
+    "number": 3,
+    "url": "https://wiki.randommath.com/amc8/2001/problem-3"
+  },
+  "content": {
+    "question_html": "<p>Granny Smith has <span>$</span>63. Elberta has <span>$</span>2 more than Anjou and Anjou has one-third as much as Granny Smith. How many dollars does Elberta have?</p>",
+    "solutions": [
+      "<p>Anjou has one-third as much money as Granny Smith, so Anjou has <span>$</span>21. Elberta has <span>$</span>2 more than Anjou, and $21 + 2 = 23$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$17$",
+      "$18$",
+      "$19$",
+      "$21$",
+      "$23$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "2008_amc8_04",
+  "year": 2008,
+  "number": 4,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2008 AMC8 Problem 4</h1>\n<p><strong>Problem:</strong><br/>\nIn the figure, the outer equilateral triangle has area <span><span><math><mrow><mn>16</mn></mrow>16</math></span></span>, the inner equilateral triangle has area <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span>, and the three trapezoids are congruent. What is the area of one of the trapezoids?</p>\n<div><img src=\"/images/2008_04_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>7</mn></mrow>7</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The area of the outer triangle with the inner triangle removed is <span><span><math><mrow><mn>16</mn><mo>\u2212</mo><mn>1</mn><mo>=</mo><mn>15</mn></mrow>16-1=15</math></span></span>, the total area of the three congruent trapezoids. Each trapezoid has area <span><span><math><mrow><mstyle><mfrac><mn>15</mn><mn>3</mn></mfrac></mstyle><mo>=</mo><mn>5</mn></mrow>\\dfrac{15}{3}=5</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2008/problem-4",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-173(3).jpg",
+      "local": "/images/2008_04_0.jpg",
+      "filename": "2008_04_0.jpg"
+    }
+  ]
+}

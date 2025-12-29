@@ -1,0 +1,47 @@
+{
+  "id": "2019_amc8_05",
+  "metadata": {
+    "year": 2019,
+    "number": 5,
+    "url": "https://wiki.randommath.com/amc8/2019/problem-5"
+  },
+  "question_html": "<p>A tortoise challenges a hare to a race. The hare eagerly agrees and quickly runs ahead, leaving the slow-moving tortoise behind. Confident that he will win, the hare stops to take a nap. Meanwhile, the tortoise walks at a slow steady pace for the entire race. The hare awakes and runs to the finish line, only to find the tortoise already there. Which of the following graphs matches the description of the race, showing the distance $d$ traveled by the two animals over time $t$ from start to finish?</p>",
+  "solutions": [
+    "<p>The tortoise moves at a slow and steady speed. The graph of the tortoise's journey corresponds to a straight line. $Graph(D)$ is eliminated because there is no straight line. The hare's journey consists of running, then napping, then running again. The graph of the hare's journey corresponds to a line with  steeper slope than the tortoise's, a horizontal line during his nap when his distance does not change, and another steep line. $Graphs (C)$ and $(E)$ are eliminated because there is no horizontal line corresponding to the hare's nap. The tortoise reaches the finish line before the hare. $Graph (A)$ is eliminated because it shows the hare catching up to the tortoise and finishing first. Only $Graph (B)$ matches the description of the problem.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2019_que_5a.jpg",
+      "local": "/images/2019_05_0.jpg",
+      "filename": "2019_05_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2019_que_5b.jpg",
+      "local": "/images/2019_05_1.jpg",
+      "filename": "2019_05_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2019_que_5c.jpg",
+      "local": "/images/2019_05_2.jpg",
+      "filename": "2019_05_2.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2019_que_5d.jpg",
+      "local": "/images/2019_05_3.jpg",
+      "filename": "2019_05_3.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2019_que_5e.jpg",
+      "local": "/images/2019_05_4.jpg",
+      "filename": "2019_05_4.jpg"
+    }
+  ],
+  "options": [
+    "<img src=\"/images/2019_05_0.jpg\"/>",
+    "<img src=\"/images/2019_05_1.jpg\"/>",
+    "<img src=\"/images/2019_05_2.jpg\"/>",
+    "<img src=\"/images/2019_05_3.jpg\"/>",
+    "<img src=\"/images/2019_05_4.jpg\"/>"
+  ],
+  "correct_answer": "B"
+}

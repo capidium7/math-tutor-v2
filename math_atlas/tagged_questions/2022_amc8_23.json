@@ -1,0 +1,41 @@
+{
+  "id": "2022_amc8_23",
+  "metadata": {
+    "year": 2022,
+    "number": 23,
+    "url": "https://wiki.randommath.com/amc8/2022/problem-23"
+  },
+  "content": {
+    "question_html": "<p>A $\\triangle$ or $\\circ$ is placed in each of the nine squares in a $3 \\times 3$ grid. Shown below is a sample configuration with three $\\triangle$'s in a line.</p>\n<p>$$ \\begin{array}{|c|c|c|} \\hline \\triangle &amp; \\circ &amp; \\circ \\\\ \\hline \\circ &amp; \\triangle &amp; \\circ \\\\ \\hline \\circ &amp; \\circ &amp; \\triangle \\\\ \\hline \\end{array} $$</p>\n<p>How many configurations will have three $\\triangle$'s in a line and three $\\circ$'s in a line?</p>",
+    "solutions": [
+      "<p>The $\\triangle \\triangle \\triangle$ and $\\bigcirc \\bigcirc \\bigcirc$ lines must have the same orientation: they are either in rows or in columns. First assume that the lines are in rows; the case for columns gives the same number of configurations. There are two cases to consider: either there is exactly one row of each type, or there are two rows of one type and one row of the other.</p>\n<p><strong>Case 1:</strong> There is exactly one $\\triangle \\triangle \\triangle$ row and one $\\bigcirc \\bigcirc \\bigcirc$ row. There are $3 \\cdot 2 = 6$ ways to select the positions of the two rows. For the remaining row, there are $2^3 = 8$ total arrangements, however the symbols cannot be all $\\triangle$s or all $\\bigcirc$s, leaving $6$ possible arrangements. The number of configurations is therefore $6 \\cdot 6 = 36$.</p>\n<p><strong>Case 2:</strong> There are two rows of one type and one row of the other. There are $3$ ways to choose the positions of the identical rows and $2$ ways to choose the symbol for them. The third row is then determined. The number of configurations is $3 \\cdot 2 = 6$.</p>\n<p>In total there are $36 + 6 = 42$ configurations with $\\triangle \\triangle \\triangle$ and $\\bigcirc \\bigcirc \\bigcirc$ in rows. Doubling to account for the column orientation gives a total of $2 \\cdot 42 = 84$ configurations that have three $\\triangle$s in a line and three $\\bigcirc$s in a line.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$39$",
+      "$42$",
+      "$78$",
+      "$84$",
+      "$96$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "combinatorics",
+      "tag_name": "Combinatorics"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "sets_logic",
+      "tag_name": "Sets & Logic"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "2020_amc8_06",
+  "metadata": {
+    "year": 2020,
+    "number": 6,
+    "url": "https://wiki.randommath.com/amc8/2020/problem-6"
+  },
+  "content": {
+    "question_html": "<p>Aaron, Darren, Karen, Maren, and Sharon rode on a small train that has five cars that seat one person each. Maren sat in the last car. Aaron sat directly behind Sharon. Darren sat in one of the cars in front of Aaron. At least one person sat between Karen and Darren. Who sat in the middle car?</p>",
+    "solutions": [
+      "<p>It is given that Maren sat in the last car, Aaron sat directly behind Sharon, and Darren sat in one of the cars in front of Aaron. Based on these three conditions, the possible seating arrangements are:</p><div><img src=\"/images/2020_06_0.jpg\"/></div><p>The last condition states that Karen and Darren did not sit in adjacent cars, which eliminates the second and third possibilities. That leaves the first arrangement as the only one that satisfies all of the conditions, with Karen sitting in the fourth car and Aaron in the middle car.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/amc8_2020_6.jpg",
+        "local": "/images/2020_06_0.jpg",
+        "filename": "2020_06_0.jpg"
+      }
+    ],
+    "options": [
+      "Aaron",
+      "Darren",
+      "Karen",
+      "Maren",
+      "Sharon"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "sets_logic",
+      "tag_name": "Sets & Logic"
+    }
+  ]
+}

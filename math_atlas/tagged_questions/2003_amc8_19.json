@@ -1,0 +1,31 @@
+{
+  "id": "2003_amc8_19",
+  "metadata": {
+    "year": 2003,
+    "number": 19,
+    "url": "https://wiki.randommath.com/amc8/2003/problem-19"
+  },
+  "content": {
+    "question_html": "<p>How many integers between $1000$ and $2000$ have all three of the numbers $15, 20$ and $25$ as factors?</p>",
+    "solutions": [
+      "<p>A number with $15, 20$ and $25$ as factors must be divisible by their least common multiple $(\\text{LCM})$. Because $15 = 3 \\times 5$, $20 = 2^{2} \\times 5$, and $25 = 5^{2}$, the $\\text{LCM}$ of $15, 20$ and $25$ is $2^{2} \\times 3 \\times 5^{2} = 300$. There are three multiples of $300$ between $1000$ and $2000: 1200, 1500$ and $1800$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "primes_factors",
+      "tag_name": "Primes & Factors"
+    }
+  ]
+}

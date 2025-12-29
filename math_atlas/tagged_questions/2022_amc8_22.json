@@ -1,0 +1,53 @@
+{
+  "id": "2022_amc8_22",
+  "metadata": {
+    "year": 2022,
+    "number": 22,
+    "url": "https://wiki.randommath.com/amc8/2022/problem-22"
+  },
+  "content": {
+    "question_html": "<p>A bus takes $2$ minutes to drive from one stop to the next, and waits $1$ minute at each stop to let passengers board. Zia takes $5$ minutes to walk from one bus stop to the next. As Zia reaches a bus stop, if the bus is at the previous stop or has already left the previous stop, then she will wait for the bus. Otherwise she will start walking toward the next stop. Suppose the bus and Zia start at the same time toward the library, with the bus $3$ stops behind. After how many minutes will Zia board the bus?</p>\n<div><img src=\"/images/2022_22_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Refer to the figure below. The numbers above the line show the time in minutes when the bus arrives at and leaves each stop. The numbers below the line show the time in minutes when Zia reaches each stop.</p>\n<div><img src=\"/images/2022_22_1.jpg\"/></div>\n<p>When Zia arrives at bus stop $S$ after $15$ minutes, she notices that the bus is just leaving the previous stop, so she will wait for the bus. She will board the bus as soon as it arrives at $S$, after $17$ minutes.</p>",
+      "<p>The bus and Zia begin $3$ stops apart, with the bus traveling $1$ stop in $3$ minutes and Zia traveling $1$ stop in $5$ minutes. She will wait for the bus when it is within $1$ stop from her, so the bus needs to make up a distance of $2$ stops. In the time Zia travels $1$ stop in $5$ minutes, the bus travels $\\frac{5}{3} = 1\\frac{2}{3}$ stops, reducing the distance between them by $\\frac{2}{3}$ stop. It will take $\\frac{2}{2/3} = 3$ of Zia\u2019s stops before the bus is close enough for her to wait. That will happen after $3\\cdot5 = 15$ minutes when she is at her third stop and the bus is leaving the previous stop. Zia will wait $2$ more minutes for the bus to arrive. She will board the bus after a total of $15 + 2 = 17$ minutes.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/amc8_2022_q22.jpg",
+        "local": "/images/2022_22_0.jpg",
+        "filename": "2022_22_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/amc8_2022_22.jpg",
+        "local": "/images/2022_22_1.jpg",
+        "filename": "2022_22_1.jpg"
+      }
+    ],
+    "options": [
+      "$17$",
+      "$19$",
+      "$20$",
+      "$21$",
+      "$23$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "distance_rate_time",
+      "tag_name": "Distance, Rate & Time"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    }
+  ]
+}

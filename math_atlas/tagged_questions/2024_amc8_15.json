@@ -1,0 +1,36 @@
+{
+  "id": "2024_amc8_15",
+  "metadata": {
+    "year": 2024,
+    "number": 15,
+    "url": "https://wiki.randommath.com/amc8/2024/problem-15"
+  },
+  "content": {
+    "question_html": "<p>Let the letters $F$, $L$, $Y$, $B$, $U$, $G$ represent distinct digits. Suppose $FLYFLY$ is the greatest number that satisfies the equation</p><p>$$8 \\cdot FLYFLY = BUGBUG.$$</p><p>What is the value of $FLY + BUG$?</p>",
+    "solutions": [
+      "<p>Firstly, note that $FLYFLY = 1001(FLY)$ and, similarly, $BUGBUG = 1001(BUG)$, so the equation can be simplified to $8 \\cdot FLY = BUG$.</p><p>For $BUG$ to remain three digits, $F$ must be $1$. Moreover, $L$ must also be less than $3$ to avoid carrying over $2$ to the hundreds digit and making the product $4$ digits. Since we need $FLY$ to be the greatest number, $L$ must be $2$. To identify the possible values for $Y$, we note that so far we have $8(12) = 96$, so we must avoid carrying $4$ to the tens digit to keep the resulting product three digits. Hence, $Y \\le 5$.</p><p>We can try $4$ and verify that the resulting product has unique digits that haven't been used yet: $8(124) = 992$, which does not have unique digits. Trying $3$, we get $8(123) = 984$, which satisfies our criteria. Hence,</p><p>$$FLY + BUG = 123 + 984 = 1107.$$</p><p>Thus, $C$ is the correct answer.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$1089$",
+      "$1098$",
+      "$1107$",
+      "$1116$",
+      "$1125$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "digits_place_value",
+      "tag_name": "Digits & Place Value"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

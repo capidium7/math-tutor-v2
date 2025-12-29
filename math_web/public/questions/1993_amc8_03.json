@@ -1,0 +1,31 @@
+{
+  "id": "1993_amc8_03",
+  "metadata": {
+    "year": 1993,
+    "number": 3,
+    "url": "https://wiki.randommath.com/amc8/1993/problem-3"
+  },
+  "content": {
+    "question_html": "<p>Which of the following numbers has the largest prime factor?</p>",
+    "solutions": [
+      "<p>Factoring each number into prime factors yields</p><p>$$39 = 3 \\times 13, \\quad 51 = 3 \\times 17, \\quad 77 = 7 \\times 11, \\quad 91 = 7 \\times 13, \\quad 121 = 11 \\times 11.$$</p><p>The largest of these prime factors is $17$, which is a factor of $51$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$39$",
+      "$51$",
+      "$77$",
+      "$91$",
+      "$121$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "primes_factors",
+      "tag_name": "Primes & Factors"
+    }
+  ]
+}

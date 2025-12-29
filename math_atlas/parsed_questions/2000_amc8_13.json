@@ -1,0 +1,27 @@
+{
+  "id": "2000_amc8_13",
+  "metadata": {
+    "year": 2000,
+    "number": 13,
+    "url": "https://wiki.randommath.com/amc8/2000/problem-13"
+  },
+  "question_html": "<p>In triangle $CAT$, we have $\\angle ACT = \\angle ATC$ and $\\angle CAT = 36^{\\circ}$. If $\\overline{TR}$ bisects $\\angle ATC$, then $\\angle CRT =$</p>\n<div><img src=\"/images/2000_13_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Since $\\angle ACT = \\angle ATC$ and $\\angle CAT = 36^{\\circ}$, we have $2(\\angle ATC) = 180^{\\circ} - 36^{\\circ} = 144^{\\circ}$ and $\\angle ATC = \\angle ACT = 72^{\\circ}$. Because $\\overline{TR}$ bisects $\\angle ATC$, $\\angle CTR = \\frac{1}{2}(72^{\\circ}) = 36^{\\circ}$. In triangle $CRT$, $\\angle CRT = 180^{\\circ} - 36^{\\circ} - 72^{\\circ} = 72^{\\circ}$.</p>\n<p>Note that some texts use $\\angle ACT$ to define the angle and $m\\angle ACT$ to indicate its measure.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-107(2).jpg",
+      "local": "/images/2000_13_0.jpg",
+      "filename": "2000_13_0.jpg"
+    }
+  ],
+  "options": [
+    "$16^{\\circ}$",
+    "$51^{\\circ}$",
+    "$72^{\\circ}$",
+    "$90^{\\circ}$",
+    "$108^{\\circ}$"
+  ],
+  "correct_answer": "C"
+}

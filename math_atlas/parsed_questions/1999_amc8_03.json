@@ -1,0 +1,21 @@
+{
+  "id": "1999_amc8_03",
+  "metadata": {
+    "year": 1999,
+    "number": 3,
+    "url": "https://wiki.randommath.com/amc8/1999/problem-3"
+  },
+  "question_html": "<p>Which triplet of numbers has a sum NOT equal to $1$?</p>",
+  "solutions": [
+    "<p>$1.1 + (-2.1) + 1.0 = 0$. The other triplets add to $1$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$(\\frac{1}{2}, \\frac{1}{3}, \\frac{1}{6})$",
+    "$(2, -2, 1)$",
+    "$(0.1, 0.3, 0.6)$",
+    "$(1.1, -2.1, 1.0)$",
+    "$(-\\frac{3}{2}, -\\frac{5}{2}, 5)$"
+  ],
+  "correct_answer": "D"
+}

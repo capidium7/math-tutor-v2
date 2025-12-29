@@ -1,0 +1,14 @@
+{
+  "id": "1986_amc8_09",
+  "year": 1986,
+  "number": 9,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1986 AMC8 Problem 9</h1>\n<p><strong>Problem:</strong><br/>\nUsing only the paths and the directions shown, how many different routes are there from <span><span><math><mrow><mi>M</mi></mrow>\\mathrm{M}</math></span></span> to <span><span><math><mrow><mi>N</mi><mo>?</mo></mrow>\\mathrm{N}?</math></span></span></p>\n<div><img src=\"/images/1986_09_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The possible routes are <span><span><math><mrow><mtext>MADCN,\u00a0MACN,\u00a0MBADCN,\u00a0MBACN,\u00a0MBCN</mtext></mrow>\\text{MADCN, MACN, MBADCN, MBACN, MBCN}</math></span></span>, and <span><span><math><mrow><mtext>MBN</mtext></mrow>\\text{MBN}</math></span></span>.</p>\n<p><em>Query:</em> Can you think of a systematic method to count the routes for more complicated figures?</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>E</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{E}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1986/problem-9",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-008(1).jpg",
+      "local": "/images/1986_09_0.jpg",
+      "filename": "1986_09_0.jpg"
+    }
+  ]
+}

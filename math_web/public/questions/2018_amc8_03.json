@@ -1,0 +1,46 @@
+{
+  "id": "2018_amc8_03",
+  "metadata": {
+    "year": 2018,
+    "number": 3,
+    "url": "https://wiki.randommath.com/amc8/2018/problem-3"
+  },
+  "content": {
+    "question_html": "<p>Students Arn, Bob, Cyd, Dan, Eve, and Fon are arranged in that order in a circle. They start counting: Arn first, then Bob, and so forth. When the number contains a $7$ as a digit (such as $47$) or is a multiple of $7$ that person leaves the circle and the counting continues. Who is the last one present in the circle?</p>",
+    "solutions": [
+      "<p>Dan is the last one present because Arn is out on $7$, Cyd on $14$, Fon on $17$, Bob on $21$ and Eve on $27$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "Arn",
+      "Bob",
+      "Cyd",
+      "Dan",
+      "Eve"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "divisibility_remainders",
+      "tag_name": "Divisibility & Remainders"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "digits_place_value",
+      "tag_name": "Digits & Place Value"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "modular_arithmetic_patterns",
+      "tag_name": "Modular Arithmetic & Patterns"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2009_amc8_15",
+  "metadata": {
+    "year": 2009,
+    "number": 15,
+    "url": "https://wiki.randommath.com/amc8/2009/problem-15"
+  },
+  "question_html": "<p>A recipe that makes $5$ servings of hot chocolate requires $2$ squares of chocolate, $\\frac{1}{4}$ cup sugar, $1$ cup water and $4$ cups milk. Jordan has $5$ squares of chocolate, $2$ cups of sugar, lots of water and $7$ cups of milk. If she maintains the same ratio of ingredients, what is the greatest number of servings of hot chocolate she can make?</p>",
+  "solutions": [
+    "<p>Jordan has $5$ squares of chocolate, which is $2 \\frac{1}{2}$ times the amount the recipe calls for. She has $2 \\div \\frac{1}{4}=8$ times the amount of sugar and $\\frac{7}{4}=1 \\frac{3}{4}$ times the amount of milk necessary to make the recipe. So the amount of milk limits the number of servings. Jordan cannot make more than $5\\left(1 \\frac{3}{4}\\right)=5\\left(\\frac{7}{4}\\right)=$ $\\frac{35}{4}=8 \\frac{3}{4}$ servings of hot chocolate.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$5 \\frac{1}{8}$",
+    "$6 \\frac{1}{4}$",
+    "$7 \\frac{1}{2}$",
+    "$8 \\frac{3}{4}$",
+    "$9 \\frac{7}{8}$"
+  ],
+  "correct_answer": "D"
+}

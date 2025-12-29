@@ -1,0 +1,36 @@
+{
+  "id": "1988_amc8_07",
+  "metadata": {
+    "year": 1988,
+    "number": 7,
+    "url": "https://wiki.randommath.com/amc8/1988/problem-7"
+  },
+  "content": {
+    "question_html": "<p>$2.46 \\times 8.163 \\times(5.17+4.829)$ is closest to</p>",
+    "solutions": [
+      "<p>The product is approximately $(2.5)(8)(10)=(20)(10)=200$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$100$",
+      "$200$",
+      "$300$",
+      "$400$",
+      "$500$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

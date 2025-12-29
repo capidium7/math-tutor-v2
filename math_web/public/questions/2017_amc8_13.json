@@ -1,0 +1,42 @@
+{
+  "id": "2017_amc8_13",
+  "metadata": {
+    "year": 2017,
+    "number": 13,
+    "url": "https://wiki.randommath.com/amc8/2017/problem-13"
+  },
+  "content": {
+    "question_html": "<p>Peter, Emma, and Kyler played chess with each other. Peter won $4$ games and lost $2$ games. Emma won $3$ games and lost $3$ games. If Kyler lost $3$ games, how many games did he win?</p><div><img src=\"/images/2017_13_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Whenever a person wins a game, another person loses that game. So the total number of wins equals the total number of losses. Peter, Emma, and Kyler lost $2+3+3=8$ games altogether, and Peter and Emma won $4+3=7$ games in total. Therefore, Kyler won $1$ game.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-256.jpg",
+        "local": "/images/2017_13_0.jpg",
+        "filename": "2017_13_0.jpg"
+      }
+    ],
+    "options": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "sets_logic",
+      "tag_name": "Sets & Logic"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "1988_amc8_18",
+  "metadata": {
+    "year": 1988,
+    "number": 18,
+    "url": "https://wiki.randommath.com/amc8/1988/problem-18"
+  },
+  "question_html": "<p>The average weight of $6$ boys is $150$ pounds and the average weight of $4$ girls is $120$ pounds. The average weight of the $10$ children is</p>",
+  "solutions": [
+    "<p>The total weight of the ten children is $6(150)+4(120)=1380$, so the average weight is $\\frac{1380}{10}$ or $138$ pounds.</p>",
+    "<p>The average weight of $4$ boys and $4$ girls is $135$ pounds. The other two boys would raise this average by $\\frac{30}{10}$ or $3$ pounds.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$135$ pounds",
+    "$137$ pounds",
+    "$138$ pounds",
+    "$140$ pounds",
+    "$141$ pounds"
+  ],
+  "correct_answer": "C"
+}

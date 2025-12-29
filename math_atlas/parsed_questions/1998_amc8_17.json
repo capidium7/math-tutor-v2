@@ -1,0 +1,21 @@
+{
+  "id": "1998_amc8_17",
+  "metadata": {
+    "year": 1998,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/1998/problem-17"
+  },
+  "question_html": "<p>In the very center of the Irenic Sea lie the beautiful Nisos Isles. In $1998$ the number of people on these islands is only $200$, but the population triples every $25$ years. Queen Irene has decreed that there must be at least $1.5$ square miles for every person living in the Isles. The total area of the Nisos Isles is $24,900$ square miles. In how many years, approximately, from $1998$ will the population of Nisos be as much as Queen Irene has proclaimed that the islands can support?</p>",
+  "solutions": [
+    "<p>$$\n\\begin{array}{|c|c|c|}\n\\hline\n\\text{Year} &amp; \\text{Population} &amp; \\text{Area Needed} \\\\\n\\hline\n1998 &amp; 200 &amp; 300 \\\\\n2023 &amp; 600 &amp; 900 \\\\\n2048 &amp; 1,800 &amp; 2,700 \\\\\n2073 &amp; 5,400 &amp; 8,100 \\\\\n2098 &amp; 16,200 &amp; 24,300 \\\\\n\\hline\n\\end{array}\n$$</p><p>The Isles can support $24,900 \\div 1.5 = 16,600$ people. The chart shows that this will happen about the year $2098$, or in about $100$ years.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$50$ yrs.",
+    "$75$ yrs.",
+    "$100$ yrs.",
+    "$125$ yrs.",
+    "$150$ yrs."
+  ],
+  "correct_answer": "C"
+}

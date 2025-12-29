@@ -1,0 +1,36 @@
+{
+  "id": "2003_amc8_02",
+  "metadata": {
+    "year": 2003,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/2003/problem-2"
+  },
+  "content": {
+    "question_html": "<p>Which of the following numbers has the smallest prime factor?</p>",
+    "solutions": [
+      "<p>The smallest prime is $2$, which is a factor of every even number. Because $58$ is the only even number, it has the smallest prime factor.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$55$",
+      "$57$",
+      "$58$",
+      "$59$",
+      "$61$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "primes_factors",
+      "tag_name": "Primes & Factors"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "divisibility_remainders",
+      "tag_name": "Divisibility & Remainders"
+    }
+  ]
+}

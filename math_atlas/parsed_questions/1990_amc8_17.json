@@ -1,0 +1,22 @@
+{
+  "id": "1990_amc8_17",
+  "metadata": {
+    "year": 1990,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/1990/problem-17"
+  },
+  "question_html": "<p>A straight concrete sidewalk is to be $3$ feet wide, $60$ feet long and $3$ inches thick. How many cubic yards of concrete must a contractor order for the sidewalk if concrete must be ordered in a whole number of cubic yards?</p>",
+  "solutions": [
+    "<p>The number of cubic feet is $3 \\times 60 \\times \\frac{1}{4}=45$. Since there are $27$ cubic feet in $1$ cubic yard, there are \\frac{45}{27}=1 \\frac{2}{3}$ cubic yards of concrete required. Thus $2$ cubic yards must be ordered.</p>",
+    "<p>Since $3$ feet $=1$ yard, $60$ feet $=20$ yards. Also $3$ inches $=\\frac{3}{36}=\\frac{1}{12}$ yard. Thus $1 \\times 20 \\times \\frac{1}{12}=1 \\frac{2}{3}$ cubic yards of concrete are needed, so $2$ cubic yards must be ordered.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$2$",
+    "$5$",
+    "$12$",
+    "$20$",
+    "more than $20$"
+  ],
+  "correct_answer": "A"
+}

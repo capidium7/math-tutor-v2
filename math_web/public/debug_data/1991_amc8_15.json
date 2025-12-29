@@ -1,0 +1,27 @@
+{
+  "id": "1991_amc8_15",
+  "metadata": {
+    "year": 1991,
+    "number": 15,
+    "url": "https://wiki.randommath.com/amc8/1991/problem-15"
+  },
+  "question_html": "<p>All six sides of a rectangular solid were rectangles. A one-foot cube was cut out of the rectangular solid as shown. The total number of square feet in the surface of the new solid is how many more or less than that of the original solid?</p>\n<div><img src=\"/images/1991_15_0.jpg\"/></div>",
+  "solutions": [
+    "<p>When the one-foot cube is removed, three square feet of surface area are \"removed\", but three new square feet of surface area are \"uncovered\". Thus, the original surface area is unchanged.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-040.jpg",
+      "local": "/images/1991_15_0.jpg",
+      "filename": "1991_15_0.jpg"
+    }
+  ],
+  "options": [
+    "$2$ less",
+    "$1$ less",
+    "the same",
+    "$1$ more",
+    "$2$ more"
+  ],
+  "correct_answer": "C"
+}

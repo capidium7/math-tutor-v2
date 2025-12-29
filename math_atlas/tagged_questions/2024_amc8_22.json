@@ -1,0 +1,47 @@
+{
+  "id": "2024_amc8_22",
+  "metadata": {
+    "year": 2024,
+    "number": 22,
+    "url": "https://wiki.randommath.com/amc8/2024/problem-22"
+  },
+  "content": {
+    "question_html": "<p>A roll of tape is $4$ inches in diameter and is wrapped around a ring that is $2$ inches in diameter. A cross section of the tape is shown in the figure below. The tape is $0.015$ inches thick. If the tape is completely unrolled, approximately how long would it be? Round your answer to the nearest $100$ inches.</p><div><img src=\"/images/2024_22_0.jpg\"/></div>",
+    "solutions": [
+      "<p>We have a huge margin of error for this problem so we can freely estimate values. Firstly, we note that the entire roll of tape is $1$-inch thick, and given that a single tape is $0.015$ inches thick, then there are $\\frac{1}{0.015} = \\frac{100}{1.5} = \\frac{200}{3} \\approx 66.67$ layers of tape in the entire roll.</p><p>Then, we must identify an estimate for the circumference of one layer of tape. Near the center, one layer of tape will have a circumference of $2\\pi$ while the layers near the outer section will have a circumference of about $4\\pi$. A good estimate would be to take the average circumference which is $\\frac{2\\pi + 4\\pi}{2} = 3\\pi$.</p><p>With this, we can estimate the total length for the entire roll:</p><p>$$\\frac{200}{3} \\times (3\\pi) = 200\\pi \\approx 200 \\times 3 \\approx 600.$$</p><p>Thus, $B$ is the correct answer.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_que_22.jpg",
+        "local": "/images/2024_22_0.jpg",
+        "filename": "2024_22_0.jpg"
+      }
+    ],
+    "options": [
+      "$300$",
+      "$600$",
+      "$1200$",
+      "$1500$",
+      "$1800$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "circles",
+      "tag_name": "Circles"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

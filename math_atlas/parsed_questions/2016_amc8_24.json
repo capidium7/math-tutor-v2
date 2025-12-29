@@ -1,0 +1,21 @@
+{
+  "id": "2016_amc8_24",
+  "metadata": {
+    "year": 2016,
+    "number": 24,
+    "url": "https://wiki.randommath.com/amc8/2016/problem-24"
+  },
+  "question_html": "<p>The digits $1, 2, 3, 4$, and $5$ are each used once to write a five-digit number $PQRST$. The three-digit number $PQR$ is divisible by $4$, the three-digit number $QRS$ is divisible by $5$, and the three-digit number $RST$ is divisible by $3$. What is $P$?</p>",
+  "solutions": [
+    "<p>Since $QRS$ is divisible by $5$, we know that $S=5$. Since $PQR$ is divisible by $4$, we know that $QR$ is $12, 32$, or $24$. So $RST$ will be either $25T$ or $45T$ and divisible by $3$. Using the available digits, $453$ is the only number that is divisible by $3$. So $T=3, R=4$, and $P=1$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$4$",
+    "$5$"
+  ],
+  "correct_answer": "A"
+}

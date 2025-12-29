@@ -1,0 +1,21 @@
+{
+  "id": "2013_amc8_05",
+  "metadata": {
+    "year": 2013,
+    "number": 5,
+    "url": "https://wiki.randommath.com/amc8/2013/problem-5"
+  },
+  "question_html": "<p>Hammie is in the $6^{\\text{th}}$ grade and weighs $106$ pounds. His quadruplet sisters are tiny babies and weigh $5, 5, 6$, and $8$ pounds. Which is greater, the average (mean) weight of these five children or the median weight, and by how many pounds?</p>",
+  "solutions": [
+    "<p>The total weight is $130$ pounds, so the average is $26$ pounds. The median is $6$ pounds, so the average is greater by $20$ pounds.</p>"
+  ],
+  "images": [],
+  "options": [
+    "median, by $60$",
+    "median, by $20$",
+    "average, by $5$",
+    "average, by $15$",
+    "average, by $20$"
+  ],
+  "correct_answer": "E"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "1997_amc8_10",
+  "year": 1997,
+  "number": 10,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1997 AMC8 Problem 10</h1>\n<p><strong>Problem:</strong><br/>\nWhat fraction of this square region is shaded? Stripes are equal in width, and the figure is drawn to scale.</p>\n<div><img src=\"/images/1997_10_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mstyle><mfrac><mn>5</mn><mn>12</mn></mfrac></mstyle></mrow>\\dfrac{5}{12}</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></mrow>\\dfrac{1}{2}</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mstyle><mfrac><mn>7</mn><mn>12</mn></mfrac></mstyle></mrow>\\dfrac{7}{12}</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mstyle><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></mrow>\\dfrac{2}{3}</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mstyle><mfrac><mn>5</mn><mn>6</mn></mfrac></mstyle></mrow>\\dfrac{5}{6}</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Of the <span><span><math><mrow><mn>36</mn></mrow>36</math></span></span> small squares, <span><span><math><mrow><mn>21</mn></mrow>21</math></span></span> are shaded, and <span><span><math><mrow><mstyle><mfrac><mn>21</mn><mn>36</mn></mfrac></mstyle><mo>=</mo><mstyle><mfrac><mn>7</mn><mn>12</mn></mfrac></mstyle></mrow>\\dfrac{21}{36}=\\dfrac{7}{12}</math></span></span>.</p>\n<div><img src=\"/images/1997_10_1.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1997/problem-10",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-083.jpg",
+      "local": "/images/1997_10_0.jpg",
+      "filename": "1997_10_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-087.jpg",
+      "local": "/images/1997_10_1.jpg",
+      "filename": "1997_10_1.jpg"
+    }
+  ]
+}

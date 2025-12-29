@@ -1,0 +1,21 @@
+{
+  "id": "2016_amc8_08",
+  "metadata": {
+    "year": 2016,
+    "number": 8,
+    "url": "https://wiki.randommath.com/amc8/2016/problem-8"
+  },
+  "question_html": "<p>Find the value of the expression</p><p>$$100-98+96-94+92-90+\\cdots+8-6+4-2.$$</p>",
+  "solutions": [
+    "<p>Evaluate the expression by grouping as follows:</p><p>$$(100-98)+(96-94)+\\cdots+(8-6)+(4-2)=2+2+\\cdots+2+2=2 \\cdot 25=50.$$</p>"
+  ],
+  "images": [],
+  "options": [
+    "$20$",
+    "$40$",
+    "$50$",
+    "$80$",
+    "$100$"
+  ],
+  "correct_answer": "C"
+}

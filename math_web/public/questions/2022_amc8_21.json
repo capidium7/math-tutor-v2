@@ -1,0 +1,57 @@
+{
+  "id": "2022_amc8_21",
+  "metadata": {
+    "year": 2022,
+    "number": 21,
+    "url": "https://wiki.randommath.com/amc8/2022/problem-21"
+  },
+  "content": {
+    "question_html": "<p>Steph scored $15$ baskets out of $20$ attempts in the first half of a game, and $10$ baskets out of $10$ attempts in the second half. Candace took $12$ attempts in the first half and $18$ attempts in the second. In each half, Steph scored a higher percentage of baskets than Candace. Surprisingly they ended with the same overall percentage of baskets scored. How many more baskets did Candace score in the second half than in the first?</p><div><img src=\"/images/2022_21_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Steph and Candace each had a total of $30$ attempts. Steph scored a total of $15+10 = 25$ baskets and the two players ended with the same percentage of baskets scored, so Candace also scored $25$ baskets. In the first half of the game, Steph was successful in $\\frac{15}{20} = \\frac{3}{4}$ of his attempts. Candace was less successful, so she scored fewer than $\\frac{3}{4}$ of her $12$ attempts, making fewer than $9$ baskets. In the second half, Steph succeeded in all of his attempts, but Candace missed at least one of her shots, so she scored fewer than $18$ baskets. Because Candace ended with a total of $25$ baskets, she must have scored $8$ and $17$ baskets in the two halves, respectively, making $9$ more baskets in the second half.</p><div><img src=\"/images/2022_21_1.jpg\"/></div><p><span>Note:</span> This result is an example of Simpson\u2019s paradox. Although one player had a higher percentage score in each half, it was possible for the two players to end with the same overall percentage.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/amc8_2022_q21.jpg",
+        "local": "/images/2022_21_0.jpg",
+        "filename": "2022_21_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/amc8_2022_21.jpg",
+        "local": "/images/2022_21_1.jpg",
+        "filename": "2022_21_1.jpg"
+      }
+    ],
+    "options": [
+      "$7$",
+      "$8$",
+      "$9$",
+      "$10$",
+      "$11$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    }
+  ]
+}

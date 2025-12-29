@@ -1,0 +1,27 @@
+{
+  "id": "1990_amc8_01",
+  "metadata": {
+    "year": 1990,
+    "number": 1,
+    "url": "https://wiki.randommath.com/amc8/1990/problem-1"
+  },
+  "question_html": "<p>What is the smallest sum of two $3$-digit numbers that can be obtained by placing each of the six digits $4,5,6,7,8,9$ in one of the six boxes in this addition problem?</p><div><img src=\"/images/1990_01_0.jpg\"/></div>",
+  "solutions": [
+    "<p>In the smallest such sum, the two smallest digits are in the hundred's places, the next two digits in the ten's places and the two largest digits are in the one's places. One example is $468+579=1047$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-032.jpg",
+      "local": "/images/1990_01_0.jpg",
+      "filename": "1990_01_0.jpg"
+    }
+  ],
+  "options": [
+    "$947$",
+    "$1037$",
+    "$1047$",
+    "$1056$",
+    "$1245$"
+  ],
+  "correct_answer": "C"
+}

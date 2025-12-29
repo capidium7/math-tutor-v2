@@ -1,0 +1,21 @@
+{
+  "id": "2016_amc8_09",
+  "metadata": {
+    "year": 2016,
+    "number": 9,
+    "url": "https://wiki.randommath.com/amc8/2016/problem-9"
+  },
+  "question_html": "<p>What is the sum of the distinct prime integer divisors of $2016$?</p>",
+  "solutions": [
+    "<p>The prime factorization of $2016$ is: $2016=\\left(2^{5}\\right)\\left(3^{2}\\right)(7)$, so the distinct prime divisors of $2016$ are $2,3$, and $7$, and their sum is $2+3+7=12$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$9$",
+    "$12$",
+    "$16$",
+    "$49$",
+    "$63$"
+  ],
+  "correct_answer": "B"
+}

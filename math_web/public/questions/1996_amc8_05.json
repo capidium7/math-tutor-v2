@@ -1,0 +1,42 @@
+{
+  "id": "1996_amc8_05",
+  "metadata": {
+    "year": 1996,
+    "number": 5,
+    "url": "https://wiki.randommath.com/amc8/1996/problem-5"
+  },
+  "content": {
+    "question_html": "<p>The letters $P, Q, R, S$, and $T$ represent numbers located on the number line as shown.</p>\n<div><img src=\"/images/1996_05_0.jpg\"/></div>\n<p>Which of the following expressions represents a negative number?</p>",
+    "solutions": [
+      "<p>Examine the sign of each choice. Since $P$ is to the left of $Q, P-Q$ is negative. All the other answers are positive:</p>\n<p>Since $P$ and $Q$ are both negative, their product $(B)$ is positive.</p>\n<p>Since $S$ and $Q$ are of opposite signs, their quotient is negative. When this quotient is multiplied by a negative number, $P$, the result $(C)$ is positive.</p>\n<p>Since $R$ and $P \\cdot Q$ are both positive, their quotient $(D)$ is positive.</p>\n<p>Since $S+T$ and $R$ are both positive, their quotient $(E)$ is positive.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-075.jpg",
+        "local": "/images/1996_05_0.jpg",
+        "filename": "1996_05_0.jpg"
+      }
+    ],
+    "options": [
+      "$P-Q$",
+      "$P \\cdot Q$",
+      "$\\frac{S}{Q} \\cdot P$",
+      "$\\frac{R}{P \\cdot Q}$",
+      "$\\frac{S+T}{R}$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "coordinate_geometry",
+      "tag_name": "Coordinate Geometry"
+    }
+  ]
+}

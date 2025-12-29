@@ -1,0 +1,41 @@
+{
+  "id": "1990_amc8_12",
+  "metadata": {
+    "year": 1990,
+    "number": 12,
+    "url": "https://wiki.randommath.com/amc8/1990/problem-12"
+  },
+  "content": {
+    "question_html": "<p>There are twenty-four $4$-digit whole numbers that use each of the four digits $2, 4, 5$, and $7$ exactly once. Listed in numerical order from smallest to largest, the number in the $17$th position in the list is</p>",
+    "solutions": [
+      "<p>One-fourth of the $24$ numbers in the list begin with each of the four given digits. Those in positions $1-6$ begin with $2$; those in positions $7-12$ begin with $4$; those in positions $13-18$ begin with $5$. Thus the desired number is the fifth one beginning with $5$: $5247, 5274, 5427, 5472, 5724, 5742$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$4527$",
+      "$5724$",
+      "$5742$",
+      "$7245$",
+      "$7524$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "combinatorics",
+      "tag_name": "Combinatorics"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "digits_place_value",
+      "tag_name": "Digits & Place Value"
+    }
+  ]
+}

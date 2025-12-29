@@ -1,0 +1,42 @@
+{
+  "id": "2014_amc8_06",
+  "metadata": {
+    "year": 2014,
+    "number": 6,
+    "url": "https://wiki.randommath.com/amc8/2014/problem-6"
+  },
+  "content": {
+    "question_html": "<p>Six rectangles each with a common base width of $2$ have lengths of $1, 4, 9, 16, 25$, and $36$. What is the sum of the areas of the six rectangles?</p>",
+    "solutions": [
+      "<p>The areas of the six rectangles are $2, 8, 18, 32, 50$, and $72$. Adding yields $182$.</p>",
+      "<p>The sum of areas is $2 \\cdot 1+2 \\cdot 4+2 \\cdot 9+2 \\cdot 16+2 \\cdot 25+2 \\cdot 36=2(1+4+9+16+25+36)=2 \\cdot 91=182$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$91$",
+      "$93$",
+      "$162$",
+      "$182$",
+      "$202$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    }
+  ]
+}

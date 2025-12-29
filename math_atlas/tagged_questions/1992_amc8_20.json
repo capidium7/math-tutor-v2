@@ -1,0 +1,62 @@
+{
+  "id": "1992_amc8_20",
+  "metadata": {
+    "year": 1992,
+    "number": 20,
+    "url": "https://wiki.randommath.com/amc8/1992/problem-20"
+  },
+  "content": {
+    "question_html": "<p>Which pattern of identical squares could NOT be folded along the lines shown to form a cube?</p>",
+    "solutions": [
+      "<p>Any attempt to fold the squares would result in square $1$ being superimposed on square $2$. Have students cut and fold the other four patterns into cubes.</p><div><img src=\"/images/1992_20_5.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-047.jpg",
+        "local": "/images/1992_20_0.jpg",
+        "filename": "1992_20_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-047(1).jpg",
+        "local": "/images/1992_20_1.jpg",
+        "filename": "1992_20_1.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-047(6).jpg",
+        "local": "/images/1992_20_2.jpg",
+        "filename": "1992_20_2.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-047(3).jpg",
+        "local": "/images/1992_20_3.jpg",
+        "filename": "1992_20_3.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-047(2).jpg",
+        "local": "/images/1992_20_4.jpg",
+        "filename": "1992_20_4.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-049.jpg",
+        "local": "/images/1992_20_5.jpg",
+        "filename": "1992_20_5.jpg"
+      }
+    ],
+    "options": [
+      "<img src=\"/images/1992_20_0.jpg\"/>",
+      "<img src=\"/images/1992_20_1.jpg\"/>",
+      "<img src=\"/images/1992_20_2.jpg\"/>",
+      "<img src=\"/images/1992_20_3.jpg\"/>",
+      "<img src=\"/images/1992_20_4.jpg\"/>"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "3d_geometry_spatial",
+      "tag_name": "3D Geometry & Spatial Visualization"
+    }
+  ]
+}

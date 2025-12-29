@@ -1,0 +1,14 @@
+{
+  "id": "2017_amc8_11",
+  "year": 2017,
+  "number": 11,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2017 AMC8 Problem 11</h1>\n<p><strong>Problem:</strong><br/>\nA square-shaped floor is covered with congruent square tiles. If the total number of tiles that lie on the two diagonals is <span><span><math><mrow><mn>37</mn></mrow>37</math></span></span>, how many tiles cover the floor?</p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>148</mn></mrow>148</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>324</mn></mrow>324</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>361</mn></mrow>361</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>1296</mn></mrow>1296</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>1369</mn></mrow>1369</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>If the total number of tiles in the two diagonals is <span><span><math><mrow><mn>37</mn></mrow>37</math></span></span>, there are <span><span><math><mrow><mn>19</mn></mrow>19</math></span></span> tiles in each diagonal (with one tile appearing in both diagonals). The number of tiles on a diagonal is equal to the number of tiles on a side. Therefore, the square floor is covered by <span><span><math><mrow><mn>19</mn><mo>\u00d7</mo><mn>19</mn><mo>=</mo><mn>361</mn></mrow>19 \\times 19=361</math></span></span> square tiles.</p>\n<div><img src=\"/images/2017_11_0.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2017/problem-11",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2017_amc8_11.jpg",
+      "local": "/images/2017_11_0.jpg",
+      "filename": "2017_11_0.jpg"
+    }
+  ]
+}

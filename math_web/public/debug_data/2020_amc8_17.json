@@ -1,0 +1,22 @@
+{
+  "id": "2020_amc8_17",
+  "metadata": {
+    "year": 2020,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/2020/problem-17"
+  },
+  "question_html": "<p>How many factors of $2020$ have more than $3$ factors? (As an example, $12$ has $6$ factors, namely $1,2,3,4,6,$ and $12$.)?</p>",
+  "solutions": [
+    "<p>The number 2020 has 12 factors.</p><p>$2020 = 1 \\cdot 2020$</p><p>$= 2 \\cdot 1010$</p><p>$= 4 \\cdot 505$</p><p>$= 5 \\cdot 404$</p><p>$= 10 \\cdot 202$</p><p>$= 20 \\cdot 101$</p><p>These factors may be classified as follows:</p><p>$\\bullet$ The number $1$ has exactly $1$ factor.<br/>$\\bullet$ The numbers $2, 5$, and $101$ are primes, so each has exactly $2$ factors.<br/>$\\bullet$ The number $4$ has exactly $3$ factors, namely $1, 2$, and $4$.<br/>$\\bullet$ The remaining $7$ numbers, $10, 20, 202, 404, 505, 1010$, and $2020$, each have more than $3$ factors.</p><p>Thus $7$ of the factors of $2020$ have more than $3$ factors.</p>",
+    "<p>In order to determine the number of factors of $2020$, note that the prime factorization of $2020$ is</p><p>$2020 = 2^2 \\cdot 5^1 \\cdot 101^1.$</p><p>This means that each factor of $2020$ has the form $2^a \\cdot 5^b \\cdot 101^c$, where $a = 0,1$, or $2$; $b = 0$ or $1$; and $c=0$ or $1$. Thus the number of factors of $2020$ is $3 \\cdot 2 \\cdot 2 = 12$</p><p>By similar reasoning, any positive integer with at least $2$ distinct prime factors, say $p$ and $q$, has at least $4$ factors, namely $1, p, q,$ and $pq$.</p><p>The factors of $2020$ that have no more than $1$ distinct prime factor are $1, 2, 4, 5,$ and $101$. Each of these has at most $3$ factors. The remaining $7$ factors, $10, 20, 202, 404, 505, 1010,$ and $2020$, each have at least $2$ distinct prime factors. Therefore $7$ of the factors of $2020$ have more than $3$ factors.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$6$",
+    "$7$",
+    "$8$",
+    "$9$",
+    "$10$"
+  ],
+  "correct_answer": "B"
+}

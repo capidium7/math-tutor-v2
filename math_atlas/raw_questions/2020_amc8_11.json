@@ -1,0 +1,14 @@
+{
+  "id": "2020_amc8_11",
+  "year": 2020,
+  "number": 11,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2020 AMC8 Problem 11</h1>\n<p><strong>Problem:</strong><br/>\nAfter school, Maya and Naomi headed to the beach, <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> miles away. Maya decided to bike while Naomi took a bus. The graph below shows their journeys, indicating the time and distance traveled. What was the difference, in miles per hour, between Naomi's and Maya's average speeds?</p>\n<div><img src=\"/images/2020_11_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span><br/><br/>\nB. <span><span><math><mrow><mn>12</mn></mrow>12</math></span></span><br/><br/>\nC. <span><span><math><mrow><mn>18</mn></mrow>18</math></span></span><br/><br/>\nD. <span><span><math><mrow><mn>20</mn></mrow>20</math></span></span><br/><br/>\nE. <span><span><math><mrow><mn>24</mn></mrow>24</math></span></span><br/></p>\n<p><strong>Solution:</strong></p>\n<p>Average speed equals the total distance traveled divided by the elapsed time. Maya covered the distance of <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> miles in <span><span><math><mrow><mn>30</mn></mrow>30</math></span></span> minutes, which is <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></mrow>\\dfrac{1}{2}</math></span></span> of an hour. Her average speed was <span><span><math><mrow><mn>6</mn><mo>\u00f7</mo><mstyle><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>12</mn></mrow>6\\div\\dfrac{1}{2} = 12</math></span></span> miles per hour. Naomi covered the same distance in <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span> minutes, which is <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>6</mn></mfrac></mstyle></mrow>\\dfrac{1}{6}</math></span></span> of an hour. Her average speed was <span><span><math><mrow><mn>6</mn><mo>\u00f7</mo><mstyle><mfrac><mn>1</mn><mn>6</mn></mfrac></mstyle><mo>=</mo><mn>36</mn></mrow>6\\div\\dfrac{1}{6} = 36</math></span></span> miles per hour. The difference between their average speeds was <span><span><math><mrow><mn>36</mn><mo>\u2212</mo><mn>12</mn><mo>=</mo><mn>24</mn></mrow>36-12 = 24</math></span></span> miles per hour.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>E</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{E}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2020/problem-11",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2020_que_11.jpg",
+      "local": "/images/2020_11_0.jpg",
+      "filename": "2020_11_0.jpg"
+    }
+  ]
+}

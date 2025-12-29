@@ -1,0 +1,48 @@
+{
+  "id": "2023_amc8_04",
+  "metadata": {
+    "year": 2023,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/2023/problem-4"
+  },
+  "question_html": "<p>The numbers from $1$ to $49$ are arranged in a spiral pattern on a square grid, beginning at the center. The first few numbers have been entered into the grid below. Consider the four numbers that will appear in the shaded squares, on the same diagonal as the number $7$. How many of these four numbers are prime?</p>\n<div><img src=\"/images/2023_04_0.jpg\"/></div>",
+  "solutions": [
+    "<p>If the remaining numbers are entered into the grid using the spiral pattern, the shaded squares will correspond to the numbers $19, 23, 39$, and $47$. Of the four numbers, $39$ is the only composite, so $3$ of the numbers in the shaded squares are prime.</p>\n<div><img src=\"/images/2023_04_1.jpg\"/></div>",
+    "<p>It is possible to determine the number in any square without filling in the entire grid by using the square numbers as reference points. Note that when the positive integers are arranged in a spiral pattern on an $n \\times n$ grid, the greatest number, $n^2$, will appear either in the upper left corner (if $n$ is even) or in the lower right corner (if $n$ is odd), as shown below for $n=2$ and $3$.</p>\n<div><img src=\"/images/2023_04_2.jpg\"/></div>\n<p>If the remaining square numbers $(9, 16, 25, 36, \\text{ and } 49)$ are entered into the grid, one can determine that the shaded squares correspond to the numbers $19, 23, 39, \\text{ and } 47$. Of the four numbers, $39$ is the only composite, so $3$ of the numbers in the shaded squares are prime.</p>\n<div><img src=\"/images/2023_04_3.jpg\"/></div>\n<p>Note: This prime spiral, or Ulam spiral, is named after Stanislaw Ulam $(1909\\text{--}1984)$, who discovered that when the positive integers are arranged in this pattern, the prime numbers often fall along diagonal lines. These diagonal patterns can be seen in the figure below, which shows the prime numbers between $1$ and $2500$ as black dots.</p>\n<div><img src=\"/images/2023_04_4.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2023_que_4.jpg",
+      "local": "/images/2023_04_0.jpg",
+      "filename": "2023_04_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2023_4_1.jpg",
+      "local": "/images/2023_04_1.jpg",
+      "filename": "2023_04_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2023_4_2.jpg",
+      "local": "/images/2023_04_2.jpg",
+      "filename": "2023_04_2.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2023_4_3.jpg",
+      "local": "/images/2023_04_3.jpg",
+      "filename": "2023_04_3.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2023_4_4.jpg",
+      "local": "/images/2023_04_4.jpg",
+      "filename": "2023_04_4.jpg"
+    }
+  ],
+  "options": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "correct_answer": "D"
+}

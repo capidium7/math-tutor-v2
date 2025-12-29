@@ -1,0 +1,21 @@
+{
+  "id": "1986_amc8_04",
+  "metadata": {
+    "year": 1986,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/1986/problem-4"
+  },
+  "question_html": "<p>The product $(1.8)(40.3+.07)$ is closest to</p>",
+  "solutions": [
+    "<p>The desired product is about $2(40)-.2(40)= 80-8=72$, so $(C)$ is correct.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$7$",
+    "$42$",
+    "$74$",
+    "$84$",
+    "$737$"
+  ],
+  "correct_answer": "C"
+}

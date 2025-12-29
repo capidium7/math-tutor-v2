@@ -1,0 +1,14 @@
+{
+  "id": "1999_amc8_05",
+  "year": 1999,
+  "number": 5,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1999 AMC8 Problem 5</h1>\n<p><strong>Problem:</strong><br/>\nA rectangular garden <span><span><math><mrow><mn>50</mn></mrow>50</math></span></span> feet long and <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span> feet wide is enclosed by a fence. To make the garden larger, while using the same fence, its shape is changed to a square. By how many square feet does this enlarge the garden?</p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>100</mn></mrow>100</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>200</mn></mrow>200</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>300</mn></mrow>300</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>400</mn></mrow>400</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>500</mn></mrow>500</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The area of the garden was <span><span><math><mrow><mn>500</mn></mrow>500</math></span></span> square feet <span><span><math><mrow><mo>(</mo><mn>50</mn><mo>\u00d7</mo><mn>10</mn><mo>)</mo></mrow>(50 \\times 10)</math></span></span> and its perimeter was <span><span><math><mrow><mn>120</mn></mrow>120</math></span></span> feet, <span><span><math><mrow><mn>2</mn><mo>\u00d7</mo><mo>(</mo><mn>50</mn><mo>+</mo><mn>10</mn><mo>)</mo></mrow>2 \\times(50+10)</math></span></span>. The square garden is also enclosed by <span><span><math><mrow><mn>120</mn></mrow>120</math></span></span> feet of fence so its sides are each <span><span><math><mrow><mn>30</mn></mrow>30</math></span></span> feet long. The square garden's area is <span><span><math><mrow><mn>900</mn></mrow>900</math></span></span> square feet <span><span><math><mrow><mo>(</mo><mn>30</mn><mo>\u00d7</mo><mn>30</mn><mo>)</mo></mrow>(30 \\times 30)</math></span></span>. and this has increased the garden area by <span><span><math><mrow><mn>400</mn></mrow>400</math></span></span> square feet.</p>\n<div><img src=\"/images/1999_05_0.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>D</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{D}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1999/problem-5",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-098(1).jpg",
+      "local": "/images/1999_05_0.jpg",
+      "filename": "1999_05_0.jpg"
+    }
+  ]
+}

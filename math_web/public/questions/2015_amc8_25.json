@@ -1,0 +1,58 @@
+{
+  "id": "2015_amc8_25",
+  "metadata": {
+    "year": 2015,
+    "number": 25,
+    "url": "https://wiki.randommath.com/amc8/2015/problem-25"
+  },
+  "content": {
+    "question_html": "<p>One-inch squares are cut from the corners of this $5$ inch square. What is the area in square inches of the largest square that can be fitted into the remaining space?</p><div><img src=\"/images/2015_25_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Let $EQ=c$ and $TQ=s$ as indicated in the figure. Triangles $QUV$ and $FEQ$ are similar since $\\angle FQE$ and $\\angle QVU$ are congruent because both are complementary to $\\angle VQU$. So</p><p>$$\\frac{QU}{UV}=\\frac{FE}{EQ}$$</p><p>and thus $QU=\\frac{1}{c}$. Then $AB=1+c+1/c+1=5$ and so $c+1/c=3$. Since the area of square $ABCD$ equals the sum of areas of square $QRST$, four unit squares, four $1 \\times c$ triangles, and four $\\frac{1}{c} \\times 1$ triangles, it follows that</p><p>$$\\begin{array}{rcl} 25 &amp; = &amp; s^2 + 4\\left(1 + \\frac{c}{2} + \\frac{1}{2c}\\right) \\\\ &amp; = &amp; s^2 + 4 + 2\\left(c + \\frac{1}{c}\\right) \\\\ &amp; = &amp; s^2 + 4 + 2 \\cdot 3 \\end{array}$$</p><p>Therefore, the area of square $QRST=s^2=15$.</p><div><img src=\"/images/2015_25_1.jpg\"/></div>",
+      "<p>Square $FVMP$ has area $9$, the four triangles $FQV, VRM, MSP$, and $PTF$ each have area $\\frac{3}{2}$. So the area of square $STQR$ is $9+6=15$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-242.jpg",
+        "local": "/images/2015_25_0.jpg",
+        "filename": "2015_25_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-204.jpg",
+        "local": "/images/2015_25_1.jpg",
+        "filename": "2015_25_1.jpg"
+      }
+    ],
+    "options": [
+      "$9$",
+      "$12 \\frac{1}{2}$",
+      "$15$",
+      "$15 \\frac{1}{2}$",
+      "$17$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "coordinate_geometry",
+      "tag_name": "Coordinate Geometry"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

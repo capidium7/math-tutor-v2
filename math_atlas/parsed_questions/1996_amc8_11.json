@@ -1,0 +1,21 @@
+{
+  "id": "1996_amc8_11",
+  "metadata": {
+    "year": 1996,
+    "number": 11,
+    "url": "https://wiki.randommath.com/amc8/1996/problem-11"
+  },
+  "question_html": "<p>Let $x$ be the number</p>\n<p>$$0.\\underbrace{0000 \\ldots 0000}_{1996 \\text{ zeros }}1$$</p><p>where there are $1996$ zeros after the decimal point. Which of the following expressions represents the largest number?</p>",
+  "solutions": [
+    "<p>Since $x$ is a very small positive number, close to zero, $3+x$ and $3-x$ are both close to $3$. Also, $3 \\cdot x$ and $x/3$ are both close to zero. However, dividing $3$ by a very small positive number $x$ results in a very large number. Specifically, $x = 10^{-1997}$, so $3/x = 3/10^{-1997} = 3 \\times 10^{1997}$. This is the number $3$ followed by $1997$ zeros. This number is much larger than any of the other alternatives.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$3+x$",
+    "$3-x$",
+    "$3 \\cdot x$",
+    "$3/x$",
+    "$x/3$"
+  ],
+  "correct_answer": "D"
+}

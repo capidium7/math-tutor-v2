@@ -1,0 +1,37 @@
+{
+  "id": "1989_amc8_04",
+  "metadata": {
+    "year": 1989,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/1989/problem-4"
+  },
+  "content": {
+    "question_html": "<p>Estimate to determine which of the following numbers is closest to $\\frac{401}{.205}$.</p>",
+    "solutions": [
+      "<p>$\\frac{401}{.205} \\approx \\frac{400}{.2}=\\frac{4000}{2}=2000$ where $\\approx$ means \"is approximately equal to\".</p>",
+      "<p>$\\frac{401}{.205}=\\frac{1}{.205} \\times 401 \\approx 5 \\times 400=2000$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$.2$",
+      "$2$",
+      "$20$",
+      "$200$",
+      "$2000$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

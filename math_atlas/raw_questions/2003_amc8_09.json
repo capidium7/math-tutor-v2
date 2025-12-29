@@ -1,0 +1,29 @@
+{
+  "id": "2003_amc8_09",
+  "year": 2003,
+  "number": 9,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2003 AMC8 Problem 9</h1>\n<p><strong>Problem:</strong><br/>\nFour friends, Art, Roger, Paul and Trisha, bake cookies, and all cookies have the same thickness. The shapes of the cookies differ, as shown.</p>\n<ul>\n<li>Art's cookies are trapezoids:</li>\n</ul>\n<div><img src=\"/images/2003_09_0.jpg\"/></div>\n<ul>\n<li>Roger's cookies are rectangles:</li>\n</ul>\n<div><img src=\"/images/2003_09_1.jpg\"/></div>\n<ul>\n<li>Paul's cookies are parallelograms:</li>\n</ul>\n<div><img src=\"/images/2003_09_2.jpg\"/></div>\n<ul>\n<li>Trisha's cookies are triangles:</li>\n</ul>\n<div><img src=\"/images/2003_09_3.jpg\"/></div>\n<p>Each friend uses the same amount of dough, and Art makes exactly <span><span><math><mrow><mn>12</mn></mrow>12</math></span></span> cookies.</p>\n<p>Art's cookies sell for <span><span><math><mrow><mn>60</mn><mtext>\u00a2</mtext></mrow>60\u00a2</math></span></span> each. To earn the same amount from a single batch, how much should one of Roger's cookies cost?</p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>18</mn><mtext>\u00a2</mtext></mrow>18\u00a2</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>25</mn><mtext>\u00a2</mtext></mrow>25\u00a2</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>40</mn><mtext>\u00a2</mtext></mrow>40\u00a2</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>75</mn><mtext>\u00a2</mtext></mrow>75\u00a2</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>90</mn><mtext>\u00a2</mtext></mrow>90\u00a2</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Art's <span><span><math><mrow><mn>12</mn></mrow>12</math></span></span> cookies sell for <span><span><math><mrow><mn>12</mn><mo>\u00d7</mo><mi>$</mi><mn>0.60</mn><mo>=</mo><mi>$</mi><mn>7.20</mn></mrow>12 \\times \\$0.60 = \\$7.20</math></span></span>. Roger's <span><span><math><mrow><mn>18</mn></mrow>18</math></span></span> cookies should cost <span><span><math><mrow><mi>$</mi><mn>7.20</mn><mo>\u00f7</mo><mn>18</mn><mo>=</mo><mi>$</mi><mn>0.40</mn></mrow>\\$7.20 \\div 18 = \\$0.40</math></span></span> each.</p>\n<p><span><span><span><math><mrow><mtext>OR</mtext></mrow>\\textbf{OR}\n</math></span></span></span></p><p>The trapezoid's area is <span><span><math><mrow><mn>12</mn><mtext>\u00a0</mtext><msup><mrow><mi>i</mi><mi>n</mi></mrow><mn>2</mn></msup></mrow>12\\ \\mathrm{in}^{2}</math></span></span> and the rectangle's area is <span><span><math><mrow><mn>8</mn><mtext>\u00a0</mtext><msup><mrow><mi>i</mi><mi>n</mi></mrow><mn>2</mn></msup></mrow>8\\ \\mathrm{in}^{2}</math></span></span>. So the cost of a rectangle cookie should be <span><span><math><mrow><mrow><mo>(</mo><mstyle><mfrac><mn>8</mn><mn>12</mn></mfrac></mstyle><mo>)</mo></mrow><mo>\u22c5</mo><mn>60</mn><mtext>\u00a2</mtext><mo>=</mo><mn>40</mn><mtext>\u00a2</mtext></mrow>\\left(\\dfrac{8}{12}\\right) \\cdot 60 \\text{\u00a2} = 40 \\text{\u00a2}</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2003/problem-9",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-130(2).jpg",
+      "local": "/images/2003_09_0.jpg",
+      "filename": "2003_09_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-130(1).jpg",
+      "local": "/images/2003_09_1.jpg",
+      "filename": "2003_09_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-130.jpg",
+      "local": "/images/2003_09_2.jpg",
+      "filename": "2003_09_2.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-130(3).jpg",
+      "local": "/images/2003_09_3.jpg",
+      "filename": "2003_09_3.jpg"
+    }
+  ]
+}

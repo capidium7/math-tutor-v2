@@ -1,0 +1,21 @@
+{
+  "id": "2012_amc8_02",
+  "metadata": {
+    "year": 2012,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/2012/problem-2"
+  },
+  "question_html": "<p>In the county of East Westmore, statisticians estimate there is a baby born every $8$ hours and a death every day. To the nearest hundred, how many people are added to the population of East Westmore each year?</p>",
+  "solutions": [
+    "<p>The net growth per day in East Westmore is $3$ births $-1$ death $=2$ people. There are typically $365$ days in a year, so the population grows by about $2 \\times 365=730$, or close to $700$ people a year.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$600$",
+    "$700$",
+    "$800$",
+    "$900$",
+    "$1000$"
+  ],
+  "correct_answer": "B"
+}

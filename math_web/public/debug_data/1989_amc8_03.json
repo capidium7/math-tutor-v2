@@ -1,0 +1,21 @@
+{
+  "id": "1989_amc8_03",
+  "metadata": {
+    "year": 1989,
+    "number": 3,
+    "url": "https://wiki.randommath.com/amc8/1989/problem-3"
+  },
+  "question_html": "<p>Which of the following numbers is the largest?</p>",
+  "solutions": [
+    "<p>We can compare the five numbers in the set by annexing zeroes so each one has four decimal places. The numbers, then, are $.9900, .9099, .9000, .9090, .9009$ so that $.99=.9900$ is the largest.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$.99$",
+    "$.9099$",
+    "$.9$",
+    "$.909$",
+    "$.9009$"
+  ],
+  "correct_answer": "A"
+}

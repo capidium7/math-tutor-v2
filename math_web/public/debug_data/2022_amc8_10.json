@@ -1,0 +1,47 @@
+{
+  "id": "2022_amc8_10",
+  "metadata": {
+    "year": 2022,
+    "number": 10,
+    "url": "https://wiki.randommath.com/amc8/2022/problem-10"
+  },
+  "question_html": "<p>One sunny day, Ling decided to take a hike in the mountains. She left her house at $8$ a.m., drove at a constant speed of $45$ miles per hour, and arrived at the hiking trail at $10$ a.m. After hiking for $3$ hours, Ling drove home at a constant speed of $60$ miles per hour. Which of the following graphs best illustrates the distance between Ling\u2019s car and her house over the course of her trip?</p>",
+  "solutions": [
+    "<p>It took Ling $2$ hours to drive from her house to the hiking trail, driving at a speed of $45$ miles per hour. This means the trail was $2 \\cdot 45 = 90$ miles from her house. She arrived at $10 \\text{ AM}$ and hiked for $3$ hours, so she left the trail at $1 \\text{ PM}$. She then drove home, covering a distance of $90$ miles at a speed of $60$ miles per hour. Hence the return trip took $90 \\div 60 = 1.5$ hours, and Ling arrived at home at $2:30$ PM.</p><p>Graphs $(A)$ and $(E)$ are the only ones where Ling drove $90$ miles to reach the trail. Graphs $(C)$ and $(E)$ are the only ones where she returns home at $2:30 \\text{ PM}$. This means the correct answer must be $(E)$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2022_que_10a.jpg",
+      "local": "/images/2022_10_0.jpg",
+      "filename": "2022_10_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2022_que_10b.jpg",
+      "local": "/images/2022_10_1.jpg",
+      "filename": "2022_10_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2022_que_10c.jpg",
+      "local": "/images/2022_10_2.jpg",
+      "filename": "2022_10_2.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2022_que_10d.jpg",
+      "local": "/images/2022_10_3.jpg",
+      "filename": "2022_10_3.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2022_que_10e.jpg",
+      "local": "/images/2022_10_4.jpg",
+      "filename": "2022_10_4.jpg"
+    }
+  ],
+  "options": [
+    "<img src=\"/images/2022_10_0.jpg\"/>",
+    "<img src=\"/images/2022_10_1.jpg\"/>",
+    "<img src=\"/images/2022_10_2.jpg\"/>",
+    "<img src=\"/images/2022_10_3.jpg\"/>",
+    "<img src=\"/images/2022_10_4.jpg\"/>"
+  ],
+  "correct_answer": "E"
+}

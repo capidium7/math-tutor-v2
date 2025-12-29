@@ -1,0 +1,32 @@
+{
+  "id": "1998_amc8_09",
+  "metadata": {
+    "year": 1998,
+    "number": 9,
+    "url": "https://wiki.randommath.com/amc8/1998/problem-9"
+  },
+  "content": {
+    "question_html": "<p>For a sale, a store owner reduces the price of a <span>$</span>10 scarf by $20\\%$. Later the price is lowered again, this time by one-half the reduced price. The price is now</p>",
+    "solutions": [
+      "<p>First reduction: $10 - 0.2(10) = 10 - 2 = 8$.</p><p>Second reduction: $8 - 0.5(8) = 8 - 4 = 4$.</p>",
+      "<p>The sale price is $80\\%$ of the original price. After the next reduction, the final price is one-half the sale price, or one-half of $80\\%$ or $40\\%$. Therefore, $0.4(10) = 4$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "<span>$</span>2.00",
+      "<span>$</span>3.75",
+      "<span>$</span>4.00",
+      "<span>$</span>4.90",
+      "<span>$</span>6.40"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

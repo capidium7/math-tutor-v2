@@ -1,0 +1,21 @@
+{
+  "id": "1990_amc8_02",
+  "metadata": {
+    "year": 1990,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/1990/problem-2"
+  },
+  "question_html": "<p>Which digit of $.12345$, when changed to $9$, gives the largest number?</p>",
+  "solutions": [
+    "<p>An increase in the tenth's place gives a larger value than an increase in any of the other decimal places. Since $1$ is in the tenth's place of $.12345$, $(A)$ is correct.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$4$",
+    "$5$"
+  ],
+  "correct_answer": "A"
+}

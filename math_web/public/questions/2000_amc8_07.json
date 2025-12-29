@@ -1,0 +1,36 @@
+{
+  "id": "2000_amc8_07",
+  "metadata": {
+    "year": 2000,
+    "number": 7,
+    "url": "https://wiki.randommath.com/amc8/2000/problem-7"
+  },
+  "content": {
+    "question_html": "What is the minimum possible product of three different numbers of the set $\\{-8, -6, -4, 0, 3, 5, 7\\}$?",
+    "solutions": [
+      "<p>The only way to get a negative product using three numbers is to multiply one negative number and two positives or three negatives. Only two reasonable choices exist: $(-8) \\times (-6) \\times (-4) = (-8) \\times (24) = -192$ and $(-8) \\times 5 \\times 7 = (-8) \\times 35 = -280$. The latter is smaller.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$-336$",
+      "$-280$",
+      "$-210$",
+      "$-192$",
+      "$0$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

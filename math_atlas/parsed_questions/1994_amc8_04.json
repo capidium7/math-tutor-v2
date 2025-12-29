@@ -1,0 +1,57 @@
+{
+  "id": "1994_amc8_04",
+  "metadata": {
+    "year": 1994,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/1994/problem-4"
+  },
+  "question_html": "Which of the following represents the result when the figure shown at the right is rotated clockwise $120^{\\circ}$ about its center?<br/><div><img src=\"/images/1994_04_0.jpg\"/></div>",
+  "solutions": [
+    "<div><img src=\"/images/1994_04_6.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/1994_amc8_4q.jpg",
+      "local": "/images/1994_04_0.jpg",
+      "filename": "1994_04_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/1994_amc8_4a.jpg",
+      "local": "/images/1994_04_1.jpg",
+      "filename": "1994_04_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/1994_amc8_4b.jpg",
+      "local": "/images/1994_04_2.jpg",
+      "filename": "1994_04_2.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/1994_amc8_4c.jpg",
+      "local": "/images/1994_04_3.jpg",
+      "filename": "1994_04_3.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/1994_amc8_4d.jpg",
+      "local": "/images/1994_04_4.jpg",
+      "filename": "1994_04_4.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/1994_amc8_4e.jpg",
+      "local": "/images/1994_04_5.jpg",
+      "filename": "1994_04_5.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-061.jpg",
+      "local": "/images/1994_04_6.jpg",
+      "filename": "1994_04_6.jpg"
+    }
+  ],
+  "options": [
+    "<img src=\"/images/1994_04_1.jpg\"/>",
+    "<img src=\"/images/1994_04_2.jpg\"/>",
+    "<img src=\"/images/1994_04_3.jpg\"/>",
+    "<img src=\"/images/1994_04_4.jpg\"/>",
+    "<img src=\"/images/1994_04_5.jpg\"/>"
+  ],
+  "correct_answer": "B"
+}

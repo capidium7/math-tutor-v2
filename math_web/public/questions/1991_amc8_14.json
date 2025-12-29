@@ -1,0 +1,36 @@
+{
+  "id": "1991_amc8_14",
+  "metadata": {
+    "year": 1991,
+    "number": 14,
+    "url": "https://wiki.randommath.com/amc8/1991/problem-14"
+  },
+  "content": {
+    "question_html": "<p>Several students are competing in a series of three races. A student earns $5$ points for winning a race, $3$ points for finishing second and $1$ point for finishing third. There are no ties. What is the smallest number of points that a student must earn in the three races to be guaranteed of earning more points than any other student?</p>",
+    "solutions": [
+      "<p>If one student earns $5+5+5=15$ points, no other student can earn more than $3+3+3=9$ points.</p><p>If one student earns $5+5+3=13$ points, no other student can earn more than $3+3+5=11$ points.</p><p>However, if one student earns $5+3+3=11$ or $5+5+1=11$ points, some other student can earn $3+5+5=13$ or $3+3+5=11$ points.</p><p>Thus $13$ points is the smallest number of points a student must earn to be guaranteed of earning more points than any other student.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$9$",
+      "$10$",
+      "$11$",
+      "$13$",
+      "$15$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "sets_logic",
+      "tag_name": "Sets & Logic"
+    }
+  ]
+}

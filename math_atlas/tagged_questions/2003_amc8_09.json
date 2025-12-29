@@ -1,0 +1,58 @@
+{
+  "id": "2003_amc8_09",
+  "metadata": {
+    "year": 2003,
+    "number": 9,
+    "url": "https://wiki.randommath.com/amc8/2003/problem-9"
+  },
+  "content": {
+    "question_html": "<p><strong>Problem:</strong><br/>Four friends, Art, Roger, Paul and Trisha, bake cookies, and all cookies have the same thickness. The shapes of the cookies differ, as shown.</p>\n<ul>\n<li>Art's cookies are trapezoids:</li>\n</ul>\n<div><img src=\"/images/2003_09_0.jpg\"/></div>\n<ul>\n<li>Roger's cookies are rectangles:</li>\n</ul>\n<div><img src=\"/images/2003_09_1.jpg\"/></div>\n<ul>\n<li>Paul's cookies are parallelograms:</li>\n</ul>\n<div><img src=\"/images/2003_09_2.jpg\"/></div>\n<ul>\n<li>Trisha's cookies are triangles:</li>\n</ul>\n<div><img src=\"/images/2003_09_3.jpg\"/></div>\n<p>Each friend uses the same amount of dough, and Art makes exactly $12$ cookies.</p>\n<p>Art's cookies sell for $60\u00a2$ each. To earn the same amount from a single batch, how much should one of Roger's cookies cost?</p>",
+    "solutions": [
+      "<p>Art's $12$ cookies sell for $12 \\times \\$0.60 = \\$7.20$. Roger's $18$ cookies should cost $\\$7.20 \\div 18 = \\$0.40$ each.</p>",
+      "<p>The trapezoid's area is $12 \\text{ in}^2$ and the rectangle's area is $8 \\text{ in}^2$. So the cost of a rectangle cookie should be $(\\frac{8}{12}) \\cdot 60\u00a2 = 40\u00a2$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-130(2).jpg",
+        "local": "/images/2003_09_0.jpg",
+        "filename": "2003_09_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-130(1).jpg",
+        "local": "/images/2003_09_1.jpg",
+        "filename": "2003_09_1.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-130.jpg",
+        "local": "/images/2003_09_2.jpg",
+        "filename": "2003_09_2.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-130(3).jpg",
+        "local": "/images/2003_09_3.jpg",
+        "filename": "2003_09_3.jpg"
+      }
+    ],
+    "options": [
+      "$18\u00a2$",
+      "$25\u00a2$",
+      "$40\u00a2$",
+      "$75\u00a2$",
+      "$90\u00a2$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    }
+  ]
+}

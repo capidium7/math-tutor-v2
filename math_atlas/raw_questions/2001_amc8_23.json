@@ -1,0 +1,19 @@
+{
+  "id": "2001_amc8_23",
+  "year": 2001,
+  "number": 23,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2001 AMC8 Problem 23</h1>\n<p><strong>Problem:</strong><br/>\nPoints <span><span><math><mrow><mi>R</mi><mo>,</mo><mi>S</mi></mrow>R, S</math></span></span> and <span><span><math><mrow><mi>T</mi></mrow>T</math></span></span> are vertices of an equilateral triangle, and points <span><span><math><mrow><mi>X</mi><mo>,</mo><mi>Y</mi></mrow>X, Y</math></span></span> and <span><span><math><mrow><mi>Z</mi></mrow>Z</math></span></span> are midpoints of its sides. How many noncongruent triangles can be drawn using any three of these six points as vertices?</p>\n<div><img src=\"/images/2001_23_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>20</mn></mrow>20</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>There are four noncongruent triangles.</p>\n<div><img src=\"/images/2001_23_1.jpg\"/></div>\n<p><span><span><span><math><mrow><mtext>OR</mtext></mrow>\\textbf{OR}\n</math></span></span></span></p><p>The seventeen possible triangles may be divided into four congruence classes:</p>\n<p><span><span><span><math><mrow><mo>{</mo><mi>R</mi><mi>S</mi><mi>T</mi><mo>}</mo><mo>;</mo><mo>{</mo><mi>R</mi><mi>X</mi><mi>Y</mi><mo>,</mo><mi>X</mi><mi>T</mi><mi>Z</mi><mo>,</mo><mi>Y</mi><mi>Z</mi><mi>S</mi><mo>,</mo><mi>X</mi><mi>Y</mi><mi>Z</mi><mo>}</mo><mo>;</mo><mo>{</mo><mi>R</mi><mi>X</mi><mi>S</mi><mo>,</mo><mi>T</mi><mi>X</mi><mi>S</mi><mo>,</mo><mi>R</mi><mi>Z</mi><mi>S</mi><mo>,</mo><mi>R</mi><mi>Z</mi><mi>T</mi><mo>,</mo><mi>T</mi><mi>Y</mi><mi>R</mi><mo>,</mo><mi>T</mi><mi>Y</mi><mi>S</mi><mo>}</mo><mo>;</mo><mo>{</mo><mi>R</mi><mi>X</mi><mi>Z</mi><mo>,</mo><mi>R</mi><mi>Y</mi><mi>Z</mi><mo>,</mo><mi>T</mi><mi>X</mi><mi>Y</mi><mo>,</mo><mi>T</mi><mi>Z</mi><mi>Y</mi><mo>,</mo><mi>X</mi><mi>Y</mi><mi>S</mi><mo>,</mo><mi>X</mi><mi>Z</mi><mi>S</mi><mo>}</mo></mrow>\\{RST\\}; \\{RXY, XTZ, YZS, XYZ\\}; \\{RXS, TXS, RZS, RZT, TYR, TYS\\}; \\{RXZ, RYZ, TXY, TZY, XYS, XZS\\}\n</math></span></span></span></p><p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>D</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{D}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2001/problem-23",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-117(1).jpg",
+      "local": "/images/2001_23_0.jpg",
+      "filename": "2001_23_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-116.jpg",
+      "local": "/images/2001_23_1.jpg",
+      "filename": "2001_23_1.jpg"
+    }
+  ]
+}

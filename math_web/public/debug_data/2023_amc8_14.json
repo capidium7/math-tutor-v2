@@ -1,0 +1,22 @@
+{
+  "id": "2023_amc8_14",
+  "metadata": {
+    "year": 2023,
+    "number": 14,
+    "url": "https://wiki.randommath.com/amc8/2023/problem-14"
+  },
+  "question_html": "<p>Nicolas is planning to send a package to his friend Anton, who is a stamp collector. To pay for the postage, Nicolas would like to cover the package with a large number of stamps. Suppose he has a collection of $5$-cent, $10$-cent, and $25$-cent stamps, with exactly $20$ of each type. What is the greatest number of stamps Nicolas can use to make exactly \\$7.10 in postage? (Note: The amount \\$7.10 corresponds to $7$ dollars and $10$ cents. One dollar is worth $100$ cents.)</p>",
+  "solutions": [
+    "<p>The greatest number of stamps can be found by maximizing the number of small-denomination stamps and minimizing the number of large-denomination stamps. If Nicolas uses all $20$ of the $5\\text{-cent}$ stamps and all $20$ of the $10\\text{-cent}$ stamps, their value would sum to \\$1.00 + \\$2.00 = \\$3.00. To make \\$7.10 in postage, Nicolas must include at least $17$ of the $25\\text{-cent}$ stamps, valued at \\$4.25, and make up the difference with the smaller denominations. The difference of \\$7.10 - \\$4.25 = \\$2.85 is not divisible by $10$ cents, so Nicolas must choose an odd number of the $5\\text{-cent}$ stamps. Selecting $19$ of the $5\\text{-cent}$ stamps will leave a remainder of \\$2.85 - \\$0.95 = \\$1.90, which can be made with $19$ of the $10\\text{-cent}$ stamps. Therefore the greatest number of stamps can be attained by using $17$ of the $25\\text{-cent}$ stamps, $19$ of the $10\\text{-cent}$ stamps, and $19$ of the $5\\text{-cent}$ stamps, for a total of $17 + 19 + 19 = 55$ stamps.</p>",
+    "<p>Nicolas\u2019s collection has $3 \\cdot 20 = 60$ stamps in total, worth \\$8.00 = \\$1.00 + \\$2.00 + \\$5.00. To maximize the number of stamps that can make \\$7.10, he can first minimize the number of stamps that can form the remainder of \\$8.00 - \\$7.10 = \\$0.90, then subtract the minimum from the total number of stamps. The amount \\$0.90 can be made with $5$ stamps: $3$ of the $25-$ cent stamps, $1$ of the $10\\text{-cent stamps}$, and $1$ of the $5\\text{-cent}$ stamps. Subtracting this minimum of $5$ stamps from the total leaves $60 - 5 = 55$ stamps, which is the greatest number that Nicolas can use to make \\$7.10.</p>"
+  ],
+  "images": [],
+  "options": [
+    "45",
+    "46",
+    "51",
+    "54",
+    "55"
+  ],
+  "correct_answer": "E"
+}

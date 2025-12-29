@@ -1,0 +1,36 @@
+{
+  "id": "2018_amc8_14",
+  "metadata": {
+    "year": 2018,
+    "number": 14,
+    "url": "https://wiki.randommath.com/amc8/2018/problem-14"
+  },
+  "content": {
+    "question_html": "<p>Let $N$ be the greatest five-digit number whose digits have a product of $120$. What is the sum of the digits of $N$?</p>",
+    "solutions": [
+      "<p>The leftmost digit of $N$ must be the greatest single-digit factor of $120 = 2^3 \\cdot 3 \\cdot 5$. Note that $2^3 = 8$ is a factor of $120$, but $9$ is not, hence the leftmost digit of $N$ must be $8$. Because $5 \\cdot 3 = 15$ cannot be a digit, it follows that $5$ must be immediately to the right of the $8$, and $3$ must be immediately to the right of the $5$. The remaining rightmost two digits of $N$ must be $1$, so that $N = 85311$. Thus the sum of the digits of $N$ is $18$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$15$",
+      "$16$",
+      "$17$",
+      "$18$",
+      "$20$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "primes_factors",
+      "tag_name": "Primes & Factors"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "digits_place_value",
+      "tag_name": "Digits & Place Value"
+    }
+  ]
+}

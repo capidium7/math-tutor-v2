@@ -1,0 +1,31 @@
+{
+  "id": "2014_amc8_13",
+  "metadata": {
+    "year": 2014,
+    "number": 13,
+    "url": "https://wiki.randommath.com/amc8/2014/problem-13"
+  },
+  "content": {
+    "question_html": "<p>If $n$ and $m$ are integers and $n^2+m^2$ is even, which of the following is impossible?</p>",
+    "solutions": [
+      "<p>If $n^2+m^2$ is even, then $n^2$ and $m^2$ are either both even or both odd, which means $n$ and $m$ are either both even or both odd. If $n$ and $m$ are both even, their sum is even. If $n$ and $m$ are both odd, their sum is even. Because $n+m$ is never odd, $(D)$ is the impossible choice.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$n$ and $m$ are even",
+      "$n$ and $m$ are odd",
+      "$n+m$ is even",
+      "$n+m$ is odd",
+      "none of these is impossible"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "modular_arithmetic_patterns",
+      "tag_name": "Modular Arithmetic & Patterns"
+    }
+  ]
+}

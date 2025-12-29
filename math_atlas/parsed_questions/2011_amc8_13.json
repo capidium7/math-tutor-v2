@@ -1,0 +1,27 @@
+{
+  "id": "2011_amc8_13",
+  "metadata": {
+    "year": 2011,
+    "number": 13,
+    "url": "https://wiki.randommath.com/amc8/2011/problem-13"
+  },
+  "question_html": "<p>Two congruent squares, $ABCD$ and $PQRS$, have side length $15$. They overlap to form the $15$ by $25$ rectangle $AQRD$ shown. What percent of the area of rectangle $AQRD$ is shaded?</p>\n<div><img src=\"/images/2011_13_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The shaded rectangle $PBCS$ has height $BC=15$ and length $SC=DC+SR-DR=15+15-25=5$.</p>\n<p>Rectangle $AQRD$ has the same height and length $25$. The portion of rectangle $AQRD$ that is shaded is $\\frac{15 \\times 5}{15 \\times 25}=\\frac{5}{25}$, which is $20\\%$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-204.jpg",
+      "local": "/images/2011_13_0.jpg",
+      "filename": "2011_13_0.jpg"
+    }
+  ],
+  "options": [
+    "$15$",
+    "$18$",
+    "$20$",
+    "$24$",
+    "$25$"
+  ],
+  "correct_answer": "C"
+}

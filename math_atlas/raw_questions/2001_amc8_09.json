@@ -1,0 +1,19 @@
+{
+  "id": "2001_amc8_09",
+  "year": 2001,
+  "number": 9,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2001 AMC8 Problem 9</h1>\n<p><strong>Problem:</strong><br/>\nTo promote her school's annual Kite Olympics, Genevieve makes a small kite and a large kite for a bulletin board display. The kites look like the one in the diagram. For her small kite Genevieve draws the kite on a one-inch grid. For the large kite she triples both the height and width of the entire grid.</p>\n<div><img src=\"/images/2001_09_0.jpg\"/></div>\n<p>The large kite is covered with gold foil. The foil is cut from a rectangular piece that just covers the entire grid. How many square inches of waste material are cut off from the four corners?</p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>63</mn></mrow>63</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>72</mn></mrow>72</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>180</mn></mrow>180</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>189</mn></mrow>189</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>264</mn></mrow>264</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The upper corners can be arranged to form a <span><span><math><mrow><mn>6</mn><mo>\u00d7</mo><mn>9</mn></mrow>6 \\times 9</math></span></span> rectangle and the lower corners can be arranged to form a <span><span><math><mrow><mn>15</mn><mo>\u00d7</mo><mn>9</mn></mrow>15 \\times 9</math></span></span> rectangle. The total area is <span><span><math><mrow><mn>54</mn><mo>+</mo><mn>135</mn><mo>=</mo><mn>189</mn></mrow>54+135=189</math></span></span> square inches. (Note that the kite's area is also <span><span><math><mrow><mn>189</mn></mrow>189</math></span></span> square inches.)</p>\n<div><img src=\"/images/2001_09_1.jpg\"/></div>\n<p><span><span><span><math><mrow><mtext>OR</mtext></mrow>\\textbf{OR}\n</math></span></span></span></p><p>The area cut off equals the area of the kite. If each dimension is tripled, the area is <span><span><math><mrow><mn>3</mn><mo>\u00d7</mo><mn>3</mn><mo>=</mo><mn>9</mn></mrow>3 \\times 3=9</math></span></span> times as large as the original area and <span><span><math><mrow><mn>21</mn><mo>\u00d7</mo><mn>9</mn><mo>=</mo><mn>189</mn></mrow>21 \\times 9=189</math></span></span> square inches. In general, if one dimension is multiplied by a number <span><span><math><mrow><mi>x</mi></mrow>x</math></span></span> and the other by a number <span><span><math><mrow><mi>y</mi></mrow>y</math></span></span>, the area is multiplied by <span><span><math><mrow><mi>x</mi><mo>\u00d7</mo><mi>y</mi></mrow>x \\times y</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>D</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{D}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2001/problem-9",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-114.jpg",
+      "local": "/images/2001_09_0.jpg",
+      "filename": "2001_09_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-112(3).jpg",
+      "local": "/images/2001_09_1.jpg",
+      "filename": "2001_09_1.jpg"
+    }
+  ]
+}

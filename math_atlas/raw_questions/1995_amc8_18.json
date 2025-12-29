@@ -1,0 +1,19 @@
+{
+  "id": "1995_amc8_18",
+  "year": 1995,
+  "number": 18,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1995 AMC8 Problem 18</h1>\n<p><strong>Problem:</strong><br/>\nThe area of each of the four congruent L-shaped regions of this <span><span><math><mrow><mn>100</mn></mrow>100</math></span></span> -inch by <span><span><math><mrow><mn>100</mn></mrow>100</math></span></span> -inch square is <span><span><math><mrow><mn>3</mn><mi>/</mi><mn>16</mn></mrow>3 / 16</math></span></span> of the total area. How many inches long is the side of the center square?</p>\n<div><img src=\"/images/1995_18_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>25</mn></mrow>25</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>44</mn></mrow>44</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>50</mn></mrow>50</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>62</mn></mrow>62</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>75</mn></mrow>75</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The four <span><span><math><mrow><mi>L</mi></mrow>L</math></span></span>-shaped regions account for <span><span><math><mrow><mn>4</mn><mo>\u00d7</mo><mrow><mo>(</mo><mstyle><mfrac><mn>3</mn><mn>16</mn></mfrac></mstyle><mo>)</mo></mrow><mo>=</mo><mstyle><mfrac><mn>12</mn><mn>16</mn></mfrac></mstyle><mo>=</mo><mstyle><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle></mrow>4 \\times\\left(\\dfrac{3}{16}\\right)=\\dfrac{12}{16}=\\dfrac{3}{4}</math></span></span> of the total area. That leaves <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></mrow>\\dfrac{1}{4}</math></span></span> of the total area for the center square, which yields <span><span><math><mrow><mrow><mo>(</mo><mstyle><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle><mo>)</mo></mrow><mo>(</mo><mn>100</mn><mo>\u00d7</mo><mn>100</mn><mo>)</mo><mo>=</mo><mn>2500</mn></mrow>\\left(\\dfrac{1}{4}\\right)(100 \\times 100)=2500</math></span></span> square inches. Thus the length of the side of the center square is <span><span><math><mrow><msqrt><mn>2500</mn></msqrt><mo>=</mo><mn>50</mn></mrow>\\sqrt{2500}=50</math></span></span> inches.</p>\n<p><span><span><span><math><mrow><mtext>OR</mtext></mrow>\\textbf{OR}\n</math></span></span></span></p><p>As in the first solution, the center square is <span><span><math><mrow><mn>1</mn><mi>/</mi><mn>4</mn></mrow>1 / 4</math></span></span> of the total area. Dividing the large square into four equal parts as shown yields a square that is <span><span><math><mrow><mn>50</mn></mrow>50</math></span></span> by <span><span><math><mrow><mn>50</mn></mrow>50</math></span></span> inches.</p>\n<div><img src=\"/images/1995_18_1.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1995/problem-18",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-070.jpg",
+      "local": "/images/1995_18_0.jpg",
+      "filename": "1995_18_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-074.jpg",
+      "local": "/images/1995_18_1.jpg",
+      "filename": "1995_18_1.jpg"
+    }
+  ]
+}

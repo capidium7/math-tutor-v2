@@ -1,0 +1,21 @@
+{
+  "id": "2003_amc8_17",
+  "metadata": {
+    "year": 2003,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/2003/problem-17"
+  },
+  "question_html": "<p>The six children listed below are from two families of three siblings each. Each child has blue or brown eyes and black or blond hair. Children from the same family have at least one of these characteristics in common. Which two children are Jim's siblings?</p>\n<table>\n<tr>\n<td><b>Child</b></td>\n<td><b>Eye Color</b></td>\n<td><b>Hair Color</b></td>\n</tr>\n<tr>\n<td>Benjamin</td>\n<td>Blue</td>\n<td>Black</td>\n</tr>\n<tr>\n<td>Jim</td>\n<td>Brown</td>\n<td>Blond</td>\n</tr>\n<tr>\n<td>Nadeen</td>\n<td>Brown</td>\n<td>Black</td>\n</tr>\n<tr>\n<td>Austin</td>\n<td>Blue</td>\n<td>Blond</td>\n</tr>\n<tr>\n<td>Tevyn</td>\n<td>Blue</td>\n<td>Black</td>\n</tr>\n<tr>\n<td>Sue</td>\n<td>Blue</td>\n<td>Blond</td>\n</tr>\n</table>",
+  "solutions": [
+    "<p>Because Jim has brown eyes and blond hair, none of his siblings can have both blue eyes and black hair. Therefore, neither Benjamin nor Tevyn can be Jim's sibling. Consequently, there are only three possible pairs for Jim's siblings - Nadeen and Austin, Nadeen and Sue, or Austin and Sue. Since Nadeen has different hair color and eye color from both Austin and Sue, neither can be Nadeen's sibling. So Austin and Sue are Jim's siblings. Benjamin, Nadeen and Tevyn are siblings in the other family.</p>"
+  ],
+  "images": [],
+  "options": [
+    "Nadeen and Austin",
+    "Benjamin and Sue",
+    "Benjamin and Austin",
+    "Nadeen and Tevyn",
+    "Austin and Sue"
+  ],
+  "correct_answer": "E"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "2004_amc8_20",
+  "year": 2004,
+  "number": 20,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2004 AMC8 Problem 20</h1>\n<p><strong>Problem:</strong><br/>\nTwo-thirds of the people in a room are seated in three-fourths of the chairs. The rest of the people are standing. If there are <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> empty chairs, how many people are in the room?</p>\n<div><img src=\"/images/2004_20_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>12</mn></mrow>12</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>18</mn></mrow>18</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>24</mn></mrow>24</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>27</mn></mrow>27</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>36</mn></mrow>36</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Because the <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> empty chairs are <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>4</mn></mfrac></mstyle></mrow>\\dfrac{1}{4}</math></span></span> of the chairs in the room, there are <span><span><math><mrow><mn>6</mn><mo>\u00d7</mo><mn>4</mn><mo>=</mo><mn>24</mn></mrow>6 \\times 4=24</math></span></span> chairs in all. The number of seated people is <span><span><math><mrow><mrow><mo>(</mo><mstyle><mfrac><mn>3</mn><mn>4</mn></mfrac></mstyle><mo>)</mo></mrow><mn>24</mn><mo>=</mo><mn>18</mn></mrow>\\left(\\dfrac{3}{4}\\right) 24=18</math></span></span>, and this is <span><span><math><mrow><mstyle><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></mrow>\\dfrac{2}{3}</math></span></span> of the people present. It follows that</p>\n<p><span><span><span><math><mrow><mfrac><mn>18</mn><mtext>\u00a0people\u00a0present\u00a0</mtext></mfrac><mo>=</mo><mfrac><mn>2</mn><mn>3</mn></mfrac><mi>.</mi></mrow>\\dfrac{18}{\\text { people present }}=\\dfrac{2}{3}.\n</math></span></span></span></p><p>So there are <span><span><math><mrow><mn>27</mn></mrow>27</math></span></span> people in the room.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>D</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{D}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2004/problem-20",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-141.jpg",
+      "local": "/images/2004_20_0.jpg",
+      "filename": "2004_20_0.jpg"
+    }
+  ]
+}

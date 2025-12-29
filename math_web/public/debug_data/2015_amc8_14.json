@@ -1,0 +1,21 @@
+{
+  "id": "2015_amc8_14",
+  "metadata": {
+    "year": 2015,
+    "number": 14,
+    "url": "https://wiki.randommath.com/amc8/2015/problem-14"
+  },
+  "question_html": "<p>Which of the following integers cannot be written as the sum of four consecutive odd integers?</p>",
+  "solutions": [
+    "<p>The sum of $4$ consecutive odd integers is always a multiple of $8, (2n-3)+(2n-1)+(2n+1)+(2n+3)=8n$. Among the given choices, only $100$ is not a multiple of $8$. The other four numbers can each be written as the sum of four consecutive odd numbers:</p><p>$$ \\begin{aligned} 16 &amp;= 1 + 3 + 5 + 7 \\\\ 40 &amp;= 7 + 9 + 11 + 13 \\\\ 72 &amp;= 15 + 17 + 19 + 21 \\\\ 200 &amp;= 47 + 49 + 51 + 53 \\end{aligned} $$</p>"
+  ],
+  "images": [],
+  "options": [
+    "$16$",
+    "$40$",
+    "$72$",
+    "$100$",
+    "$200$"
+  ],
+  "correct_answer": "D"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "2008_amc8_06",
+  "year": 2008,
+  "number": 6,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2008 AMC8 Problem 6</h1>\n<p><strong>Problem:</strong><br/>\nIn the figure, what is the ratio of the area of the gray squares to the area of the white squares?</p>\n<div><img src=\"/images/2008_06_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>3</mn><mo>:</mo><mn>10</mn></mrow>3: 10</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>3</mn><mo>:</mo><mn>8</mn></mrow>3: 8</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>3</mn><mo>:</mo><mn>7</mn></mrow>3: 7</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>3</mn><mo>:</mo><mn>5</mn></mrow>3: 5</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>1</mn><mo>:</mo><mn>1</mn></mrow>1: 1</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>After subdividing the central gray square as shown, <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> of the <span><span><math><mrow><mn>16</mn></mrow>16</math></span></span> congruent squares are gray and <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span> are white. Therefore, the ratio of the area of the gray squares to the area of the white squares is <span><span><math><mrow><mn>6</mn><mo>:</mo><mn>10</mn></mrow>6: 10</math></span></span> or <span><span><math><mrow><mn>3</mn><mo>:</mo><mn>5</mn></mrow>3: 5</math></span></span>.</p>\n<div><img src=\"/images/2008_06_1.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>D</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{D}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2008/problem-6",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-174.jpg",
+      "local": "/images/2008_06_0.jpg",
+      "filename": "2008_06_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-166.jpg",
+      "local": "/images/2008_06_1.jpg",
+      "filename": "2008_06_1.jpg"
+    }
+  ]
+}

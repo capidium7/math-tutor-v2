@@ -1,0 +1,21 @@
+{
+  "id": "1997_amc8_05",
+  "metadata": {
+    "year": 1997,
+    "number": 5,
+    "url": "https://wiki.randommath.com/amc8/1997/problem-5"
+  },
+  "question_html": "<p>There are many two-digit multiples of $7$, but only two of the multiples have a digit sum of $10$. The sum of these two multiples of $7$ is</p>",
+  "solutions": [
+    "<p>The two-digit multiples of $7$ are:</p>\n<p>$14, 21, 28, 35, 42, 49, 56, 63, 70, 77, 84, 91, \\text{ and } 98.$</p><p>Only $28$ and $91$ have digit sums of $10$. The sum of $28$ and $91$ is $119$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$119$",
+    "$126$",
+    "$140$",
+    "$175$",
+    "$189$"
+  ],
+  "correct_answer": "A"
+}

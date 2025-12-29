@@ -1,0 +1,27 @@
+{
+  "id": "2006_amc8_18",
+  "metadata": {
+    "year": 2006,
+    "number": 18,
+    "url": "https://wiki.randommath.com/amc8/2006/problem-18"
+  },
+  "question_html": "<p>A cube with $3$-inch edges is made using $27$ cubes with $1$-inch edges. Nineteen of the smaller cubes are white and eight are black. If the eight black cubes are placed at the corners of the larger cube, what fraction of the surface area of the larger cube is white?</p>",
+  "solutions": [
+    "<p>Four black and five white squares are visible on each of the six faces of the cube. So $\\frac{5}{9}$ of the surface will be white.</p><div><img src=\"/images/2006_18_0.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-153.jpg",
+      "local": "/images/2006_18_0.jpg",
+      "filename": "2006_18_0.jpg"
+    }
+  ],
+  "options": [
+    "$\\frac{1}{9}$",
+    "$\\frac{1}{4}$",
+    "$\\frac{4}{9}$",
+    "$\\frac{5}{9}$",
+    "$\\frac{19}{27}$"
+  ],
+  "correct_answer": "D"
+}

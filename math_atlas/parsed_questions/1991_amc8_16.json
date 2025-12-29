@@ -1,0 +1,21 @@
+{
+  "id": "1991_amc8_16",
+  "metadata": {
+    "year": 1991,
+    "number": 16,
+    "url": "https://wiki.randommath.com/amc8/1991/problem-16"
+  },
+  "question_html": "<p>The $16$ squares on a piece of paper are numbered as shown in the diagram. While lying on a table, the paper is folded in half four times in the following sequence:</p>\n<p>$(1)$ fold the top half over the bottom half</p>\n<p>$(2)$ fold the bottom half over the top half</p>\n<p>$(3)$ fold the right half over the left half</p>\n<p>$(4)$ fold the left half over the right half.</p>\n<p>Which numbered square is on top after step $4$?</p>\n<p>$$\\begin{array}{|c|c|c|c|}\n\\hline\n1 &amp; 2 &amp; 3 &amp; 4 \\\\\n\\hline\n5 &amp; 6 &amp; 7 &amp; 8 \\\\\n\\hline\n9 &amp; 10 &amp; 11 &amp; 12 \\\\\n\\hline\n13 &amp; 14 &amp; 15 &amp; 16 \\\\\n\\hline\n\\end{array}$$</p>",
+  "solutions": [
+    "<p>A fold from the top leaves $#9-16$ on the bottom.</p>\n<p>A fold from the bottom leaves $#9-12$ on the bottom.</p>\n<p>A fold from the right leaves $#9$ and $#10$ on the bottom.</p>\n<p>A fold from the left leaves $#10$ on the bottom with number $#9$ moving to the top.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$1$",
+    "$9$",
+    "$10$",
+    "$14$",
+    "$16$"
+  ],
+  "correct_answer": "B"
+}

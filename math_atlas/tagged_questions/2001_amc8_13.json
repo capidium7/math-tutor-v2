@@ -1,0 +1,52 @@
+{
+  "id": "2001_amc8_13",
+  "metadata": {
+    "year": 2001,
+    "number": 13,
+    "url": "https://wiki.randommath.com/amc8/2001/problem-13"
+  },
+  "content": {
+    "question_html": "<p>Of the $36$ students in Richelle's class, $12$ prefer chocolate pie, $8$ prefer apple, and $6$ prefer blueberry. Half of the remaining students prefer cherry pie and half prefer lemon. For Richelle's pie graph showing this data, how many degrees should she use for the cherry pie section?</p>",
+    "solutions": [
+      "<p>Since $12+8+6=26$, there are $36-26=10$ children who prefer cherry or lemon pie. These ten are divided into equal parts of $5$ each.</p><p>The proportion of students who prefer cherry pie is $\\frac{5}{36}$. To find the corresponding angle in a circle graph, we multiply this fraction by $360^{\\circ}$:</p><p>$$\\frac{5}{36} \\times 360^{\\circ} = 5 \\times 10^{\\circ} = 50^{\\circ}.$$</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-115(1).jpg",
+        "local": "/images/2001_13_0.jpg",
+        "filename": "2001_13_0.jpg"
+      }
+    ],
+    "options": [
+      "$10$",
+      "$20$",
+      "$30$",
+      "$50$",
+      "$72$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "circles",
+      "tag_name": "Circles"
+    }
+  ]
+}

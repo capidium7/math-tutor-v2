@@ -1,0 +1,22 @@
+{
+  "id": "2016_amc8_07",
+  "metadata": {
+    "year": 2016,
+    "number": 7,
+    "url": "https://wiki.randommath.com/amc8/2016/problem-7"
+  },
+  "question_html": "<p>Which of the following numbers is not a perfect square?</p>",
+  "solutions": [
+    "<p>The numbers $1^{2016}, 3^{2018}, 5^{2020}$ have even exponents and hence are squares. The number $2^{2017}$ is not a perfect square because it is twice a square $2(2^{1008})^2$. Since $4^{2019}=(2^2)^{2019}=2^{4038}$, it is also a perfect square.</p>",
+    "<p>A positive integer power of a square is again a square. This eliminates choices $(A)$ and $(D)$. An even power of any integer is a square. This eliminates choices $(C)$ and $(E)$. The only remaining choice is $(B)$, and in fact, an odd power of a non-square cannot be a square.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$1^{2016}$",
+    "$2^{2017}$",
+    "$3^{2018}$",
+    "$4^{2019}$",
+    "$5^{2020}$"
+  ],
+  "correct_answer": "B"
+}

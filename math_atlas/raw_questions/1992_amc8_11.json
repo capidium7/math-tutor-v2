@@ -1,0 +1,14 @@
+{
+  "id": "1992_amc8_11",
+  "year": 1992,
+  "number": 11,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1992 AMC8 Problem 11</h1>\n<p><strong>Problem:</strong><br/>\nThe bar graph shows the results of a survey on color preferences. What percent preferred blue?</p>\n<div><img src=\"/images/1992_11_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>20</mn><mi>%</mi></mrow>20 \\%</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>24</mn><mi>%</mi></mrow>24 \\%</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>30</mn><mi>%</mi></mrow>30 \\%</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>36</mn><mi>%</mi></mrow>36 \\%</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>42</mn><mi>%</mi></mrow>42 \\%</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The total frequency for all colors is <span><span><math><mrow><mn>50</mn><mo>+</mo><mn>60</mn><mo>+</mo><mn>40</mn><mo>+</mo><mn>60</mn><mo>+</mo><mn>40</mn><mo>=</mo><mn>250</mn></mrow>50+60+40+60+40=250</math></span></span>. The frequency for blue is <span><span><math><mrow><mn>60</mn></mrow>60</math></span></span>. Thus the percent that preferred blue is <span><span><math><mrow><mn>60</mn><mi>/</mi><mn>250</mn></mrow>60 / 250</math></span></span>, or <span><span><math><mrow><mn>24</mn><mi>%</mi></mrow>24 \\%</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>B</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{B}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1992/problem-11",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-046(2).jpg",
+      "local": "/images/1992_11_0.jpg",
+      "filename": "1992_11_0.jpg"
+    }
+  ]
+}

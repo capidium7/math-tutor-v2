@@ -1,0 +1,22 @@
+{
+  "id": "2017_amc8_06",
+  "metadata": {
+    "year": 2017,
+    "number": 6,
+    "url": "https://wiki.randommath.com/amc8/2017/problem-6"
+  },
+  "question_html": "<p>If the degree measures of the angles of a triangle are in the ratio $3: 3 : 4$, what is the degree measure of the largest angle of the triangle?</p>",
+  "solutions": [
+    "<p>Let the degree measures of the angles of the triangle be $3 x, 3 x$, and $4 x$. Then $3 x+3 x+4 x=10 x=180$, and $x=18$. So the largest angle has degree measure $4 x=4 \\cdot 18=72$.</p>",
+    "<p>The degree measure of the largest angle is $\\frac{4}{3+3+4}=\\frac{2}{5}$ of the sum of the degree measures of the angles in the triangle, so it is $\\frac{2}{5} \\cdot 180=72$ degrees.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$18$",
+    "$36$",
+    "$60$",
+    "$72$",
+    "$90$"
+  ],
+  "correct_answer": "D"
+}

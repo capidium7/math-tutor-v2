@@ -1,0 +1,28 @@
+{
+  "id": "2020_amc8_24",
+  "metadata": {
+    "year": 2020,
+    "number": 24,
+    "url": "https://wiki.randommath.com/amc8/2020/problem-24"
+  },
+  "question_html": "<p>A large square region is paved with $n^2$ gray square tiles, each measuring $s$ inches on a side. A border $d$ inches wide surrounds each tile. The figure below shows the case for $n = 3$. When $n = 24$, the $576$ gray tiles cover $64\\%$ of the area of the large square region. What is the ratio $\\frac{d}{s}$ for this larger value of $n$?</p><div><img src=\"/images/2020_24_0.jpg\"/></div>",
+  "solutions": [
+    "<p>When $n = 24$ there are $24^2 = 576$ gray tiles, each with an area of $s^2$ square inches. Together the tiles cover an area of $24^2 s^2$ square inches. Each side of the large square region spans $24$ tiles plus $25$ borders for a side length of $24s + 25d$ inches, giving a total area of $(24s + 25d)^2$ square inches. It is given that the gray tiles cover $64\\%$ of the total area. It follows that</p><p>$$ \\frac{\\text{area of gray tiles}}{\\text{area of large square}} = \\frac{24^2 s^2}{(24s + 25d)^2} = \\frac{64}{100} = \\frac{16}{25}, $$</p><p>which simplifies to</p><p>$$ \\frac{24s}{24s + 25d} = \\frac{4}{5}. $$</p><p>Solving the equation for $\\frac{d}{s}$ produces the following result:</p><p>$$ \\frac{24s + 25d}{24s} = \\frac{5}{4} $$</p><p>$$ 1 + \\frac{25d}{24s} = 1 + \\frac{1}{4} $$</p><p>$$ \\frac{d}{s} = \\frac{24}{25} \\cdot \\frac{1}{4} $$</p><p>$$ = \\frac{6}{25}. $$</p><p>Therefore, when $n = 24$ the ratio $\\frac{d}{s}$ is $\\frac{6}{25}$.</p>",
+    "<p>Let the side length of each gray tile be $s = 1$ inch. Then the tiles have a total area of $576$ square inches. Because $64\\%$ of the large square region is covered by gray tiles, the large square region has an area of $\\frac{576}{0.64} = 900$ square inches, and hence its side length is $30$ inches. Each side of the large square region spans $24$ tiles plus $25$ borders, so $24 + 25d = 30$ and $d = \\frac{30 - 24}{25} = \\frac{6}{25}$. The desired ratio is $\\frac{d}{s} = d = \\frac{6}{25}$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2020_que_24.jpg",
+      "local": "/images/2020_24_0.jpg",
+      "filename": "2020_24_0.jpg"
+    }
+  ],
+  "options": [
+    "$\\frac{6}{25}$",
+    "$\\frac{1}{4}$",
+    "$\\frac{9}{25}$",
+    "$\\frac{7}{16}$",
+    "$\\frac{9}{16}$"
+  ],
+  "correct_answer": "A"
+}

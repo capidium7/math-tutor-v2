@@ -1,0 +1,52 @@
+{
+  "id": "2008_amc8_06",
+  "metadata": {
+    "year": 2008,
+    "number": 6,
+    "url": "https://wiki.randommath.com/amc8/2008/problem-6"
+  },
+  "content": {
+    "question_html": "<p>In the figure, what is the ratio of the area of the gray squares to the area of the white squares?</p>\n<div><img src=\"/images/2008_06_0.jpg\"/></div>",
+    "solutions": [
+      "<p>After subdividing the central gray square as shown, $6$ of the $16$ congruent squares are gray and $10$ are white. Therefore, the ratio of the area of the gray squares to the area of the white squares is $6:10$ or $3:5$.</p>\n<div><img src=\"/images/2008_06_1.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-174.jpg",
+        "local": "/images/2008_06_0.jpg",
+        "filename": "2008_06_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-166.jpg",
+        "local": "/images/2008_06_1.jpg",
+        "filename": "2008_06_1.jpg"
+      }
+    ],
+    "options": [
+      "$3:10$",
+      "$3:8$",
+      "$3:7$",
+      "$3:5$",
+      "$1:1$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "probability",
+      "tag_name": "Probability"
+    }
+  ]
+}

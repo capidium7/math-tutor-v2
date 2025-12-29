@@ -1,0 +1,36 @@
+{
+  "id": "1993_amc8_12",
+  "metadata": {
+    "year": 1993,
+    "number": 12,
+    "url": "https://wiki.randommath.com/amc8/1993/problem-12"
+  },
+  "content": {
+    "question_html": "<p>If each of the three operation signs, $+, -, \\times$, is used exactly ONCE in one of the blanks in the expression</p><p>$$5 \\_ 4 \\_ 6 \\_ 3$$</p><p>then the value of the result could equal</p>",
+    "solutions": [
+      "<p>The six permutations of $+,-$ and $\\times$ yield these results:</p><p>$$ \\begin{align*} 5 \\times 4 + 6 - 3 &amp;= 20 + 6 - 3 = 23 \\\\ 5 \\times 4 - 6 + 3 &amp;= 20 - 6 + 3 = 17 \\\\ 5 + 4 \\times 6 - 3 &amp;= 5 + 24 - 3 = 26 \\\\ 5 - 4 \\times 6 + 3 &amp;= 5 - 24 + 3 = -16 \\\\ 5 + 4 - 6 \\times 3 &amp;= 5 + 4 - 18 = -9 \\\\ 5 - 4 + 6 \\times 3 &amp;= 5 - 4 + 18 = 19 \\end{align*} $$</p><p>The only result listed is $19$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$9$",
+      "$10$",
+      "$15$",
+      "$16$",
+      "$19$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

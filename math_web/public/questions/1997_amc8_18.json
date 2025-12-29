@@ -1,0 +1,37 @@
+{
+  "id": "1997_amc8_18",
+  "metadata": {
+    "year": 1997,
+    "number": 18,
+    "url": "https://wiki.randommath.com/amc8/1997/problem-18"
+  },
+  "content": {
+    "question_html": "<p>At the grocery store last week, small boxes of facial tissue were priced at $4$ boxes for <span>$</span>5. This week they are on sale at $5$ boxes for <span>$</span>4. The percent decrease in the price per box during the sale was closest to</p>",
+    "solutions": [
+      "<p>Last week one box cost <span>$</span>1.25; this week one box costs <span>$</span>0.80. The decrease, <span>$</span>0.45, compared to the original price of <span>$</span>1.25, is a decrease of $\\frac{0.45}{1.25} = 0.36$ or $36\\%$, so choice (B) is closest.</p>",
+      "<p>Last week there was a $4$-box offer and this week a $5$-box offer. Consider a purchase of $20$ boxes (the smallest number divisible by both $4$ and $5$). Last week $20$ boxes would have been <span>$</span>25 ($5$ offers). This week it is <span>$</span>16 ($4$ offers). The savings, <span>$</span>9, compared to <span>$</span>25 is $36\\%$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$30\\%$",
+      "$35\\%$",
+      "$40\\%$",
+      "$45\\%$",
+      "$65\\%$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    }
+  ]
+}

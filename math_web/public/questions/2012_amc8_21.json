@@ -1,0 +1,36 @@
+{
+  "id": "2012_amc8_21",
+  "metadata": {
+    "year": 2012,
+    "number": 21,
+    "url": "https://wiki.randommath.com/amc8/2012/problem-21"
+  },
+  "content": {
+    "question_html": "<p>Marla has a large white cube that has an edge of $10$ feet. She also has enough green paint to cover $300$ square feet. Marla uses all the paint to create a white square centered on each face, surrounded by a green border. What is the area of one of the white squares, in square feet?</p>",
+    "solutions": [
+      "<p>The surface area of the cube is $6 \\times 10^{2}=600$ square feet. The green paint covers $300$ square feet, so the total area of the white squares is $600-300=300$ square feet. There are $6$ white squares, so each has area $\\frac{300}{6}=50$ square feet.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$5 \\sqrt{2}$",
+      "$10$",
+      "$10 \\sqrt{2}$",
+      "$50$",
+      "$50 \\sqrt{2}$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "3d_geometry_spatial",
+      "tag_name": "3D Geometry & Spatial Visualization"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    }
+  ]
+}

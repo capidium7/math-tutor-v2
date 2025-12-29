@@ -1,0 +1,21 @@
+{
+  "id": "1985_amc8_15",
+  "metadata": {
+    "year": 1985,
+    "number": 15,
+    "url": "https://wiki.randommath.com/amc8/1985/problem-15"
+  },
+  "question_html": "<p>How many whole numbers between $100$ and $400$ contain the digit $2$?</p>",
+  "solutions": [
+    "<p>In addition to the $100$ numbers from $200-299$, there are $20$ numbers ending in $2$ (e.g., $112, 342$) and $20$ numbers with a ten's digit of $2$ (e.g., $127, 325$). But the numbers $122$ and $322$ are counted twice in this process, so there are a total of $100+20+20-2=138$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$100$",
+    "$120$",
+    "$138$",
+    "$140$",
+    "$148$"
+  ],
+  "correct_answer": "C"
+}

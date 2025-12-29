@@ -1,0 +1,21 @@
+{
+  "id": "2012_amc8_10",
+  "metadata": {
+    "year": 2012,
+    "number": 10,
+    "url": "https://wiki.randommath.com/amc8/2012/problem-10"
+  },
+  "question_html": "<p>How many $4$-digit numbers greater than $1000$ are there that use the four digits of $2012$?</p>",
+  "solutions": [
+    "<p>To form a number greater than $1000$, the first digit must be $1$ or $2$. If the first digit is a $1$, the remaining numbers could be $022, 202$, or $220$. If the first digit is a $2$, the remaining numbers could be $012, 021, 102, 120, 201$, or $210$. So there are $3+6=9$ ways to form a number greater than $1000$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$6$",
+    "$7$",
+    "$8$",
+    "$9$",
+    "$12$"
+  ],
+  "correct_answer": "D"
+}

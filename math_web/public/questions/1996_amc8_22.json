@@ -1,0 +1,58 @@
+{
+  "id": "1996_amc8_22",
+  "metadata": {
+    "year": 1996,
+    "number": 22,
+    "url": "https://wiki.randommath.com/amc8/1996/problem-22"
+  },
+  "content": {
+    "question_html": "<p>The horizontal and vertical distances between adjacent points equal $1$ unit. The area of triangle $ABC$ is</p><div><img src=\"/images/1996_22_0.jpg\"/></div>",
+    "solutions": [
+      "<p>From the total area of $12$, subtract the areas of the four surrounding polygons whose areas are indicated in the diagram. Thus the area of the remaining triangle $ABC$ is</p><p>$$12 - 6 - 3 - 0.5 - 2 = 0.5 = \\frac{1}{2}.$$</p><div><img src=\"/images/1996_22_1.jpg\"/></div>",
+      "<p><strong>Note.</strong> Points whose coordinates are integers are called lattice points. According to Pick's Theorem, if there are $I$ lattice points in the interior of a triangle and $B$ lattice points on the boundary, then the area of the triangle is $I + B/2 - 1$. In this problem, $I=0$ and $B=3$. Therefore the area of the triangle is $0 + 3/2 - 1 = 1/2$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-078.jpg",
+        "local": "/images/1996_22_0.jpg",
+        "filename": "1996_22_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-083.jpg",
+        "local": "/images/1996_22_1.jpg",
+        "filename": "1996_22_1.jpg"
+      }
+    ],
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{4}$",
+      "$1$",
+      "$\\frac{5}{4}$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "coordinate_geometry",
+      "tag_name": "Coordinate Geometry"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    }
+  ]
+}

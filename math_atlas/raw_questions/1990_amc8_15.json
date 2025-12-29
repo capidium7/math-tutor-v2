@@ -1,0 +1,14 @@
+{
+  "id": "1990_amc8_15",
+  "year": 1990,
+  "number": 15,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1990 AMC8 Problem 15</h1>\n<p><strong>Problem:</strong><br/>\nThe area of this figure is <span><span><math><mrow><mn>100</mn><msup><mrow><mtext>\u00a0</mtext><mi>c</mi><mi>m</mi></mrow><mn>2</mn></msup></mrow>100 \\mathrm{~cm}^{2}</math></span></span>. Its perimeter is</p>\n<div><img src=\"/images/1990_15_0.jpg\"/>\n<p>[figure consists of four identical squares]</p>\n</div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>20</mn><mrow><mtext>\u00a0</mtext><mi>c</mi><mi>m</mi></mrow></mrow>20 \\mathrm{~cm}</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>25</mn><mrow><mtext>\u00a0</mtext><mi>c</mi><mi>m</mi></mrow></mrow>25 \\mathrm{~cm}</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>30</mn><mrow><mtext>\u00a0</mtext><mi>c</mi><mi>m</mi></mrow></mrow>30 \\mathrm{~cm}</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>40</mn><mrow><mtext>\u00a0</mtext><mi>c</mi><mi>m</mi></mrow></mrow>40 \\mathrm{~cm}</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>50</mn><mrow><mtext>\u00a0</mtext><mi>c</mi><mi>m</mi></mrow></mrow>50 \\mathrm{~cm}</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The total area of the four squares is <span><span><math><mrow><mn>100</mn><msup><mrow><mtext>\u00a0</mtext><mi>c</mi><mi>m</mi></mrow><mn>2</mn></msup></mrow>100 \\mathrm{~cm}^{2}</math></span></span>, so the area of each square is <span><span><math><mrow><mn>25</mn><msup><mrow><mtext>\u00a0</mtext><mi>c</mi><mi>m</mi></mrow><mn>2</mn></msup></mrow>25 \\mathrm{~cm}^{2}</math></span></span>. Thus the side of each square is <span><span><math><mrow><mn>5</mn><mrow><mtext>\u00a0</mtext><mi>c</mi><mi>m</mi></mrow></mrow>5 \\mathrm{~cm}</math></span></span> and the perimeter of the figure is <span><span><math><mrow><mn>10</mn><mo>(</mo><mn>5</mn><mrow><mtext>\u00a0</mtext><mi>c</mi><mi>m</mi></mrow><mo>)</mo><mo>=</mo><mn>50</mn><mrow><mtext>\u00a0</mtext><mi>c</mi><mi>m</mi></mrow></mrow>10(5 \\mathrm{~cm})=50 \\mathrm{~cm}</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>E</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{E}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1990/problem-15",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-034(1).jpg",
+      "local": "/images/1990_15_0.jpg",
+      "filename": "1990_15_0.jpg"
+    }
+  ]
+}

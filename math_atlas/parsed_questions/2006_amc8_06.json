@@ -1,0 +1,33 @@
+{
+  "id": "2006_amc8_06",
+  "metadata": {
+    "year": 2006,
+    "number": 6,
+    "url": "https://wiki.randommath.com/amc8/2006/problem-6"
+  },
+  "question_html": "<p>The letter $T$ is formed by placing two $2 \\times 4$ inch rectangles next to each other, as shown. What is the perimeter of the $T$, in inches?</p><div><img src=\"/images/2006_06_0.jpg\"/></div>",
+  "solutions": [
+    "<div><img src=\"/images/2006_06_1.jpg\"/></div><p>The perimeter is $4+2+1+4+2+4+1+2=20$ inches.</p>",
+    "<p>Each rectangle has perimeter $=2l+2w=2(4)+2(2)=8+4=12$ inches. When the two rectangles are positioned to form the $T$, a two-inch segment of each rectangle is inside the $T$ and is not on the perimeter of the $T$. So the perimeter of the $T$ is $2(12)-2(2)=24-4=20$ inches.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-156.jpg",
+      "local": "/images/2006_06_0.jpg",
+      "filename": "2006_06_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-151.jpg",
+      "local": "/images/2006_06_1.jpg",
+      "filename": "2006_06_1.jpg"
+    }
+  ],
+  "options": [
+    "$12$",
+    "$16$",
+    "$20$",
+    "$22$",
+    "$24$"
+  ],
+  "correct_answer": "C"
+}

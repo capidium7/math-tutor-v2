@@ -1,0 +1,37 @@
+{
+  "id": "1991_amc8_01",
+  "metadata": {
+    "year": 1991,
+    "number": 1,
+    "url": "https://wiki.randommath.com/amc8/1991/problem-1"
+  },
+  "content": {
+    "question_html": "<p>$1,000,000,000,000 - 777,777,777,777 =$</p>",
+    "solutions": [
+      "<p>Write the problem vertically and compute the difference:</p><p>$$ \\begin{array}{r} 1,000,000,000,000 \\\\ - \\quad 777,777,777,777 \\\\ \\hline 222,222,222,223 \\end{array} $$</p>",
+      "<p>What must be added to $777,777,777,777$ to get $1,000,000,000,000?$ From the right, one adds a final digit of $3$ and then eleven $2's$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$222,222,222,222$",
+      "$222,222,222,223$",
+      "$233,333,333,333$",
+      "$322,222,222,223$",
+      "$333,333,333,333$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "digits_place_value",
+      "tag_name": "Digits & Place Value"
+    }
+  ]
+}

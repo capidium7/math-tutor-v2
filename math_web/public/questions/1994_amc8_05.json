@@ -1,0 +1,37 @@
+{
+  "id": "1994_amc8_05",
+  "metadata": {
+    "year": 1994,
+    "number": 5,
+    "url": "https://wiki.randommath.com/amc8/1994/problem-5"
+  },
+  "content": {
+    "question_html": "<p>Given that $1$ mile $= 8$ furlongs and $1$ furlong $= 40$ rods, the number of rods in one mile is</p>",
+    "solutions": [
+      "<p>$$1 \\text{ mile} = 8 \\text{ furlongs} = 8 \\times (1 \\text{ furlong}) = 8 \\times (40 \\text{ rods}) = 320 \\text{ rods}.$$</p>",
+      "<p>$$1 \\text{ mile} \\times \\frac{8 \\text{ \\cancel{furlongs}}}{1 \\text{ mile}} \\times \\frac{40 \\text{ rods}}{1 \\text{ \\cancel{furlong}}} = (8 \\times 40) \\text{ rods} = 320 \\text{ rods}.$$</p>"
+    ],
+    "images": [],
+    "options": [
+      "$5$",
+      "$320$",
+      "$660$",
+      "$1760$",
+      "$5280$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    }
+  ]
+}

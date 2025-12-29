@@ -1,0 +1,41 @@
+{
+  "id": "1987_amc8_16",
+  "metadata": {
+    "year": 1987,
+    "number": 16,
+    "url": "https://wiki.randommath.com/amc8/1987/problem-16"
+  },
+  "content": {
+    "question_html": "<p>Joyce made $12$ of her first $30$ shots in the first three games of this basketball season, so her seasonal shooting average was $40\\%$.</p><p>In her next game, she took $10$ shots and raised her seasonal shooting average to $50\\%$. How many of these $10$ shots did she make?</p>",
+    "solutions": [
+      "<p>In order to have a seasonal shooting average of $50\\%$ when having attempted $30+10=40$ shots, Joyce must have made $20$ of them. Thus she made $8$ of her $10$ shots in the next game.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$2$",
+      "$3$",
+      "$5$",
+      "$6$",
+      "$8$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

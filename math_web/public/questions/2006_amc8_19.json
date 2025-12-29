@@ -1,0 +1,37 @@
+{
+  "id": "2006_amc8_19",
+  "metadata": {
+    "year": 2006,
+    "number": 19,
+    "url": "https://wiki.randommath.com/amc8/2006/problem-19"
+  },
+  "content": {
+    "question_html": "<p>Triangle $ABC$ is an isosceles triangle with $AB = BC$. Point $D$ is the midpoint of both $\\overline{BC}$ and $\\overline{AE}$, and $\\overline{CE}$ is $11$ units long. Triangle $ABD$ is congruent to triangle $ECD$. What is the length of $\\overline{BD}$?</p>\n<div><img src=\"/images/2006_19_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Because triangles $ABD$ and $ECD$ are congruent and triangle $ABC$ is isosceles, $EC = AB = BC = 11$. That means $BD = \\frac{11}{2}$ or $5.5$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-159(1).jpg",
+        "local": "/images/2006_19_0.jpg",
+        "filename": "2006_19_0.jpg"
+      }
+    ],
+    "options": [
+      "$4$",
+      "$4.5$",
+      "$5$",
+      "$5.5$",
+      "$6$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    }
+  ]
+}

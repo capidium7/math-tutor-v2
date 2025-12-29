@@ -1,0 +1,28 @@
+{
+  "id": "2005_amc8_02",
+  "metadata": {
+    "year": 2005,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/2005/problem-2"
+  },
+  "question_html": "<p>Karl bought five folders from Pay-A-Lot at a cost of <span>$</span>2.50 each. Pay-A-Lot had a $20\\%$-off sale the following day. How much could Karl have saved on the purchase by waiting a day?</p><div><img src=\"/images/2005_02_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Karl spent $5 \\times \\$2.50 = \\$12.50$ on the folders. If he had purchased the folders a day later, he would have saved $20\\%$ of this total, or $0.20 \\times \\$12.50 = \\$2.50$.</p>",
+    "<p>Karl could have bought five folders for the price of four in the $20\\%$-off sale, so he could have saved <span>$</span>2.50.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-147(1).jpg",
+      "local": "/images/2005_02_0.jpg",
+      "filename": "2005_02_0.jpg"
+    }
+  ],
+  "options": [
+    "<span>$</span>1.00",
+    "<span>$</span>2.00",
+    "<span>$</span>2.50",
+    "<span>$</span>2.75",
+    "<span>$</span>5.00"
+  ],
+  "correct_answer": "C"
+}

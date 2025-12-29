@@ -1,0 +1,8 @@
+{
+  "id": "1997_amc8_02",
+  "year": 1997,
+  "number": 2,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1997 AMC8 Problem 2</h1>\n<p><strong>Problem:</strong><br/>\nAhn chooses a two-digit number, subtracts it from <span><span><math><mrow><mn>200</mn></mrow>200</math></span></span>, and doubles the result. What is the largest number Ahn can get?</p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>200</mn></mrow>200</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>202</mn></mrow>202</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>220</mn></mrow>220</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>380</mn></mrow>380</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>398</mn></mrow>398</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The largest number is achieved by choosing the smallest number to subtract. The smallest two-digit number is <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span>, so the largest answer is <span><span><math><mrow><mo>(</mo><mn>200</mn><mo>\u2212</mo><mn>10</mn><mo>)</mo><mo>(</mo><mn>2</mn><mo>)</mo><mo>=</mo><mn>380</mn></mrow>(200-10)(2)=380</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>D</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{D}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1997/problem-2",
+  "saved_images": []
+}

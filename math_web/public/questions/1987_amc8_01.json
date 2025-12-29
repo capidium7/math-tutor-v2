@@ -1,0 +1,31 @@
+{
+  "id": "1987_amc8_01",
+  "metadata": {
+    "year": 1987,
+    "number": 1,
+    "url": "https://wiki.randommath.com/amc8/1987/problem-1"
+  },
+  "content": {
+    "question_html": "<p>$.4 + .02 + .006 =$</p>",
+    "solutions": [
+      "<p>The sum is $.426$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$.012$",
+      "$.066$",
+      "$.12$",
+      "$.24$",
+      "$.426$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2008_amc8_09",
+  "metadata": {
+    "year": 2008,
+    "number": 9,
+    "url": "https://wiki.randommath.com/amc8/2008/problem-9"
+  },
+  "question_html": "<p>In $2005$ Tycoon Tammy invested <span>$</span>100 for two years. During the first year her investment suffered a $15\\%$ loss, but during the second year the remaining investment showed a $20\\%$ gain. Over the two-year period, what was the change in Tammy's investment?</p>",
+  "solutions": [
+    "<p>At the end of the first year, Tammy's investment was $85\\%$ of the original amount, or <span>$</span>85. At the end of the second year, she had $120\\%$ of her first year's final amount, or $120\\%$ of <span>$</span>85 = 1.2(<span>$</span>85) = <span>$</span>102. Over the two-year period, Tammy's investment changed from <span>$</span>100 to <span>$</span>102, so she gained $2\\%$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$5\\%$ loss",
+    "$2\\%$ loss",
+    "$1\\%$ gain",
+    "$2\\%$ gain",
+    "$5\\%$ gain"
+  ],
+  "correct_answer": "D"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "1988_amc8_01",
+  "metadata": {
+    "year": 1988,
+    "number": 1,
+    "url": "https://wiki.randommath.com/amc8/1988/problem-1"
+  },
+  "question_html": "<p>The diagram shows part of a scale of a measuring device. The arrow indicates an approximate reading of</p><div><img src=\"/images/1988_01_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The scale is divided into fourths and the needle is just past the $\\frac{1}{4}$ mark, so the reading must be between $10.25$ and $10.5$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-020(1).jpg",
+      "local": "/images/1988_01_0.jpg",
+      "filename": "1988_01_0.jpg"
+    }
+  ],
+  "options": [
+    "$10.05$",
+    "$10.15$",
+    "$10.25$",
+    "$10.3$",
+    "$10.6$"
+  ],
+  "correct_answer": "D"
+}

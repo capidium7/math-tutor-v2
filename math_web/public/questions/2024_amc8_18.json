@@ -1,0 +1,47 @@
+{
+  "id": "2024_amc8_18",
+  "metadata": {
+    "year": 2024,
+    "number": 18,
+    "url": "https://wiki.randommath.com/amc8/2024/problem-18"
+  },
+  "content": {
+    "question_html": "<p>Three concentric circles centered at $O$ have radii of $1, 2$, and $3$. Points $B$ and $C$ lie on the largest circle. The region between the two smaller circles is shaded, as is the portion of the region between the two larger circles bounded by the central angle $\\angle BOC$, as shown in the figure below. Suppose the shaded and unshaded regions are equal in area. What is the measure of $\\angle BOC$ in degrees?</p><div><img src=\"/images/2024_18_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Let $\\theta$ be the measure of $\\angle BOC$. One component of the shaded region is the area of the circle with radius $2$ minus the area of the circle with radius $1$. This part has area</p><p>$$4\\pi - \\pi = 3\\pi.$$</p><p>The remaining area is a sector of the biggest circle minus the area of the circle with radius $2$. This has area</p><p>$$\\frac{\\theta}{360}(9\\pi - 4\\pi) = \\frac{\\theta}{360}(5\\pi).$$</p><p>Hence, the total area of the shaded region is</p><p>$$3\\pi + \\frac{\\theta}{360}(5\\pi).$$</p><p>Next, we note that the unshaded region is composed of the smallest circle and the unshaded portion of the outer ring. This will have a total area of</p><p>$$\\pi + \\frac{360 - \\theta}{360}(5\\pi).$$</p><p>Lastly, we equate the area of both regions and solve for $\\theta$:</p><p>$$3\\pi + \\frac{\\theta}{360}(5\\pi) = \\pi + \\frac{360 - \\theta}{360}(5\\pi).$$</p><p>This simplifies to</p><p>$$2\\pi = \\frac{360 - \\theta - \\theta}{360}(5\\pi).$$</p><p>From here, we have</p><p>$$2 = \\frac{360 - 2\\theta}{360}(5).$$</p><p>This further simplifies to</p><p>$$2\\theta = \\frac{3}{5}(360).$$</p><p>Solving for $\\theta$, we get</p><p>$$\\theta = 108.$$</p><p>Thus, $A$ is the correct answer.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_que_18.jpg",
+        "local": "/images/2024_18_0.jpg",
+        "filename": "2024_18_0.jpg"
+      }
+    ],
+    "options": [
+      "$108$",
+      "$120$",
+      "$135$",
+      "$144$",
+      "$150$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "circles",
+      "tag_name": "Circles"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

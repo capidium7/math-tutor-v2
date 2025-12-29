@@ -1,0 +1,22 @@
+{
+  "id": "2004_amc8_02",
+  "metadata": {
+    "year": 2004,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/2004/problem-2"
+  },
+  "question_html": "<p>How many different four-digit numbers can be formed by rearranging the four digits in $2004$?</p>",
+  "solutions": [
+    "<p>To form a four-digit number using $2, 0, 0$ and $4$, the digit in the thousands place must be $2$ or $4$. There are three places available for the remaining nonzero digit, whether it is $4$ or $2$. So the final answer is $6$.</p>",
+    "<p>Make a list: $2004, 2040, 2400, 4002, 4020$ and $4200$. So $6$ numbers are possible.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$4$",
+    "$6$",
+    "$16$",
+    "$24$",
+    "$81$"
+  ],
+  "correct_answer": "B"
+}

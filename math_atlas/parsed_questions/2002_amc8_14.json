@@ -1,0 +1,21 @@
+{
+  "id": "2002_amc8_14",
+  "metadata": {
+    "year": 2002,
+    "number": 14,
+    "url": "https://wiki.randommath.com/amc8/2002/problem-14"
+  },
+  "question_html": "<p>A merchant offers a large group of items at $30\\%$ off. Later, the merchant takes $20\\%$ off these sale prices and claims that the final price of these items is $50\\%$ off the original price. The total discount is</p>",
+  "solutions": [
+    "<p>The first discount means that the customer will pay $70\\%$ of the original price. The second discount means a selling price of $80\\%$ of the discounted price. Because $0.80(0.70) = 0.56 = 56\\%$, the customer pays $56\\%$ of the original price and thus receives a $44\\%$ discount.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$35\\%$",
+    "$44\\%$",
+    "$50\\%$",
+    "$56\\%$",
+    "$60\\%$"
+  ],
+  "correct_answer": "B"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "1998_amc8_05",
+  "metadata": {
+    "year": 1998,
+    "number": 5,
+    "url": "https://wiki.randommath.com/amc8/1998/problem-5"
+  },
+  "content": {
+    "question_html": "<p>Which of the following numbers is largest?</p>",
+    "solutions": [
+      "<p>To compare the numbers, we can write them out to a common number of decimal places. The first few digits are the same, so we need to look further down the decimal expansion.</p>\n<p>$$ \\begin{alignedat}{2}\n    &amp; (A) \\; &amp; &amp; 9.12344 = 9.12344000\\ldots \\\\\n    &amp; (B) \\; &amp; &amp; 9.123\\overline{4} = 9.12344444\\ldots \\\\\n    &amp; (C) \\; &amp; &amp; 9.12\\overline{34} = 9.12343434\\ldots \\\\\n    &amp; (D) \\; &amp; &amp; 9.1\\overline{234} = 9.12342342\\ldots \\\\\n    &amp; (E) \\; &amp; &amp; 9.\\overline{1234} = 9.12341234\\ldots\n\\end{alignedat} $$</p>\n<p>The first five decimal places, $9.1234$, are the same for all the numbers except (E). Comparing the sixth decimal place, we see that (B) has a $4$, while (C) has a $3$, (D) has a $2$, (E) has a $1$, and (A) has a $0$. Therefore, the number in (B) is the largest.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$9.12344$",
+      "$9.123\\overline{4}$",
+      "$9.12\\overline{34}$",
+      "$9.1\\overline{234}$",
+      "$9.\\overline{1234}$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "digits_place_value",
+      "tag_name": "Digits & Place Value"
+    }
+  ]
+}

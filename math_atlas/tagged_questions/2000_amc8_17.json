@@ -1,0 +1,41 @@
+{
+  "id": "2000_amc8_17",
+  "metadata": {
+    "year": 2000,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/2000/problem-17"
+  },
+  "content": {
+    "question_html": "<p>The operation $\\otimes$ is defined for all nonzero numbers by $a \\otimes b=\\frac{a^{2}}{b}$. Determine $[(1 \\otimes 2) \\otimes 3]-[1 \\otimes(2 \\otimes 3)]$.</p>",
+    "solutions": [
+      "<p>We have</p><p>$$ (1 \\otimes 2) \\otimes 3=\\frac{1^{2}}{2} \\otimes 3=\\frac{1}{2} \\otimes 3=\\frac{(\\frac{1}{2})^{2}}{3}=\\frac{\\frac{1}{4}}{3}=\\frac{1}{12} $$</p><p>and</p><p>$$ 1 \\otimes(2 \\otimes 3)=1 \\otimes\\left(\\frac{2^{2}}{3}\\right)=1 \\otimes \\frac{4}{3}=\\frac{1^{2}}{\\frac{4}{3}}=\\frac{3}{4} $$</p><p>Therefore,</p><p>$$ (1 \\otimes 2) \\otimes 3-1 \\otimes(2 \\otimes 3)=\\frac{1}{12}-\\frac{3}{4}=\\frac{1}{12}-\\frac{9}{12}=-\\frac{8}{12}=-\\frac{2}{3}. $$</p>"
+    ],
+    "images": [],
+    "options": [
+      "$-\\frac{2}{3}$",
+      "$-\\frac{1}{4}$",
+      "$0$",
+      "$\\frac{1}{4}$",
+      "$\\frac{2}{3}$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

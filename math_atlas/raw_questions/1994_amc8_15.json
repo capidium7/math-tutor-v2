@@ -1,0 +1,44 @@
+{
+  "id": "1994_amc8_15",
+  "year": 1994,
+  "number": 15,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1994 AMC8 Problem 15</h1>\n<h1><a>\u00b6</a> nan</h1>\n<p><strong>Problem:</strong><br/>\nIf this path is to continue in the same pattern:</p>\n<div><img src=\"/images/1994_15_0.jpg\"/></div>\n<p>then which sequence of arrows goes from point <span><span><math><mrow><mn>425</mn></mrow>425</math></span></span> to point <span><span><math><mrow><mn>427</mn><mo>?</mo></mrow>427?</math></span></span></p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <img src=\"/images/1994_15_1.jpg\"/><br/><br/>\nB. <img src=\"/images/1994_15_2.jpg\"/><br/><br/>\nC. <img src=\"/images/1994_15_3.jpg\"/><br/><br/>\nD. <img src=\"/images/1994_15_4.jpg\"/><br/><br/>\nE. <img src=\"/images/1994_15_5.jpg\"/><br/></p>\n<p><strong>Solution:</strong></p>\n<p>The path repeats every four numbers. Since <span><span><math><mrow><mn>425</mn></mrow>425</math></span></span> leaves a remainder of <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span> when divided by <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> and <span><span><math><mrow><mn>427</mn></mrow>427</math></span></span> leaves a remainder of <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> when divided by <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span>, it follows that the pattern from point <span><span><math><mrow><mn>425</mn></mrow>425</math></span></span> to point <span><span><math><mrow><mn>427</mn></mrow>427</math></span></span> is the same as that from point <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span> to point <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span>.</p>\n<p><span><span><span><math><mrow><mtext>OR</mtext></mrow>\\textbf{OR}\n</math></span></span></span></p><p>The pattern starts over every four numbers, that is, at <span><span><math><mrow><mn>0</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>8</mn></mrow>0, 4,8</math></span></span>, etc. All the multiples of <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> are in the same position in their section of the pattern, so draw the portion of the diagram using the multiple of <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> just less than <span><span><math><mrow><mn>425</mn></mrow>425</math></span></span>.</p>\n<div><img src=\"/images/1994_15_6.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>A</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{A}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1994/problem-15",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-062.jpg",
+      "local": "/images/1994_15_0.jpg",
+      "filename": "1994_15_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/1994_amc8_15a.jpg",
+      "local": "/images/1994_15_1.jpg",
+      "filename": "1994_15_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/1994_amc8_15b.jpg",
+      "local": "/images/1994_15_2.jpg",
+      "filename": "1994_15_2.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/1994_amc8_15c.jpg",
+      "local": "/images/1994_15_3.jpg",
+      "filename": "1994_15_3.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/1994_amc8_15d.jpg",
+      "local": "/images/1994_15_4.jpg",
+      "filename": "1994_15_4.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/1994_amc8_15e.jpg",
+      "local": "/images/1994_15_5.jpg",
+      "filename": "1994_15_5.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-064(2).jpg",
+      "local": "/images/1994_15_6.jpg",
+      "filename": "1994_15_6.jpg"
+    }
+  ]
+}

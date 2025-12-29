@@ -1,0 +1,27 @@
+{
+  "id": "2014_amc8_14",
+  "metadata": {
+    "year": 2014,
+    "number": 14,
+    "url": "https://wiki.randommath.com/amc8/2014/problem-14"
+  },
+  "question_html": "<p>Rectangle $ABCD$ and right triangle $DCE$ have the same area. They are joined to form a trapezoid, as shown. What is $DE$?</p>\n<div><img src=\"/images/2014_14_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The area of rectangle $ABCD$ is $5 \\cdot 6 = 30$. The area of triangle $DCE$ is also $30$, which is half of the product $CD \\cdot CE$, so that product is $60$. Because $CD = AB = 5, CE$ must equal $\\frac{60}{5} = 12$, and by the Pythagorean Theorem, $DE = \\sqrt{CD^2 + CE^2} = \\sqrt{5^2 + 12^2} = \\sqrt{169} = 13$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-228.jpg",
+      "local": "/images/2014_14_0.jpg",
+      "filename": "2014_14_0.jpg"
+    }
+  ],
+  "options": [
+    "$12$",
+    "$13$",
+    "$14$",
+    "$15$",
+    "$16$"
+  ],
+  "correct_answer": "B"
+}

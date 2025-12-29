@@ -1,0 +1,43 @@
+{
+  "id": "2011_amc8_11",
+  "metadata": {
+    "year": 2011,
+    "number": 11,
+    "url": "https://wiki.randommath.com/amc8/2011/problem-11"
+  },
+  "content": {
+    "question_html": "<p>The graph below shows the number of minutes studied by both Asha (black bar) and Sasha (grey bar) in one week. On the average, how many more minutes per day did Sasha study than Asha?</p><div><img src=\"/images/2011_11_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Asha's study time totals $60+90+100+80+70=400$ minutes, for an average of $\\frac{400}{5}=80$ minutes per day. Sasha's total is $70+80+120+110+50= 430$ minutes, for an average of $\\frac{430}{5}=86$ minutes per day, so Sasha averages $6$ minutes more per day than Asha.</p>",
+      "<p>The daily differences between Sasha and Asha are $+10, -10, +20, +30$, and $-20$ minutes for a total of $+30$ minutes. The average difference is $\\frac{30}{5}=6$ minutes per day.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-204(1).jpg",
+        "local": "/images/2011_11_0.jpg",
+        "filename": "2011_11_0.jpg"
+      }
+    ],
+    "options": [
+      "$6$",
+      "$8$",
+      "$9$",
+      "$10$",
+      "$12$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

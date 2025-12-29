@@ -1,0 +1,22 @@
+{
+  "id": "1996_amc8_18",
+  "metadata": {
+    "year": 1996,
+    "number": 18,
+    "url": "https://wiki.randommath.com/amc8/1996/problem-18"
+  },
+  "question_html": "<p>Ana's monthly salary was <span>$</span>2000 in May. In June she received a $20\\%$ raise. In July she received a $20\\%$ pay cut. After the two changes in June and July, Ana's monthly salary was</p>",
+  "solutions": [
+    "<p>After the first change, Ana's salary was $<span>$</span>2000 + 0.20(<span>$</span>2000) = <span>$</span>2400$. After the second change, Ana's salary was $<span>$</span>2400 - 0.20(<span>$</span>2400) = <span>$</span>1920$.</p>",
+    "<p>After the two changes, Ana's salary was $80\\%$ of $120\\%$ of <span>$</span>2000, or $0.80(1.20)(<span>$</span>2000) = <span>$</span>1920$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "<span>$</span>1920",
+    "<span>$</span>1980",
+    "<span>$</span>2000",
+    "<span>$</span>2020",
+    "<span>$</span>2040"
+  ],
+  "correct_answer": "A"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "2000_amc8_12",
+  "year": 2000,
+  "number": 12,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2000 AMC8 Problem 12</h1>\n<p><strong>Problem:</strong><br/>\nA block wall <span><span><math><mrow><mn>100</mn></mrow>100</math></span></span> feet long and <span><span><math><mrow><mn>7</mn></mrow>7</math></span></span> feet high will be constructed using blocks that are <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span> foot high and either <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> feet long or <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span> foot long (no blocks may be cut). The vertical joins in the blocks must be staggered as shown, and the wall must be even on the ends. What is the smallest number of blocks needed to build this wall?</p>\n<div><img src=\"/images/2000_12_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>344</mn></mrow>344</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>347</mn></mrow>347</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>350</mn></mrow>350</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>353</mn></mrow>353</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>356</mn></mrow>356</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>If the vertical joins were not staggered, the wall could be build with <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mo>(</mo><mn>100</mn><mo>\u00d7</mo><mn>7</mn><mo>)</mo><mo>=</mo><mn>350</mn></mrow>\\dfrac{1}{2}(100 \\times 7)=350</math></span></span> of the two-foot blocks. To stagger the joins, we need only to replace, in every other row, one of the longer blocks by two shorter ones, placing one at each end. To minimize the number of blocks this should be done in rows <span><span><math><mrow><mn>2</mn><mo>,</mo><mn>4</mn></mrow>2,4</math></span></span>, and <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span>. This adds <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> blocks to the <span><span><math><mrow><mn>350</mn></mrow>350</math></span></span>, making a total of <span><span><math><mrow><mn>353</mn></mrow>353</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>D</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{D}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2000/problem-12",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-107(1).jpg",
+      "local": "/images/2000_12_0.jpg",
+      "filename": "2000_12_0.jpg"
+    }
+  ]
+}

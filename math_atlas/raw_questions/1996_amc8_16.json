@@ -1,0 +1,14 @@
+{
+  "id": "1996_amc8_16",
+  "year": 1996,
+  "number": 16,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1996 AMC8 Problem 16</h1>\n<p><strong>Problem:</strong></p>\n<p><span><span><span><math><mrow><mn>1</mn><mo>\u2212</mo><mn>2</mn><mo>\u2212</mo><mn>3</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>5</mn><mo>\u2212</mo><mn>6</mn><mo>\u2212</mo><mn>7</mn><mo>+</mo><mn>8</mn><mo>+</mo><mn>9</mn><mo>\u2212</mo><mn>10</mn><mo>\u2212</mo><mn>11</mn><mo>+</mo><mn>12</mn><mo>+</mo><mn>13</mn><mo>\u2212</mo><mo>\u22ef</mo><mo>+</mo><mn>1992</mn><mo>+</mo><mn>1993</mn><mo>\u2212</mo><mn>1994</mn><mo>\u2212</mo><mn>1995</mn><mo>+</mo><mn>1996</mn><mo>=</mo></mrow>1-2-3+4+5-6-7+8+9-10-11+12+13-\\cdots+1992+1993-1994-1995+1996=\n</math></span></span></span></p><p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mo>\u2212</mo><mn>998</mn></mrow>-998</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mo>\u2212</mo><mn>1</mn></mrow>-1</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>0</mn></mrow>0</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>998</mn></mrow>998</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Combining in groups of four yields</p>\n<p><span><span><span><math><mrow><mn>1</mn><mo>\u2212</mo><mn>2</mn><mo>\u2212</mo><mn>3</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>0</mn><mo>,</mo><mspace></mspace><mn>5</mn><mo>\u2212</mo><mn>6</mn><mo>\u2212</mo><mn>7</mn><mo>+</mo><mn>8</mn><mo>=</mo><mn>0</mn><mo>,</mo><mspace></mspace><mn>9</mn><mo>\u2212</mo><mn>10</mn><mo>\u2212</mo><mn>11</mn><mo>+</mo><mn>12</mn><mo>=</mo><mn>0</mn></mrow>1-2-3+4=0, \\quad 5-6-7+8=0, \\quad 9-10-11+12=0\n</math></span></span></span></p><p>and so on. Since there are <span><span><math><mrow><mn>499</mn></mrow>499</math></span></span> groups of four in <span><span><math><mrow><mn>1996</mn></mrow>1996</math></span></span>, it follows that the sum is zero.</p>\n<p><span><span><span><math><mrow><mtext>OR</mtext></mrow>\\textbf{OR}\n</math></span></span></span></p><p>Combining in pairs yields</p>\n<div><img src=\"/images/1996_16_0.jpg\"/></div>\n<p>so the sum is <span><span><math><mrow><mn>0</mn></mrow>0</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1996/problem-16",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-082.jpg",
+      "local": "/images/1996_16_0.jpg",
+      "filename": "1996_16_0.jpg"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "1989_amc8_25",
+  "metadata": {
+    "year": 1989,
+    "number": 25,
+    "url": "https://wiki.randommath.com/amc8/1989/problem-25"
+  },
+  "content": {
+    "question_html": "<p>Every time these two wheels are spun, two numbers are selected by the pointers. What is the probability that the sum of the two selected numbers is even?</p>\n<div><img src=\"/images/1989_25_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The set of all the possible outcomes of spinning each wheel is</p>\n<p>$$\\{(5,6),(5,7),(5,9),(8,6),(8,7),(8,9),(4,6),(4,7),(4,9),(3,6),(3,7),(3,9)\\}$$</p>\n<p>There are six even sums among the $12$ outcomes for a probability of $\\frac{6}{12}=\\frac{1}{2}$.</p>",
+      "<p>Consider the outcome on the right wheel first. Whatever number occurs, there are two out of four chances for the number on the left wheel to give an even sum. Thus the desired probability is $\\frac{2}{4}=\\frac{1}{2}$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-029(2).jpg",
+        "local": "/images/1989_25_0.jpg",
+        "filename": "1989_25_0.jpg"
+      }
+    ],
+    "options": [
+      "$\\frac{1}{6}$",
+      "$\\frac{3}{7}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{5}{7}$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "probability",
+      "tag_name": "Probability"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "modular_arithmetic_patterns",
+      "tag_name": "Modular Arithmetic & Patterns"
+    }
+  ]
+}

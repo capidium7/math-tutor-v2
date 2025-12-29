@@ -1,0 +1,28 @@
+{
+  "id": "2004_amc8_13",
+  "metadata": {
+    "year": 2004,
+    "number": 13,
+    "url": "https://wiki.randommath.com/amc8/2004/problem-13"
+  },
+  "question_html": "<p>Amy, Bill and Celine are friends with different ages. Exactly one of the following statements is true.</p><p>I. Bill is the oldest.</p><p>II. Amy is not the oldest.</p><p>III. Celine is not the youngest.</p><p>Rank the friends from the oldest to the youngest.</p><div><img src=\"/images/2004_13_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Bill is not the oldest, because if he were, the first two statements would be true. Celine is not the oldest, because if she were, the last two statements would be true. Therefore, Amy is the oldest. So the first two statements are false. The last statement must be true. This means that Celine is not the youngest, so Bill is the youngest. The correct order from oldest to youngest is Amy, Celine, Bill.</p>",
+    "<p>The possible cases for the three statements are</p><p>$$ \\begin{array}{cccc} &amp; I &amp; II &amp; III \\\\ \\hline 1 &amp; T &amp; F &amp; F \\\\ 2 &amp; F &amp; T &amp; F \\\\ 3 &amp; F &amp; F &amp; T \\\\ \\end{array} $$</p><p>Case $1$ leads to a contradiction of statements $I$ and $II$.</p><p>Case $2$ means Celine is youngest and neither Bill nor Amy is oldest, but one must be oldest.</p><p>Only case $3$ is possible. The correct order from oldest to youngest is Amy, Celine, Bill.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-140.jpg",
+      "local": "/images/2004_13_0.jpg",
+      "filename": "2004_13_0.jpg"
+    }
+  ],
+  "options": [
+    "Bill, Amy, Celine",
+    "Amy, Bill, Celine",
+    "Celine, Amy, Bill",
+    "Celine, Bill, Amy",
+    "Amy, Celine, Bill"
+  ],
+  "correct_answer": "E"
+}

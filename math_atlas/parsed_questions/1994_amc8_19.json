@@ -1,0 +1,38 @@
+{
+  "id": "1994_amc8_19",
+  "metadata": {
+    "year": 1994,
+    "number": 19,
+    "url": "https://wiki.randommath.com/amc8/1994/problem-19"
+  },
+  "question_html": "<p>Around the outside of a $4$ by $4$ square, construct four semicircles (as shown in the figure) with the four sides of the square as their diameters. Another square, $ABCD$, has its sides parallel to the corresponding sides of the original square, and each side of $ABCD$ is tangent to one of the semicircles. The area of the square $ABCD$ is</p><div><img src=\"/images/1994_19_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The radius of each semicircle is $2$ , since it is $\\frac{1}{2}$ the length of a side of the $4$ by $4$ square. Since the length of a side of $ABCD$ is the length of a side of the $4$ by $4$ square plus two radii of semicircles [see figure], each side of $ABCD$ measures $4+2(2)=8$, so the area of $ABCD$ is $8^{2}=64$.</p><div><img src=\"/images/1994_19_1.jpg\"/></div>",
+    "<p>Complete each semicircle to a circle, and note that since the radius of each circle is half the side-length of the smaller square, the four circles must intersect at the center of both squares. Thus, $AB=EF=8$ since the length of $\\overline{EF}$ is the length of two diameters. Hence, the area of $ABCD$ is $8^{2}=64$.</p><div><img src=\"/images/1994_19_2.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-063(2).jpg",
+      "local": "/images/1994_19_0.jpg",
+      "filename": "1994_19_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-065(1).jpg",
+      "local": "/images/1994_19_1.jpg",
+      "filename": "1994_19_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-066.jpg",
+      "local": "/images/1994_19_2.jpg",
+      "filename": "1994_19_2.jpg"
+    }
+  ],
+  "options": [
+    "$16$",
+    "$32$",
+    "$36$",
+    "$48$",
+    "$64$"
+  ],
+  "correct_answer": "E"
+}

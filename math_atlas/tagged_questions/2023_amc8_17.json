@@ -1,0 +1,48 @@
+{
+  "id": "2023_amc8_17",
+  "metadata": {
+    "year": 2023,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/2023/problem-17"
+  },
+  "content": {
+    "question_html": "<p>A regular octahedron has eight equilateral triangle face with four faces meeting at each vertex. Jun will make the regular octahedron shown in the figure by folding the piece of paper below. Which number face will end up to the right of the shaded region $Q$?</p>\n<div><img src=\"/images/2023_17_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The left figure shows that the four faces in the top half of the octahedron must be $Q, 6, 7$, and the unknown face. Note that each vertex of the octahedron belongs to exactly four faces. The figure shows that the four faces $2, 3, 4$, and $5$ all meet at a vertex. Since this vertex cannot be part of $Q, 6, 7$, or the unknown face, it is the vertex at the bottom of the octahedron and the faces $2, 3, 4$, and $5$ are the four faces in the bottom half of the octahedron. By elimination, the remaining face $1$ is in the top half of the octahedron and must end up to the right of $Q$. The front and back views of the folded octahedron are shown below.</p>\n<div><img src=\"/images/2023_17_1.jpg\"/></div>",
+      "<div><img src=\"/images/2023_17_2.jpg\"/></div>\n<p>The top edge of face $4$ will meet the left edge of face $7$, the top edge of face $1$ will meet the right edge of face $7$, and the left edge of face $1$ will meet the right edge of $Q$, so face $1$ will end up to the right of $Q$.</p>\n<p>To complete the octahedron, the right edge of face $2$ will meet the bottom edge of face $5$, and the left edge of face $2$ will meet the bottom edge of $Q$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2023_que_17.jpg",
+        "local": "/images/2023_17_0.jpg",
+        "filename": "2023_17_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/amc8_2023_17_1.jpg",
+        "local": "/images/2023_17_1.jpg",
+        "filename": "2023_17_1.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/amc8_2023_17_2.jpg",
+        "local": "/images/2023_17_2.jpg",
+        "filename": "2023_17_2.jpg"
+      }
+    ],
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "3d_geometry_spatial",
+      "tag_name": "3D Geometry & Spatial Visualization"
+    }
+  ]
+}

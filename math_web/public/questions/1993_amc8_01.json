@@ -1,0 +1,36 @@
+{
+  "id": "1993_amc8_01",
+  "metadata": {
+    "year": 1993,
+    "number": 1,
+    "url": "https://wiki.randommath.com/amc8/1993/problem-1"
+  },
+  "content": {
+    "question_html": "<p>Which pair of numbers does NOT have a product equal to $36$?</p>",
+    "solutions": [
+      "<p>$\\frac{1}{2} \\times (-72) = -36$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$\\{-4, -9\\}$",
+      "$\\{-3, -12\\}$",
+      "$\\{\\frac{1}{2}, -72\\}$",
+      "$\\{1, 36\\}$",
+      "$\\{\\frac{3}{2}, 24\\}$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

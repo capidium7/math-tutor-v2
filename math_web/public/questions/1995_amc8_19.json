@@ -1,0 +1,38 @@
+{
+  "id": "1995_amc8_19",
+  "metadata": {
+    "year": 1995,
+    "number": 19,
+    "url": "https://wiki.randommath.com/amc8/1995/problem-19"
+  },
+  "content": {
+    "question_html": "<p>The graph shows the distribution of the number of children in the families of the students in Ms. Jordan's English class. The median number of children in the family for this distribution is</p><div><img src=\"/images/1995_19_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Putting the number of children in each family in order from least to greatest yields</p><p>$$1,1,2,3,3,4,4,5,5,5,5,5,5.$$</p><p>The median is the middle, or $7^{\\text{th}}$ value, which is $4$.</p>",
+      "<p>The graph shows $2$ families with $1$ child, $1$ with $2$, $2$ with $3$, $2$ with $4$ and $6$ with $5$. Since there are $2+1+2+2+6=13$ families under consideration, the middle entry is the $7^{\\text{th}}$ entry, which is a family with $4$ children.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-070(1).jpg",
+        "local": "/images/1995_19_0.jpg",
+        "filename": "1995_19_0.jpg"
+      }
+    ],
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    }
+  ]
+}

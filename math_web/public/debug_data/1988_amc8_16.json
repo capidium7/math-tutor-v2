@@ -1,0 +1,32 @@
+{
+  "id": "1988_amc8_16",
+  "metadata": {
+    "year": 1988,
+    "number": 16,
+    "url": "https://wiki.randommath.com/amc8/1988/problem-16"
+  },
+  "question_html": "<p>Placing no more than one $X$ in each small square, what is the greatest number of $X$'s that can be put on the grid shown without getting three $X$'s in a row vertically, horizontally, or diagonally?</p><div><img src=\"/images/1988_16_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The arrangement pictured shows $6 X$'s is possible. If there were $7 X$'s on a $3 \\times 3$ board, then one row must contain $3 X$'s.</p><div><img src=\"/images/1988_16_1.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-022.jpg",
+      "local": "/images/1988_16_0.jpg",
+      "filename": "1988_16_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-021.jpg",
+      "local": "/images/1988_16_1.jpg",
+      "filename": "1988_16_1.jpg"
+    }
+  ],
+  "options": [
+    "$2$",
+    "$3$",
+    "$4$",
+    "$5$",
+    "$6$"
+  ],
+  "correct_answer": "E"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "2024_amc8_06",
+  "year": 2024,
+  "number": 6,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2024 AMC8 Problem 6</h1>\n<p><strong>Problem:</strong><br/>\nSergei skated around an ice rink, gliding along different paths. The gray lines in the figures below show four of the paths labeled <span><span><math><mrow><mi>P</mi><mo>,</mo><mi>Q</mi><mo>,</mo><mi>R</mi></mrow>P, Q, R</math></span></span>, and <span><span><math><mrow><mi>S</mi></mrow>S</math></span></span>. What is the sorted order of the four paths from shortest to longest?</p>\n<div><img src=\"/images/2024_06_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mi>P</mi><mo>,</mo><mi>Q</mi><mo>,</mo><mi>R</mi><mo>,</mo><mi>S</mi></mrow>P,Q,R,S</math></span></span><br/><br/>\nB. <span><span><math><mrow><mi>P</mi><mo>,</mo><mi>R</mi><mo>,</mo><mi>S</mi><mo>,</mo><mi>Q</mi></mrow>P,R,S,Q</math></span></span><br/><br/>\nC. <span><span><math><mrow><mi>Q</mi><mo>,</mo><mi>S</mi><mo>,</mo><mi>P</mi><mo>,</mo><mi>R</mi></mrow>Q,S,P,R</math></span></span><br/><br/>\nD. <span><span><math><mrow><mi>R</mi><mo>,</mo><mi>P</mi><mo>,</mo><mi>S</mi><mo>,</mo><mi>Q</mi></mrow>R,P,S,Q</math></span></span><br/><br/>\nE. <span><span><math><mrow><mi>R</mi><mo>,</mo><mi>S</mi><mo>,</mo><mi>P</mi><mo>,</mo><mi>Q</mi></mrow>R,S,P,Q</math></span></span><br/></p>\n<p><strong>Solution:</strong></p>\n<p>From inspection, we can notice that Path <span><span><math><mrow><mi>R</mi></mrow>R</math></span></span> is the shortest path since it avoids going through the entire loop by taking straight-line shortcuts instead of going through the arc portions of the rink. This leaves us with two possible answer choices, <span><span><math><mrow><mi>D</mi></mrow>D</math></span></span> and <span><span><math><mrow><mi>E</mi></mrow>E</math></span></span>, which only differ in how they sort Path <span><span><math><mrow><mi>P</mi></mrow>P</math></span></span> and <span><span><math><mrow><mi>S</mi></mrow>S</math></span></span>. To determine which path is longer between Path <span><span><math><mrow><mi>P</mi></mrow>P</math></span></span> and <span><span><math><mrow><mi>S</mi></mrow>S</math></span></span>, notice that the difference between the two paths can be related by a right triangle as shown here:</p>\n<div><img src=\"/images/2024_06_1.jpg\"/></div>\n<p>The hypotenuse of the triangle was traversed by Sergei in Path <span><span><math><mrow><mi>S</mi></mrow>S</math></span></span> while one of the legs is part of Path <span><span><math><mrow><mi>P</mi></mrow>P</math></span></span>. By the Pythagorean Theorem, we know that the hypotenuse will always be longer than the legs, and so Path <span><span><math><mrow><mi>S</mi></mrow>S</math></span></span> will be longer than Path <span><span><math><mrow><mi>P</mi></mrow>P</math></span></span>.</p>\n<p>Thus, <span><span><math><mrow><mi>B</mi></mrow>B</math></span></span> is the correct answer.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>B</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{B}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2024/problem-6",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_que_6.jpg",
+      "local": "/images/2024_06_0.jpg",
+      "filename": "2024_06_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_sol_6.jpg",
+      "local": "/images/2024_06_1.jpg",
+      "filename": "2024_06_1.jpg"
+    }
+  ]
+}

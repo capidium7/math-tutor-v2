@@ -1,0 +1,32 @@
+{
+  "id": "1991_amc8_10",
+  "metadata": {
+    "year": 1991,
+    "number": 10,
+    "url": "https://wiki.randommath.com/amc8/1991/problem-10"
+  },
+  "question_html": "<p>The area in square units of the region enclosed by parallelogram $ABCD$ is</p><div><img src=\"/images/1991_10_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The parallelogram rests on the horizontal axis. Since the coordinates of point $C$ are $(4,2)$, it follows that the height of the parallelogram is $2$. Since point $B$ is $(0,2)$, it follows that the length of the base $\\overline{BC}$ is $4$. The area of a parallelogram is base times height. Thus the area is $4 \\times 2 = 8$.</p><div><img src=\"/images/1991_10_1.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-039.jpg",
+      "local": "/images/1991_10_0.jpg",
+      "filename": "1991_10_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-039.jpg",
+      "local": "/images/1991_10_1.jpg",
+      "filename": "1991_10_1.jpg"
+    }
+  ],
+  "options": [
+    "$6$",
+    "$8$",
+    "$12$",
+    "$15$",
+    "$18$"
+  ],
+  "correct_answer": "B"
+}

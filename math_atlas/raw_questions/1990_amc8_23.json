@@ -1,0 +1,14 @@
+{
+  "id": "1990_amc8_23",
+  "year": 1990,
+  "number": 23,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1990 AMC8 Problem 23</h1>\n<p><strong>Problem:</strong><br/>\nThe graph relates the distance traveled [in miles] to the time elapsed [in hours] on a trip taken by an experimental airplane. During which hour was the average speed of this airplane the largest?</p>\n<div><img src=\"/images/1990_23_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. first <span><span><math><mrow><mo>(</mo><mn>0</mn><mo>\u2212</mo><mn>1</mn><mo>)</mo></mrow>(0-1)</math></span></span> <br/><br/>\nB. second <span><span><math><mrow><mo>(</mo><mn>1</mn><mo>\u2212</mo><mn>2</mn><mo>)</mo></mrow>(1-2)</math></span></span> <br/><br/>\nC. third <span><span><math><mrow><mo>(</mo><mn>2</mn><mo>\u2212</mo><mn>3</mn><mo>)</mo></mrow>(2-3)</math></span></span> <br/><br/>\nD. ninth <span><span><math><mrow><mo>(</mo><mn>8</mn><mo>\u2212</mo><mn>9</mn><mo>)</mo></mrow>(8-9)</math></span></span> <br/><br/>\nE. last <span><span><math><mrow><mo>(</mo><mn>11</mn><mo>\u2212</mo><mn>12</mn><mo>)</mo></mrow>(11-12)</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The rate will the largest when the graph is the \"steepest\". During the second hour the distance traveled is about <span><span><math><mrow><mn>500</mn></mrow>500</math></span></span> miles, so the average speed during that hour is about <span><span><math><mrow><mn>500</mn><mtext>\u00a0mph</mtext></mrow>500 \\text{ mph}</math></span></span>. For the other hours, the speeds are less than <span><span><math><mrow><mn>350</mn><mtext>\u00a0mph</mtext></mrow>350 \\text{ mph}</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>B</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{B}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1990/problem-23",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-035(4).jpg",
+      "local": "/images/1990_23_0.jpg",
+      "filename": "1990_23_0.jpg"
+    }
+  ]
+}

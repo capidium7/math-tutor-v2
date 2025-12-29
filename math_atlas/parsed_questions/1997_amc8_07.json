@@ -1,0 +1,27 @@
+{
+  "id": "1997_amc8_07",
+  "metadata": {
+    "year": 1997,
+    "number": 7,
+    "url": "https://wiki.randommath.com/amc8/1997/problem-7"
+  },
+  "question_html": "<p>The area of the smallest square that will contain a circle of radius $4$ is</p>",
+  "solutions": [
+    "<p>The smallest square has side $8$ and area $8^{2}=64$.</p><div><img src=\"/images/1997_07_0.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-086.jpg",
+      "local": "/images/1997_07_0.jpg",
+      "filename": "1997_07_0.jpg"
+    }
+  ],
+  "options": [
+    "$8$",
+    "$16$",
+    "$32$",
+    "$64$",
+    "$128$"
+  ],
+  "correct_answer": "D"
+}

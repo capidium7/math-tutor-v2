@@ -1,0 +1,36 @@
+{
+  "id": "1998_amc8_02",
+  "metadata": {
+    "year": 1998,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/1998/problem-2"
+  },
+  "content": {
+    "question_html": "<p>If $\\begin{matrix} a \\mid b \\\\ \\hline c \\mid d \\end{matrix} = a \\cdot d - b \\cdot c$, what is the value of $\\begin{matrix} 3 \\mid 4 \\\\ \\hline 1 \\mid 2 \\end{matrix}$?</p>",
+    "solutions": [
+      "<p>$3 \\cdot 2 - 4 \\cdot 1 = 6 - 4 = 2$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$-2$",
+      "$-1$",
+      "$0$",
+      "$1$",
+      "$2$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

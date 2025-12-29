@@ -1,0 +1,42 @@
+{
+  "id": "2020_amc8_15",
+  "metadata": {
+    "year": 2020,
+    "number": 15,
+    "url": "https://wiki.randommath.com/amc8/2020/problem-15"
+  },
+  "content": {
+    "question_html": "<p>Suppose $15\\%$ of $x$ equals $20\\%$ of $y$. What percentage of $x$ is $y$?</p>",
+    "solutions": [
+      "<p>First note that $15\\% = 0.15$, and $20\\% = 0.2$. It is given that $15\\%$ of $x$ equals $20\\%$ of $y$, so</p><p>$$0.15x = 0.20y$$</p><p>Solving for $y$ yields</p><p>$$y = \\frac{0.15}{0.20}x = \\frac{15}{20}x = \\frac{75}{100}x.$$</p><p>Therefore $y$ is $75\\%$ of $x$.</p>",
+      "<p>Let $x = 100$. Then $15\\%$ of $x$ is $15$. This equals $20\\%$ of $y$, which is the same as $\\frac{1}{5}y$. Solving the equation $15 = \\frac{1}{5}y$ yields $y = 5 \\cdot 15 = 75$. Therefore $y$ is $75\\%$ of $x$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$5$",
+      "$35$",
+      "$75$",
+      "$133\\frac{1}{3}$",
+      "$300$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    }
+  ]
+}

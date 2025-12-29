@@ -1,0 +1,29 @@
+{
+  "id": "2022_amc8_06",
+  "metadata": {
+    "year": 2022,
+    "number": 6,
+    "url": "https://wiki.randommath.com/amc8/2022/problem-6"
+  },
+  "question_html": "<p>Three positive integers are equally spaced on a number line. The middle number is $15$ and the largest number is $4$ times the smallest number. What is the smallest of these three numbers?</p>",
+  "solutions": [
+    "<p>Let $a$ and $b$ represent the smallest and largest integers, respectively, with the number $15$ between them. The three integers are equally spaced, so $a$ and $b$ must be equidistant from $15$. Because $b$ is greater than $15$ and is a multiple of $4$, the smallest possible value of $b$ is $16$ and hence the smallest possible value of $a$ is $4$. If $a = 4$ and $b = 16$, the number $a$ will be farther from $15$ than $b$. The same is true if $a = 5$ and $b = 20$. If $a = 6$ and $b = 24$, however, both $a$ and $b$ will be $9$ units from $15$. For larger values of $a$, the number $a$ will be closer to $15$ than $b$. Therefore $a = 6$ and $b = 24$ is the only solution, and $6$ is the smallest of the three numbers.</p><div><img src=\"/images/2022_06_0.jpg\"/></div>",
+    "<p>Let $x$ and $4x$ represent the smallest and largest numbers, respectively. The distance between the smallest number and the middle number is $15 - x$. The distance between the largest number and the middle number is $4x -15$. The three integers are equally spaced, so the two distances must be equal. Therefore</p><p>$$15 - x = 4x - 15$$</p><p>$$30 = 5x$$</p><p>$$x = 6.$$</p><p>The smallest number is $6$.</p>",
+    "<p>Let $d$ denote the difference between the first two numbers. The three numbers are equally spaced, so the three numbers can be expressed as $15 - d$, $15$, and $15 + d$. It is given that the largest number is four times the smallest, so</p><p>$$15 + d = 4(15 - d).$$</p><p>Solving for $d$ gives</p><p>$$15 + d = 60 - 4d$$</p><p>$$5d = 45$$</p><p>$$d = 9.$$</p><p>Therefore the smallest number is $15 - d = 15 - 9 = 6$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2022_6.jpg",
+      "local": "/images/2022_06_0.jpg",
+      "filename": "2022_06_0.jpg"
+    }
+  ],
+  "options": [
+    "$4$",
+    "$5$",
+    "$6$",
+    "$7$",
+    "$8$"
+  ],
+  "correct_answer": "C"
+}

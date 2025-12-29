@@ -1,0 +1,42 @@
+{
+  "id": "2017_amc8_18",
+  "metadata": {
+    "year": 2017,
+    "number": 18,
+    "url": "https://wiki.randommath.com/amc8/2017/problem-18"
+  },
+  "content": {
+    "question_html": "<p>In the non-convex quadrilateral $ABCD$ shown below, $\\angle BCD$ is a right angle, $AB=12, BC=4, CD=3$, and $AD=13$. What is the area of quadrilateral $ABCD$?</p><div><img src=\"/images/2017_18_0.jpg\"/></div>",
+    "solutions": [
+      "<p>In right triangle $BCD, 3^{2}+4^{2}=5^{2}$, so $BD=5$. In $\\triangle ABD, 13^{2}=12^{2}+5^{2}$, so $\\triangle ABD$ is a right triangle with right angle $\\angle ABD$. The area of $\\triangle ABD$ is $\\frac{1}{2} \\cdot 5 \\cdot 12=30$. The area of $\\triangle BCD$ is $\\frac{1}{2} \\cdot 3 \\cdot 4=6$. So the area of the quadrilateral is $30-6=24$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-258.jpg",
+        "local": "/images/2017_18_0.jpg",
+        "filename": "2017_18_0.jpg"
+      }
+    ],
+    "options": [
+      "$12$",
+      "$24$",
+      "$26$",
+      "$30$",
+      "$36$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    }
+  ]
+}

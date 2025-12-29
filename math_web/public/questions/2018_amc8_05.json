@@ -1,0 +1,36 @@
+{
+  "id": "2018_amc8_05",
+  "metadata": {
+    "year": 2018,
+    "number": 5,
+    "url": "https://wiki.randommath.com/amc8/2018/problem-5"
+  },
+  "content": {
+    "question_html": "<p>What is the value of $1+3+5+\\dots+2017+2019-2-4-6-\\dots-2016-2018?$</p>",
+    "solutions": [
+      "<p>The Expression can be written as</p><p>$1+(3-2)+(5-4)+(7-6)+\\dots+(2019-2018)=1+\\frac{2018}{2}=1010$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$-1010$",
+      "$-1009$",
+      "$1008$",
+      "$1009$",
+      "$1010$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

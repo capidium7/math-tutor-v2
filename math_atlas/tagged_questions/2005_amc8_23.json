@@ -1,0 +1,57 @@
+{
+  "id": "2005_amc8_23",
+  "metadata": {
+    "year": 2005,
+    "number": 23,
+    "url": "https://wiki.randommath.com/amc8/2005/problem-23"
+  },
+  "content": {
+    "question_html": "Isosceles right triangle $ABC$ encloses a semicircle of area $2\\pi$. The circle has its center $O$ on hypotenuse $\\overline{AB}$ and is tangent to sides $\\overline{AC}$ and $\\overline{BC}$. What is the area of triangle $ABC$?\n<div><img src=\"/images/2005_23_0.jpg\"/></div>",
+    "solutions": [
+      "Reflect the triangle and the semicircle across the hypotenuse $\\overline{AB}$ to obtain a circle inscribed in a square. The circle has area $4\\pi$. The radius of a circle with area $4\\pi$ is $2$. The side length of the square is $4$ and the area of the square is $16$. So the area of the triangle is $8$.\n<div><img src=\"/images/2005_23_1.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-151(1).jpg",
+        "local": "/images/2005_23_0.jpg",
+        "filename": "2005_23_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-146.jpg",
+        "local": "/images/2005_23_1.jpg",
+        "filename": "2005_23_1.jpg"
+      }
+    ],
+    "options": [
+      "$6$",
+      "$8$",
+      "$3\\pi$",
+      "$10$",
+      "$4\\pi$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "circles",
+      "tag_name": "Circles"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "coordinate_geometry",
+      "tag_name": "Coordinate Geometry"
+    }
+  ]
+}

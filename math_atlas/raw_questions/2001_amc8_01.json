@@ -1,0 +1,14 @@
+{
+  "id": "2001_amc8_01",
+  "year": 2001,
+  "number": 1,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2001 AMC8 Problem 1</h1>\n<p><strong>Problem:</strong><br/>\nCasey's shop class is making a golf trophy. He has to paint <span><span><math><mrow><mn>300</mn></mrow>300</math></span></span> dimples on a golf ball. If it takes him <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> seconds to paint one dimple, how many minutes will he need to do his job?</p>\n<div><img src=\"/images/2001_01_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>12</mn></mrow>12</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>At <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> seconds per dimple, it takes <span><span><math><mrow><mn>300</mn><mo>\u00d7</mo><mn>2</mn><mo>=</mo><mn>600</mn></mrow>300 \\times 2=600</math></span></span> seconds to paint them. Since there are <span><span><math><mrow><mn>60</mn></mrow>60</math></span></span> seconds in a minute, he will need <span><span><math><mrow><mn>600</mn><mo>\u00f7</mo><mn>60</mn><mo>=</mo><mn>10</mn></mrow>600 \\div 60=10</math></span></span> minutes.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>D</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{D}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2001/problem-1",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-113(1).jpg",
+      "local": "/images/2001_01_0.jpg",
+      "filename": "2001_01_0.jpg"
+    }
+  ]
+}

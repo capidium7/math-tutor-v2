@@ -1,0 +1,22 @@
+{
+  "id": "2010_amc8_22",
+  "metadata": {
+    "year": 2010,
+    "number": 22,
+    "url": "https://wiki.randommath.com/amc8/2010/problem-22"
+  },
+  "question_html": "<p>The hundreds digit of a three-digit number is $2$ more than the units digit. The digits of the three-digit number are reversed, and the result is subtracted from the original three-digit number. What is the units digit of the result?</p>",
+  "solutions": [
+    "<p>Take $452$ as the original number, and subtract $254$. The difference is $198$ and the units digit is $8$. The same result will be obtained with any number that meets the criteria.</p>",
+    "<p>The original number is $100a+10b+c$, with $a-c=2$. The reversed number will be $100c+10b+a$. The difference is $99a-99c=99(a-c)=99(2)=198$. So the units digit is $8$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$0$",
+    "$2$",
+    "$4$",
+    "$6$",
+    "$8$"
+  ],
+  "correct_answer": "E"
+}

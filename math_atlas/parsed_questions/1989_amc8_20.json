@@ -1,0 +1,27 @@
+{
+  "id": "1989_amc8_20",
+  "metadata": {
+    "year": 1989,
+    "number": 20,
+    "url": "https://wiki.randommath.com/amc8/1989/problem-20"
+  },
+  "question_html": "<p>The figure may be folded along the lines shown to form a number cube. Three number faces come together at each corner of the cube. What is the largest sum of three numbers whose faces come together at a corner?</p>\n<div><img src=\"/images/1989_20_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Each number will share a corner with every number on the cube except the one on the opposite face. Thus the combinations involving $1-3, 2-5$, and $4-6$ cannot occur. Consequently the largest sum is $6+5+3=14$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-028.jpg",
+      "local": "/images/1989_20_0.jpg",
+      "filename": "1989_20_0.jpg"
+    }
+  ],
+  "options": [
+    "$11$",
+    "$12$",
+    "$13$",
+    "$14$",
+    "$15$"
+  ],
+  "correct_answer": "D"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "2008_amc8_19",
+  "metadata": {
+    "year": 2008,
+    "number": 19,
+    "url": "https://wiki.randommath.com/amc8/2008/problem-19"
+  },
+  "question_html": "<p>Eight points are spaced at intervals of one unit around a $2 \\times 2$ square, as shown. Two of the $8$ points are chosen at random. What is the probability that the points are one unit apart?</p><div><img src=\"/images/2008_19_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Choose two points. Any of the $8$ points can be the first choice, and any of the $7$ other points can be the second choice. So there are $8 \\times 7=56$<br/>ways of choosing the points in order. But each pair of points is counted twice, so there are $\\frac{56}{2}=28$ possible pairs.</p><p>Label the eight points as shown. Only segments $\\overline{A B}, \\overline{B C}, \\overline{C D}, \\overline{D E}, \\overline{E F}, \\overline{F G}$, $\\overline{G H}$ and $\\overline{H A}$ are $1$ unit long. So $8$ of the $28$ possible segments are $1$ unit long, and the probability that the points are one unit apart is $\\frac{8}{28}=\\frac{2}{7}$.</p>",
+    "<p>Pick the two points, one at a time. No matter how the first point is chosen, exactly $2$ of the remaining $7$ points are $1$ unit from this point. So the probability of the second point being $1$ unit from the first is $\\frac{2}{7}$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-170.jpg",
+      "local": "/images/2008_19_0.jpg",
+      "filename": "2008_19_0.jpg"
+    }
+  ],
+  "options": [
+    "$\\frac{1}{4}$",
+    "$\\frac{2}{7}$",
+    "$\\frac{4}{11}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{4}{7}$"
+  ],
+  "correct_answer": "B"
+}

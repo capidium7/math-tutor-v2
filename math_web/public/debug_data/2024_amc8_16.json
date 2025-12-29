@@ -1,0 +1,27 @@
+{
+  "id": "2024_amc8_16",
+  "metadata": {
+    "year": 2024,
+    "number": 16,
+    "url": "https://wiki.randommath.com/amc8/2024/problem-16"
+  },
+  "question_html": "<p>Minh enters the numbers $1$ through $81$ into the cells of a $9 \\times 9$ grid in some order. She calculates the product of the numbers in each row and column. What is the least number of rows and columns that could have a product divisible by $3$?</p>",
+  "solutions": [
+    "<p>We first need to note that there are $27$ multiples of $3$ from $1$ through $81$. If any row or column has a multiple of $3$, then the product of the numbers in the row or column will be divisible by $3$. From this, it is evident that we must try to place all $27$ multiples of $3$ together in some corner of the grid so the least number of products will be divisible by $3$. We can place $25$ multiples of $3$ in a $5 \\times 5$ grid so only $5$ rows and $5$ columns will have products that are divisible by $3$. The remaining $2$ multiples of $3$ can then be placed in the $6^{\\text{th}}$ column along the $1^{\\text{st}}$ and $2^{\\text{nd}}$ row of the $5 \\times 5$ grid so in total we will only have $6 + 5 = 11$ columns and rows that have products divisible by $3$, for a total of $11$ products divisible by $3$. The diagram below illustrates our process. The highlighted cells contain the multiples of $3$ while the dotted lines mark the rows or columns that have products which are divisible by $3$.</p><div><img src=\"/images/2024_16_0.jpg\"/></div><p>Thus, $D$ is the correct answer.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_sol_16.jpg",
+      "local": "/images/2024_16_0.jpg",
+      "filename": "2024_16_0.jpg"
+    }
+  ],
+  "options": [
+    "$8$",
+    "$9$",
+    "$10$",
+    "$11$",
+    "$12$"
+  ],
+  "correct_answer": "D"
+}

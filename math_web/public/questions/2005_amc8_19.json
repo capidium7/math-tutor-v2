@@ -1,0 +1,52 @@
+{
+  "id": "2005_amc8_19",
+  "metadata": {
+    "year": 2005,
+    "number": 19,
+    "url": "https://wiki.randommath.com/amc8/2005/problem-19"
+  },
+  "content": {
+    "question_html": "<p><strong>Problem:</strong><br/>\nWhat is the perimeter of trapezoid $ABCD$?</p>\n<div><img src=\"/images/2005_19_0.jpg\"/></div>",
+    "solutions": [
+      "<div><img src=\"/images/2005_19_1.jpg\"/></div>\n<p>By the Pythagorean Theorem, $AE = \\sqrt{30^{2} - 24^{2}} = \\sqrt{324} = 18$. (Or note that triangle $AEB$ is similar to a $3-4-5$ right triangle, so $AE = 3 \\times 6 = 18$.)</p>\n<p>Also $CF = 24$ and $FD = \\sqrt{25^{2} - 24^{2}} = \\sqrt{49} = 7$. The perimeter of the trapezoid is $50+30+18+50+7+25=180$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-150.jpg",
+        "local": "/images/2005_19_0.jpg",
+        "filename": "2005_19_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-145.jpg",
+        "local": "/images/2005_19_1.jpg",
+        "filename": "2005_19_1.jpg"
+      }
+    ],
+    "options": [
+      "$180$",
+      "$188$",
+      "$196$",
+      "$200$",
+      "$204$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "angles_polygons",
+      "tag_name": "Angles & Polygons"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "2001_amc8_15",
+  "metadata": {
+    "year": 2001,
+    "number": 15,
+    "url": "https://wiki.randommath.com/amc8/2001/problem-15"
+  },
+  "question_html": "<p>Homer began peeling a pile of $44$ potatoes at the rate of $3$ potatoes per minute. Four minutes later Christen joined him and peeled at the rate of $5$ potatoes per minute. When they finished, how many potatoes had Christen peeled?</p>",
+  "solutions": [
+    "<p>After $4$ minutes Homer had peeled $12$ potatoes. When Christen joined him, the combined rate of peeling was $8$ potatoes per minute, so the remaining $32$ potatoes required $4$ minutes to peel. In these $4$ minutes Christen peeled $20$ potatoes.</p>",
+    "<p>$$\\begin{array}{|c|c|c|c|}\\hline\n\\text{minute} &amp; \\text{Homer} &amp; \\text{Christen} &amp; \\text{running total} \\\\\n\\hline\n\\text{1} &amp; \\text{3} &amp;  &amp; \\text{3} \\\\\n\\text{2} &amp; \\text{3} &amp;  &amp; \\text{6} \\\\\n\\text{3} &amp; \\text{3} &amp;  &amp; \\text{9} \\\\\n\\text{4} &amp; \\text{3} &amp;  &amp; \\text{12} \\\\\n\\hline\n\\text{5} &amp; \\text{3} &amp; \\text{5} &amp; \\text{20} \\\\\n\\text{6} &amp; \\text{3} &amp; \\text{5} &amp; \\text{28} \\\\\n\\text{7} &amp; \\text{3} &amp; \\text{5} &amp; \\text{36} \\\\\n\\text{8} &amp; \\text{3} &amp; \\text{5} &amp; \\text{44} \\\\\n\\hline\n&amp; \\text{24} &amp; \\text{20} &amp; \\\\\n\\hline\n\\end{array}$$</p>"
+  ],
+  "images": [],
+  "options": [
+    "$20$",
+    "$24$",
+    "$32$",
+    "$33$",
+    "$40$"
+  ],
+  "correct_answer": "A"
+}

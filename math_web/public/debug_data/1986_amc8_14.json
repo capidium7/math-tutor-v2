@@ -1,0 +1,21 @@
+{
+  "id": "1986_amc8_14",
+  "metadata": {
+    "year": 1986,
+    "number": 14,
+    "url": "https://wiki.randommath.com/amc8/1986/problem-14"
+  },
+  "question_html": "<p>If $200 \\le a \\le 400$ and $600 \\le b \\le 1200$, then the largest value of the quotient $\\frac{b}{a}$ is</p>",
+  "solutions": [
+    "<p>The maximum value for the quotient $\\frac{b}{a}$ is formed by choosing the largest possible value for $b$ and the smallest possible value for $a$, or $\\frac{1200}{200}=6$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$\\frac{3}{2}$",
+    "$3$",
+    "$6$",
+    "$300$",
+    "$600$"
+  ],
+  "correct_answer": "C"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "1993_amc8_13",
+  "metadata": {
+    "year": 1993,
+    "number": 13,
+    "url": "https://wiki.randommath.com/amc8/1993/problem-13"
+  },
+  "question_html": "<p>The word \"HELP\" in block letters is painted in black with strokes $1$ unit wide on a $5$ by $15$ rectangular white sign with dimensions as shown. The area of the white portion of the sign, in square units, is</p><div><img src=\"/images/1993_13_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The white portion can be partitioned into rectangles as shown.</p><div><img src=\"/images/1993_13_1.jpg\"/></div><p>The sum of the areas of the white rectangles is $4(2)+3(5)+8+1+4=36$.</p>",
+    "<p>Compute the area of the black letters and subtract it from $5 \\times 15=75$, the total area of the sign:</p><p>$$\\begin{aligned}\n    \\textbf{H:} &amp; \\; 2(1 \\times 5) + 1 \\times 1 = 11, \\\\\n    \\textbf{E:} &amp; \\; 1 \\times 5 + 3(2 \\times 1) = 11, \\\\\n    \\textbf{L:} &amp; \\; 1 \\times 5 + 1 \\times 2 = 7, \\\\\n    \\textbf{P:} &amp; \\; 1 \\times 5 + 2(1 \\times 1) + 1 \\times 3 = 10.\n\\end{aligned}$$</p><p>The area of the white portion is $75-(11+11+7+10)=36$.</p>",
+    "<p>Superimpose a $1 \\times 1$ grid on the sign and count the $36$ white squares:</p><div><img src=\"/images/1993_13_2.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-054.jpg",
+      "local": "/images/1993_13_0.jpg",
+      "filename": "1993_13_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-054.jpg",
+      "local": "/images/1993_13_1.jpg",
+      "filename": "1993_13_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-055.jpg",
+      "local": "/images/1993_13_2.jpg",
+      "filename": "1993_13_2.jpg"
+    }
+  ],
+  "options": [
+    "$30$",
+    "$32$",
+    "$34$",
+    "$36$",
+    "$38$"
+  ],
+  "correct_answer": "D"
+}

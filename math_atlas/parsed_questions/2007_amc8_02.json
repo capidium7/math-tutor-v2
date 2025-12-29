@@ -1,0 +1,27 @@
+{
+  "id": "2007_amc8_02",
+  "metadata": {
+    "year": 2007,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/2007/problem-2"
+  },
+  "question_html": "<p><strong>Problem:</strong><br/>Six-hundred fifty students were surveyed about their pasta preferences. The choices were lasagna, manicotti, ravioli and spaghetti. The results of the survey are displayed in the bar graph. What is the ratio of the number of students who preferred spaghetti to the number of students who preferred manicotti?</p>\n<div><img src=\"/images/2007_02_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The ratio of the number of students who preferred spaghetti to the number of students who preferred manicotti is $\\frac{250}{100}=\\frac{5}{2}$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-164(2).jpg",
+      "local": "/images/2007_02_0.jpg",
+      "filename": "2007_02_0.jpg"
+    }
+  ],
+  "options": [
+    "$\\frac{2}{5}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{5}{4}$",
+    "$\\frac{5}{3}$",
+    "$\\frac{5}{2}$"
+  ],
+  "correct_answer": "E"
+}

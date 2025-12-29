@@ -1,0 +1,57 @@
+{
+  "id": "2003_amc8_08",
+  "metadata": {
+    "year": 2003,
+    "number": 8,
+    "url": "https://wiki.randommath.com/amc8/2003/problem-8"
+  },
+  "content": {
+    "question_html": "<p>Four friends, Art, Roger, Paul and Trisha, bake cookies, and all cookies have the same thickness. The shapes of the cookies differ, as shown.</p><ul>\n<li>Art's cookies are trapezoids:</li>\n</ul>\n<div><img src=\"/images/2003_08_0.jpg\"/></div>\n<ul>\n<li>Roger's cookies are rectangles:</li>\n</ul>\n<div><img src=\"/images/2003_08_1.jpg\"/></div>\n<ul>\n<li>Paul's cookies are parallelograms:</li>\n</ul>\n<div><img src=\"/images/2003_08_2.jpg\"/></div>\n<ul>\n<li>Trisha's cookies are triangles:</li>\n</ul>\n<div><img src=\"/images/2003_08_3.jpg\"/></div>\n<p>Each friend uses the same amount of dough, and Art makes exactly $12$ cookies.</p>\n<p>Who gets the fewest cookies from one batch of cookie dough?</p>",
+    "solutions": [
+      "<p>Because all of the cookies have the same thickness, only the surface area of their shapes needs to be considered. The surface area of each of Art's trapezoid cookies is $\\frac{1}{2} \\cdot 3 \\cdot 8 = 12 \\text{ in}^2$. Since he makes $12$ cookies, the surface area of the dough is $12 \\times 12 = 144 \\text{ in}^2$.</p>\n<p>Roger's rectangle cookies each have surface area $2 \\cdot 4 = 8 \\text{ in}^2$; therefore, he makes $144 \\div 8 = 18$ cookies.</p>\n<p>Paul's parallelogram cookies each have surface area $2 \\cdot 3 = 6 \\text{ in}^2$. He makes $144 \\div 6 = 24$ cookies.</p>\n<p>Trisha's triangle cookies each have surface area $\\frac{1}{2} \\cdot 4 \\cdot 3 = 6 \\text{ in}^2$. She makes $144 \\div 6 = 24$ cookies.</p>\n<p>So Art makes the fewest cookies.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-130(2).jpg",
+        "local": "/images/2003_08_0.jpg",
+        "filename": "2003_08_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-130(1).jpg",
+        "local": "/images/2003_08_1.jpg",
+        "filename": "2003_08_1.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-130.jpg",
+        "local": "/images/2003_08_2.jpg",
+        "filename": "2003_08_2.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-130(3).jpg",
+        "local": "/images/2003_08_3.jpg",
+        "filename": "2003_08_3.jpg"
+      }
+    ],
+    "options": [
+      "Art",
+      "Paul",
+      "Roger",
+      "Trisha",
+      "There is a tie for fewest."
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    }
+  ]
+}

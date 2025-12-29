@@ -1,0 +1,47 @@
+{
+  "id": "1986_amc8_21",
+  "metadata": {
+    "year": 1986,
+    "number": 21,
+    "url": "https://wiki.randommath.com/amc8/1986/problem-21"
+  },
+  "content": {
+    "question_html": "<p>Suppose one of the eight lettered identical squares is included with the four squares in ' the T-shaped figure outlined. How many of the resulting figures can be folded into a topless cubical box?</p><div><img src=\"/images/1986_21_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Label the four squares in the T-shaped figure $X, Y, Z, W$ as shown. First think of $W$ as the base of the cube. Then $X, Y, Z$ will be three of the \"sides\" and the fourth side could be $A, E$, or $H$. Now think of $Y$ as the base. Then $X, W, Z$ are three sides and $B, D$, or $F$ could be the fourth side. $C$ and $G$ are not possible because four sides of a cube cannot come together at a point.</p><div><img src=\"/images/1986_21_1.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-011(1).jpg",
+        "local": "/images/1986_21_0.jpg",
+        "filename": "1986_21_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-011.jpg",
+        "local": "/images/1986_21_1.jpg",
+        "filename": "1986_21_1.jpg"
+      }
+    ],
+    "options": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$",
+      "$6$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "3d_geometry_spatial",
+      "tag_name": "3D Geometry & Spatial Visualization"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

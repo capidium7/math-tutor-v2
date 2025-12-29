@@ -1,0 +1,14 @@
+{
+  "id": "2007_amc8_23",
+  "year": 2007,
+  "number": 23,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2007 AMC8 Problem 23</h1>\n<p><strong>Problem:</strong><br/>\nWhat is the area of the shaded pinwheel shown in the <span><span><math><mrow><mn>5</mn><mo>\u00d7</mo><mn>5</mn></mrow>5 \\times 5</math></span></span> grid?</p>\n<div><img src=\"/images/2007_23_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>12</mn></mrow>12</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Find the area of the unshaded portion of the <span><span><math><mrow><mn>5</mn><mo>\u00d7</mo><mn>5</mn></mrow>5 \\times 5</math></span></span> grid, then subtract the unshaded area from the total area of the grid. The unshaded triangle in the middle of the top of the <span><span><math><mrow><mn>5</mn><mo>\u00d7</mo><mn>5</mn></mrow>5 \\times 5</math></span></span> grid has a base of <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> and an altitude of <span><span><math><mrow><mstyle><mfrac><mn>5</mn><mn>2</mn></mfrac></mstyle></mrow>\\dfrac{5}{2}</math></span></span>. The four unshaded triangles have a total area of <span><span><math><mrow><mn>4</mn><mo>\u00d7</mo><mstyle><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mo>\u00d7</mo><mn>3</mn><mo>\u00d7</mo><mstyle><mfrac><mn>5</mn><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>15</mn></mrow>4 \\times \\dfrac{1}{2} \\times 3 \\times \\dfrac{5}{2}=15</math></span></span> square units. The four corner squares are also unshaded, so the shaded pinwheel has an area of <span><span><math><mrow><mn>25</mn><mo>\u2212</mo><mn>15</mn><mo>\u2212</mo><mn>4</mn><mo>=</mo><mn>6</mn></mrow>25-15-4=6</math></span></span> square units.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>B</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{B}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2007/problem-23",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-168.jpg",
+      "local": "/images/2007_23_0.jpg",
+      "filename": "2007_23_0.jpg"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "1989_amc8_02",
+  "metadata": {
+    "year": 1989,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/1989/problem-2"
+  },
+  "question_html": "<p>$\\frac{2}{10}+\\frac{4}{100}+\\frac{6}{1000}=$</p>",
+  "solutions": [
+    "<p>The sum is $.2+.04+.006=.246$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$.012$",
+    "$.0246$",
+    "$12$",
+    "$.246$",
+    "$246$"
+  ],
+  "correct_answer": "D"
+}

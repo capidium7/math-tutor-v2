@@ -1,0 +1,52 @@
+{
+  "id": "2003_amc8_15",
+  "metadata": {
+    "year": 2003,
+    "number": 15,
+    "url": "https://wiki.randommath.com/amc8/2003/problem-15"
+  },
+  "content": {
+    "question_html": "<p><strong>Problem:</strong><br/>A figure is constructed from unit cubes. Each cube shares at least one face with another cube. What is the minimum number of cubes needed to build a figure with the front and side views shown?</p><div><img src=\"/images/2003_15_0.jpg\"/></div>",
+    "solutions": [
+      "<p>There are only two ways to construct a solid from three cubes so that each cube shares a face with at least one other:</p><div><img src=\"/images/2003_15_1.jpg\"/></div><p>and</p><div><img src=\"/images/2003_15_2.jpg\"/></div><p>Neither of these configurations has both the front and side views shown. The four-cube configuration has the required front and side views. Thus at least four cubes are necessary.</p><div><img src=\"/images/2003_15_3.jpg\"/></div><p>Question: Is it possible to construct a five-cube configuration with these front and side views?</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2003_amc8_15.jpg",
+        "local": "/images/2003_15_0.jpg",
+        "filename": "2003_15_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-129(1).jpg",
+        "local": "/images/2003_15_1.jpg",
+        "filename": "2003_15_1.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-129.jpg",
+        "local": "/images/2003_15_2.jpg",
+        "filename": "2003_15_2.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-129(2).jpg",
+        "local": "/images/2003_15_3.jpg",
+        "filename": "2003_15_3.jpg"
+      }
+    ],
+    "options": [
+      "$3$",
+      "$4$",
+      "$5$",
+      "$6$",
+      "$7$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "3d_geometry_spatial",
+      "tag_name": "3D Geometry & Spatial Visualization"
+    }
+  ]
+}

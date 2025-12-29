@@ -1,0 +1,36 @@
+{
+  "id": "2024_amc8_01",
+  "metadata": {
+    "year": 2024,
+    "number": 1,
+    "url": "https://wiki.randommath.com/amc8/2024/problem-1"
+  },
+  "content": {
+    "question_html": "<p>What is the ones digit of</p><p>$$222,222 - 22,222 - 2,222 - 222 - 22 - 2?$$</p>",
+    "solutions": [
+      "<p>We only need to consider the ones digits of each number (except for the first one so we avoid getting a negative answer):</p><p>$$22 - 2 - 2 - 2 - 2 - 2 = 12$$</p><p>which has a ones digit of $2$.</p><p>Thus, $B$ is the correct answer.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$0$",
+      "$2$",
+      "$4$",
+      "$6$",
+      "$8$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "digits_place_value",
+      "tag_name": "Digits & Place Value"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "2014_amc8_25",
+  "metadata": {
+    "year": 2014,
+    "number": 25,
+    "url": "https://wiki.randommath.com/amc8/2014/problem-25"
+  },
+  "content": {
+    "question_html": "<p>A straight one-mile stretch of highway, $40$ feet wide, is closed. Robert rides his bike on a path composed of semicircles as shown. If he rides at $5$ miles per hour, how many hours will it take to cover the one-mile stretch?</p><p>Note: $1$ mile $= 5280$ feet</p><div><img src=\"/images/2014_25_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Each semicircle moves Robert $40$ feet ahead, so he would have to ride $5280 \\div 40=132$ semicircles to cover $1$ mile. Riding $132$ semicircles is equal to the distance of $66$ full circles. Each circle has a circumference of $40\\pi$, so Robert rides $66 \\cdot 40\\pi$ feet. Converting to miles, that is $\\frac{66 \\cdot 40\\pi}{5280}=\\frac{\\pi}{2}$ miles. Since he is riding at $5$ miles per hour, it will take him $\\frac{\\pi}{2} \\div 5=\\frac{\\pi}{10}$ hours.</p>",
+      "<p>Each semi-circular path is $\\frac{\\pi}{2}$ times as long as the straight path. Since the straight path would take $\\frac{1}{5}$ hour to ride, the curved path will take $\\frac{1}{5} \\cdot \\frac{\\pi}{2}=\\frac{\\pi}{10}$ hours to ride.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-232.jpg",
+        "local": "/images/2014_25_0.jpg",
+        "filename": "2014_25_0.jpg"
+      }
+    ],
+    "options": [
+      "$\\frac{\\pi}{11}$",
+      "$\\frac{\\pi}{10}$",
+      "$\\frac{\\pi}{5}$",
+      "$\\frac{2\\pi}{5}$",
+      "$\\frac{2\\pi}{3}$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "distance_rate_time",
+      "tag_name": "Distance, Rate & Time"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "circles",
+      "tag_name": "Circles"
+    }
+  ]
+}

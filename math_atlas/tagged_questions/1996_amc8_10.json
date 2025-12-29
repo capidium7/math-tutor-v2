@@ -1,0 +1,47 @@
+{
+  "id": "1996_amc8_10",
+  "metadata": {
+    "year": 1996,
+    "number": 10,
+    "url": "https://wiki.randommath.com/amc8/1996/problem-10"
+  },
+  "content": {
+    "question_html": "<p>When Walter drove up to the gasoline pump, he noticed that his gasoline tank was $\\frac{1}{8}$ full. He purchased $7.5$ gallons of gasoline for <span>$</span>10. With this additional gasoline, his gasoline tank was then $\\frac{5}{8}$ full. The number of gallons of gasoline his tank holds when it is full is</p>",
+    "solutions": [
+      "<p>The gasoline tank going from $\\frac{1}{8}$ to $\\frac{5}{8}$ full represents an increase of $\\frac{5}{8} - \\frac{1}{8} = \\frac{1}{2}$ tank. Since half a tank is $7.5$ gallons, it follows that a full tank is $2 \\times 7.5 = 15$ gallons.</p><div><img src=\"/images/1996_10_0.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-080.jpg",
+        "local": "/images/1996_10_0.jpg",
+        "filename": "1996_10_0.jpg"
+      }
+    ],
+    "options": [
+      "$8.75$",
+      "$10$",
+      "$11.5$",
+      "$15$",
+      "$22.5$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    }
+  ]
+}

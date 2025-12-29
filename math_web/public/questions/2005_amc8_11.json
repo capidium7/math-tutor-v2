@@ -1,0 +1,42 @@
+{
+  "id": "2005_amc8_11",
+  "metadata": {
+    "year": 2005,
+    "number": 11,
+    "url": "https://wiki.randommath.com/amc8/2005/problem-11"
+  },
+  "content": {
+    "question_html": "<p>The sales tax rate in Bergville is $6\\%$. During a sale at the Bergville Coat Closet, the price of a coat is discounted $20\\%$ from its <span>$</span>90.00 price. Two clerks, Jack and Jill, calculate the bill independently. Jack rings up <span>$</span>90.00 and adds $6\\%$ sales tax, then subtracts $20\\%$ from this total. Jill rings up <span>$</span>90.00, subtracts $20\\%$ of the price, then adds $6\\%$ of the discounted price for sales tax. What is Jack's total minus Jill's total?</p><div><img src=\"/images/2005_11_0.jpg\"/></div>",
+    "solutions": [
+      "<p>To add $6\\%$ sales tax to an item, multiply the price by $1.06$. To calculate a $20\\%$ discount, multiply the price by $0.8$. Because both actions require only multiplication, and because multiplication is commutative, the order of operations doesn't matter. Jack and Jill will get the same total.</p><p>Note: Jack's final computation is $0.80(1.06 \\times <span>$</span>90.00)$ and Jill's is $1.06(0.80 \\times <span>$</span>90.00)$. Both yield the same product, <span>$</span>76.32.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-148.jpg",
+        "local": "/images/2005_11_0.jpg",
+        "filename": "2005_11_0.jpg"
+      }
+    ],
+    "options": [
+      "-$<span>$</span>1.06",
+      "-$<span>$</span>0.53",
+      "<span>$</span>0",
+      "$<span>$</span>0.53",
+      "$<span>$</span>1.06"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

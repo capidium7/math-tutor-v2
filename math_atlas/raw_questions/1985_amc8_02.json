@@ -1,0 +1,14 @@
+{
+  "id": "1985_amc8_02",
+  "year": 1985,
+  "number": 2,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1985 AMC8 Problem 2</h1>\n<p><strong>Problem:</strong><br/>\n<span><span><math><mrow><mn>90</mn><mo>+</mo><mn>91</mn><mo>+</mo><mn>92</mn><mo>+</mo><mn>93</mn><mo>+</mo><mn>94</mn><mo>+</mo><mn>95</mn><mo>+</mo><mn>96</mn><mo>+</mo><mn>97</mn><mo>+</mo><mn>98</mn><mo>+</mo><mn>99</mn><mo>=</mo></mrow>90+91+92+93+94+95+96+97+98+99=</math></span></span></p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>845</mn></mrow>845</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>945</mn></mrow>945</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>1005</mn></mrow>1005</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>1025</mn></mrow>1025</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>1045</mn></mrow>1045</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>By estimating, we see that the desired sum is between <span><span><math><mrow><mn>10</mn><mo>\u00d7</mo><mn>90</mn><mo>=</mo><mn>900</mn></mrow>10 \\times 90=900</math></span></span> and <span><span><math><mrow><mn>10</mn><mo>\u00d7</mo><mn>100</mn><mo>=</mo><mn>1000</mn></mrow>10 \\times 100=1000</math></span></span>, so it must be <span><span><math><mrow><mn>945</mn></mrow>945</math></span></span>.</p>\n<p><span><span><span><math><mrow><mtext>OR</mtext></mrow>\\textbf{OR}\n</math></span></span></span></p><p>Pair the numbers as shown. The sum of each pair is <span><span><math><mrow><mn>189</mn></mrow>189</math></span></span>, so the desired sum is <span><span><math><mrow><mn>5</mn><mo>\u00d7</mo><mn>189</mn><mo>=</mo><mn>945</mn></mrow>5 \\times 189= 945</math></span></span>.</p>\n<div><img src=\"/images/1985_02_0.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>B</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{B}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1985/problem-2",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-002.jpg",
+      "local": "/images/1985_02_0.jpg",
+      "filename": "1985_02_0.jpg"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "1997_amc8_20",
+  "metadata": {
+    "year": 1997,
+    "number": 20,
+    "url": "https://wiki.randommath.com/amc8/1997/problem-20"
+  },
+  "content": {
+    "question_html": "<p>A pair of $8$-sided dice have sides numbered $1$ through $8$. Each side has the same probability (chance) of landing face up. The probability that the product of the two numbers on the sides that land face-up exceeds $36$ is</p>",
+    "solutions": [
+      "<p>There are $64$ equally likely possibilities for the numbers on the two dice. Of these, only $(5,8)$, $(6,7)$, $(6,8)$, $(7,6)$, $(7,7)$, $(7,8)$, $(8,5)$, $(8,6)$, $(8,7)$, and $(8,8)$ give products exceeding $36$, so the probability of this occurring is $\\frac{10}{64}=\\frac{5}{32}$.</p>",
+      "<p>Make a table for the sample space:</p>\n<p>$$ \\begin{array}{|c|c|c|c|c|c|c|c|c|}\n\\hline\nx &amp; 1 &amp; 2 &amp; 3 &amp; 4 &amp; 5 &amp; 6 &amp; 7 &amp; 8 \\\\\n\\hline\n1 &amp; 1 &amp; 2 &amp; 3 &amp; 4 &amp; 5 &amp; 6 &amp; 7 &amp; 8 \\\\\n\\hline\n2 &amp; 2 &amp; 4 &amp; 6 &amp; 8 &amp; 10 &amp; 12 &amp; 14 &amp; 16 \\\\\n\\hline\n3 &amp; 3 &amp; 6 &amp; 9 &amp; 12 &amp; 15 &amp; 18 &amp; 21 &amp; 24 \\\\\n\\hline\n4 &amp; 4 &amp; 8 &amp; 12 &amp; 16 &amp; 20 &amp; 24 &amp; 28 &amp; 32 \\\\\n\\hline\n5 &amp; 5 &amp; 10 &amp; 15 &amp; 20 &amp; 25 &amp; 30 &amp; 35 &amp; (40) \\\\\n\\hline\n6 &amp; 6 &amp; 12 &amp; 18 &amp; 24 &amp; 30 &amp; 36 &amp; (42) &amp; (48) \\\\\n\\hline\n7 &amp; 7 &amp; 14 &amp; 21 &amp; 28 &amp; 35 &amp; (42) &amp; (49) &amp; (56) \\\\\n\\hline\n8 &amp; 8 &amp; 16 &amp; 24 &amp; 32 &amp; (40) &amp; (48) &amp; (56) &amp; (64) \\\\\n\\hline\n\\end{array} $$</p>\n<p>The ten circled products exceed $36$ so the probability of this occurring is $\\frac{10}{64}$ or $\\frac{5}{32}$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$\\frac{5}{32}$",
+      "$\\frac{11}{64}$",
+      "$\\frac{3}{16}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{2}$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "probability",
+      "tag_name": "Probability"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

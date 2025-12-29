@@ -1,0 +1,43 @@
+{
+  "id": "2008_amc8_16",
+  "metadata": {
+    "year": 2008,
+    "number": 16,
+    "url": "https://wiki.randommath.com/amc8/2008/problem-16"
+  },
+  "content": {
+    "question_html": "<p>A shape is created by joining seven unit cubes, as shown. What is the ratio of the volume in cubic units to the surface area in square units?</p><div><img src=\"/images/2008_16_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The volume is $7 \\times 1=7$ cubic units. Six of the cubes have $5$ square faces exposed. The middle cube has no face exposed. So the total surface area of the figure is $5 \\times 6=30$ square units. The ratio of the volume to the surface area is $7:30$.</p>",
+      "<p>The volume is $7 \\times 1=7$ cubic units. There are five unit squares facing each of six directions: front, back, top, bottom, left and right, for a total of $30$ square units of surface area. The ratio of the volume to the surface area is $7:30$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-176.jpg",
+        "local": "/images/2008_16_0.jpg",
+        "filename": "2008_16_0.jpg"
+      }
+    ],
+    "options": [
+      "$1:6$",
+      "$7:36$",
+      "$1:5$",
+      "$7:30$",
+      "$6:25$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "3d_geometry_spatial",
+      "tag_name": "3D Geometry & Spatial Visualization"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    }
+  ]
+}

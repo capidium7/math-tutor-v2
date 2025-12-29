@@ -1,0 +1,36 @@
+{
+  "id": "1998_amc8_16",
+  "metadata": {
+    "year": 1998,
+    "number": 16,
+    "url": "https://wiki.randommath.com/amc8/1998/problem-16"
+  },
+  "content": {
+    "question_html": "<p>In the very center of the Irenic Sea lie the beautiful Nisos Isles. In $1998$ the number of people on these islands is only $200$, but the population triples every $25$ years. Queen Irene has decreed that there must be at least $1.5$ square miles for every person living in the Isles. The total area of the Nisos Isles is $24,900$ square miles.<br/>\nEstimate the year in which the population of Nisos will be approximately $6,000$ .</p>",
+    "solutions": [
+      "<p>$$ \n\\begin{array}{|c|c|} \n\\hline\n\\text{Year} &amp; \\text{Population} \\\\ \n\\hline\n1998 &amp; 200 \\\\ \n2023 &amp; 600 \\\\ \n2048 &amp; 1,800 \\\\ \n2073 &amp; 5,400 \\\\ \n2098 &amp; 16,200 \\\\ \n\\hline\n\\end{array}\n$$</p><p>Of the choices available the year $2075$ is the best estimate.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$2050$",
+      "$2075$",
+      "$2100$",
+      "$2125$",
+      "$2150$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "1993_amc8_05",
+  "metadata": {
+    "year": 1993,
+    "number": 5,
+    "url": "https://wiki.randommath.com/amc8/1993/problem-5"
+  },
+  "question_html": "<p>Which one of the following bar graphs could represent the data from the circle graph?</p>\n<div><img src=\"/images/1993_05_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The unshaded area is half the total, and each of the shaded areas is one fourth of the total. This is represented in bar graph $(C)$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-052.jpg",
+      "local": "/images/1993_05_0.jpg",
+      "filename": "1993_05_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-052(2).jpg",
+      "local": "/images/1993_05_1.jpg",
+      "filename": "1993_05_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-052(1).jpg",
+      "local": "/images/1993_05_2.jpg",
+      "filename": "1993_05_2.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-052(4).jpg",
+      "local": "/images/1993_05_3.jpg",
+      "filename": "1993_05_3.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-052(3).jpg",
+      "local": "/images/1993_05_4.jpg",
+      "filename": "1993_05_4.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-052(5).jpg",
+      "local": "/images/1993_05_5.jpg",
+      "filename": "1993_05_5.jpg"
+    }
+  ],
+  "options": [
+    "<div><img src=\"/images/1993_05_1.jpg\"/></div>",
+    "<div><img src=\"/images/1993_05_2.jpg\"/></div>",
+    "<div><img src=\"/images/1993_05_3.jpg\"/></div>",
+    "<div><img src=\"/images/1993_05_4.jpg\"/></div>",
+    "<div><img src=\"/images/1993_05_5.jpg\"/></div>"
+  ],
+  "correct_answer": "C"
+}

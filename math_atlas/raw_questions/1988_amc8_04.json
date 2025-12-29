@@ -1,0 +1,8 @@
+{
+  "id": "1988_amc8_04",
+  "year": 1988,
+  "number": 4,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1988 AMC8 Problem 4</h1>\n<p><strong>Problem:</strong><br/>\nThe figure consists of alternating light and dark squares. The number of dark squares exceeds the number of light squares by</p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>7</mn></mrow>7</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>9</mn></mrow>9</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>11</mn></mrow>11</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>In each row, including the first, there is one more dark square than light square. Since there are <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span> rows, there must be <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span> more dark squares than light squares.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>B</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{B}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1988/problem-4",
+  "saved_images": []
+}

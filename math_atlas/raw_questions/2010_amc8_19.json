@@ -1,0 +1,19 @@
+{
+  "id": "2010_amc8_19",
+  "year": 2010,
+  "number": 19,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2010 AMC8 Problem 19</h1>\n<p><strong>Problem:</strong><br/>\nThe two circles pictured have the same center <span><span><math><mrow><mi>C</mi></mrow>C</math></span></span>. Chord <span><span><math><mrow><mover><mrow><mi>A</mi><mi>D</mi></mrow><mo>\u203e</mo></mover></mrow>\\overline{A D}</math></span></span> is tangent to the inner circle at <span><span><math><mrow><mi>B</mi><mo>,</mo><mi>A</mi><mi>C</mi></mrow>B, A C</math></span></span> is <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span>, and chord <span><span><math><mrow><mover><mrow><mi>A</mi><mi>D</mi></mrow><mo>\u203e</mo></mover></mrow>\\overline{A D}</math></span></span> has length <span><span><math><mrow><mn>16</mn></mrow>16</math></span></span>. What is the area between the two circles?</p>\n<div><img src=\"/images/2010_19_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>36</mn><mi>\u03c0</mi></mrow>36 \\pi</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>49</mn><mi>\u03c0</mi></mrow>49 \\pi</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>64</mn><mi>\u03c0</mi></mrow>64 \\pi</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>81</mn><mi>\u03c0</mi></mrow>81 \\pi</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>100</mn><mi>\u03c0</mi></mrow>100 \\pi</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>In the right triangle <span><span><math><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mo>,</mo><mi>A</mi><mi>B</mi></mrow>A B C, A B</math></span></span> is <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span>. By the Pythagorean Theorem, <span><span><math><mrow><msup><mn>8</mn><mn>2</mn></msup><mo>+</mo><mi>B</mi><msup><mi>C</mi><mn>2</mn></msup><mo>=</mo><mn>1</mn><msup><mn>0</mn><mn>2</mn></msup></mrow>8^{2}+B C^{2}=10^{2}</math></span></span> so <span><span><math><mrow><mi>B</mi><mi>C</mi><mo>=</mo><mn>6</mn></mrow>B C=6</math></span></span>. The area of the outer circle is <span><span><math><mrow><mn>1</mn><msup><mn>0</mn><mn>2</mn></msup><mi>\u03c0</mi><mo>=</mo><mn>100</mn><mi>\u03c0</mi></mrow>10^{2} \\pi=100 \\pi</math></span></span> and the area of the inner circle is <span><span><math><mrow><msup><mn>6</mn><mn>2</mn></msup><mi>\u03c0</mi><mo>=</mo><mn>36</mn><mi>\u03c0</mi></mrow>6^{2} \\pi=36 \\pi</math></span></span>. The area between the circles is <span><span><math><mrow><mn>100</mn><mi>\u03c0</mi><mo>\u2212</mo><mn>36</mn><mi>\u03c0</mi><mo>=</mo><mn>64</mn><mi>\u03c0</mi></mrow>100 \\pi-36 \\pi=64 \\pi</math></span></span>.</p>\n<div><img src=\"/images/2010_19_1.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2010/problem-19",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-195.jpg",
+      "local": "/images/2010_19_0.jpg",
+      "filename": "2010_19_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-186.jpg",
+      "local": "/images/2010_19_1.jpg",
+      "filename": "2010_19_1.jpg"
+    }
+  ]
+}

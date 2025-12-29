@@ -1,0 +1,37 @@
+{
+  "id": "1993_amc8_11",
+  "metadata": {
+    "year": 1993,
+    "number": 11,
+    "url": "https://wiki.randommath.com/amc8/1993/problem-11"
+  },
+  "content": {
+    "question_html": "<p>Consider this histogram of the scores for $81$ students taking a test:</p><div><img src=\"/images/1993_11_0.jpg\"/></div><p>The median is in the interval labeled</p>",
+    "solutions": [
+      "<p>Since $81$ took the test, the median (middle) score is the $41^{\\text{st}}$. The test interval containing the $41^{\\text{st}}$ score is labeled $70$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-054(1).jpg",
+        "local": "/images/1993_11_0.jpg",
+        "filename": "1993_11_0.jpg"
+      }
+    ],
+    "options": [
+      "$60$",
+      "$65$",
+      "$70$",
+      "$75$",
+      "$80$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    }
+  ]
+}

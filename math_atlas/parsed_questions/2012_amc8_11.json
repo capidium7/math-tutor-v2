@@ -1,0 +1,21 @@
+{
+  "id": "2012_amc8_11",
+  "metadata": {
+    "year": 2012,
+    "number": 11,
+    "url": "https://wiki.randommath.com/amc8/2012/problem-11"
+  },
+  "question_html": "<p>The mean, median, and unique mode of the positive integers $3, 4, 5, 6, 6, 7, x$ are all equal. What is the value of $x$?</p>",
+  "solutions": [
+    "<p>Because the mode is unique, it must be $6$, so the mean must also be $6$. The sum of the seven numbers is $31+x$, which must be equal to $7 \\times 6=42$. Therefore $x=11$. The median of the numbers $3, 4, 5, 6, 6, 7, 11$ is also $6$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$5$",
+    "$6$",
+    "$7$",
+    "$11$",
+    "$12$"
+  ],
+  "correct_answer": "D"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2022_amc8_02",
+  "metadata": {
+    "year": 2022,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/2022/problem-2"
+  },
+  "question_html": "<p><strong>Problem:</strong><br/>Consider these two operations:</p><p>$a \\diamond b = a^2 - b^2$</p><p>$a \\star b = (a - b)^2$</p><p>Compute the value:</p><p>$(5 \\diamond 3) \\star 6$</p>",
+  "solutions": [
+    "<p>The value of the expression in parentheses is</p><p>$5 \\diamond 3 = 5^2 - 3^2 = 25 - 9 = 16.$</p><p>Substituting that value into the larger expression gives</p><p>$5 \\diamond 3 \\star 6 = 16 \\star 6 = (16 - 6)^2 = 10^2 = 100$</p>"
+  ],
+  "images": [],
+  "options": [
+    "$-20$",
+    "$4$",
+    "$16$",
+    "$100$",
+    "$220$"
+  ],
+  "correct_answer": "D"
+}

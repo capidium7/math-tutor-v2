@@ -1,0 +1,42 @@
+{
+  "id": "1992_amc8_17",
+  "metadata": {
+    "year": 1992,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/1992/problem-17"
+  },
+  "content": {
+    "question_html": "<p>The sides of a triangle have lengths $6.5, 10$, and $s$, where $s$ is a whole number. What is the smallest possible value of $s$?</p><div><img src=\"/images/1992_17_0.jpg\"/></div>",
+    "solutions": [
+      "<p>For any triangle, the sum of the lengths of any two sides must be greater than the length of the third side. Thus $6.5+s$ must be greater than $10$. The smallest such whole number for $s$ is $4$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-047(5).jpg",
+        "local": "/images/1992_17_0.jpg",
+        "filename": "1992_17_0.jpg"
+      }
+    ],
+    "options": [
+      "$3$",
+      "$4$",
+      "$5$",
+      "$6$",
+      "$7$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

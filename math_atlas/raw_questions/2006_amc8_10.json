@@ -1,0 +1,34 @@
+{
+  "id": "2006_amc8_10",
+  "year": 2006,
+  "number": 10,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2006 AMC8 Problem 10</h1>\n<p><strong>Problem:</strong><br/>\nJorge's teacher asks him to plot all the ordered pairs <span><span><math><mrow><mo>(</mo><mi>w</mi><mo>,</mo><mi>l</mi><mo>)</mo></mrow>(w, l)</math></span></span> of positive integers for which <span><span><math><mrow><mi>w</mi></mrow>w</math></span></span> is the width and <span><span><math><mrow><mi>l</mi></mrow>l</math></span></span> is the length of a rectangle with area <span><span><math><mrow><mn>12</mn></mrow>12</math></span></span>. What should his graph look like?</p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. </p><div><img src=\"/images/2006_10_0.jpg\"/></div><br/><div>\nB. </div><div><img src=\"/images/2006_10_1.jpg\"/></div><br/><div>\nC. </div><div><img src=\"/images/2006_10_2.jpg\"/></div><br/><div>\nD. </div><div><img src=\"/images/2006_10_3.jpg\"/></div><br/><div>\nE. </div><div><img src=\"/images/2006_10_4.jpg\"/></div><p></p>\n<p><strong>Solution:</strong></p>\n<p>When the area of a rectangle is <span><span><math><mrow><mn>12</mn></mrow>12</math></span></span> square units and the sides are integers, the factors of <span><span><math><mrow><mn>12</mn></mrow>12</math></span></span> are the possible lengths of the sides. In point form, the side lengths could be <span><span><math><mrow><mo>(</mo><mn>1</mn><mo>,</mo><mn>12</mn><mo>)</mo></mrow>(1,12)</math></span></span>, <span><span><math><mrow><mo>(</mo><mn>2</mn><mo>,</mo><mn>6</mn><mo>)</mo></mrow>(2,6)</math></span></span>, <span><span><math><mrow><mo>(</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>)</mo></mrow>(3,4)</math></span></span>, <span><span><math><mrow><mo>(</mo><mn>4</mn><mo>,</mo><mn>3</mn><mo>)</mo></mrow>(4,3)</math></span></span>, <span><span><math><mrow><mo>(</mo><mn>6</mn><mo>,</mo><mn>2</mn><mo>)</mo></mrow>(6,2)</math></span></span> and <span><span><math><mrow><mo>(</mo><mn>12</mn><mo>,</mo><mn>1</mn><mo>)</mo></mrow>(12,1)</math></span></span>. Only graph <span><span><math><mrow><mi>A</mi></mrow>A</math></span></span> fits these points.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>A</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{A}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2006/problem-10",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2006_amc8_10a.jpg",
+      "local": "/images/2006_10_0.jpg",
+      "filename": "2006_10_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2006_amc8_10b.jpg",
+      "local": "/images/2006_10_1.jpg",
+      "filename": "2006_10_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2006_amc8_10c.jpg",
+      "local": "/images/2006_10_2.jpg",
+      "filename": "2006_10_2.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2006_amc8_10d.jpg",
+      "local": "/images/2006_10_3.jpg",
+      "filename": "2006_10_3.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2006_amc8_10e.jpg",
+      "local": "/images/2006_10_4.jpg",
+      "filename": "2006_10_4.jpg"
+    }
+  ]
+}

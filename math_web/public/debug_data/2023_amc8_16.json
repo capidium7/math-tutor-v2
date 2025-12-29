@@ -1,0 +1,39 @@
+{
+  "id": "2023_amc8_16",
+  "metadata": {
+    "year": 2023,
+    "number": 16,
+    "url": "https://wiki.randommath.com/amc8/2023/problem-16"
+  },
+  "question_html": "<p>The letters $P$, $Q$, and $R$ are entered into a $20 \times 20$ table according to the pattern shown below. How many $P$s, $Q$s, and $R$s will appear in the completed table?</p>\n<div><img src=\"/images/2023_16_0.jpg\"/></div>",
+  "solutions": [
+    "<p>A copy of the third column can be inserted into the table as the $21$st column to form a larger $20 \times 21$ table. Each row of the new table has $7$ <strong>P</strong>s, $7$ <strong>Q</strong>s, and $7$ <strong>R</strong>s. Because there are $20$ rows, the new table has a total of $140$ each of the <strong>P</strong>s, <strong>Q</strong>s, and <strong>R</strong>s. As there are $7$ <strong>P</strong>s, $6$ <strong>Q</strong>s, and $7$ <strong>R</strong>s in the $21$st column, subtracting each from the total of $140$ leaves $133$ <strong>P</strong>s, $134$ <strong>Q</strong>s, and $133$ <strong>R</strong>s in the original table.</p>",
+    "<p>Consider covering the board with $1 \times 3$ tiles called triominoes. A key realization is that any such triomino will cover exactly one <strong>P</strong>, one <strong>Q</strong>, and one <strong>R</strong> (in some order).</p>\n<div><img src=\"/images/2023_16_1.jpg\"/></div>\n<p>Divide the $20 \times 20$ square into four regions\u2014an $18 \times 18$ square, a $2 \times 18$ rectangle, an $18 \times 2$ rectangle, and a $2 \times 2$ square\u2014as shown below (not to scale):</p>\n<div><img src=\"/images/2023_16_2.jpg\"/></div>\n<p>The two rectangles and the $18 \times 18$ square each can be covered by non-overlapping triominoes because $18$ is divisible by $3$. Hence these three regions contain equal numbers of <strong>P</strong>s, <strong>Q</strong>s, and <strong>R</strong>s. Observe that the lower left $2 \times 2$ corner of the board contains one <strong>P</strong>, two <strong>Q</strong>s, and one <strong>R</strong>. Therefore the entire board will contain one more <strong>Q</strong> than it does <strong>P</strong>s and <strong>R</strong>s.<br/>\nThe board has $20 \times 20 = 400$ cells, and $400 \to 3$ gives a quotient of $133$ with a remainder of $1$. That remainder accounts for the extra Q cell. Therefore there are $133$ <strong>P</strong>s, $134$ <strong>Q</strong>s, and $133$ <strong>R</strong>s in the completed table</p>",
+    "<p>The square can be broken into diagonals, each of which contains all <strong>P</strong>s, all <strong>Q</strong>s, or all <strong>R</strong>s. Starting in the lower left corner, there is a diagonal of 1 $P$ , then a diagonal of 2 <strong>Q</strong>s, then 3 <strong>R</strong>s, 4 <strong>P</strong>s, 5 <strong>Q</strong>s, and so on. The longest diagonal contain $20$ letters, after which the diagonal lengths decrease down to $1$.<br/>\nLet $p$ represent the number of <strong>P</strong>s, $q$ represent the number of <strong>Q</strong>s, and r represent the number of <strong>R</strong>s. Then $p$, $q$, and $r$ can be computed by summing the diagonal lengths:</p>\n<p>$$p = 1 + 4 + 7 + 10 + 13 + 16 + 19 + 18 + 15 + 12 + 9 + 6 + 3,$$</p>\n<p>$$q = 2 + 5 + 8 + 11 + 14 + 17 + 20 + 17 + 14 + 11 + 8 + 5 + 2,$$</p>\n<p>$$r = 3 + 6 + 9 + 12 + 15 + 18 + 19 + 16 + 13 + 10 + 7 + 4 + 1.$$</p>\n<p>The total $p + q + r$ must equal $20 \\cdot 20 = 400$. Observe that $p$ and $r$ have the same summands, so their values are equal. Also observe that each of the first $6$ summands of $q$ is exactly $1$ more than the corresponding summand of $p$, while each of the last $6$ summands of $q$ is exactly $1$ less than the corresponding summand of $p$. The difference between the middle summands of $q$ and $p$ is $20 - 19 = 1$, so the value of $q$ is exactly $1$ more than the value of $p$. Therefore $p + q + r = p + (p + 1) + p = 3p + 1 = 400$, so $p = 133$. The table contains 133 <strong>P</strong>s, 134 <strong>Q</strong>s, and 133 <strong>R</strong>s.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2023_que_16.jpg",
+      "local": "/images/2023_16_0.jpg",
+      "filename": "2023_16_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2023_16_1.jpg",
+      "local": "/images/2023_16_1.jpg",
+      "filename": "2023_16_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2023_16_2.jpg",
+      "local": "/images/2023_16_2.jpg",
+      "filename": "2023_16_2.jpg"
+    }
+  ],
+  "options": [
+    "$132Ps$, $134Qs$, $134Rs$",
+    "$133Ps$, $133Qs$, $134Rs$",
+    "$133Ps$, $134Qs$, $133Rs$",
+    "$134Ps$, $132Qs$, $134Rs$",
+    "$134Ps$, $133Qs$, $133Rs$"
+  ],
+  "correct_answer": "C"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "2008_amc8_04",
+  "metadata": {
+    "year": 2008,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/2008/problem-4"
+  },
+  "question_html": "<p>In the figure, the outer equilateral triangle has area $16$, the inner equilateral triangle has area $1$, and the three trapezoids are congruent. What is the area of one of the trapezoids?</p><div><img src=\"/images/2008_04_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The area of the outer triangle with the inner triangle removed is $16 - 1 = 15$, the total area of the three congruent trapezoids. Each trapezoid has area $\\frac{15}{3} = 5$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-173(3).jpg",
+      "local": "/images/2008_04_0.jpg",
+      "filename": "2008_04_0.jpg"
+    }
+  ],
+  "options": [
+    "$3$",
+    "$4$",
+    "$5$",
+    "$6$",
+    "$7$"
+  ],
+  "correct_answer": "C"
+}

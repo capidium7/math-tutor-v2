@@ -1,0 +1,33 @@
+{
+  "id": "2022_amc8_18",
+  "metadata": {
+    "year": 2022,
+    "number": 18,
+    "url": "https://wiki.randommath.com/amc8/2022/problem-18"
+  },
+  "question_html": "<p>The midpoints of the four sides of a rectangle are:</p><p>$$(-3, 0), \\quad (2, 0), \\quad (5, 4), \\quad (0, 4).$$</p><p>What is the area of the rectangle?</p>",
+  "solutions": [
+    "<div><img src=\"/images/2022_18_0.jpg\"/></div><p>The width $w$ of the rectangle corresponds to the distance between opposite midpoints $(-3, 0)$ and $(5, 4)$. By the Pythagorean Theorem, that distance equals $\\sqrt{(5 - (-3))^2 + 4^2} = \\sqrt{8^2 + 4^2} = \\sqrt{80}$. Similarly the height $h$ of the rectangle corresponds to the distance between midpoints $(2,0)$ and $(0, 4)$, which equals $\\sqrt{2^2 + 4^2} = \\sqrt{20}$. The area of the rectangle is therefore $w \\cdot h = \\sqrt{80} \\cdot \\sqrt{20} = \\sqrt{1600} = 40$.</p>",
+    "<div><img src=\"/images/2022_18_1.jpg\"/></div><p>The four midpoints form a rhombus with area equal to half the area of the rectangle. The rhombus is a parallelogram with base $5$ and height $4$, so its area is $5 \\cdot 4 = 20$. Thus the area of the rectangle is $2 \\cdot 20 = 40$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2022_18_1.jpg",
+      "local": "/images/2022_18_0.jpg",
+      "filename": "2022_18_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2022_18_2.jpg",
+      "local": "/images/2022_18_1.jpg",
+      "filename": "2022_18_1.jpg"
+    }
+  ],
+  "options": [
+    "$20$",
+    "$25$",
+    "$40$",
+    "$50$",
+    "$80$"
+  ],
+  "correct_answer": "C"
+}

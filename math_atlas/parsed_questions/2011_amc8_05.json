@@ -1,0 +1,27 @@
+{
+  "id": "2011_amc8_05",
+  "metadata": {
+    "year": 2011,
+    "number": 5,
+    "url": "https://wiki.randommath.com/amc8/2011/problem-5"
+  },
+  "question_html": "<p>What time was it $2011$ minutes after the beginning of January $1$, $2011$?</p>\n<div><img src=\"/images/2011_05_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Convert $2011$ minutes to $33$ hours and $31$ minutes. January $1$ uses $24$ hours. January $2$ gets the remainder of the $9$ hours and $31$ minutes. The time at the end of $2011$ minutes was $9:31$ AM on January $2$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-202(1).jpg",
+      "local": "/images/2011_05_0.jpg",
+      "filename": "2011_05_0.jpg"
+    }
+  ],
+  "options": [
+    "January $1$ at $9:31$ PM",
+    "January $1$ at $11:51$ PM",
+    "January $2$ at $3:11$ AM",
+    "January $2$ at $9:31$ AM",
+    "January $2$ at $6:01$ PM"
+  ],
+  "correct_answer": "D"
+}

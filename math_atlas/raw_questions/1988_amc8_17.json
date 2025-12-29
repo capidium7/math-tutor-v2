@@ -1,0 +1,19 @@
+{
+  "id": "1988_amc8_17",
+  "year": 1988,
+  "number": 17,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1988 AMC8 Problem 17</h1>\n<p><strong>Problem:</strong><br/>\nThe shaded area formed by the two intersecting perpendicular rectangles, in square units, is</p>\n<div><img src=\"/images/1988_17_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>23</mn></mrow>23</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>38</mn></mrow>38</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>44</mn></mrow>44</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>46</mn></mrow>46</math></span></span> <br/><br/>\nE. unable to be determined from the information given <br/></p>\n<p><strong>Solution:</strong></p>\n<div><img src=\"/images/1988_17_1.jpg\"/></div>\n<p>The total shaded area is the sum of the areas of the \"horizontal\" rectangle and the \"vertical\" rectangle minus the area of the \"overlapping\" rectangle that is part of both of the other rectangles. Thus the desired area is <span><span><math><mrow><mn>2</mn><mo>(</mo><mn>10</mn><mo>)</mo><mo>+</mo><mn>3</mn><mo>(</mo><mn>8</mn><mo>)</mo><mo>\u2212</mo><mn>2</mn><mo>(</mo><mn>3</mn><mo>)</mo><mo>=</mo><mn>38</mn></mrow>2(10)+3(8)-2(3)=38</math></span></span>.</p>\n<p><span><span><span><math><mrow><mtext>OR</mtext></mrow>\\textbf{OR}\n</math></span></span></span></p><p>\"Slide\" the rectangles as shown in the figure on the right so they form an L-shaped figure. We see that the shaded area is <span><span><math><mrow><mo>(</mo><mn>10</mn><mo>)</mo><mo>(</mo><mn>2</mn><mo>)</mo><mo>+</mo><mo>(</mo><mn>6</mn><mo>)</mo><mo>(</mo><mn>3</mn><mo>)</mo><mo>=</mo><mn>38</mn></mrow>(10)(2)+(6)(3)=38</math></span></span> or <span><span><math><mrow><mo>(</mo><mn>7</mn><mo>)</mo><mo>(</mo><mn>2</mn><mo>)</mo><mo>+</mo><mo>(</mo><mn>8</mn><mo>)</mo><mo>(</mo><mn>3</mn><mo>)</mo><mo>=</mo><mn>38</mn></mrow>(7)(2)+(8)(3)=38</math></span></span> or <span><span><math><mrow><mo>(</mo><mn>10</mn><mo>)</mo><mo>(</mo><mn>8</mn><mo>)</mo><mo>\u2212</mo><mo>(</mo><mn>7</mn><mo>)</mo><mo>(</mo><mn>6</mn><mo>)</mo><mo>=</mo><mn>38</mn></mrow>(10)(8)-(7)(6)=38</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>B</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{B}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1988/problem-17",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-022(2).jpg",
+      "local": "/images/1988_17_0.jpg",
+      "filename": "1988_17_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-022.jpg",
+      "local": "/images/1988_17_1.jpg",
+      "filename": "1988_17_1.jpg"
+    }
+  ]
+}

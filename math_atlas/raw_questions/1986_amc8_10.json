@@ -1,0 +1,14 @@
+{
+  "id": "1986_amc8_10",
+  "year": 1986,
+  "number": 10,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1986 AMC8 Problem 10</h1>\n<p><strong>Problem:</strong><br/>\nA picture <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> feet across is hung in the center of a wall that is <span><span><math><mrow><mn>19</mn></mrow>19</math></span></span> feet wide. How many feet from the end of the wall is the nearest edge of the picture?</p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>1</mn><mstyle><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></mrow>1 \\dfrac{1}{2}</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>9</mn><mstyle><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></mrow>9 \\dfrac{1}{2}</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>16</mn></mrow>16</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>22</mn></mrow>22</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Using the diagram, we see that the distance</p>\n<p><span><span><span><math><mtable><mtr><mtd><mstyle><mi>d</mi></mstyle></mtd><mtd><mstyle><mrow><mrow></mrow><mo>=</mo><mn>9.5</mn><mtext>\u00a0feet</mtext><mo>\u2212</mo><mn>1.5</mn><mtext>\u00a0feet</mtext></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle><mrow></mrow></mstyle></mtd><mtd><mstyle><mrow><mrow></mrow><mo>=</mo><mn>8</mn><mtext>\u00a0feet</mtext><mi>.</mi></mrow></mstyle></mtd></mtr></mtable>\\begin{aligned}\nd &amp;= 9.5\\ \\text{feet} - 1.5\\ \\text{feet} \\\\\n&amp;= 8\\ \\text{feet}.\n\\end{aligned}\n</math></span></span></span></p><div><img src=\"/images/1986_10_0.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>B</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{B}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1986/problem-10",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-009(1).jpg",
+      "local": "/images/1986_10_0.jpg",
+      "filename": "1986_10_0.jpg"
+    }
+  ]
+}

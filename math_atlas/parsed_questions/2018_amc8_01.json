@@ -1,0 +1,21 @@
+{
+  "id": "2018_amc8_01",
+  "metadata": {
+    "year": 2018,
+    "number": 1,
+    "url": "https://wiki.randommath.com/amc8/2018/problem-1"
+  },
+  "question_html": "<p>An amusement park has a collection of scale models, with a ratio of $1:20$, of buildings and other sights from around the country. The height of the United States Capitol is $289$ feet. What is the height in feet of its replica at this park, rounded to the nearest whole number?</p>",
+  "solutions": [
+    "<p>The height of the replica is $\\frac{289}{20} = 14.45$ feet, so the answer is $\\boxed{14}$ feet when rounded to the nearest whole number.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$14$",
+    "$15$",
+    "$16$",
+    "$18$",
+    "$20$"
+  ],
+  "correct_answer": "A"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "1993_amc8_18",
+  "metadata": {
+    "year": 1993,
+    "number": 18,
+    "url": "https://wiki.randommath.com/amc8/1993/problem-18"
+  },
+  "question_html": "<p>The rectangle shown has length $AC = 32$, width $AE = 20$, and $B$ and $F$ are midpoints of $\\overline{AC}$ and $\\overline{AE}$, respectively. The area of the quadrilateral $ABDF$ is</p><div><img src=\"/images/1993_18_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Rectangle $ACDE$ has area $32 \\times 20 = 640$. Triangle $BCD$ has area $(16 \\times 20) / 2 = 160$, and triangle $DEF$ has area $(10 \\times 32) / 2 = 160$. The remaining area, $ABDF$, is $640 - (160 + 160) = 320$.</p>",
+    "<p>Insert diagonal $\\overline{AD}$. The areas of triangles $ABD$ and $BCD$ are $(AB)(CD) / 2$ and $(BC)(CD) / 2$ which are equal since $AB = BC$. Hence half the area in the rectangle above $\\overline{AD}$ is in $ABDF$. Similarly, triangles $ADF$ and $DEF$ have equal areas, and half the area in the rectangle below $\\overline{AD}$ is in $ABDF$. Thus, the area of $ABDF$ is $(32 \\times 20) / 2 = 320$.</p><div><img src=\"/images/1993_18_1.jpg\"/></div>",
+    "<p>Draw a perpendicular from point $B$ to $\\overline{ED}$ to show that the area of $\\triangle BCD$ is one fourth of the area of $ACDE$.</p><div><img src=\"/images/1993_18_2.jpg\"/></div><p>Similarly, draw a perpendicular from point $F$ to $\\overline{CD}$ to show that the area of $\\triangle DEF$ is one fourth of the area of $ACDE$. Thus the area of $ABDF$ is one half of the area of $ACDE$, or $(32 \\times 20) / 2 = 320$.</p><div><img src=\"/images/1993_18_3.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-055.jpg",
+      "local": "/images/1993_18_0.jpg",
+      "filename": "1993_18_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-056(1).jpg",
+      "local": "/images/1993_18_1.jpg",
+      "filename": "1993_18_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-056.jpg",
+      "local": "/images/1993_18_2.jpg",
+      "filename": "1993_18_2.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-056(3).jpg",
+      "local": "/images/1993_18_3.jpg",
+      "filename": "1993_18_3.jpg"
+    }
+  ],
+  "options": [
+    "$320$",
+    "$325$",
+    "$330$",
+    "$335$",
+    "$340$"
+  ],
+  "correct_answer": "A"
+}

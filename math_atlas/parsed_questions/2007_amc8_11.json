@@ -1,0 +1,32 @@
+{
+  "id": "2007_amc8_11",
+  "metadata": {
+    "year": 2007,
+    "number": 11,
+    "url": "https://wiki.randommath.com/amc8/2007/problem-11"
+  },
+  "question_html": "<p>Tiles $I, II, III$ and $IV$ are translated so one tile coincides with each of the rectangles $A, B, C$ and $D$. In the final arrangement, the two numbers on any side common to two adjacent tiles must be the same. Which of the tiles is translated to Rectangle $C$?</p><div><img src=\"/images/2007_11_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Because Tile $III$ has a $0$ on the bottom edge and there is no $0$ on any other tile, Tile $III$ must be placed on $C$ or $D$. Because Tile $III$ has a $5$ on the right edge and there is no $5$ on any other tile, Tile $III$ must be placed on the right, on $D$. Because Tile $III$ has a $1$ on the left edge and only Tile $IV$ has a $1$ on the right edge, Tile $IV$ must be placed to the left of Tile $III$, that is, on $C$.</p><div><img src=\"/images/2007_11_1.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2007_amc8_11.jpg",
+      "local": "/images/2007_11_0.jpg",
+      "filename": "2007_11_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-158.jpg",
+      "local": "/images/2007_11_1.jpg",
+      "filename": "2007_11_1.jpg"
+    }
+  ],
+  "options": [
+    "$I$",
+    "$II$",
+    "$III$",
+    "$IV$",
+    "cannot be determined"
+  ],
+  "correct_answer": "D"
+}

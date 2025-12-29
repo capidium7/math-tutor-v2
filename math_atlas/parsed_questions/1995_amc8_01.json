@@ -1,0 +1,21 @@
+{
+  "id": "1995_amc8_01",
+  "metadata": {
+    "year": 1995,
+    "number": 1,
+    "url": "https://wiki.randommath.com/amc8/1995/problem-1"
+  },
+  "question_html": "<p>Walter has exactly one penny, one nickel, one dime and one quarter in his pocket. What percent of one dollar is in his pocket?</p>",
+  "solutions": [
+    "<p>The total value of the coins is</p><p><span>$</span>0.01 + <span>$</span>0.05 + <span>$</span>0.10 + <span>$</span>0.25 = <span>$</span>0.41</p><p>which is $0.41/1.00$ or $41/100 = 41\\%$ of a dollar.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$4\\%$",
+    "$25\\%$",
+    "$40\\%$",
+    "$41\\%$",
+    "$59\\%$"
+  ],
+  "correct_answer": "D"
+}

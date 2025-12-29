@@ -1,0 +1,22 @@
+{
+  "id": "1985_amc8_06",
+  "metadata": {
+    "year": 1985,
+    "number": 6,
+    "url": "https://wiki.randommath.com/amc8/1985/problem-6"
+  },
+  "question_html": "<p>A ream of paper containing $500$ sheets is $5 \\mathrm{~cm}$ thick. Approximately how many sheets of this type of paper would there be in a stack $7.5 \\mathrm{~cm}$ high?</p>",
+  "solutions": [
+    "<p>The $7.5 \\mathrm{~cm}$ stack is \"half again\" as tall as the $5 \\mathrm{~cm}$ stack, so it will contain $500+\\frac{1}{2}(500)=500+250=750$ sheets.</p>",
+    "<p>If $n$ is the number of sheets of paper in the $7.5 \\mathrm{~cm}$ stack, then $\\frac{5}{500}=\\frac{7.5}{n}$. Thus $n=750$ sheets.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$250$",
+    "$550$",
+    "$667$",
+    "$750$",
+    "$1250$"
+  ],
+  "correct_answer": "D"
+}

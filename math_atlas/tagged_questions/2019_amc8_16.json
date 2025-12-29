@@ -1,0 +1,37 @@
+{
+  "id": "2019_amc8_16",
+  "metadata": {
+    "year": 2019,
+    "number": 16,
+    "url": "https://wiki.randommath.com/amc8/2019/problem-16"
+  },
+  "content": {
+    "question_html": "<p>Qiang drives $15$ miles at an average speed of $30$ miles per hour. How many additional miles will he have to drive at $55$ miles per hour to average $50$ miles per hour for the entire trip?</p>",
+    "solutions": [
+      "<p>At $30$ mph, Qiang travels the first $15$ miles in $\\frac{15\\text{ miles}}{30\\text{ mph}}= \\frac{1}{2}$ hour. If he had driven the first half hour at $50$ mph, he would have traveled $25$ miles. So he needs to make up the extra $25-15 = 10$ miles in the second part of the trip, in which he is driving $5$ mph faster than his overall average. He will require $\\frac {10\\text{ miles}}{5\\text{ mph}} = 2$ hours to make up the extra $10$ miles. In that time, he will travel $55\\cdot2 = 110$ miles.</p>",
+      "<p>Let $t$ represent the time in hours for the second part of the trip. The distance for the first part of the trip is $15$ miles, and the distance for the second part of the trip is the average speed, $55$ mph, times $t$. The distance for the entire trip is the average speed, $50$ mph, times the total time, $\\frac{1}{2}+t$. Thus</p><p>$$15 + 55t = 50\\left(\\frac{1}{2}+ t\\right)$$</p><p>and it follows that $t = 2$ hours. The distance traveled in $2$ hours at $55$ mph is $110$ miles.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$45$",
+      "$62$",
+      "$90$",
+      "$110$",
+      "$135$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "distance_rate_time",
+      "tag_name": "Distance, Rate & Time"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

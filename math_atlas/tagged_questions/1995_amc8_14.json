@@ -1,0 +1,36 @@
+{
+  "id": "1995_amc8_14",
+  "metadata": {
+    "year": 1995,
+    "number": 14,
+    "url": "https://wiki.randommath.com/amc8/1995/problem-14"
+  },
+  "content": {
+    "question_html": "<p>A team won $40$ of its first $50$ games. How many of the remaining $40$ games must this team win so it will have won exactly $70\\%$ of its games for the season?</p>",
+    "solutions": [
+      "<p>The total number of games for the season is $50+40=90$ games. Since $70\\%$ of $90$ games is $63$, it follows that $63-40=23$ more wins are needed.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$20$",
+      "$23$",
+      "$28$",
+      "$30$",
+      "$35$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

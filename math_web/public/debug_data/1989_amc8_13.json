@@ -1,0 +1,21 @@
+{
+  "id": "1989_amc8_13",
+  "metadata": {
+    "year": 1989,
+    "number": 13,
+    "url": "https://wiki.randommath.com/amc8/1989/problem-13"
+  },
+  "question_html": "<p>$\\frac{9}{7 \\times 53}=$</p>",
+  "solutions": [
+    "<p>To get $.9$ in the numerator, we must divide it by $10$. To maintain equality, we must also divide the denominator by $10$. Thus</p><p>$$\\frac{\\frac{9}{10}}{\\frac{7 \\times 53}{10}} =\\frac{\\frac{9}{10}}{\\frac{7}{10} \\times 53}=\\frac{.9}{.7 \\times 53}.$$</p><p>In all other cases, the resulting fraction is $\\frac{1}{10}$ or $\\frac{1}{100}$ of the original fraction.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$\\frac{.9}{.7 \\times 53}$",
+    "$\\frac{.9}{.7 \\times .53}$",
+    "$\\frac{.9}{.7 \\times 5.3}$",
+    "$\\frac{.9}{7 \\times .53}$",
+    "$\\frac{.09}{.07 \\times .53}$"
+  ],
+  "correct_answer": "A"
+}

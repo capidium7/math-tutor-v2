@@ -1,0 +1,21 @@
+{
+  "id": "2024_amc8_13",
+  "metadata": {
+    "year": 2024,
+    "number": 13,
+    "url": "https://wiki.randommath.com/amc8/2024/problem-13"
+  },
+  "question_html": "<p>Buzz Bunny is hopping up and down a set of stairs, one step at a time. In how many ways can Buzz start on the ground, make a sequence of $6$ hops, and end up back on the ground? (For example, one sequence of hops is up-up-down-down-up-down.)</p>",
+  "solutions": [
+    "<p>We can deduce from the choices that it is possible to exhaust all possible cases for this problem. Note that all sequences must start with up $(U)$ and end with down $(D)$, and that it should not be possible to go down more times than Buzz has gone up so far. Keeping this in mind, we can arrive at the following possible cases:</p><p>$1.$ $UUUDDD$</p><p>$2.$ $UUDUDD$</p><p>$3.$ $UUDDUD$</p><p>$4.$ $UDUUDD$</p><p>$5.$ $UDUDUD$</p><p>which is a total of five possible sequences.</p><p>Thus, $B$ is the correct answer.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$4$",
+    "$5$",
+    "$6$",
+    "$8$",
+    "$12$"
+  ],
+  "correct_answer": "B"
+}

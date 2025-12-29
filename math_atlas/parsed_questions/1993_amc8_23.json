@@ -1,0 +1,22 @@
+{
+  "id": "1993_amc8_23",
+  "metadata": {
+    "year": 1993,
+    "number": 23,
+    "url": "https://wiki.randommath.com/amc8/1993/problem-23"
+  },
+  "question_html": "<p>Five runners, $P, Q, R, S, T$, have a race, and $P$ beats $Q, P$ beats $R, Q$ beats $S$, and $T$ finishes after $P$ and before $Q$. Who could NOT have finished third in the race?</p>",
+  "solutions": [
+    "<p>Since $P, T$ and $Q$ must finish in front of $S, S$ cannot be third. Since $P$ is the winner, $P$ cannot be third. Thus the only possible orders are $PRTQS$, $PTRQS, PTQRS$ and $PTQSR$, which show that anyone except $P$ and $S$ could finish third.</p>",
+    "<p>Since $PTQS$ must finish in that order and $R$ can finish anyplace except ahead of $P$, it follows that the only possible orders are $PRTQS, PTRQS, PTQRS$, $PTQSR$. Thus $T, R$ and $Q$ might have finished third, but $P$ and $S$ could not have finished third.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$P$ and $Q$",
+    "$P$ and $R$",
+    "$P$ and $S$",
+    "$P$ and $T$",
+    "$P, S$ and $T$"
+  ],
+  "correct_answer": "C"
+}

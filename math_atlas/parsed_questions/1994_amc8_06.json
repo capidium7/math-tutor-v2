@@ -1,0 +1,22 @@
+{
+  "id": "1994_amc8_06",
+  "metadata": {
+    "year": 1994,
+    "number": 6,
+    "url": "https://wiki.randommath.com/amc8/1994/problem-6"
+  },
+  "question_html": "<p>The unit's digit (one's digit) of the product of any six consecutive positive whole numbers is</p>",
+  "solutions": [
+    "<p>Any selection of six consecutive positive whole numbers has at least one multiple of $5$ and at least one multiple of $2$. Thus, the product has at least one factor of $5 \\times 2=10$ and must end in $0$.</p>",
+    "<p>The statement of the problem implies that any six consecutive positive numbers can be used. Compute $1 \\times 2 \\times 3 \\times 4 \\times 5 \\times 6=120$ to find that the last digit is $0$. Or, even easier, multiply any six consecutive integers containing $10$ to see without multiplication that the last digit must be $0$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$0$",
+    "$2$",
+    "$4$",
+    "$6$",
+    "$8$"
+  ],
+  "correct_answer": "A"
+}

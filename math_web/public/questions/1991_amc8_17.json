@@ -1,0 +1,43 @@
+{
+  "id": "1991_amc8_17",
+  "metadata": {
+    "year": 1991,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/1991/problem-17"
+  },
+  "content": {
+    "question_html": "An auditorium with $20$ rows of seats has $10$ seats in the first row. Each successive row has one more seat than the previous row. If students taking an exam are permitted to sit in any row, but not next to another student in that row, then the maximum number of students that can be seated for an exam is",
+    "solutions": [
+      "<p>The first row has $10$ seats, so $5$ students can sit in row $1$. The second row has $11$ seats, so $6$ students can sit in row $2$. The third row has $12$ seats, so $6$ students can sit in row $3$. ... The last $(20^{\\text{th}})$ row has $29$ seats, so $15$ students can sit in row $20$. The sum is $5+6+6+7+7+\\cdots+14+14+15$. Regrouping yields</p><p>$$\\begin{gathered} 5 + 6 + 6 + 7 + 7 + 8 + 8 + 9 + 9 + 10 + 15 + 14 + 14 + 13 + 13 + 12 + 12 + 11 + 11 + 10 \\\\ = \\overline{20 + 20 + 20 + 20 + 20 + 20 + 20 + 20 + 20 + 20} = 10(20) = 200. \\end{gathered}$$</p>",
+      "<p>Draw a diagram:</p><div><img src=\"/images/1991_17_0.jpg\"/></div><p>Thus, the sum is $5+6+6+7+7+\\cdots+14+14+15=200$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-041.jpg",
+        "local": "/images/1991_17_0.jpg",
+        "filename": "1991_17_0.jpg"
+      }
+    ],
+    "options": [
+      "$150$",
+      "$180$",
+      "$200$",
+      "$400$",
+      "$460$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

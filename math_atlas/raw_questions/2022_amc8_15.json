@@ -1,0 +1,24 @@
+{
+  "id": "2022_amc8_15",
+  "year": 2022,
+  "number": 15,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2022 AMC8 Problem 15</h1>\n<p><strong>Problem:</strong><br/>\nL\u00e1szl\u00f3 went online to shop for black pepper and found thirty different black pepper options varying in weight and price, shown in the scatter plot below. In ounces, what is the weight of the pepper that offers the lowest price per ounce?</p>\n<div><img src=\"/images/2022_15_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span><br/><br/>\nB. <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span><br/><br/>\nC. <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span><br/><br/>\nD. <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span><br/><br/>\nE. <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span><br/></p>\n<p><strong>Solution:</strong></p>\n<div><img src=\"/images/2022_15_1.jpg\"/></div><div>\n</div><p>The dashed line in the figure above passes through the peppers that cost exactly <span><span><math><mrow><mi>$</mi><mn>1</mn></mrow>\\$1</math></span></span> per ounce. The peppers above the line are more expensive. The only peppers that cost less than <span><span><math><mrow><mi>$</mi><mn>1</mn></mrow>\\$1</math></span></span> per ounce are the three peppers below the dashed line, labeled <span><span><math><mrow><mi>A</mi><mo>,</mo><mi>B</mi></mrow>A, B</math></span></span> and <span><span><math><mrow><mi>C</mi></mrow>C</math></span></span>. Pepper <span><span><math><mrow><mi>A</mi></mrow>A</math></span></span> costs about <span><span><math><mrow><mi>$</mi><mn>2.50</mn></mrow>\\$2.50</math></span></span> for <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> ounces, which is <span><span><math><mrow><mi>$</mi><mn>0.83</mn></mrow>\\$0.83</math></span></span> per ounce; pepper <span><span><math><mrow><mi>B</mi></mrow>B</math></span></span> costs a little less than <span><span><math><mrow><mi>$</mi><mn>1</mn></mrow>\\$1</math></span></span> per ounce; and pepper <span><span><math><mrow><mi>C</mi></mrow>C</math></span></span> costs about <span><span><math><mrow><mi>$</mi><mn>4.50</mn></mrow>\\$4.50</math></span></span> for <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> ounces, which is <span><span><math><mrow><mi>$</mi><mn>0.90</mn></mrow>\\$0.90</math></span></span> per ounce. Thus the lowest price per ounce is offered by pepper <span><span><math><mrow><mi>A</mi></mrow>A</math></span></span> which weighs <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> ounces.</p>\n<p><span><span><span><math><mrow><mi>O</mi><mi>R</mi></mrow>OR\n</math></span></span></span></p><div><img src=\"/images/2022_15_2.jpg\"/></div><div>\n</div><p>If a line is drawn from the origin to any of the peppers, the slope of the line corresponds to the price per ounce for that pepper. The line with the smallest slope, as shown above, is the one connecting the origin to pepper <span><span><math><mrow><mi>A</mi></mrow>A</math></span></span>, which weighs <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> ounces.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2022/problem-15",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2022_que_15.jpg",
+      "local": "/images/2022_15_0.jpg",
+      "filename": "2022_15_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2022_15_1.jpg",
+      "local": "/images/2022_15_1.jpg",
+      "filename": "2022_15_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2022_15_2.jpg",
+      "local": "/images/2022_15_2.jpg",
+      "filename": "2022_15_2.jpg"
+    }
+  ]
+}

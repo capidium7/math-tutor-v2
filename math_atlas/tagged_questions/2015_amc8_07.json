@@ -1,0 +1,42 @@
+{
+  "id": "2015_amc8_07",
+  "metadata": {
+    "year": 2015,
+    "number": 7,
+    "url": "https://wiki.randommath.com/amc8/2015/problem-7"
+  },
+  "content": {
+    "question_html": "<p>Each of two boxes contains three chips numbered $1, 2, 3$. A chip is drawn randomly from each box and the numbers on the two chips are multiplied. What is the probability that their product is even?</p>",
+    "solutions": [
+      "<p>The nine possible equally likely outcomes are:</p><p>$$(1,1),(1,2),(1,3),(2,1),(2,2),(2,3),(3,1),(3,2),(3,3)$$</p><p>In five of the nine outcomes the product is even. Therefore the probability is $\\frac{5}{9}$.</p>",
+      "<p>The only way the product of the two values could be odd is if an odd number is drawn from each box. The probability that this occurs is $\\frac{2}{3} \\cdot \\frac{2}{3}=\\frac{4}{9}$. So the probability that the product is even is $1-\\frac{4}{9}=\\frac{5}{9}$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$\\frac{1}{9}$",
+      "$\\frac{2}{9}$",
+      "$\\frac{4}{9}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{5}{9}$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "probability",
+      "tag_name": "Probability"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "modular_arithmetic_patterns",
+      "tag_name": "Modular Arithmetic & Patterns"
+    }
+  ]
+}

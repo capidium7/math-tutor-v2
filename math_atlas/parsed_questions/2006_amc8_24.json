@@ -1,0 +1,21 @@
+{
+  "id": "2006_amc8_24",
+  "metadata": {
+    "year": 2006,
+    "number": 24,
+    "url": "https://wiki.randommath.com/amc8/2006/problem-24"
+  },
+  "question_html": "<p>In the multiplication problem below, $A, B, C$ and $D$ are different digits. What is $A+B$?</p>\n<p>$$\\begin{array}{cccc}\n &amp; &amp; A &amp; B &amp; A \\\\\n\\times &amp; &amp; &amp; C &amp; D \\\\\n\\hline\nC &amp; D &amp; C &amp; D \\\\\n\\end{array}$$</p>",
+  "solutions": [
+    "<p>We can decompose $CDCD$ into $CD \\times 100 + CD = CD(101)$. That means that $A=1$ and $B=0$. The sum is $1+0=1$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$4$",
+    "$9$"
+  ],
+  "correct_answer": "A"
+}

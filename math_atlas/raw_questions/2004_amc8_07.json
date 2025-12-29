@@ -1,0 +1,14 @@
+{
+  "id": "2004_amc8_07",
+  "year": 2004,
+  "number": 7,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2004 AMC8 Problem 7</h1>\n<p><strong>Problem:</strong><br/>\nAn athlete's target heart rate, in beats per minute, is <span><span><math><mrow><mn>80</mn><mi>%</mi></mrow>80 \\%</math></span></span> of the theoretical maximum heart rate. The maximum heart rate is found by subtracting the athlete's age, in years, from <span><span><math><mrow><mn>220</mn></mrow>220</math></span></span>. To the nearest whole number, what is the target heart rate of an athlete who is <span><span><math><mrow><mn>26</mn></mrow>26</math></span></span> years old?</p>\n<div><img src=\"/images/2004_07_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>134</mn></mrow>134</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>155</mn></mrow>155</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>176</mn></mrow>176</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>194</mn></mrow>194</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>243</mn></mrow>243</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>A <span><span><math><mrow><mn>26</mn></mrow>26</math></span></span>-year-old's target heart rate is <span><span><math><mrow><mn>0.8</mn><mo>(</mo><mn>220</mn><mo>\u2212</mo><mn>26</mn><mo>)</mo><mo>=</mo><mn>155.2</mn></mrow>0.8(220-26)=155.2</math></span></span> beats per minute. The nearest whole number is <span><span><math><mrow><mn>155</mn></mrow>155</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>B</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{B}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2004/problem-7",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-139.jpg",
+      "local": "/images/2004_07_0.jpg",
+      "filename": "2004_07_0.jpg"
+    }
+  ]
+}

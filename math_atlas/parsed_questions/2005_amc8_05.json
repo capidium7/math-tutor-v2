@@ -1,0 +1,27 @@
+{
+  "id": "2005_amc8_05",
+  "metadata": {
+    "year": 2005,
+    "number": 5,
+    "url": "https://wiki.randommath.com/amc8/2005/problem-5"
+  },
+  "question_html": "<p>Soda is sold in packs of $6, 12$ and $24$ cans. What is the minimum number of packs needed to buy exactly $90$ cans of soda?</p><div><img src=\"/images/2005_05_0.jpg\"/></div>",
+  "solutions": [
+    "<p>To get the minimum number of packs, purchase as many $24$-packs as possible: three $24$ -packs contain $72$ cans, which leaves $90 - 72 = 18$ cans. To get the remaining $18$ cans, purchase one $12$-pack and one $6$-pack. The minimum number of packs is $5$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-147(3).jpg",
+      "local": "/images/2005_05_0.jpg",
+      "filename": "2005_05_0.jpg"
+    }
+  ],
+  "options": [
+    "$4$",
+    "$5$",
+    "$6$",
+    "$8$",
+    "$15$"
+  ],
+  "correct_answer": "B"
+}

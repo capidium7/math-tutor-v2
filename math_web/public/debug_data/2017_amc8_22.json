@@ -1,0 +1,33 @@
+{
+  "id": "2017_amc8_22",
+  "metadata": {
+    "year": 2017,
+    "number": 22,
+    "url": "https://wiki.randommath.com/amc8/2017/problem-22"
+  },
+  "question_html": "<p>In the right triangle $ABC, AC=12, BC=5$, and angle $C$ is a right angle. A semicircle is inscribed in the triangle as shown. What is the radius of the semicircle?</p><div><img src=\"/images/2017_22_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Let $O$ be the center of the inscribed semicircle on $\\overline{AC}$, and let $D$ be the point at which $\\overline{AB}$ is tangent to the semicircle. Because $\\overline{OD}$ is a radius of the semicircle it is perpendicular to $\\overline{AB}$, making $\\overline{OD}$ an altitude of $\\triangle AOB$. By the Pythagorean Theorem, $AB=13$. In the diagram, $\\overline{OB}$ partitions $\\triangle ABC$ so that</p><p>$$\\operatorname{Area}(\\triangle ABC)=\\operatorname{Area}(\\triangle BOC)+\\operatorname{Area}(\\triangle AOB)$$</p><p>Since we know $\\triangle ABC$ has area $30$, we have</p><p>$$\\begin{aligned} 30 &amp;= \\operatorname{Area}(\\triangle BOC) + \\operatorname{Area}(\\triangle AOB) \\\\ &amp;= \\frac{1}{2}(BC)r + \\frac{1}{2}(AB)r = \\frac{5}{2}r + \\frac{13}{2}r = 9r. \\end{aligned}$$</p><p>Therefore $r=\\frac{30}{9}=\\frac{10}{3}$.</p><div><img src=\"/images/2017_22_1.jpg\"/></div>",
+    "<p>Because $\\overline{OD}$ is a radius of the semicircle, it is perpendicular to $\\overline{AB}$, making $\\triangle ADO$ similar to $\\triangle ACB$. Because $\\overline{BC}$ and $\\overline{BD}$ are both tangent to the semicircle, they are congruent. So $BD=5$ and $AD=8$. It follows that $\\frac{r}{8}=\\frac{5}{12}$ and so $r=\\frac{40}{12}=\\frac{10}{3}$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-259.jpg",
+      "local": "/images/2017_22_0.jpg",
+      "filename": "2017_22_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2017_amc8_22.jpg",
+      "local": "/images/2017_22_1.jpg",
+      "filename": "2017_22_1.jpg"
+    }
+  ],
+  "options": [
+    "$\\frac{7}{6}$",
+    "$\\frac{13}{5}$",
+    "$\\frac{59}{18}$",
+    "$\\frac{10}{3}$",
+    "$\\frac{60}{13}$"
+  ],
+  "correct_answer": "D"
+}

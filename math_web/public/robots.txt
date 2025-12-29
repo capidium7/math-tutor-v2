@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://amc8-atlas.com/sitemap.xml

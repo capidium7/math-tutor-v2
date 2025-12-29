@@ -1,0 +1,22 @@
+{
+  "id": "1990_amc8_14",
+  "metadata": {
+    "year": 1990,
+    "number": 14,
+    "url": "https://wiki.randommath.com/amc8/1990/problem-14"
+  },
+  "question_html": "<p>A bag contains only blue balls and green balls. There are $6$ blue balls. If the probability of drawing a blue ball at random from this bag is $\\frac{1}{4}$, then the number of green balls in the bag is</p>",
+  "solutions": [
+    "<p>Since one quarter of the balls are blue and there are $6$ blue balls, there must be $24$ balls in the bag. Thus there are $24-6=18$ green balls.</p>",
+    "<p>Since one quarter of the balls are blue, three quarters of them must be green. Thus there are three times as many green balls as blue balls, so there are $3 \\times 6=18$ green balls.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$12$",
+    "$18$",
+    "$24$",
+    "$30$",
+    "$36$"
+  ],
+  "correct_answer": "B"
+}

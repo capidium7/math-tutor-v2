@@ -1,0 +1,27 @@
+{
+  "id": "1986_amc8_16",
+  "metadata": {
+    "year": 1986,
+    "number": 16,
+    "url": "https://wiki.randommath.com/amc8/1986/problem-16"
+  },
+  "question_html": "<p>A bar graph shows the number of hamburgers sold by a fast food chain each season. However, the bar indicating the number sold during the winter is covered by a smudge. If exactly $25 \\%$ of the chain's hamburgers are sold in the fall, how many million hamburgers are sold in the winter?</p><div><img src=\"/images/1986_16_0.jpg\"/></div>",
+  "solutions": [
+    "<p>If the fall sales of $4$ million hamburgers are $25 \\%$ of the yearly sales, then the yearly sales are $16$ million hamburgers. Thus the winter sales are</p><p>$16-(4.5+5+4)=2.5$ million.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-010.jpg",
+      "local": "/images/1986_16_0.jpg",
+      "filename": "1986_16_0.jpg"
+    }
+  ],
+  "options": [
+    "$2.5$",
+    "$3$",
+    "$3.5$",
+    "$4$",
+    "$4.5$"
+  ],
+  "correct_answer": "A"
+}

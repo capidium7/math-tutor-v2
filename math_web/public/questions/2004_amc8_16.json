@@ -1,0 +1,42 @@
+{
+  "id": "2004_amc8_16",
+  "metadata": {
+    "year": 2004,
+    "number": 16,
+    "url": "https://wiki.randommath.com/amc8/2004/problem-16"
+  },
+  "content": {
+    "question_html": "<p>Two $600 \\text{ ml}$ pitchers contain orange juice. One pitcher is $\\frac{1}{3}$ full and the other pitcher is $\\frac{2}{5}$ full. Water is added to fill each pitcher completely, then both pitchers are poured into one large container. What fraction of the mixture in the large container is orange juice?</p><div><img src=\"/images/2004_16_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Because the first pitcher was $\\frac{1}{3}$ full of orange juice, after filling with water it contains $200\\ \\mathrm{ml}$ of juice and $400\\ \\mathrm{ml}$ of water. Because the second pitcher was $\\frac{2}{5}$ full of orange juice, after filling it contains $240\\ \\mathrm{ml}$ of orange juice and $360\\ \\mathrm{ml}$ of water. In all, the amount of orange juice is $440\\ \\mathrm{ml}$ out of a total of $1200\\ \\mathrm{ml}$ or $\\frac{440}{1200} = \\frac{11}{30}$ of the mixture.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-141(3).jpg",
+        "local": "/images/2004_16_0.jpg",
+        "filename": "2004_16_0.jpg"
+      }
+    ],
+    "options": [
+      "$\\frac{1}{8}$",
+      "$\\frac{3}{16}$",
+      "$\\frac{11}{30}$",
+      "$\\frac{11}{19}$",
+      "$\\frac{11}{15}$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "2004_amc8_23",
+  "year": 2004,
+  "number": 23,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2004 AMC8 Problem 23</h1>\n<p><strong>Problem:</strong><br/>\nTess runs counterclockwise around rectangular block <span><span><math><mrow><mi>J</mi><mi>K</mi><mi>L</mi><mi>M</mi></mrow>J K L M</math></span></span>. She lives at corner <span><span><math><mrow><mi>J</mi></mrow>J</math></span></span>. Which graph could represent her straight-line distance from home?</p>\n<div><img src=\"/images/2004_23_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. </p><div><img src=\"/images/2004_23_1.jpg\"/></div><br/><div>\nB. </div><div><img src=\"/images/2004_23_2.jpg\"/></div><br/><div>\nC. </div><div><img src=\"/images/2004_23_3.jpg\"/></div><br/><div>\nD. </div><div><img src=\"/images/2004_23_4.jpg\"/></div><br/><div>\nE. </div><div><img src=\"/images/2004_23_5.jpg\"/></div><p></p>\n<p><strong>Solution:</strong></p>\n<p>The distance increases as Tess moves from <span><span><math><mrow><mi>J</mi></mrow>J</math></span></span> to <span><span><math><mrow><mi>K</mi></mrow>K</math></span></span>, and continues at perhaps a different rate as she moves from <span><span><math><mrow><mi>K</mi></mrow>K</math></span></span> to <span><span><math><mrow><mi>L</mi></mrow>L</math></span></span>. The greatest distance from home will occur at <span><span><math><mrow><mi>L</mi></mrow>L</math></span></span>. The distance decreases as she runs from <span><span><math><mrow><mi>L</mi></mrow>L</math></span></span> to <span><span><math><mrow><mi>M</mi></mrow>M</math></span></span> and continues at perhaps a different rate as she moves from <span><span><math><mrow><mi>M</mi></mrow>M</math></span></span> to <span><span><math><mrow><mi>J</mi></mrow>J</math></span></span>. Graph <span><span><math><mrow><mi>D</mi></mrow>D</math></span></span> shows these changes.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>D</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{D}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2004/problem-23",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-142(2).jpg",
+      "local": "/images/2004_23_0.jpg",
+      "filename": "2004_23_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-142(4).jpg",
+      "local": "/images/2004_23_1.jpg",
+      "filename": "2004_23_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-142(3).jpg",
+      "local": "/images/2004_23_2.jpg",
+      "filename": "2004_23_2.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-142.jpg",
+      "local": "/images/2004_23_3.jpg",
+      "filename": "2004_23_3.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-142(1).jpg",
+      "local": "/images/2004_23_4.jpg",
+      "filename": "2004_23_4.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-142(5).jpg",
+      "local": "/images/2004_23_5.jpg",
+      "filename": "2004_23_5.jpg"
+    }
+  ]
+}

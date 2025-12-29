@@ -1,0 +1,42 @@
+{
+  "id": "2017_amc8_02",
+  "metadata": {
+    "year": 2017,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/2017/problem-2"
+  },
+  "content": {
+    "question_html": "<p>Alicia, Brenda, and Colby were the candidates in a recent election for student president. The pie chart below shows how the votes were distributed among the three candidates. If Brenda received $36$ votes, then how many votes were cast all together?</p><div><img src=\"/images/2017_02_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Observe that $36$ votes made up $30\\%$ of the total number of votes. Thus $12$ votes made up $10\\%$ of the total number of votes and therefore there were $120$ total votes.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-254.jpg",
+        "local": "/images/2017_02_0.jpg",
+        "filename": "2017_02_0.jpg"
+      }
+    ],
+    "options": [
+      "$70$",
+      "$84$",
+      "$100$",
+      "$106$",
+      "$120$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

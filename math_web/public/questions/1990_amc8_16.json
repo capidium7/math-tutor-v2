@@ -1,0 +1,31 @@
+{
+  "id": "1990_amc8_16",
+  "metadata": {
+    "year": 1990,
+    "number": 16,
+    "url": "https://wiki.randommath.com/amc8/1990/problem-16"
+  },
+  "content": {
+    "question_html": "<p>$$1990-1980+1970-1960+\\dots-20+10=$$</p>",
+    "solutions": [
+      "<p>By grouping as shown below, there are $\\frac{199+1}{2}=100$ groups of $10$ for a sum of $1000$:</p><p>$$[1990-1980]+[1970-1960]+\\dots+[30-20]+10.$$</p>"
+    ],
+    "images": [],
+    "options": [
+      "$-990$",
+      "$-10$",
+      "$990$",
+      "$1000$",
+      "$1990$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    }
+  ]
+}

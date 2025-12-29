@@ -1,0 +1,53 @@
+{
+  "id": "2004_amc8_14",
+  "metadata": {
+    "year": 2004,
+    "number": 14,
+    "url": "https://wiki.randommath.com/amc8/2004/problem-14"
+  },
+  "content": {
+    "question_html": "<p>What is the area enclosed by the geoboard quadrilateral below?</p>\n<div><img src=\"/images/2004_14_0.jpg\"/></div>",
+    "solutions": [
+      "<p>To find the area, subtract the areas of regions $A, B, C, D$ and $E$ from that of the surrounding square.</p>\n<p>Square: $10 \\times 10=100$.</p>\n<p>Region $A$: $3 \\times 5=15$.</p>\n<p>Region $B$: $\\frac{1}{2} \\times 6 \\times 7=21$.</p>\n<p>Region $C$: $\\frac{1}{2} \\times 1 \\times 3=1\\frac{1}{2}$.</p>\n<p>Region $D$: $\\frac{1}{2} \\times 4 \\times 5=10$.</p>\n<p>Region $E$: $\\frac{1}{2} \\times 6 \\times 10=30$.</p>\n<div><img src=\"/images/2004_14_1.jpg\"/></div>\n<p>The area is $100-(15+21+1\\frac{1}{2}+10+30)=100-77\\frac{1}{2}=22\\frac{1}{2}$ square units.</p>",
+      "<p>By Pick's Theorem, the area of a polygon with vertices in a lattice is</p>\n<p>$$ \\text{ (number of points inside) } +\\frac{\\text{ number of points on boundary }}{2}-1. $$</p><p>In this case, the area is $21+\\frac{5}{2}-1=22\\frac{1}{2}$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-140(2).jpg",
+        "local": "/images/2004_14_0.jpg",
+        "filename": "2004_14_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-136.jpg",
+        "local": "/images/2004_14_1.jpg",
+        "filename": "2004_14_1.jpg"
+      }
+    ],
+    "options": [
+      "$15$",
+      "$18\\frac{1}{2}$",
+      "$22\\frac{1}{2}$",
+      "$27$",
+      "$41$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "coordinate_geometry",
+      "tag_name": "Coordinate Geometry"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    }
+  ]
+}

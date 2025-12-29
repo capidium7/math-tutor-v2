@@ -1,0 +1,28 @@
+{
+  "id": "2009_amc8_18",
+  "metadata": {
+    "year": 2009,
+    "number": 18,
+    "url": "https://wiki.randommath.com/amc8/2009/problem-18"
+  },
+  "question_html": "<p>The diagram represents a $7$-foot-by-$7$-foot floor that is tiled with $1$-square-foot black tiles and white tiles. Notice that the corners have white tiles. If a $15$-foot-by-$15$-foot floor is to be tiled in the same manner, how many white tiles will be needed?</p><div><img src=\"/images/2009_18_0.jpg\"/></div>",
+  "solutions": [
+    "<p>To maintain the pattern, white squares will always occupy the corners, and every edge of the square pattern will have an odd number of tiles. Create a table, starting with a white square in the corner of the pattern, and increase the sides by $2$ tiles.</p><p>$$ \\begin{array}{|c|c|c|} \\hline \\text{Floor area} &amp; \\#\\ \\text{of white squares} &amp; \\text{Pattern} \\\\ \\hline 1 \\times 1 &amp; 1 &amp; 1^2 \\\\ \\hline 3 \\times 3 &amp; 4 &amp; 2^2 \\\\ \\hline 5 \\times 5 &amp; 9 &amp; 3^2 \\\\ \\hline 7 \\times 7 &amp; 16 &amp; 4^2 \\\\ \\hline 9 \\times 9 &amp; 25 &amp; 5^2 \\\\ \\hline \\end{array} $$</p><p>Following the pattern, an $11 \\times 11$ area has $36$ squares, a $13 \\times 13$ area has $49$, and a $15 \\times 15$ has $64$.</p>",
+    "<p>There will be $8$ rows that each contain $8$ white tiles, so the total is $8(8)=64$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-186(1).jpg",
+      "local": "/images/2009_18_0.jpg",
+      "filename": "2009_18_0.jpg"
+    }
+  ],
+  "options": [
+    "$49$",
+    "$57$",
+    "$64$",
+    "$96$",
+    "$126$"
+  ],
+  "correct_answer": "C"
+}

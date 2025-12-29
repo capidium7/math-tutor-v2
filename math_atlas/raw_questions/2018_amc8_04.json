@@ -1,0 +1,19 @@
+{
+  "id": "2018_amc8_04",
+  "year": 2018,
+  "number": 4,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2018 AMC8 Problem 4</h1>\n<p><strong>Problem:</strong><br/>\nThe twelve-sided figure shown has been drawn on <span><span><math><mrow><mn>1</mn><mtext>\u00a0</mtext><mi>c</mi><mi>m</mi><mo>\u00d7</mo><mn>1</mn><mtext>\u00a0</mtext><mi>c</mi><mi>m</mi></mrow>1 \\ cm\\times 1 \\ cm</math></span></span> graph paper. What is the area of the figure in <span><span><math><mrow><mi>c</mi><msup><mi>m</mi><mn>2</mn></msup><mo>?</mo></mrow>cm^2?</math></span></span></p>\n<div><img src=\"/images/2018_04_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>12</mn></mrow>12</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>12.5</mn></mrow>12.5</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>13</mn></mrow>13</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>13.5</mn></mrow>13.5</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>14</mn></mrow>14</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>In the figure below, the square RSTU has area <span><span><math><mrow><mn>3</mn><mo>\u22c5</mo><mn>3</mn><mo>=</mo><mn>9</mn></mrow>3\\cdot 3 = 9</math></span></span>, and <span><span><math><mrow><mi>\u25b3</mi><mi>R</mi><mi>E</mi><mi>F</mi></mrow>\\triangle REF</math></span></span> has area <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mo>\u22c5</mo><mn>2</mn><mo>\u22c5</mo><mn>1</mn></mrow>\\dfrac{1}{2} \\cdot 2 \\cdot 1</math></span></span> = 1. The other three triangles are congruent <span><span><math><mrow><mi>\u25b3</mi><mi>R</mi><mi>E</mi><mi>F</mi></mrow>\\triangle REF</math></span></span>, so the total area is <span><span><math><mrow><mn>9</mn><mo>+</mo><mn>4</mn><mo>\u22c5</mo><mn>1</mn><mo>=</mo><mn>13</mn></mrow>9 + {4}\\cdot{1} = 13</math></span></span>.</p>\n<div><img src=\"/images/2018_04_1.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2018/problem-4",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2018_que_4.jpg",
+      "local": "/images/2018_04_0.jpg",
+      "filename": "2018_04_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2018_4.jpg",
+      "local": "/images/2018_04_1.jpg",
+      "filename": "2018_04_1.jpg"
+    }
+  ]
+}

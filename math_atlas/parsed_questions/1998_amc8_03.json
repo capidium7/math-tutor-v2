@@ -1,0 +1,21 @@
+{
+  "id": "1998_amc8_03",
+  "metadata": {
+    "year": 1998,
+    "number": 3,
+    "url": "https://wiki.randommath.com/amc8/1998/problem-3"
+  },
+  "question_html": "<p>$$\\frac{\\frac{3}{8}+\\frac{7}{8}}{\\frac{4}{5}}=$$</p>",
+  "solutions": [
+    "<p>$\\frac{3}{8}+\\frac{7}{8}=\\frac{10}{8}=\\frac{5}{4}$. Therefore, $\\frac{5}{4} \\div \\frac{4}{5}=\\frac{5}{4} \\cdot \\frac{5}{4}=\\frac{25}{16}$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$1$",
+    "$\\frac{25}{16}$",
+    "$2$",
+    "$\\frac{43}{20}$",
+    "$\\frac{47}{16}$"
+  ],
+  "correct_answer": "B"
+}

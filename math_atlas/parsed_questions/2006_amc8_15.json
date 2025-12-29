@@ -1,0 +1,22 @@
+{
+  "id": "2006_amc8_15",
+  "metadata": {
+    "year": 2006,
+    "number": 15,
+    "url": "https://wiki.randommath.com/amc8/2006/problem-15"
+  },
+  "question_html": "<p>The students in Mrs. Reed's English class are reading the same $760$-page novel. Three friends, Alice, Bob and Chandra, are in the class. Alice reads a page in $20$ seconds, Bob reads a page in $45$ seconds and Chandra reads a page in $30$ seconds.</p>\n<p>Chandra and Bob, who each have a copy of the book, decide that they can save time by \"team reading\" the novel. In this scheme, Chandra will read from page $1$ to a certain page and Bob will read from the next page through page $760$, finishing the book. When they are through they will tell each other about the part they read. What is the last page that Chandra should read so that she and Bob spend the same amount of time reading the novel?</p>",
+  "solutions": [
+    "<p>The ratio of time it takes Bob to read a page to the time it takes Chandra to read a page is $45:30$ or $3:2$, so Bob should read $\\frac{2}{3}$ of the number of pages that Chandra reads. Divide the book into $5$ parts, each with $\\frac{760}{5}=152$ pages. Chandra will read the first $3 \\cdot 152=456$ pages, while Bob reads the last $2 \\cdot 152= 304$ pages.</p>",
+    "<p>If Chandra reads $x$ pages, she will read for $30x$ seconds. Bob has to read $760-x$ pages, and this takes him $45(760-x)$ seconds. Because Chandra and Bob read the same amount of time, $30x=45(760-x)$.</p>\n<p>Solving for $x$,</p>\n<p>$$ \n\\begin{aligned}\n30x &amp;= 45 \\cdot 760 - 45x, \\\\\n75x &amp;= 45 \\cdot 760, \\\\\nx &amp;= \\frac{45 \\cdot 760}{75} = 456.\n\\end{aligned}\n$$</p><p>So Chandra will read the first $456$ pages.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$425$",
+    "$444$",
+    "$456$",
+    "$484$",
+    "$506$"
+  ],
+  "correct_answer": "C"
+}

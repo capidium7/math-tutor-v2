@@ -1,0 +1,14 @@
+{
+  "id": "2002_amc8_07",
+  "year": 2002,
+  "number": 7,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2002 AMC8 Problem 7</h1>\n<p><strong>Problem:</strong><br/>\nThe students in Mrs. Sawyer's class were asked to do a taste test of five kinds of candy. Each student chose one kind of candy. A bar graph of their preferences is shown. What percent of her class chose candy <span><span><math><mrow><mi>E</mi><mo>?</mo></mrow>E?</math></span></span></p>\n<div><img src=\"/images/2002_07_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>12</mn></mrow>12</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>15</mn></mrow>15</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>16</mn></mrow>16</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>20</mn></mrow>20</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>There are <span><span><math><mrow><mn>6</mn><mo>+</mo><mn>8</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>25</mn></mrow>6+8+4+2+5=25</math></span></span> students. Of the <span><span><math><mrow><mn>25</mn></mrow>25</math></span></span> students <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> prefer candy <span><span><math><mrow><mi>E</mi></mrow>E</math></span></span> and <span><span><math><mrow><mstyle><mfrac><mn>5</mn><mn>25</mn></mfrac></mstyle><mo>=</mo><mstyle><mfrac><mn>20</mn><mn>100</mn></mfrac></mstyle><mo>=</mo><mn>20</mn><mi>%</mi></mrow>\\dfrac{5}{25}=\\dfrac{20}{100}=20 \\%</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>E</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{E}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2002/problem-7",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-122.jpg",
+      "local": "/images/2002_07_0.jpg",
+      "filename": "2002_07_0.jpg"
+    }
+  ]
+}

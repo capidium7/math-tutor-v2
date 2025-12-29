@@ -1,0 +1,21 @@
+{
+  "id": "2011_amc8_23",
+  "metadata": {
+    "year": 2011,
+    "number": 23,
+    "url": "https://wiki.randommath.com/amc8/2011/problem-23"
+  },
+  "question_html": "<p>How many $4$-digit positive integers have four different digits, where the leading digit is not zero, the integer is a multiple of $5$, and $5$ is the largest digit?</p>",
+  "solutions": [
+    "<p>Any integer that is a multiple of $5$ must have a $0$ or $5$ as the units digit.</p><p>If the units digit is $0$, then the other three digits must be a $5$ and two digits selected from $1,2,3$, and $4$. After the pair is selected, there are $6$ possible ways to arrange them to form the number. So there are $6 \\cdot 6=36$ possible numbers with units digit $0$.</p><p>If the units digit is $5$, then there are four choices $(1,2,3,4)$ for the thousands digit and there are $4 \\cdot 3=12$ ways to complete the number. So there are $4 \\cdot 12=48$ possible numbers with units digit $5$.</p><p>Together there are $36+48=84$ possible numbers.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$24$",
+    "$48$",
+    "$60$",
+    "$84$",
+    "$108$"
+  ],
+  "correct_answer": "D"
+}

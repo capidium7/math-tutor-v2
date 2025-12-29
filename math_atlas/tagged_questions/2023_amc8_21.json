@@ -1,0 +1,42 @@
+{
+  "id": "2023_amc8_21",
+  "metadata": {
+    "year": 2023,
+    "number": 21,
+    "url": "https://wiki.randommath.com/amc8/2023/problem-21"
+  },
+  "content": {
+    "question_html": "<p>Alina writes the numbers $1, 2, \\dots, 9$ on separate cards, one number per card. She wishes to divide the cards into $3$ groups of $3$ cards so that the sum of the numbers in each group will be the same. In how many ways can this be done?</p>",
+    "solutions": [
+      "<p>The sum of all $9$ integers is $\\dfrac{9\\cdot10}{2} = 45$, so the sum of the integers in each group must be $\\dfrac{45}{3} = 15$. Because $15$ is odd, the number of odd integers in each group must be odd, so one group must contain three odd integers and the other two must contain one each. The only groups of three odd integers with a sum of $15$ are {$1, 5, 9$} and {$3, 5, 7$}.</p><p>If the group of three odd integers is {$1, 5, 9$}, then the number $3$ must be combined with two even integers with a sum of $12$, and the only possibility is {$3, 4, 8$} leaving {$2, 6, 7$} as the third group.</p><p>If the group of three odd integers is {$3, 5, 7$}, then the number $1$ must be combined with two even integers with a sum of $14$, and the only possibility is {$1, 6, 8$}, leaving {$2, 4, 9$} as the third group.</p><p>Therefore the $9$ cards can be divided into $3$ groups with identical sums in exactly $2$ ways.</p>",
+      "<p>The sum of all nine integers is $\\dfrac{9\\cdot10}{2} = 45$, so the sum of the integers in each group must be $\\dfrac{45}{3}= 15$. Observe that the numbers $7, 8$, and $9$ must all be in different groups, because if two of them were in the same group, the sum of that group would be too large. Symmetrically, the numbers $1, 2$, and $3$ must all be in different groups, because if two of them were in the same group, with any third number the sum of that group would be too small. Consider the group that contains the number $5$. The two remaining numbers add up to $10$, so the group must be {$3, 5, 7$}, {$2, 5, 8$}, or {$1, 5, 9$}. (Note that the number $5$ cannot be grouped with $4$ and $6$ because each group must contain $7, 8$, or $9$.) If {$3, 5, 7$} is one of the groups, then the other two groups must be {$1, 6, 8$} and {$2, 4, 9$}. Similarly, if {$1, 5, 9$} is one of the groups, then the other two groups must be {$2, 6, 7$} and {$3, 4, 8$}. There is no way for {$2, 5, 8$} to be one of the groups, because both of the ways to match $7$ and $9$ with $3$ and $1$ to make groups of sum $15$ result in repeated numbers. Therefore the $9$ cards can be divided into $3$ groups with identical sums in exactly $2$ ways.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "modular_arithmetic_patterns",
+      "tag_name": "Modular Arithmetic & Patterns"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "sets_logic",
+      "tag_name": "Sets & Logic"
+    }
+  ]
+}

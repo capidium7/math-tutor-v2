@@ -1,0 +1,31 @@
+{
+  "id": "1997_amc8_16",
+  "metadata": {
+    "year": 1997,
+    "number": 16,
+    "url": "https://wiki.randommath.com/amc8/1997/problem-16"
+  },
+  "content": {
+    "question_html": "<p><strong>Problem:</strong><br/>Penni Precisely buys <span>$</span>100 worth of stock in each of three companies: Alabama Almonds, Boston Beans, and California Cauliflower. After one year, $AA$ was up $20\\%$, $BB$ was down $25\\%$, and $CC$ was unchanged. For the second year, $AA$ was down $20\\%$ from the previous year, $BB$ was up $25\\%$ from the previous year, and $CC$ was unchanged. If $A, B$, and $C$ are the final values of the stock, then</p>",
+    "solutions": [
+      "<p>At the end of two years, stock values are:</p><p>$$ \\begin{alignedat}{2}\n    &amp; \\text{Stock } AA: &amp; &amp; \\$100(1.2)(0.8) = \\$96 \\\\\n    &amp; \\text{Stock } BB: &amp; &amp; \\$100(0.75)(1.25) = \\$93.75 \\\\\n    &amp; \\text{Stock } CC: &amp; &amp; \\$100(1)(1) = \\$100\n\\end{alignedat} $$</p><p>So, $B<a<c$.< p=\"\"></a<c$.<></p>"
+    ],
+    "images": [],
+    "options": [
+      "$A=B=C$",
+      "$A=B<C$",
+      "$C<B=A$",
+      "$A<B<C$",
+      "$B<A<C$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

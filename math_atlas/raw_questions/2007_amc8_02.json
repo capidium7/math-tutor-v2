@@ -1,0 +1,14 @@
+{
+  "id": "2007_amc8_02",
+  "year": 2007,
+  "number": 2,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2007 AMC8 Problem 2</h1>\n<p><strong>Problem:</strong><br/>\nSix-hundred fifty students were surveyed about their pasta preferences. The choices were lasagna, manicotti, ravioli and spaghetti. The results of the survey are displayed in the bar graph. What is the ratio of the number of students who preferred spaghetti to the number of students who preferred manicotti?</p>\n<div><img src=\"/images/2007_02_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mstyle><mfrac><mn>2</mn><mn>5</mn></mfrac></mstyle></mrow>\\dfrac{2}{5}</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></mrow>\\dfrac{1}{2}</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mstyle><mfrac><mn>5</mn><mn>4</mn></mfrac></mstyle></mrow>\\dfrac{5}{4}</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mstyle><mfrac><mn>5</mn><mn>3</mn></mfrac></mstyle></mrow>\\dfrac{5}{3}</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mstyle><mfrac><mn>5</mn><mn>2</mn></mfrac></mstyle></mrow>\\dfrac{5}{2}</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The ratio of the number of students who preferred spaghetti to the number of students who preferred manicotti is <span><span><math><mrow><mstyle><mfrac><mn>250</mn><mn>100</mn></mfrac></mstyle><mo>=</mo><mstyle><mfrac><mn>5</mn><mn>2</mn></mfrac></mstyle></mrow>\\dfrac{250}{100}=\\dfrac{5}{2}</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>E</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{E}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2007/problem-2",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-164(2).jpg",
+      "local": "/images/2007_02_0.jpg",
+      "filename": "2007_02_0.jpg"
+    }
+  ]
+}

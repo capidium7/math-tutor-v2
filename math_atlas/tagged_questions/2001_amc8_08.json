@@ -1,0 +1,52 @@
+{
+  "id": "2001_amc8_08",
+  "metadata": {
+    "year": 2001,
+    "number": 8,
+    "url": "https://wiki.randommath.com/amc8/2001/problem-8"
+  },
+  "content": {
+    "question_html": "<p>To promote her school's annual Kite Olympics, Genevieve makes a small kite and a large kite for a bulletin board display. The kites look like the one in the diagram. For her small kite Genevieve draws the kite on a one-inch grid. For the large kite she triples both the height and width of the entire grid.</p>\n<div><img src=\"/images/2001_08_0.jpg\"/></div>\n<p>Genevieve puts bracing on her large kite in the form of a cross connecting opposite corners of the kite. How many inches of bracing material does she need?</p>",
+    "solutions": [
+      "<p>The small kite is $6$ inches wide and $7$ inches high, so the larger kite is $18$ inches wide and $21$ inches high. The amount of bracing needed is $18+21=39$ inches.</p>\n<div><img src=\"/images/2001_08_1.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-114.jpg",
+        "local": "/images/2001_08_0.jpg",
+        "filename": "2001_08_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-112(2).jpg",
+        "local": "/images/2001_08_1.jpg",
+        "filename": "2001_08_1.jpg"
+      }
+    ],
+    "options": [
+      "$30$",
+      "$32$",
+      "$35$",
+      "$38$",
+      "$39$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "coordinate_geometry",
+      "tag_name": "Coordinate Geometry"
+    }
+  ]
+}

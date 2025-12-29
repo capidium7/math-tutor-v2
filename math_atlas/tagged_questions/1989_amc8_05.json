@@ -1,0 +1,31 @@
+{
+  "id": "1989_amc8_05",
+  "metadata": {
+    "year": 1989,
+    "number": 5,
+    "url": "https://wiki.randommath.com/amc8/1989/problem-5"
+  },
+  "content": {
+    "question_html": "<p>$-15+9 \\times(6 \\div 3)=$</p>",
+    "solutions": [
+      "<p>Using the standard order of operations,</p><p>$$\\begin{aligned} &amp; -15 + 9 \\times (6 \\div 3) \\\\ = &amp; -15 + 9 \\times 2 \\quad &amp; \\text{[operate inside parentheses]} \\\\ = &amp; -15 + 18 \\quad &amp; \\text{[multiplication precedes addition]} \\\\ = &amp; \\ 3. \\end{aligned}$$</p>"
+    ],
+    "images": [],
+    "options": [
+      "$-48$",
+      "$-12$",
+      "$-3$",
+      "$3$",
+      "$12$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

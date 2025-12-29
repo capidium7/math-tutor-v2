@@ -1,0 +1,27 @@
+{
+  "id": "2002_amc8_07",
+  "metadata": {
+    "year": 2002,
+    "number": 7,
+    "url": "https://wiki.randommath.com/amc8/2002/problem-7"
+  },
+  "question_html": "<p>The students in Mrs. Sawyer's class were asked to do a taste test of five kinds of candy. Each student chose one kind of candy. A bar graph of their preferences is shown. What percent of her class chose candy $E$?</p>\n<div><img src=\"/images/2002_07_0.jpg\"/></div>",
+  "solutions": [
+    "<p>There are $6+8+4+2+5=25$ students. Of the $25$ students $5$ prefer candy $E$ and $\\frac{5}{25}=\\frac{20}{100}=20\\%$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-122.jpg",
+      "local": "/images/2002_07_0.jpg",
+      "filename": "2002_07_0.jpg"
+    }
+  ],
+  "options": [
+    "$5$",
+    "$12$",
+    "$15$",
+    "$16$",
+    "$20$"
+  ],
+  "correct_answer": "E"
+}

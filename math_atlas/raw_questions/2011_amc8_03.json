@@ -1,0 +1,19 @@
+{
+  "id": "2011_amc8_03",
+  "year": 2011,
+  "number": 3,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2011 AMC8 Problem 3</h1>\n<p><strong>Problem:</strong><br/>\nExtend the square pattern of <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span> black and <span><span><math><mrow><mn>17</mn></mrow>17</math></span></span> white square tiles by attaching a border of black tiles around the square. What is the ratio of black tiles to white tiles in the extended pattern?</p>\n<div><img src=\"/images/2011_03_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>8</mn><mo>:</mo><mn>17</mn></mrow>8: 17</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>25</mn><mo>:</mo><mn>49</mn></mrow>25: 49</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>36</mn><mo>:</mo><mn>25</mn></mrow>36: 25</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>32</mn><mo>:</mo><mn>17</mn></mrow>32: 17</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>36</mn><mo>:</mo><mn>17</mn></mrow>36: 17</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>There are <span><span><math><mrow><mn>32</mn></mrow>32</math></span></span> black tiles and <span><span><math><mrow><mn>17</mn></mrow>17</math></span></span> white tiles in the extended pattern. So the ratio is <span><span><math><mrow><mn>32</mn><mo>:</mo><mn>17</mn></mrow>32: 17</math></span></span>.</p>\n<div><img src=\"/images/2011_03_1.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>D</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{D}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2011/problem-3",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-201.jpg",
+      "local": "/images/2011_03_0.jpg",
+      "filename": "2011_03_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2011_amc8_3.jpg",
+      "local": "/images/2011_03_1.jpg",
+      "filename": "2011_03_1.jpg"
+    }
+  ]
+}

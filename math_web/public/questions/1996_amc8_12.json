@@ -1,0 +1,41 @@
+{
+  "id": "1996_amc8_12",
+  "metadata": {
+    "year": 1996,
+    "number": 12,
+    "url": "https://wiki.randommath.com/amc8/1996/problem-12"
+  },
+  "content": {
+    "question_html": "<p>What number should be removed from the list</p>\n<p>$$1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11$$</p><p>so that the average of the remaining numbers is $6.1$?</p>",
+    "solutions": [
+      "<p>The sum of the eleven numbers is $66$. For the average of ten numbers to be $6.1$, the sum of the ten numbers must be $10 \\times 6.1 = 61$. Thus, remove the $5$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$4$",
+      "$5$",
+      "$6$",
+      "$7$",
+      "$8$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    }
+  ]
+}

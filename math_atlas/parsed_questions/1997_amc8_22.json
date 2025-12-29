@@ -1,0 +1,21 @@
+{
+  "id": "1997_amc8_22",
+  "metadata": {
+    "year": 1997,
+    "number": 22,
+    "url": "https://wiki.randommath.com/amc8/1997/problem-22"
+  },
+  "question_html": "<p>A two-inch cube $(2 \\times 2 \\times 2)$ of silver weighs $3$ pounds and is worth <span>$</span>200. How much is a three-inch cube of silver worth?</p>",
+  "solutions": [
+    "<p>The volume of a two-inch cube is $2^3 = 8 \\text{ cu. inches}$, while that of a three-inch cube is $3^3 = 27 \\text{ cu. inches}$. Therefore, the weight and value of the larger cube is $\\frac{27}{8}$ times that of the smaller. <span>$</span>200(\\frac{27}{8}) = <span>$</span>675.</p><p><strong>Note:</strong> The actual weight of the cubes is not needed to solve the problem.</p>"
+  ],
+  "images": [],
+  "options": [
+    "<span>$</span>300",
+    "<span>$</span>375",
+    "<span>$</span>450",
+    "<span>$</span>560",
+    "<span>$</span>675"
+  ],
+  "correct_answer": "E"
+}

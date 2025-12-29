@@ -1,0 +1,38 @@
+{
+  "id": "2008_amc8_14",
+  "metadata": {
+    "year": 2008,
+    "number": 14,
+    "url": "https://wiki.randommath.com/amc8/2008/problem-14"
+  },
+  "question_html": "<p>Three $A$s, three $B$s and three $C$s are placed in the nine spaces so that each row and column contain one of each letter. If $A$ is placed in the upper left corner, how many arrangements are possible?</p><div><img src=\"/images/2008_14_0.jpg\"/></div>",
+  "solutions": [
+    "<p>There are only two possible spaces for the $B$ in row $1$ and only two possible spaces for the $A$ in row $2$. Once these are placed, the entries in the remaining spaces are determined.</p><p>The four arrangements are:</p><div><img src=\"/images/2008_14_1.jpg\"/></div>",
+    "<p>The $A$s can be placed either</p><div><img src=\"/images/2008_14_2.jpg\"/></div><p>In each case, the letter next to the top $A$ can be $B$ or $C$. At that point the rest of the grid is completely determined. So there are $2+2=4$ possible arrangements.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-175(2).jpg",
+      "local": "/images/2008_14_0.jpg",
+      "filename": "2008_14_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2008_amc8_14.jpg",
+      "local": "/images/2008_14_1.jpg",
+      "filename": "2008_14_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2008_amc8_14b.jpg",
+      "local": "/images/2008_14_2.jpg",
+      "filename": "2008_14_2.jpg"
+    }
+  ],
+  "options": [
+    "$2$",
+    "$3$",
+    "$4$",
+    "$5$",
+    "$6$"
+  ],
+  "correct_answer": "C"
+}

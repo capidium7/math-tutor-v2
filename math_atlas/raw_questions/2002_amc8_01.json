@@ -1,0 +1,14 @@
+{
+  "id": "2002_amc8_01",
+  "year": 2002,
+  "number": 1,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2002 AMC8 Problem 1</h1>\n<p><strong>Problem:</strong><br/>\nA circle and two distinct lines are drawn on a sheet of paper. What is the largest possible number of points of intersection of these figures?</p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Two distinct lines can intersect in one point whereas a line can intersect a circle in two points. The maximum number <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> can be achieved if the lines and circle are arranged as shown. Note that the lines could also meet outside the circle for the same result. (Other arrangements of the lines and circle can produce <span><span><math><mrow><mn>0</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>3</mn></mrow>0,1,2,3</math></span></span>, or <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> points of intersection.)</p>\n<div><img src=\"/images/2002_01_0.jpg\"/></div><div>\n</div><p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>D</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{D}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2002/problem-1",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-119.jpg",
+      "local": "/images/2002_01_0.jpg",
+      "filename": "2002_01_0.jpg"
+    }
+  ]
+}

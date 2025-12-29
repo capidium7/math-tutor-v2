@@ -1,0 +1,22 @@
+{
+  "id": "2015_amc8_16",
+  "metadata": {
+    "year": 2015,
+    "number": 16,
+    "url": "https://wiki.randommath.com/amc8/2015/problem-16"
+  },
+  "question_html": "<p>In a middle-school mentoring program, a number of the sixth graders are paired with a ninth-grade student as a buddy. No ninth grader is assigned more than one sixth-grade buddy. If $\\frac{1}{3}$ of all the ninth graders are paired with $\\frac{2}{5}$ of all the sixth graders, what fraction of the total number of sixth and ninth graders have a buddy?</p>",
+  "solutions": [
+    "<p>$2$ out of every $5$ sixth graders are paired with a ninth grade buddy, and $2$ out of every $6$ ninth graders are paired with a sixth grade buddy. (The ratios are now expressed so that the number of sixth graders matches the number of ninth graders.) So $4$ out of every $11$ students are in the mentoring program. The fraction is $\\frac{4}{11}$.</p>",
+    "<p>Suppose that $n$ sixth graders are paired with $n$ ninth graders. Then the total number of sixth graders is $\\frac{5}{2} n$, the total number of ninth graders is $3 n$, and the total number of sixth and ninth graders is $\\frac{5}{2} n+3 n=\\frac{11}{2} n$. There are $2 n$ students in the mentoring program, which is $\\frac{2 n}{\\frac{11}{2} n}=\\frac{4}{11}$ of the total number of students.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$\\frac{2}{15}$",
+    "$\\frac{4}{11}$",
+    "$\\frac{11}{30}$",
+    "$\\frac{3}{8}$",
+    "$\\frac{11}{15}$"
+  ],
+  "correct_answer": "B"
+}

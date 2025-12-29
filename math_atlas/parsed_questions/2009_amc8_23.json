@@ -1,0 +1,21 @@
+{
+  "id": "2009_amc8_23",
+  "metadata": {
+    "year": 2009,
+    "number": 23,
+    "url": "https://wiki.randommath.com/amc8/2009/problem-23"
+  },
+  "question_html": "<p>On the last day of school, Mrs. Wonderful gave jelly beans to her class. She gave each boy as many jelly beans as there were boys in the class. She gave each girl as many jelly beans as there were girls in the class. She brought $400$ jelly beans, and when she finished, she had six jelly beans left. There were two more boys than girls in her class. How many students were in her class?</p>",
+  "solutions": [
+    "<p>Mrs. Wonderful gave $400-6=394$ jelly beans to the class. Make a table, starting with a small, reasonable number of girls and boys.</p><p>$$\\begin{array}{|c|c|c|} \\hline \\text{Girls} &amp; \\text{Boys} &amp; \\text{Number of jelly beans} \\\\ \\hline 9 &amp; 11 &amp; (9 \\times 9) + (11 \\times 11) = 202 \\\\ \\hline 10 &amp; 12 &amp; (10 \\times 10) + (12 \\times 12) = 244 \\\\ \\hline 11 &amp; 13 &amp; (11 \\times 11) + (13 \\times 13) = 290 \\\\ \\hline 12 &amp; 14 &amp; (12 \\times 12) + (14 \\times 14) = 340 \\\\ \\hline 13 &amp; 15 &amp; (13 \\times 13) + (15 \\times 15) = 394 \\\\ \\hline \\end{array}$$</p><p>The number of students is $13+15=28$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$26$",
+    "$28$",
+    "$30$",
+    "$32$",
+    "$34$"
+  ],
+  "correct_answer": "B"
+}

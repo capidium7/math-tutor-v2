@@ -1,0 +1,24 @@
+{
+  "id": "1997_amc8_15",
+  "year": 1997,
+  "number": 15,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1997 AMC8 Problem 15</h1>\n<p><strong>Problem:</strong><br/>\nEach side of the large square in the figure is trisected (divided into three equal parts). The corners of an inscribed square are at these trisection points, as shown. The ratio of the area of the inscribed square to the area of the large square is</p>\n<div><img src=\"/images/1997_15_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mstyle><mfrac><msqrt><mn>3</mn></msqrt><mn>3</mn></mfrac></mstyle></mrow>\\dfrac{\\sqrt{3}}{3}</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mstyle><mfrac><mn>5</mn><mn>9</mn></mfrac></mstyle></mrow>\\dfrac{5}{9}</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mstyle><mfrac><mn>2</mn><mn>3</mn></mfrac></mstyle></mrow>\\dfrac{2}{3}</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mstyle><mfrac><msqrt><mn>5</mn></msqrt><mn>3</mn></mfrac></mstyle></mrow>\\dfrac{\\sqrt{5}}{3}</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mstyle><mfrac><mn>7</mn><mn>9</mn></mfrac></mstyle></mrow>\\dfrac{7}{9}</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Taking the side of the large square to be <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> inches gives an area of <span><span><math><mrow><mn>9</mn></mrow>9</math></span></span> square inches. Each of the four right triangles has an area of <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mo>(</mo><mn>2</mn><mo>)</mo><mo>(</mo><mn>1</mn><mo>)</mo><mo>=</mo><mn>1</mn></mrow>\\dfrac{1}{2}(2)(1)=1</math></span></span> sq. inch. The area of the inscribed square is the area of the large square minus the area of the four right triangles, that is, <span><span><math><mrow><mn>9</mn><mo>\u2212</mo><mn>4</mn><mo>(</mo><mn>1</mn><mo>)</mo><mo>=</mo><mn>5</mn></mrow>9-4(1)=5</math></span></span> sq. inches. The desired ratio is <span><span><math><mrow><mstyle><mfrac><mn>5</mn><mn>9</mn></mfrac></mstyle></mrow>\\dfrac{5}{9}</math></span></span>.</p>\n<div><img src=\"/images/1997_15_1.jpg\"/></div>\n<div><img src=\"/images/1997_15_2.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>B</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{B}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1997/problem-15",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-084(1).jpg",
+      "local": "/images/1997_15_0.jpg",
+      "filename": "1997_15_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-088(1).jpg",
+      "local": "/images/1997_15_1.jpg",
+      "filename": "1997_15_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-088(2).jpg",
+      "local": "/images/1997_15_2.jpg",
+      "filename": "1997_15_2.jpg"
+    }
+  ]
+}

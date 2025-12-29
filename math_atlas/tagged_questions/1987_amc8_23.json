@@ -1,0 +1,36 @@
+{
+  "id": "1987_amc8_23",
+  "metadata": {
+    "year": 1987,
+    "number": 23,
+    "url": "https://wiki.randommath.com/amc8/1987/problem-23"
+  },
+  "content": {
+    "question_html": "<p>Assume the adjoining chart shows the $1980$ U.S. population, in millions, for each region by ethnic group. To the nearest percent, what percent of the U.S. Black population lived in the South?</p>\n<p>$$\\begin{array}{l|cccc}\n &amp; \\mathrm{NE} &amp; \\mathrm{MW} &amp; \\text{South} &amp; \\text{West} \\\\\n\\hline\n\\text{White} &amp; 42 &amp; 52 &amp; 57 &amp; 35 \\\\\n\\text{Black} &amp; 5 &amp; 5 &amp; 15 &amp; 2 \\\\\n\\text{Asian} &amp; 1 &amp; 1 &amp; 1 &amp; 3 \\\\\n\\text{Other} &amp; 1 &amp; 1 &amp; 2 &amp; 4 \\\\\n\\end{array}$$</p>",
+    "solutions": [
+      "<p>The total Black population is the sum of the Black populations in each of the four regions or $5+5+15+2=27$ million. Thus $\\frac{15}{27}=\\frac{5}{9} \\approx 55.56\\%$ lived in the South. (The population figures were taken from the World Almanac and adjusted slightly for convenience.)</p>"
+    ],
+    "images": [],
+    "options": [
+      "$20 \\%$",
+      "$25 \\%$",
+      "$40 \\%$",
+      "$56 \\%$",
+      "$80 \\%$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

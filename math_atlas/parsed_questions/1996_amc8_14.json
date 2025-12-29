@@ -1,0 +1,33 @@
+{
+  "id": "1996_amc8_14",
+  "metadata": {
+    "year": 1996,
+    "number": 14,
+    "url": "https://wiki.randommath.com/amc8/1996/problem-14"
+  },
+  "question_html": "<p>Six different digits from the set</p>\n<p>$$\\{1,2,3,4,5,6,7,8,9\\}$$</p><p>are placed in the squares in the figure shown so that the sum of the entries in the vertical column is $23$ and the sum of the entries in the horizontal row is $12$. The sum of the six digits used is</p>\n<div><img src=\"/images/1996_14_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Determine that one suitable arrangement of the digits is as indicated, and then compute</p>\n<p>$$8+6+9+1+2+3=29.$$</p><div><img src=\"/images/1996_14_1.jpg\"/></div>",
+    "<p>Since $7+8+9=24$, the digits in the column must be $6,8$, and $9$ in some order. The sum of the digits in the row that are not also in the column must be at least $1+2+3=6$. Then the square common to both the column and the row contains at most $12-(1+2+3)=12-6=6$. Therefore, the $8$ or $9$ cannot be used in the common square, and hence that square must contain the digit $6$. Thus the digits are $1,2,3,6,8$, and $9$, which have a sum of $29$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/1996_amc8_14.jpg",
+      "local": "/images/1996_14_0.jpg",
+      "filename": "1996_14_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-081.jpg",
+      "local": "/images/1996_14_1.jpg",
+      "filename": "1996_14_1.jpg"
+    }
+  ],
+  "options": [
+    "$27$",
+    "$29$",
+    "$31$",
+    "$33$",
+    "$35$"
+  ],
+  "correct_answer": "B"
+}

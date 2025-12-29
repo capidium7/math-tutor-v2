@@ -1,0 +1,37 @@
+{
+  "id": "1987_amc8_07",
+  "metadata": {
+    "year": 1987,
+    "number": 7,
+    "url": "https://wiki.randommath.com/amc8/1987/problem-7"
+  },
+  "content": {
+    "question_html": "<p>The large cube shown is made up of $27$ identical sized smaller cubes. For each face of the large cube, the opposite face is shaded the same way. The total number of smaller cubes that must have at least one face shaded is</p>\n<div><img src=\"/images/1987_07_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The three faces shown of the larger cube must contain half the smaller shaded cubes, so there are $2(4+5+1)=20$ shaded smaller cubes. By carefully looking at the large cube, we see that each smaller cube has at most one face (contained in a face of the large cube) shaded.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-014(1).jpg",
+        "local": "/images/1987_07_0.jpg",
+        "filename": "1987_07_0.jpg"
+      }
+    ],
+    "options": [
+      "$10$",
+      "$16$",
+      "$20$",
+      "$22$",
+      "$24$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "3d_geometry_spatial",
+      "tag_name": "3D Geometry & Spatial Visualization"
+    }
+  ]
+}

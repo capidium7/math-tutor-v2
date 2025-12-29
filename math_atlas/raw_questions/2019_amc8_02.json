@@ -1,0 +1,19 @@
+{
+  "id": "2019_amc8_02",
+  "year": 2019,
+  "number": 2,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2019 AMC8 Problem 2</h1>\n<h1><a>\u00b6</a> nan</h1>\n<p><strong>Problem:</strong><br/>\nThree identical rectangles are put together to form rectangle  <span><span><math><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow>ABCD</math></span></span>, as shown in the figure below. Given that the length of the shorter side of each of the smaller rectangles is <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> feet, what is the area in square feet of rectangle <span><span><math><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi><mo>?</mo></mrow>ABCD?</math></span></span></p>\n<div><img src=\"/images/2019_02_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A.  <span><span><math><mrow><mn>45</mn></mrow>45</math></span></span><br/></p>\n<p>B. <span><span><math><mrow><mn>75</mn></mrow>75</math></span></span><br/></p>\n<p>C. <span><span><math><mrow><mn>100</mn></mrow>100</math></span></span><br/></p>\n<p>D. <span><span><math><mrow><mn>125</mn></mrow>125</math></span></span><br/></p>\n<p>E. <span><span><math><mrow><mn>150</mn></mrow>150</math></span></span><br/></p>\n<p><strong>Solution:</strong></p>\n<p>The length of side <span><span><math><mrow><mover><mrow><mi>A</mi><mi>D</mi></mrow><mo>\u203e</mo></mover></mrow>\\overline{AD}</math></span></span> is <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span> feet because it is the sum of the lengths of the shorter sides of two of the small rectangles. It follows that the small rectangles are <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> feet by <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span> feet. Therefore, rectangle <span><span><math><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow>ABCD</math></span></span> is <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span> feet by <span><span><math><mrow><mn>15</mn></mrow>15</math></span></span> feet with an area of <span><span><math><mrow><mn>150</mn></mrow>150</math></span></span> square feet.</p>\n<div><img src=\"/images/2019_02_1.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>E</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{E}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2019/problem-2",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2019_que_2.jpg",
+      "local": "/images/2019_02_0.jpg",
+      "filename": "2019_02_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2019_2.jpg",
+      "local": "/images/2019_02_1.jpg",
+      "filename": "2019_02_1.jpg"
+    }
+  ]
+}

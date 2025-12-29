@@ -1,0 +1,52 @@
+{
+  "id": "2007_amc8_25",
+  "metadata": {
+    "year": 2007,
+    "number": 25,
+    "url": "https://wiki.randommath.com/amc8/2007/problem-25"
+  },
+  "content": {
+    "question_html": "<p>On the dart board shown in the figure, the outer circle has radius $6$ and the inner circle has radius $3$. Three radii divide each circle into three congruent regions, with point values shown. The probability that a dart will hit a given region is proportional to the area of the region. When two darts hit this board, the score is the sum of the point values in the regions. What is the probability that the score is odd?</p><div><img src=\"/images/2007_25_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The outer circle has area $36\\pi$ and the inner circle has area $9\\pi$, making the area of the outer ring $36\\pi - 9\\pi = 27\\pi$. So each region in the outer ring has area $\\frac{27\\pi}{3} = 9\\pi$, and each region in the inner circle has area $\\frac{9\\pi}{3} = 3\\pi$. The probability of hitting a given region in the inner circle is $\\frac{3\\pi}{36\\pi} = \\frac{1}{12}$, and the probability of hitting a given region in the outer ring is $\\frac{9\\pi}{36\\pi} = \\frac{1}{4}$. For the score to be odd, one of the numbers must be $1$ and the other number must be $2$. The probability of hitting a $1$ is</p><p>$$\\frac{1}{4}+\\frac{1}{4}+\\frac{1}{12}=\\frac{7}{12},$$</p><p>and the probability of hitting a $2$ is</p><p>$$1-\\frac{7}{12}=\\frac{5}{12}.$$</p><p>Therefore, the probability of hitting a $1$ and a $2$ in either order is</p><p>$$\\frac{7}{12} \\cdot \\frac{5}{12}+\\frac{5}{12} \\cdot \\frac{7}{12}=\\frac{70}{144}=\\frac{35}{72}.$$</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-169.jpg",
+        "local": "/images/2007_25_0.jpg",
+        "filename": "2007_25_0.jpg"
+      }
+    ],
+    "options": [
+      "$\\frac{17}{36}$",
+      "$\\frac{35}{72}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{37}{72}$",
+      "$\\frac{19}{36}$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "circles",
+      "tag_name": "Circles"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "probability",
+      "tag_name": "Probability"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "modular_arithmetic_patterns",
+      "tag_name": "Modular Arithmetic & Patterns"
+    }
+  ]
+}

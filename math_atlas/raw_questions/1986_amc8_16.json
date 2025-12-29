@@ -1,0 +1,14 @@
+{
+  "id": "1986_amc8_16",
+  "year": 1986,
+  "number": 16,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1986 AMC8 Problem 16</h1>\n<p><strong>Problem:</strong><br/>\nA bar graph shows the number of hamburgers sold by a fast food chain each season. However, the bar indicating the number sold during the winter is covered by a smudge. If exactly <span><span><math><mrow><mn>25</mn><mi>%</mi></mrow>25 \\%</math></span></span> of the chain's hamburgers are sold in the fall, how many million hamburgers are sold in the winter?</p>\n<div><img src=\"/images/1986_16_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>2.5</mn></mrow>2.5</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>3.5</mn></mrow>3.5</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>4.5</mn></mrow>4.5</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>If the fall sales of <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> million hamburgers are <span><span><math><mrow><mn>25</mn><mi>%</mi></mrow>25 \\%</math></span></span> of the yearly sales, then the yearly sales are <span><span><math><mrow><mn>16</mn></mrow>16</math></span></span> million hamburgers. Thus the winter sales are</p>\n<p><span><span><math><mrow><mn>16</mn><mo>\u2212</mo><mo>(</mo><mn>4.5</mn><mo>+</mo><mn>5</mn><mo>+</mo><mn>4</mn><mo>)</mo><mo>=</mo><mn>2.5</mn></mrow>16-(4.5+5+4)=2.5</math></span></span> million.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>A</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{A}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1986/problem-16",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-010.jpg",
+      "local": "/images/1986_16_0.jpg",
+      "filename": "1986_16_0.jpg"
+    }
+  ]
+}

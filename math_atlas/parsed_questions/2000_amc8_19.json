@@ -1,0 +1,38 @@
+{
+  "id": "2000_amc8_19",
+  "metadata": {
+    "year": 2000,
+    "number": 19,
+    "url": "https://wiki.randommath.com/amc8/2000/problem-19"
+  },
+  "question_html": "<p>Three circular arcs of radius $5$ units bound the region shown. Arcs $AB$ and $AD$ are quarter-circles, and arc $BCD$ is a semicircle. What is the area, in square units, of the region?</p><div><img src=\"/images/2000_19_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Divide the semicircle in half and rotate each half down to fill the space below the quarter-circles. The figure formed is a rectangle with dimensions $5$ and $10$. The area is $50$.</p><div><img src=\"/images/2000_19_1.jpg\"/></div>",
+    "<p>Slide $\\text{I}$ into $\\text{III}$ and $\\text{II}$ into $\\text{IV}$ as indicated by the arrows to create the $5 \\times 10$ rectangle.</p><div><img src=\"/images/2000_19_2.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-108.jpg",
+      "local": "/images/2000_19_0.jpg",
+      "filename": "2000_19_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2000_amc8_19a.jpg",
+      "local": "/images/2000_19_1.jpg",
+      "filename": "2000_19_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2000_amc8_19b.jpg",
+      "local": "/images/2000_19_2.jpg",
+      "filename": "2000_19_2.jpg"
+    }
+  ],
+  "options": [
+    "$25$",
+    "$10+5 \\pi$",
+    "$50$",
+    "$50+5 \\pi$",
+    "$25 \\pi$"
+  ],
+  "correct_answer": "C"
+}

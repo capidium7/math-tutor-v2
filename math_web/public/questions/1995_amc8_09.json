@@ -1,0 +1,43 @@
+{
+  "id": "1995_amc8_09",
+  "metadata": {
+    "year": 1995,
+    "number": 9,
+    "url": "https://wiki.randommath.com/amc8/1995/problem-9"
+  },
+  "content": {
+    "question_html": "<p>Three congruent circles with centers $P, Q$ and $R$ are tangent to the sides of rectangle $A B C D$ as shown. The circle centered at $Q$ has diameter $4$ and passes through points $P$ and $R$. The area of the rectangle is</p><div><img src=\"/images/1995_09_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Since the length of $\\overline{B C}$ is the same as the diameter of the circle with center $Q$, it follows that $B C=4$. Since the circles with centers $P$ and $R$ are tangent to the parallel sides $\\overline{A B}$ and $\\overline{D C}$, the diameters of these circles are also $4$. The sum of the diameters of the circles with centers $P$ and $R$ gives the length of $\\overline{A B}$, so $A B=4+4=8$. Hence the area of the rectangle is $8 \\times 4=32$.</p>",
+      "<p>The radius of the circle with center $Q$ is $4/2=2$, so $P Q=R Q=2$. But $\\overline{P Q}$ and $\\overline{R Q}$ are also radii of the circles with centers $P$ and $R$, respectively, so all three circles have radius $2$. Hence $A B=8$ and $B C=4$, so the area of the rectangle is $8 \\times 4=32$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-069.jpg",
+        "local": "/images/1995_09_0.jpg",
+        "filename": "1995_09_0.jpg"
+      }
+    ],
+    "options": [
+      "$16$",
+      "$24$",
+      "$32$",
+      "$64$",
+      "$128$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "circles",
+      "tag_name": "Circles"
+    }
+  ]
+}

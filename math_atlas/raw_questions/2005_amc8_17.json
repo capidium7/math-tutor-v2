@@ -1,0 +1,14 @@
+{
+  "id": "2005_amc8_17",
+  "year": 2005,
+  "number": 17,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2005 AMC8 Problem 17</h1>\n<p><strong>Problem:</strong><br/>\nThe results of a cross-country team's training run are graphed below. Which student has the greatest average speed?</p>\n<div><img src=\"/images/2005_17_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. Angela <br/><br/>\nB. Briana <br/><br/>\nC. Carla <br/><br/>\nD. Debra <br/><br/>\nE. Evelyn <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Evelyn covered more distance in less time than Briana, Debra and Angela, so her average speed is greater than any of their average speeds. Evelyn went almost as far as Carla in less than half the time that it took Carla, so Evelyn's average speed is also greater than Carla's.</p>\n<p><span><span><span><math><mrow><mtext>OR</mtext></mrow>\\textbf{OR}\n</math></span></span></span></p><p>The ratio of distance to time, or average speed, is indicated by the slope of the line from the origin to each runner's point in the graph. Therefore, the line from the origin with the greatest slope will correspond to the runner with the greatest average speed. Because Evelyn's line has the greatest slope, she has the greatest average speed.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>E</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{E}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2005/problem-17",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-149(3).jpg",
+      "local": "/images/2005_17_0.jpg",
+      "filename": "2005_17_0.jpg"
+    }
+  ]
+}

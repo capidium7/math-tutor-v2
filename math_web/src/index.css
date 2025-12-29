@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  background-color: #f8fafc;
+  font-family: 'Inter', sans-serif;
+  overflow: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Outfit', sans-serif;
+}
+
+#root {
+  height: 100%;
+}
+
+/* Fix MathML rendering - ensure inline display */
+math,
+math *,
+mrow,
+mrow *,
+mo,
+mn,
+mi,
+mfrac,
+msup,
+msub,
+mtext {
+  display: inline !important;
+  vertical-align: baseline !important;
+}
+
+math {
+  font-size: inherit;
+  line-height: inherit;
+}
+
+/* Ensure span wrappers around math don't break layout */
+span:has(> math),
+span:has(> span > math) {
+  display: inline !important;
+}
+
+/* Floating AI Tutor Animation */
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-slideUp {
+  animation: slideUp 0.3s ease-out;
+}
+
+
+
+/* Scrollbar styling for chat */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 20px;
+}
+
+/* KaTeX equation constraints for chat window - AGGRESSIVE CONTAINMENT */
+.katex-wrapper {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  contain: layout style paint;
+  /* Critical: prevent layout leakage */
+  isolation: isolate;
+  /* Create new stacking context */
+}
+
+.katex-wrapper .katex {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden !important;
+  font-size: 1em;
+  display: inline-block !important;
+  vertical-align: middle;
+}
+
+.katex-wrapper .katex-display {
+  margin: 0.5em 0;
+  overflow-x: auto;
+  overflow-y: hidden !important;
+  max-width: 100%;
+  display: block;
+  contain: layout;
+  /* Prevent vertical expansion */
+}
+
+.katex-wrapper .katex-display>.katex {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: break-word;
+  display: block !important;
+}
+
+/* Prevent KaTeX from expanding container */
+.katex-html {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden !important;
+}
+
+/* Ensure math display blocks don't break layout */
+.math-display {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden !important;
+  contain: layout;
+  /* Critical containment */
+}
+
+/* Force all KaTeX children to respect bounds */
+.katex-wrapper * {
+  max-width: 100%;
+}
+
+/* Hide mathML (screen reader only) properly */
+.katex-wrapper .katex-mathml {
+  position: absolute !important;
+  clip: rect(1px, 1px, 1px, 1px) !important;
+  padding: 0 !important;
+  border: 0 !important;
+  height: 1px !important;
+  width: 1px !important;
+  overflow: hidden !important;
+}
+
+/* Ensure no vertical margins break layout */
+.katex-wrapper p:first-child {
+  margin-top: 0;
+}
+
+.katex-wrapper p:last-child {
+  margin-bottom: 0;
+}

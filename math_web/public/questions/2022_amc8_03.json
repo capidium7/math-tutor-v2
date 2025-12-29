@@ -1,0 +1,36 @@
+{
+  "id": "2022_amc8_03",
+  "metadata": {
+    "year": 2022,
+    "number": 3,
+    "url": "https://wiki.randommath.com/amc8/2022/problem-3"
+  },
+  "content": {
+    "question_html": "<p>When three positive integers $a, b,$ and $c$ are multiplied together, their product is $100$. Suppose $a &lt; b &lt; c$. In how many ways can the numbers be chosen?</p>",
+    "solutions": [
+      "<p>The factors of $100$ are $1$, $2$, $4$, $5$, $10$, $20$, $25$, $50$, and $100$. Consider each possible value of $a$ and determine whether there are any solutions given that $a \\cdot b \\cdot c = 100$ and $a &lt; b &lt; c$.</p><p>If $a = 1$, then $b \\cdot c = 100$. There are $3$ solutions: $1 \\cdot 2 \\cdot 50$, $1 \\cdot 4 \\cdot 25$, and $1 \\cdot 5 \\cdot 20$.</p><p>If $a = 2$, then $b \\cdot c = 50$. There is $1$ solution: $2 \\cdot 5 \\cdot 10$.</p><p>If $a \\ge 4$, then $b \\cdot c \\le 25$. There are no solutions given that $a &lt; b &lt; c$.</p><p>In summary, there are 4 ways to choose the numbers $a$, $b$, and $c$:</p><p>$$100 = 1 \\cdot 2 \\cdot 50 = 1 \\cdot 4 \\cdot 25 = 1 \\cdot 5 \\cdot 20 = 2 \\cdot 5 \\cdot 10.$$</p>"
+    ],
+    "images": [],
+    "options": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "primes_factors",
+      "tag_name": "Primes & Factors"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

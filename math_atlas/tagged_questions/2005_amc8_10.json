@@ -1,0 +1,36 @@
+{
+  "id": "2005_amc8_10",
+  "metadata": {
+    "year": 2005,
+    "number": 10,
+    "url": "https://wiki.randommath.com/amc8/2005/problem-10"
+  },
+  "content": {
+    "question_html": "<p>Joe had walked half way from home to school when he realized he was late. He ran the rest of the way to school. He ran $3$ times as fast as he walked. Joe took $6$ minutes to walk half way to school. How many minutes did it take Joe to get from home to school?</p>",
+    "solutions": [
+      "<p>Covering the same distance three times as fast takes one-third the time. So Joe ran for $2$ minutes. His total time was $6+2=8$ minutes.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$7$",
+      "$7.3$",
+      "$7.7$",
+      "$8$",
+      "$8.3$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "distance_rate_time",
+      "tag_name": "Distance, Rate & Time"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    }
+  ]
+}

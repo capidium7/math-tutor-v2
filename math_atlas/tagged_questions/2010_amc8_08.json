@@ -1,0 +1,43 @@
+{
+  "id": "2010_amc8_08",
+  "metadata": {
+    "year": 2010,
+    "number": 8,
+    "url": "https://wiki.randommath.com/amc8/2010/problem-8"
+  },
+  "content": {
+    "question_html": "<p>As Emily is riding her bicycle on a long straight road, she spots Emerson skating in the same direction $\\frac{1}{2}$ mile in front of her. After she passes him, she can see him in her rear view mirror until he is $\\frac{1}{2}$ mile behind her. Emily rides at a constant rate of $12$ miles per hour, and Emerson skates at a constant rate of $8$ miles per hour. For how many minutes can Emily see Emerson?</p>\n<div><img src=\"/images/2010_08_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Emily gains on Emerson at the rate of $12-8=4$ miles per hour. To get from $\\frac{1}{2}$ mile behind Emerson to $\\frac{1}{2}$ mile in front of him, she must gain $1$ mile on him. This takes $\\frac{1}{4}$ hour, which is $15$ minutes.</p>",
+      "<p>Make a chart that shows the position of Emily and Emerson every $5$ minutes. Note that for every 5 minutes Emily rides $\\frac{12}{60}$ miles per minute $\\times 5$ minutes $=1$ mile, and Emerson skates $\\frac{8}{12}$ mile. Eventually, Emily will be $\\frac{1}{2}$ mile ahead of Emerson. Notice that happens after $15$ minutes.</p>\n<p>$$ \\begin{array}{|l|c|c|c|c|} \n\\hline \n\\text{Time (minutes)} &amp; 0 &amp; 5 &amp; 10 &amp; 15 \\\\ \n\\hline \n\\text{Emily's Distance (miles)} &amp; 0 &amp; 1 &amp; 2 &amp; 3 \\\\ \n\\hline \n\\text{Emerson's Distance (miles)} &amp; \\frac{1}{2} &amp; 1\\ \\frac{1}{6} &amp; 1\\ \\frac{5}{6} &amp; 2\\ \\frac{1}{2} \\\\ \n\\hline \n\\end{array} $$</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-193.jpg",
+        "local": "/images/2010_08_0.jpg",
+        "filename": "2010_08_0.jpg"
+      }
+    ],
+    "options": [
+      "$6$",
+      "$8$",
+      "$12$",
+      "$15$",
+      "$16$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "distance_rate_time",
+      "tag_name": "Distance, Rate & Time"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

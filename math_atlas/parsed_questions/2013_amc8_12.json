@@ -1,0 +1,27 @@
+{
+  "id": "2013_amc8_12",
+  "metadata": {
+    "year": 2013,
+    "number": 12,
+    "url": "https://wiki.randommath.com/amc8/2013/problem-12"
+  },
+  "question_html": "<p>At the $2013$ Winnebago County Fair a vendor is offering a \"fair special\" on sandals. If you buy one pair of sandals at the regular price of <span>$</span>50, you get a second pair at a $40\\%$ discount, and a third pair at half the regular price. Javier took advantage of the \"fair special\" to buy three pairs of sandals. What percentage of the <span>$</span>150 regular price did he save?</p>\n<div><img src=\"/images/2013_12_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Javier spent <span>$</span>50 on the first pair, <span>$</span>30 on the second pair, and <span>$</span>25 on the third pair, for a total of <span>$</span>105. This is a savings of <span>$</span>45 off the <span>$</span>150 list price, which is $30\\%$ off.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-219(1).jpg",
+      "local": "/images/2013_12_0.jpg",
+      "filename": "2013_12_0.jpg"
+    }
+  ],
+  "options": [
+    "$25$",
+    "$30$",
+    "$33$",
+    "$40$",
+    "$45$"
+  ],
+  "correct_answer": "B"
+}

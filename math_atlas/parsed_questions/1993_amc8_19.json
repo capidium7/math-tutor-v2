@@ -1,0 +1,21 @@
+{
+  "id": "1993_amc8_19",
+  "metadata": {
+    "year": 1993,
+    "number": 19,
+    "url": "https://wiki.randommath.com/amc8/1993/problem-19"
+  },
+  "question_html": "<p>$(1901+1902+1903+\\cdots+1993)-(101+102+103+\\cdots+193)=$</p>",
+  "solutions": [
+    "<p>Each number in the first set of numbers is $1800$ more than the corresponding number in the second set:</p><p>$$\\begin{array}{rrrr}\n1901, &amp; 1902, &amp; 1903, &amp; \\ldots, \\; 1993 \\\\\n\\frac{-101}{1800}, &amp; \\frac{-102}{1800}, &amp; \\frac{-103}{1800}, &amp; \\ldots, \\; \\frac{-193}{1800}\n\\end{array}$$</p><p>Thus the sum of the first set of numbers is $93 \\times 1800=167,400$ more than the sum of the second set.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$167,400$",
+    "$172,050$",
+    "$181,071$",
+    "$199,300$",
+    "$362,142$"
+  ],
+  "correct_answer": "A"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2009_amc8_11",
+  "metadata": {
+    "year": 2009,
+    "number": 11,
+    "url": "https://wiki.randommath.com/amc8/2009/problem-11"
+  },
+  "content": {
+    "question_html": "<p>The Amaco Middle School bookstore sells pencils costing a whole number of cents. Some seventh graders each bought a pencil, paying a total of <span>$</span>1.43. Some of the $30$ sixth graders each bought a pencil, and they paid a total of <span>$</span>1.95. How many more sixth graders than seventh graders bought a pencil?</p>",
+    "solutions": [
+      "<p>The number of sixth graders who bought a pencil is $195$ divided by the cost of a pencil. Similarly the number of seventh graders who bought a pencil is $143$ divided by the cost of a pencil. That means both $195$ and $143$ are multiples of the price of the pencil. Factor $195=1 \\cdot 3 \\cdot 5 \\cdot 13$ and $143=1 \\cdot 11 \\cdot 13$. The only common divisors are $1$ and $13$. If a pencil cost $1$ cent, then $195$ sixth graders bought a pencil. However, there are only $30$ sixth graders, so a pencil must cost $13$ cents. Using that fact, $\\frac{195}{13}-\\frac{143}{13}=15-11=4$ more sixth graders than seventh graders bought pencils.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "primes_factors",
+      "tag_name": "Primes & Factors"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "2007_amc8_23",
+  "metadata": {
+    "year": 2007,
+    "number": 23,
+    "url": "https://wiki.randommath.com/amc8/2007/problem-23"
+  },
+  "content": {
+    "question_html": "What is the area of the shaded pinwheel shown in the $5 \\times 5$ grid?\n<div><img src=\"/images/2007_23_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Find the area of the unshaded portion of the $5 \\times 5$ grid, then subtract the unshaded area from the total area of the grid. The unshaded triangle in the middle of the top of the $5 \\times 5$ grid has a base of $3$ and an altitude of $\\frac{5}{2}$. The four unshaded triangles have a total area of $4 \\times \\frac{1}{2} \\times 3 \\times \\frac{5}{2} = 15$ square units. The four corner squares are also unshaded, so the shaded pinwheel has an area of $25 - 15 - 4 = 6$ square units.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-168.jpg",
+        "local": "/images/2007_23_0.jpg",
+        "filename": "2007_23_0.jpg"
+      }
+    ],
+    "options": [
+      "$4$",
+      "$6$",
+      "$8$",
+      "$10$",
+      "$12$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "coordinate_geometry",
+      "tag_name": "Coordinate Geometry"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    }
+  ]
+}

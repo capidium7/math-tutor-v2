@@ -1,0 +1,41 @@
+{
+  "id": "2008_amc8_24",
+  "metadata": {
+    "year": 2008,
+    "number": 24,
+    "url": "https://wiki.randommath.com/amc8/2008/problem-24"
+  },
+  "content": {
+    "question_html": "<p>Ten tiles numbered $1$ through $10$ are turned face down. One tile is turned up at random, and a die is rolled. What is the probability that the product of the numbers on the tile and the die will be a square?</p>",
+    "solutions": [
+      "<p>There are $10 \\times 6=60$ possible pairs. The squares less than $60$ are $1,4,9,16,25,36$ and $49$. The possible pairs with products equal to the given squares are $(1,1)$, $(2,2)$, $(1,4)$, $(4,1)$, $(3,3)$, $(9,1)$, $(4,4)$, $(8,2)$, $(5,5)$, $(6,6)$ and $(9,4)$. So the probability is $\\frac{11}{60}$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$\\frac{1}{10}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{11}{60}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{7}{30}$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "probability",
+      "tag_name": "Probability"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "primes_factors",
+      "tag_name": "Primes & Factors"
+    }
+  ]
+}

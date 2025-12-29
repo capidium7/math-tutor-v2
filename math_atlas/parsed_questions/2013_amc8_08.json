@@ -1,0 +1,21 @@
+{
+  "id": "2013_amc8_08",
+  "metadata": {
+    "year": 2013,
+    "number": 8,
+    "url": "https://wiki.randommath.com/amc8/2013/problem-8"
+  },
+  "question_html": "<p>A fair coin is tossed $3$ times. What is the probability of at least two consecutive heads?</p>",
+  "solutions": [
+    "<p>List the $8$ possible equally likely outcomes: $HHH$, $HHT$, $HTH$, $HTT$, $THH$, $THT$, $TTH$, $TTT$. Only $HHH$, $HHT$, $THH$ have at least $2$ consecutive heads, so the probability of at least $2$ consecutive heads is $\\frac{3}{8}$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$\\frac{1}{8}$",
+    "$\\frac{1}{4}$",
+    "$\\frac{3}{8}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{3}{4}$"
+  ],
+  "correct_answer": "C"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "2022_amc8_16",
+  "metadata": {
+    "year": 2022,
+    "number": 16,
+    "url": "https://wiki.randommath.com/amc8/2022/problem-16"
+  },
+  "question_html": "<p>Four numbers are written in a row. The average of the first two is $21$, the average of the middle two is $26$, and the average of the last two is $30$. What is the average of the first and last of the numbers?</p>",
+  "solutions": [
+    "<p>The sum of the first two numbers is $2\\cdot21 = 42$ and the sum of the last two is $2\\cdot30 = 60$, so the sum of all four is $42 + 60 = 102$. The sum of the middle two is $2\\cdot26 = 52$, so the sum of the first and last is $102 - 52 = 50$, and their average is $\\frac{50}{2} = 25$.</p>",
+    "<p>Let the four numbers be $a, b, c$, and $d$. It is given that</p><p>$$\\frac{a + b}{2} = 21, \\frac{b+c}{2} = 26, \\text{ and } \\frac{c+d}{2} = 30,$$</p><p>which implies that $a + b=42$, $b + c = 52$, and $c + d = 60$. Adding the three equations yields $a + 2(b + c) + d = 154$, and substituting $b + c = 52$ produces $a + d = 154-2\\cdot 52 = 50$. Therefore the average of the first and last numbers is</p><p>$$\\frac{a+d}{2} = \\frac{50}{2} = 25.$$</p>"
+  ],
+  "images": [],
+  "options": [
+    "$24$",
+    "$25$",
+    "$26$",
+    "$27$",
+    "$28$"
+  ],
+  "correct_answer": "B"
+}

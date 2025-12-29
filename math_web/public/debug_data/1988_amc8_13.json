@@ -1,0 +1,21 @@
+{
+  "id": "1988_amc8_13",
+  "metadata": {
+    "year": 1988,
+    "number": 13,
+    "url": "https://wiki.randommath.com/amc8/1988/problem-13"
+  },
+  "question_html": "<p>If rose bushes are spaced about $1$ foot apart, approximately how many bushes are needed to surround a circular patio whose radius is $12$ feet?</p>",
+  "solutions": [
+    "<p>The circumference of the circular patio is $2 \\pi(12) \\approx(2)(3.14)(12) \\approx 75$ feet, thus it would take about $75$ bushes to surround the patio.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$12$",
+    "$38$",
+    "$48$",
+    "$75$",
+    "$450$"
+  ],
+  "correct_answer": "D"
+}

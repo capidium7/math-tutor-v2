@@ -1,0 +1,14 @@
+{
+  "id": "1992_amc8_23",
+  "year": 1992,
+  "number": 23,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1992 AMC8 Problem 23</h1>\n<p><strong>Problem:</strong><br/>\nIf two dice are tossed, the probability that the product of the numbers showing on the tops of the dice is greater than <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span> is</p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mstyle><mfrac><mn>3</mn><mn>7</mn></mfrac></mstyle></mrow>\\dfrac{3}{7}</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mstyle><mfrac><mn>17</mn><mn>36</mn></mfrac></mstyle></mrow>\\dfrac{17}{36}</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle></mrow>\\dfrac{1}{2}</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mstyle><mfrac><mn>5</mn><mn>8</mn></mfrac></mstyle></mrow>\\dfrac{5}{8}</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mstyle><mfrac><mn>11</mn><mn>12</mn></mfrac></mstyle></mrow>\\dfrac{11}{12}</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Make a table and fill in the products greater than <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span>.</p>\n<div><img src=\"/images/1992_23_0.jpg\"/></div>\n<p>Since there are <span><span><math><mrow><mn>17</mn></mrow>17</math></span></span> such products out of a possible <span><span><math><mrow><mn>36</mn></mrow>36</math></span></span> products, the probability is <span><span><math><mrow><mn>17</mn><mi>/</mi><mn>36</mn></mrow>17 / 36</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>B</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{B}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1992/problem-23",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-050(4).jpg",
+      "local": "/images/1992_23_0.jpg",
+      "filename": "1992_23_0.jpg"
+    }
+  ]
+}

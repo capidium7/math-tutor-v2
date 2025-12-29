@@ -1,0 +1,36 @@
+{
+  "id": "1985_amc8_12",
+  "metadata": {
+    "year": 1985,
+    "number": 12,
+    "url": "https://wiki.randommath.com/amc8/1985/problem-12"
+  },
+  "content": {
+    "question_html": "<p>A square and a triangle have equal perimeters. The lengths of the three sides of the triangle are $6.2 \\text{ cm}, 8.3 \\text{ cm}$ and $9.5 \\text{ cm}$. The area of the square is</p>",
+    "solutions": [
+      "<p>The perimeter of the triangle and the square is $6.2+8.3+9.5=24 \\text{ cm}$. Thus the length of the side of the square is $6 \\text{ cm}$ and the area is $36 \\text{ cm}^2$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$24 \\text{ cm}^2$",
+      "$36 \\text{ cm}^2$",
+      "$48 \\text{ cm}^2$",
+      "$64 \\text{ cm}^2$",
+      "$144 \\text{ cm}^2$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "1999_amc8_14",
+  "metadata": {
+    "year": 1999,
+    "number": 14,
+    "url": "https://wiki.randommath.com/amc8/1999/problem-14"
+  },
+  "content": {
+    "question_html": "<p>In trapezoid $ABCD$, the side $AB$ and $CD$ are equal. The perimeter of $ABCD$ is</p>\n<div><img src=\"/images/1999_14_0.jpg\"/></div>",
+    "solutions": [
+      "<p>When the figure is divided, as shown the unknown sides are the hypotenuses of right triangles with legs of $3$ and $4$. Using the Pythagorean Theorem yields $AB=CD=5$. The total perimeter is $16+5+8+5=34$.</p>\n<div><img src=\"/images/1999_14_1.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-099(1).jpg",
+        "local": "/images/1999_14_0.jpg",
+        "filename": "1999_14_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-100.jpg",
+        "local": "/images/1999_14_1.jpg",
+        "filename": "1999_14_1.jpg"
+      }
+    ],
+    "options": [
+      "$27$",
+      "$30$",
+      "$32$",
+      "$34$",
+      "$48$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "angles_polygons",
+      "tag_name": "Angles & Polygons"
+    }
+  ]
+}

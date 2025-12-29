@@ -1,0 +1,48 @@
+{
+  "id": "1999_amc8_09",
+  "metadata": {
+    "year": 1999,
+    "number": 9,
+    "url": "https://wiki.randommath.com/amc8/1999/problem-9"
+  },
+  "content": {
+    "question_html": "<p>Three flower beds overlap as shown. Bed $A$ has $500$ plants, bed $B$ has $450$ plants, and bed $C$ has $350$ plants. Beds $A$ and $B$ share $50$ plants, while beds $A$ and $C$ share $100$. The total number of plants is</p><div><img src=\"/images/1999_09_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Bed $A$ has $350$ plants it doesn't share with $B$ or $C$. Bed $B$ has $400$ plants it doesn't share with $A$ or $C$. And $C$ has $250$ it doesn't share with $A$ or $B$. The total is $350+400+250+50+100=1150$ plants.</p><div><img src=\"/images/1999_09_1.jpg\"/></div>",
+      "<p>Plants shared by two beds have been counted twice, so the total is $500+450+350-50-100=1150$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-098(2).jpg",
+        "local": "/images/1999_09_0.jpg",
+        "filename": "1999_09_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-099(1).jpg",
+        "local": "/images/1999_09_1.jpg",
+        "filename": "1999_09_1.jpg"
+      }
+    ],
+    "options": [
+      "$850$",
+      "$1000$",
+      "$1150$",
+      "$1300$",
+      "$1450$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "sets_logic",
+      "tag_name": "Sets & Logic"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

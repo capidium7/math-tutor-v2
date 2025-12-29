@@ -1,0 +1,36 @@
+{
+  "id": "2020_amc8_02",
+  "metadata": {
+    "year": 2020,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/2020/problem-2"
+  },
+  "content": {
+    "question_html": "<p>Four friends do yardwork for their neighbors over the weekend, earning <span>$</span>15, <span>$</span>20, <span>$</span>25, and <span>$</span>40 respectively. They decide to split their earnings equally among themselves. In total how many dollars will the friend who earned <span>$</span>40 give to the others?</p>",
+    "solutions": [
+      "<p>Altogether the four friends earned <span>$</span>100, so they each will have <span>$</span>25 after they divide their earnings equally. The friend who earned <span>$</span>40 will give to the others <span>$</span>40 - <span>$</span>25 = <span>$</span>15.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$5$",
+      "$10$",
+      "$15$",
+      "$20$",
+      "$25$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    }
+  ]
+}

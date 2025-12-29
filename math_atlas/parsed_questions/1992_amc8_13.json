@@ -1,0 +1,21 @@
+{
+  "id": "1992_amc8_13",
+  "metadata": {
+    "year": 1992,
+    "number": 13,
+    "url": "https://wiki.randommath.com/amc8/1992/problem-13"
+  },
+  "question_html": "<p>Five test scores have a mean (average score) of $90$, a median (middle score) of $91$ and a mode (most frequent score) of $94$. The sum of the two lowest test scores is</p>",
+  "solutions": [
+    "<p>If the mean is $90$, then the sum of all five scores is $5 \\times 90=450$. Since the median of the five scores is $91$, at least one score must be $91$ and two other scores must be greater than or equal to $91$. Since $94$ is the mode, there are two scores of $94$. The sum of the remaining scores must equal $450-(94+94+91)=171$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$170$",
+    "$171$",
+    "$176$",
+    "$177$",
+    "not determined by the information given"
+  ],
+  "correct_answer": "B"
+}

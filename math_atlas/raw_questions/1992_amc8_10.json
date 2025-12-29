@@ -1,0 +1,14 @@
+{
+  "id": "1992_amc8_10",
+  "year": 1992,
+  "number": 10,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1992 AMC8 Problem 10</h1>\n<p><strong>Problem:</strong><br/>\nAn isosceles right triangle with legs of length <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span> is partitioned into <span><span><math><mrow><mn>16</mn></mrow>16</math></span></span> congruent triangles as shown. The shaded area is</p>\n<div><img src=\"/images/1992_10_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>20</mn></mrow>20</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>32</mn></mrow>32</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>40</mn></mrow>40</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>64</mn></mrow>64</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The area of each of the small shaded triangles is <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mo>\u00d7</mo><mn>2</mn><mo>\u00d7</mo><mn>2</mn><mo>=</mo><mn>2</mn></mrow>\\dfrac{1}{2} \\times 2 \\times 2=2</math></span></span>. There are ten of these, so the shaded area is <span><span><math><mrow><mn>2</mn><mo>\u00d7</mo><mn>10</mn><mo>=</mo><mn>20</mn></mrow>2 \\times 10=20</math></span></span>.</p>\n<p><span><span><span><math><mrow><mtext>OR</mtext></mrow>\\textbf{OR}\n</math></span></span></span></p><p>The area of the large triangle is <span><span><math><mrow><mstyle><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mo>\u00d7</mo><mn>8</mn><mo>\u00d7</mo><mn>8</mn><mo>=</mo><mn>32</mn></mrow>\\dfrac{1}{2} \\times 8 \\times 8=32</math></span></span>. Only <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span> of the <span><span><math><mrow><mn>16</mn></mrow>16</math></span></span> small triangles are shaded. Thus the shaded area is <span><span><math><mrow><mstyle><mfrac><mn>10</mn><mn>16</mn></mfrac></mstyle></mrow>\\dfrac{10}{16}</math></span></span> of <span><span><math><mrow><mn>32</mn></mrow>32</math></span></span>, or <span><span><math><mrow><mn>20</mn></mrow>20</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>B</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{B}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1992/problem-10",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-046(1).jpg",
+      "local": "/images/1992_10_0.jpg",
+      "filename": "1992_10_0.jpg"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "1995_amc8_13",
+  "metadata": {
+    "year": 1995,
+    "number": 13,
+    "url": "https://wiki.randommath.com/amc8/1995/problem-13"
+  },
+  "question_html": "<p><strong>Problem:</strong><br/>In the figure, $\\angle A, \\angle B$ and $\\angle C$ are right angles. If $\\angle AEB = 40^{\\circ}$ and $\\angle BED = \\angle BDE$, then $\\angle CDE =$</p><div><img src=\"/images/1995_13_0.jpg\"/></div>",
+  "solutions": [
+    "<p>In $\\triangle BDE, \\angle BED + \\angle BDE + \\angle B = 180^{\\circ}$. Since $\\angle BED = \\angle BDE$ and $\\angle B = 90^{\\circ}$, it follows that $\\angle BED = \\angle BDE = 45^{\\circ}$. In $\\triangle AEF$, $\\angle A + \\angle AEF + \\angle AFE = 180^{\\circ}$. Since $\\angle A = 90^{\\circ}$ and $\\angle AEF = 40^{\\circ}$, it follows that $\\angle AFE = 50^{\\circ}$. Consequently $\\angle BFG = 50^{\\circ}$ in $\\triangle BFG$ and, since $\\angle B = 90^{\\circ}$, it follows that $\\angle BGF = 40^{\\circ}$. Consequently $\\angle CGD = 40^{\\circ}$ in $\\triangle CDG$, and since $\\angle C = 90^{\\circ}$, it follows that $\\angle CDG = 50^{\\circ}$. Thus $\\angle CDE = 50^{\\circ} + 45^{\\circ} = 95^{\\circ}$.</p>",
+    "<p>As in the first solution, $\\angle BED = \\angle BDE = 45^{\\circ}$. Then $\\angle AED = 40^{\\circ} + 45^{\\circ} = 85^{\\circ}$. Since the four angles of a quadrilateral sum to $360^{\\circ}$, we have $\\angle A + \\angle C + \\angle AED + \\angle CDE = 360^{\\circ}$. Thus $\\angle CDE = 360^{\\circ} - 90^{\\circ} - 90^{\\circ} - 85^{\\circ} = 95^{\\circ}$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-069(2).jpg",
+      "local": "/images/1995_13_0.jpg",
+      "filename": "1995_13_0.jpg"
+    }
+  ],
+  "options": [
+    "$75^{\\circ}$",
+    "$80^{\\circ}$",
+    "$85^{\\circ}$",
+    "$90^{\\circ}$",
+    "$95^{\\circ}$"
+  ],
+  "correct_answer": "E"
+}

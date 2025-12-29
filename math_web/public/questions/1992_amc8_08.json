@@ -1,0 +1,41 @@
+{
+  "id": "1992_amc8_08",
+  "metadata": {
+    "year": 1992,
+    "number": 8,
+    "url": "https://wiki.randommath.com/amc8/1992/problem-8"
+  },
+  "content": {
+    "question_html": "<p>A store owner bought $1500$ pencils at <span>$</span>0.10 each. If he sells them for <span>$</span>0.25 each, how many of them must he sell to make a profit of exactly <span>$</span>100.00?</p>",
+    "solutions": [
+      "<p>Since he bought $1500$ pencils at <span>$</span>0.10 each, he paid $1500 \\times <span>$</span>0.10 = <span>$</span>150$. To make <span>$</span>100 profit he must take in <span>$</span>150 + <span>$</span>100 = <span>$</span>250$. Therefore, selling the pencils for <span>$</span>0.25 each, he must sell $<span>$</span>250 \\div <span>$</span>0.25 = 1000$ pencils.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$400$",
+      "$667$",
+      "$1000$",
+      "$1500$",
+      "$1900$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "1994_amc8_20",
+  "metadata": {
+    "year": 1994,
+    "number": 20,
+    "url": "https://wiki.randommath.com/amc8/1994/problem-20"
+  },
+  "question_html": "<p>Let $W, X, Y$ and $Z$ be four different digits selected from the set</p><p>$$\\{1,2,3,4,5,6,7,8,9\\}.$$</p><p>If the sum $\\frac{W}{X}+\\frac{Y}{Z}$ is to be as small as possible, then $\\frac{W}{X}+\\frac{Y}{Z}$ must equal</p>",
+  "solutions": [
+    "<p>Small numerators and large denominators yield small fractions. Use $1$ and $2$ for numerators and $8$ and $9$ for denominators to obtain the smallest fractions, then compare the sums</p><p>$$\\frac{1}{8}+\\frac{2}{9}=\\frac{9+16}{72}=\\frac{25}{72} \\quad \\text { and } \\quad \\frac{1}{9}+\\frac{2}{8}=\\frac{8+18}{72}=\\frac{26}{72}$$</p><p>to see that $\\frac{25}{72}$ is the answer.</p><p><strong>Note.</strong> Analyzing the sums yields $\\frac{1}{8}+\\frac{1}{9}+\\frac{1}{9}$ which is smaller than $\\frac{1}{9}+\\frac{1}{8}+\\frac{1}{8}$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$\\frac{2}{17}$",
+    "$\\frac{3}{17}$",
+    "$\\frac{17}{72}$",
+    "$\\frac{25}{72}$",
+    "$\\frac{13}{36}$"
+  ],
+  "correct_answer": "D"
+}

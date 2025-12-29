@@ -1,0 +1,52 @@
+{
+  "id": "1989_amc8_24",
+  "metadata": {
+    "year": 1989,
+    "number": 24,
+    "url": "https://wiki.randommath.com/amc8/1989/problem-24"
+  },
+  "content": {
+    "question_html": "<p>Suppose a square piece of paper is folded in half vertically. The folded paper is then cut in half along the dashed line. Three rectangles are formed-a large one and two small ones. What is the ratio of the perimeter of one of the small rectangles to the perimeter of the large rectangle?</p>\n<div><img src=\"/images/1989_24_0.jpg\"/></div>",
+    "solutions": [
+      "<div><img src=\"/images/1989_24_1.jpg\"/></div>\n<p>If we let the side of the original square be $4$ units, then the large rectangle and one of the small rectangles formed have the dimensions shown. Therefore the ratio of the perimeters is</p>\n<p>$$\\frac{1+4+4+1}{2+4+4+2} = \\frac{10}{12} = \\frac{5}{6}.$$</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-029.jpg",
+        "local": "/images/1989_24_0.jpg",
+        "filename": "1989_24_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-030.jpg",
+        "local": "/images/1989_24_1.jpg",
+        "filename": "1989_24_1.jpg"
+      }
+    ],
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{4}{5}$",
+      "$\\frac{5}{6}$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "3d_geometry_spatial",
+      "tag_name": "3D Geometry & Spatial Visualization"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    }
+  ]
+}

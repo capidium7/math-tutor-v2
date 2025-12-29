@@ -1,0 +1,27 @@
+{
+  "id": "2019_amc8_10",
+  "metadata": {
+    "year": 2019,
+    "number": 10,
+    "url": "https://wiki.randommath.com/amc8/2019/problem-10"
+  },
+  "question_html": "<p>The diagram shows the number of students at soccer practice each weekday during last week. After computing the mean and median values, Coach discovers that there were actually $21$ participants on Wednesday. Which of the following statements describes the change in the mean and median after the correction is made?</p>\n<div><img src=\"/images/2019_10_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The original values in increasing order are $16, 16, 20, 22, \\text{and } 26$, and thus the median (middle) value is $20$. After replacing one of the $16$s with $21$, the new values are $16, 20, 21, 22, \\text{and } 26$, with a median of $21$. Therefore the median value increases by $1$.</p>\n<p>An increase of $5$ in the number of participants on one day is equivalent to an increase of $1$ participant per day. Therefore the mean (average) value increases by $1$. (The mean values could also be directly computed. The mean is $20$ for the original set of values and $21$ after the mistake has been corrected.)</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2019_que_10.jpg",
+      "local": "/images/2019_10_0.jpg",
+      "filename": "2019_10_0.jpg"
+    }
+  ],
+  "options": [
+    "The mean increases by $1$ and the median does not change.",
+    "The mean increases by $1$ and the median increases by $1$.",
+    "The mean increases by $1$ and the median increases by $5$.",
+    "The mean increases by $5$ and the median increases by $1$.",
+    "The mean increases by $5$ and the median increases by $5$."
+  ],
+  "correct_answer": "B"
+}

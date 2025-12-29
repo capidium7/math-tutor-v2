@@ -1,0 +1,36 @@
+{
+  "id": "2014_amc8_04",
+  "metadata": {
+    "year": 2014,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/2014/problem-4"
+  },
+  "content": {
+    "question_html": "<p>The sum of two prime numbers is $85$. What is the product of these two prime numbers?</p>",
+    "solutions": [
+      "<p>The sum of two odd primes is an even number. Since the sum $85$ is odd, one of the primes must be $2$, which is the only even prime. The two primes are $2$ and $83$, so the product is $2 \\cdot 83=166$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$85$",
+      "$91$",
+      "$115$",
+      "$133$",
+      "$166$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "primes_factors",
+      "tag_name": "Primes & Factors"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "modular_arithmetic_patterns",
+      "tag_name": "Modular Arithmetic & Patterns"
+    }
+  ]
+}

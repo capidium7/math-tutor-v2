@@ -1,0 +1,19 @@
+{
+  "id": "1986_amc8_13",
+  "year": 1986,
+  "number": 13,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1986 AMC8 Problem 13</h1>\n<p><strong>Problem:</strong><br/>\nThe perimeter of the polygon shown is</p>\n<div><img src=\"/images/1986_13_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>14</mn></mrow>14</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>20</mn></mrow>20</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>28</mn></mrow>28</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>48</mn></mrow>48</math></span></span> <br/><br/>\nE. cannot be determined from the Information given <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Since <span><span><math><mrow><mrow><mi>X</mi><mi>Y</mi></mrow><mo>=</mo><mrow><mi>Z</mi><mi>W</mi></mrow></mrow>\\mathrm{XY}=\\mathrm{ZW}</math></span></span> and <span><span><math><mrow><mrow><mi>X</mi><mi>Z</mi></mrow><mo>=</mo><mrow><mi>Y</mi><mi>W</mi></mrow></mrow>\\mathrm{XZ}=\\mathrm{YW}</math></span></span>, the perimeter of polygon <span><span><math><mrow><mtext>ABYXZC</mtext></mrow>\\text{ABYXZC}</math></span></span> is equal to the perimeter of rectangle <span><span><math><mrow><mtext>ABWC</mtext></mrow>\\text{ABWC}</math></span></span>, or <span><span><math><mrow><mn>2</mn><mo>(</mo><mn>8</mn><mo>+</mo><mn>6</mn><mo>)</mo><mo>=</mo><mn>28</mn></mrow>2(8+6)=28</math></span></span>.</p>\n<div><img src=\"/images/1986_13_1.jpg\"/></div>\n<p>Note that the solution to the problem does not depend on the position of the point <span><span><math><mrow><mtext>X</mtext></mrow>\\text{X}</math></span></span> inside the rectangle.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1986/problem-13",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-009.jpg",
+      "local": "/images/1986_13_0.jpg",
+      "filename": "1986_13_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-009.jpg",
+      "local": "/images/1986_13_1.jpg",
+      "filename": "1986_13_1.jpg"
+    }
+  ]
+}

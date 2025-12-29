@@ -1,0 +1,34 @@
+{
+  "id": "2001_amc8_19",
+  "year": 2001,
+  "number": 19,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2001 AMC8 Problem 19</h1>\n<p><strong>Problem:</strong><br/>\nCar <span><span><math><mrow><mtext>M</mtext></mrow>\\text{M}</math></span></span> traveled at a constant speed for a given time. This is shown by the dashed line. Car <span><span><math><mrow><mi>N</mi></mrow>\\mathrm{N}</math></span></span> traveled at twice the speed for the same distance. If Car <span><span><math><mrow><mtext>N</mtext></mrow>\\text{N}</math></span></span>'s speed and time are shown as solid line, which graph illustrates this?</p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. </p><div><img src=\"/images/2001_19_0.jpg\"/></div><br/><div>\nB. </div><div><img src=\"/images/2001_19_1.jpg\"/></div><br/><div>\nC. </div><div><img src=\"/images/2001_19_2.jpg\"/></div><br/><div>\nD. </div><div><img src=\"/images/2001_19_3.jpg\"/></div><br/><div>\nE. </div><div><img src=\"/images/2001_19_4.jpg\"/></div><p></p>\n<p><strong>Solution:</strong></p>\n<p>The second car travels the same distance at twice the speed; therefore, it needs half the time required for the first car. Graph <span><span><math><mrow><mi>D</mi></mrow>D</math></span></span> shows this relationship.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>D</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{D}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2001/problem-19",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-116(4).jpg",
+      "local": "/images/2001_19_0.jpg",
+      "filename": "2001_19_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-116(3).jpg",
+      "local": "/images/2001_19_1.jpg",
+      "filename": "2001_19_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-116(5).jpg",
+      "local": "/images/2001_19_2.jpg",
+      "filename": "2001_19_2.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-116.jpg",
+      "local": "/images/2001_19_3.jpg",
+      "filename": "2001_19_3.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-116(2).jpg",
+      "local": "/images/2001_19_4.jpg",
+      "filename": "2001_19_4.jpg"
+    }
+  ]
+}

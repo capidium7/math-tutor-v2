@@ -1,0 +1,27 @@
+{
+  "id": "2008_amc8_01",
+  "metadata": {
+    "year": 2008,
+    "number": 1,
+    "url": "https://wiki.randommath.com/amc8/2008/problem-1"
+  },
+  "question_html": "<p>Susan had <span>$</span>50 to spend at the carnival. She spent <span>$</span>12 on food and twice as much on rides. How many dollars did she have left to spend?</p><div><img src=\"/images/2008_01_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Susan spent $2 \\times 12 = <span>$</span>24$ on rides, so she had $50 - 12 - 24 = <span>$</span>14$ to spend.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-173(1).jpg",
+      "local": "/images/2008_01_0.jpg",
+      "filename": "2008_01_0.jpg"
+    }
+  ],
+  "options": [
+    "$12$",
+    "$14$",
+    "$26$",
+    "$38$",
+    "$50$"
+  ],
+  "correct_answer": "B"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2020_amc8_09",
+  "metadata": {
+    "year": 2020,
+    "number": 9,
+    "url": "https://wiki.randommath.com/amc8/2020/problem-9"
+  },
+  "question_html": "<p>Akash's birthday cake is in the form of a $4 \\times 4 \\times 4$ inch cube. The cake has icing on the top and the four side faces, and no icing on the bottom. Suppose the cake is cut into $64$ smaller cubes, each measuring $1 \\times 1 \\times 1$ inch, as shown below. How many small pieces will have icing on exactly two sides?</p><div><img src=\"/images/2020_09_0.jpg\"/></div>",
+  "solutions": [
+    "<div><img src=\"/images/2020_09_1.jpg\"/></div><p>The cuts divide the cake into four $4 \\times 4 \\times 1$ inch horizontal layers. In the top layer there are $8$ pieces having exactly two sides with icing, namely the non-corner edge pieces that are part of both the top face and a side face. In each of the next $3$ layers, the $4$ corner pieces are the only ones having two sides with icing. This gives a total of $8 + 3 \\cdot 4 = 20$ small pieces with icing on exactly two sides.</p>",
+    "<p>First consider the $8$ edges of the cake that are not along the bottom face. Each of those edges has $2$ middle pieces with icing on exactly two sides. In addition to these pieces, the $4$ corner pieces of the bottommost layer also have two sides with icing. This gives a total of $8 \\cdot 2 + 4 = 20$ small pieces with icing on exactly two sides.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2020_que_9.jpg",
+      "local": "/images/2020_09_0.jpg",
+      "filename": "2020_09_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2020_9.jpg",
+      "local": "/images/2020_09_1.jpg",
+      "filename": "2020_09_1.jpg"
+    }
+  ],
+  "options": [
+    "$12$",
+    "$16$",
+    "$18$",
+    "$20$",
+    "$24$"
+  ],
+  "correct_answer": "D"
+}

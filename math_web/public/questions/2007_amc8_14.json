@@ -1,0 +1,42 @@
+{
+  "id": "2007_amc8_14",
+  "metadata": {
+    "year": 2007,
+    "number": 14,
+    "url": "https://wiki.randommath.com/amc8/2007/problem-14"
+  },
+  "content": {
+    "question_html": "<p>The base of isosceles $\\triangle ABC$ is $24$ and its area is $60$. What is the length of one of the congruent sides?</p>",
+    "solutions": [
+      "<p>Let $\\overline{BD}$ be the altitude from $B$ to $\\overline{AC}$ in $\\triangle ABC$.</p><div><img src=\"/images/2007_14_0.jpg\"/></div><p>Then $60=$ the area of $\\triangle ABC=\\frac{1}{2} \\cdot 24 \\cdot BD$, so $BD=5$. Because $\\triangle ABC$ is isosceles, $\\triangle ABD$ and $\\triangle CBD$ are congruent right triangles. This means that $AD=DC=\\frac{24}{2}=12$. Applying the Pythagorean Theorem to $\\triangle ABD$ gives</p><p>$$AB^{2}=5^{2}+12^{2}=169=13^{2}, \\text{ so } AB=13.$$</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-160.jpg",
+        "local": "/images/2007_14_0.jpg",
+        "filename": "2007_14_0.jpg"
+      }
+    ],
+    "options": [
+      "$5$",
+      "$8$",
+      "$13$",
+      "$14$",
+      "$18$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    }
+  ]
+}

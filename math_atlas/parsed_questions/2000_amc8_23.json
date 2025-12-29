@@ -1,0 +1,21 @@
+{
+  "id": "2000_amc8_23",
+  "metadata": {
+    "year": 2000,
+    "number": 23,
+    "url": "https://wiki.randommath.com/amc8/2000/problem-23"
+  },
+  "question_html": "There is a list of seven numbers. The average of the first four numbers is $5$, and the average of the last four numbers is $8$. If the average of all seven numbers is $6\\frac{4}{7}$, then the number common to both sets of four numbers is",
+  "solutions": [
+    "<p>Since the average of all seven numbers is $6\\frac{4}{7}=\\frac{46}{7}$, the sum of the seven numbers is $7 \\times \\frac{46}{7}=46$. The sum of the first four numbers is $4 \\times 5=20$ and the sum of the last four numbers is $4 \\times 8=32$. Since the fourth number is used in each of these two sums, the fourth number must be $(20+32)-46=6$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$5\\frac{3}{7}$",
+    "$6$",
+    "$6\\frac{4}{7}$",
+    "$7$",
+    "$7\\frac{3}{7}$"
+  ],
+  "correct_answer": "B"
+}

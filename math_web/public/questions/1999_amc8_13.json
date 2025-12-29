@@ -1,0 +1,36 @@
+{
+  "id": "1999_amc8_13",
+  "metadata": {
+    "year": 1999,
+    "number": 13,
+    "url": "https://wiki.randommath.com/amc8/1999/problem-13"
+  },
+  "content": {
+    "question_html": "<p>The average age of the $40$ members of a computer science camp is $17$ years. There are $20$ girls, $15$ boys, and $5$ adults. If the average age of the girls is $15$ and the average age of the boys is $16$, what is the average age of the adults?</p>",
+    "solutions": [
+      "<p>The sum of all ages is $40 \\times 17 = 680$. The sum of the girls' ages is $20 \\times 15 = 300$ and the sum of the boys' ages is $15 \\times 16 = 240$. The sum of the five adults' ages is $680 - 300 - 240 = 140$. Therefore, their average is $\\frac{140}{5} = 28$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$26$",
+      "$27$",
+      "$28$",
+      "$29$",
+      "$30$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

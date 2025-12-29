@@ -1,0 +1,44 @@
+{
+  "id": "1998_amc8_18",
+  "year": 1998,
+  "number": 18,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1998 AMC8 Problem 18</h1>\n<p><strong>Problem:</strong><br/>\nAs indicated by the diagram at the right, a rectangular piece of paper is folded bottom to top, then left to right, and finally, a hole is punched at <span><span><math><mrow><mi>X</mi></mrow>X</math></span></span>. What does the paper look like when unfolded?</p>\n<div><img src=\"/images/1998_18_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. </p><div><img src=\"/images/1998_18_1.jpg\"/></div><br/><div>\nB. </div><div><img src=\"/images/1998_18_2.jpg\"/></div><br/><div>\nC. </div><div><img src=\"/images/1998_18_3.jpg\"/></div><br/><div>\nD. </div><div><img src=\"/images/1998_18_4.jpg\"/></div><br/><div>\nE. </div><div><img src=\"/images/1998_18_5.jpg\"/></div><p></p>\n<p><strong>Solution:</strong></p>\n<p>The folded rectangle appears in the upper right corner of the sheet of paper, and the hole is punched in its upper left corner. Only Figure <span><span><math><mrow><mo>(</mo><mi>B</mi><mo>)</mo></mrow>(B)</math></span></span> has a hole in the upper left corner of the upper right rectangle of the unfolded sheet.</p>\n<div><img src=\"/images/1998_18_6.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>B</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{B}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1998/problem-18",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-091(5).jpg",
+      "local": "/images/1998_18_0.jpg",
+      "filename": "1998_18_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-091(4).jpg",
+      "local": "/images/1998_18_1.jpg",
+      "filename": "1998_18_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-091.jpg",
+      "local": "/images/1998_18_2.jpg",
+      "filename": "1998_18_2.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-091(2).jpg",
+      "local": "/images/1998_18_3.jpg",
+      "filename": "1998_18_3.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-091(1).jpg",
+      "local": "/images/1998_18_4.jpg",
+      "filename": "1998_18_4.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-091(3).jpg",
+      "local": "/images/1998_18_5.jpg",
+      "filename": "1998_18_5.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-094.jpg",
+      "local": "/images/1998_18_6.jpg",
+      "filename": "1998_18_6.jpg"
+    }
+  ]
+}

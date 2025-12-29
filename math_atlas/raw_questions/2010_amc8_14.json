@@ -1,0 +1,14 @@
+{
+  "id": "2010_amc8_14",
+  "year": 2010,
+  "number": 14,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2010 AMC8 Problem 14</h1>\n<p><strong>Problem:</strong><br/>\nWhat is the sum of the prime factors of <span><span><math><mrow><mn>2010</mn><mo>?</mo></mrow>2010?</math></span></span></p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>67</mn></mrow>67</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>75</mn></mrow>75</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>77</mn></mrow>77</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>201</mn></mrow>201</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>210</mn></mrow>210</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The prime factors of <span><span><math><mrow><mn>2010</mn></mrow>2010</math></span></span> are: <span><span><math><mrow><mn>2</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>67</mn></mrow>2,3,5,67</math></span></span></p>\n<div><img src=\"/images/2010_14_0.jpg\"/></div>\n<p>The sum of the prime factors is <span><span><math><mrow><mn>2</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>5</mn><mo>+</mo><mn>67</mn><mo>=</mo><mn>77</mn></mrow>2+3+5+67=77</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2010/problem-14",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-185.jpg",
+      "local": "/images/2010_14_0.jpg",
+      "filename": "2010_14_0.jpg"
+    }
+  ]
+}

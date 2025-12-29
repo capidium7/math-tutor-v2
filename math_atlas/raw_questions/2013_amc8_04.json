@@ -1,0 +1,14 @@
+{
+  "id": "2013_amc8_04",
+  "year": 2013,
+  "number": 4,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2013 AMC8 Problem 4</h1>\n<p><strong>Problem:</strong><br/>\nEight friends ate at a restaurant and agreed to share the bill equally. Because Judi forgot her money, each of her seven friends paid an extra <span><span><math><mrow><mi>$</mi><mn>2.50</mn></mrow>\\$ 2.50</math></span></span> to cover her portion of the total bill. What was the total bill?</p>\n<div><img src=\"/images/2013_04_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mi>$</mi><mn>120</mn></mrow>\\$ 120</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mi>$</mi><mn>128</mn></mrow>\\$ 128</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mi>$</mi><mn>140</mn></mrow>\\$ 140</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mi>$</mi><mn>144</mn></mrow>\\$ 144</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mi>$</mi><mn>160</mn></mrow>\\$ 160</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Judi's share of the bill was <span><span><math><mrow><mn>7</mn><mo>(</mo><mi>$</mi><mn>2.50</mn><mo>)</mo><mo>=</mo><mi>$</mi><mn>17.50</mn></mrow>7(\\$ 2.50)=\\$ 17.50</math></span></span>, so the total bill was <span><span><math><mrow><mn>8</mn><mo>(</mo><mi>$</mi><mn>17.50</mn><mo>)</mo><mo>=</mo><mi>$</mi><mn>140</mn></mrow>8(\\$ 17.50)=\\$ 140</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2013/problem-4",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-217.jpg",
+      "local": "/images/2013_04_0.jpg",
+      "filename": "2013_04_0.jpg"
+    }
+  ]
+}

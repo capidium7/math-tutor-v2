@@ -1,0 +1,22 @@
+{
+  "id": "1995_amc8_17",
+  "metadata": {
+    "year": 1995,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/1995/problem-17"
+  },
+  "question_html": "<p>The table below gives the percent of students in each grade at Annville and Cleona elementary schools:</p><p>$$\\begin{array}{cccccccc}\n &amp; \\underline{\\textbf{K}} &amp; \\underline{\\textbf{1}} &amp; \\underline{\\textbf{2}} &amp; \\underline{\\textbf{3}} &amp; \\underline{\\textbf{4}} &amp; \\underline{\\textbf{5}} &amp; \\underline{\\textbf{6}} \\\\\n\\text{Annville:} &amp; 16\\% &amp; 15\\% &amp; 15\\% &amp; 14\\% &amp; 13\\% &amp; 16\\% &amp; 11\\% \\\\\n\\text{Cleona:} &amp; 12\\% &amp; 15\\% &amp; 14\\% &amp; 13\\% &amp; 15\\% &amp; 14\\% &amp; 17\\% \\\\\n\\end{array}$$</p><p>Annville has $100$ students and Cleona has $200$ students. In the two schools combined, what percent of the students are in grade $6$?</p>",
+  "solutions": [
+    "<p>In Annville $11\\%$ of $100$, or $11$ students are in the $6^{\\text{th}}$ grade. In Cleona $17\\%$ of $200$, or $34$ students are in the $6^{\\text{th}}$ grade. Thus in the two schools combined, $45$ out of $300$ students are in the $6^{\\text{th}}$ grade, so $45/300 = 0.15 = 15\\%$ of all the students are in the $6^{\\text{th}}$ grade.</p>",
+    "<p>Since $1/3$ of the students are at Annville and $2/3$ are at Cleona, using a weighted average yields $$\\frac{1}{3}(0.11)+\\frac{2}{3}(0.17)=0.15$$ or $15\\%$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$12\\%$",
+    "$13\\%$",
+    "$14\\%$",
+    "$15\\%$",
+    "$28\\%$"
+  ],
+  "correct_answer": "D"
+}

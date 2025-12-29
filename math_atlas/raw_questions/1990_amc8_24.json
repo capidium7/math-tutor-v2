@@ -1,0 +1,19 @@
+{
+  "id": "1990_amc8_24",
+  "year": 1990,
+  "number": 24,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1990 AMC8 Problem 24</h1>\n<p><strong>Problem:</strong><br/>\nThree <span><span><math><mrow><mi>\u0394</mi></mrow>\\Delta</math></span></span>'s and a <span><span><math><mrow><mi>\u2662</mi></mrow>\\diamondsuit</math></span></span> will balance nine <span><span><math><mrow><mo>\u2219</mo></mrow>\\bullet</math></span></span>'s. One <span><span><math><mrow><mi>\u0394</mi></mrow>\\Delta</math></span></span> will balance a <span><span><math><mrow><mo>\u22c4</mo></mrow>\\diamond</math></span></span> and a <span><span><math><mrow><mo>\u2219</mo></mrow>\\bullet</math></span></span>.</p>\n<div><img src=\"/images/1990_24_0.jpg\"/></div>\n<p>How many <span><span><math><mrow><mo>\u2219</mo></mrow>\\bullet</math></span></span>'s will balance the two <span><span><math><mrow><mi>\u2662</mi></mrow>\\diamondsuit</math></span></span>'s in this balance?</p>\n<div><img src=\"/images/1990_24_1.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The second balance shows each <span><span><math><mrow><mi>\u0394</mi></mrow>\\Delta</math></span></span> balances <span><span><math><mrow><mi>\u2207</mi><mo>\u2219</mo></mrow>\\nabla \\bullet</math></span></span>. Replace each <span><span><math><mrow><mi>\u0394</mi></mrow>\\Delta</math></span></span> on the first balance with <span><span><math><mrow><mi>\u03c1</mi><mo>\u2219</mo></mrow>\\rho \\bullet</math></span></span>. Then after removing three <span><span><math><mrow><mo>\u2219</mo></mrow>\\bullet</math></span></span>'s from each side, the balance has <span><span><math><mrow><mn>0000</mn></mrow>0000</math></span></span> on the left and <span><span><math><mrow><mo>\u22ef</mo><mo>\u22ef</mo></mrow>\\cdots \\cdots</math></span></span> on the right. Thus <span><span><math><mrow><mo>&gt;</mo><mn>0</mn></mrow>&gt;0</math></span></span> will be balanced.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1990/problem-24",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-035(2).jpg",
+      "local": "/images/1990_24_0.jpg",
+      "filename": "1990_24_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-035(1).jpg",
+      "local": "/images/1990_24_1.jpg",
+      "filename": "1990_24_1.jpg"
+    }
+  ]
+}

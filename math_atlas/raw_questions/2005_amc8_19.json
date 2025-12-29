@@ -1,0 +1,19 @@
+{
+  "id": "2005_amc8_19",
+  "year": 2005,
+  "number": 19,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2005 AMC8 Problem 19</h1>\n<p><strong>Problem:</strong><br/>\nWhat is the perimeter of trapezoid <span><span><math><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi><mo>?</mo></mrow>A B C D?</math></span></span></p>\n<div><img src=\"/images/2005_19_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>180</mn></mrow>180</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>188</mn></mrow>188</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>196</mn></mrow>196</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>200</mn></mrow>200</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>204</mn></mrow>204</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<div><img src=\"/images/2005_19_1.jpg\"/></div>\n<p>By the Pythagorean Theorem, <span><span><math><mrow><mi>A</mi><mi>E</mi><mo>=</mo><msqrt><mrow><mn>3</mn><msup><mn>0</mn><mn>2</mn></msup><mo>\u2212</mo><mn>2</mn><msup><mn>4</mn><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mn>324</mn></msqrt><mo>=</mo><mn>18</mn></mrow>A E=\\sqrt{30^{2}-24^{2}}=\\sqrt{324}=18</math></span></span>. (Or note that triangle <span><span><math><mrow><mi>A</mi><mi>E</mi><mi>B</mi></mrow>A E B</math></span></span> is similar to a <span><span><math><mrow><mn>3</mn><mo>\u2212</mo><mn>4</mn><mo>\u2212</mo><mn>5</mn></mrow>3-4-5</math></span></span> right triangle, so <span><span><math><mrow><mi>A</mi><mi>E</mi><mo>=</mo><mn>3</mn><mo>\u00d7</mo><mn>6</mn><mo>=</mo><mn>18</mn></mrow>A E=3 \\times 6=18</math></span></span>.)</p>\n<p>Also <span><span><math><mrow><mi>C</mi><mi>F</mi><mo>=</mo><mn>24</mn></mrow>C F=24</math></span></span> and <span><span><math><mrow><mi>F</mi><mi>D</mi><mo>=</mo><msqrt><mrow><mn>2</mn><msup><mn>5</mn><mn>2</mn></msup><mo>\u2212</mo><mn>2</mn><msup><mn>4</mn><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mn>49</mn></msqrt><mo>=</mo><mn>7</mn></mrow>F D=\\sqrt{25^{2}-24^{2}}=\\sqrt{49}=7</math></span></span>. The perimeter of the trapezoid is <span><span><math><mrow><mn>50</mn><mo>+</mo><mn>30</mn><mo>+</mo><mn>18</mn><mo>+</mo><mn>50</mn><mo>+</mo><mn>7</mn><mo>+</mo><mn>25</mn><mo>=</mo><mn>180</mn></mrow>50+30+18+50+7+25=180</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>A</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{A}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2005/problem-19",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-150.jpg",
+      "local": "/images/2005_19_0.jpg",
+      "filename": "2005_19_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-145.jpg",
+      "local": "/images/2005_19_1.jpg",
+      "filename": "2005_19_1.jpg"
+    }
+  ]
+}

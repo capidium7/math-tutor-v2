@@ -1,0 +1,31 @@
+{
+  "id": "1997_amc8_08",
+  "metadata": {
+    "year": 1997,
+    "number": 8,
+    "url": "https://wiki.randommath.com/amc8/1997/problem-8"
+  },
+  "content": {
+    "question_html": "<p>Walter gets up at $6:30$ a.m., catches the school bus at $7:30$ a.m., has $6$ classes that last $50$ minutes each, has $30$ minutes for lunch, and has $2$ hours additional time at school. He takes the bus home and arrives at $4:00$ p.m. How many minutes has he spent on the bus?</p>",
+    "solutions": [
+      "<p>Walter is gone from $7:30$ a.m. until $4:00$ p.m., a total of $8$ hours and $30$ minutes. He is in class for $6(50\\,\\mathrm{min}) = 300\\,\\mathrm{min}$ or $5\\,\\mathrm{hrs}$, at lunch for $\\frac{1}{2}\\,\\mathrm{hr}$, and has $2$ hours additional time. His total time at school is $7\\,\\mathrm{hrs}$ and $30\\,\\mathrm{min}$, so he was on the bus for $1$ hour or $60$ minutes.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$30$",
+      "$60$",
+      "$75$",
+      "$90$",
+      "$120$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

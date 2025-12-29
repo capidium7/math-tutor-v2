@@ -1,0 +1,22 @@
+{
+  "id": "1996_amc8_07",
+  "metadata": {
+    "year": 1996,
+    "number": 7,
+    "url": "https://wiki.randommath.com/amc8/1996/problem-7"
+  },
+  "question_html": "<p>Brent has goldfish that quadruple (become four times as many) every month, and Gretel has goldfish that double every month. If Brent has $4$ goldfish at the same time that Gretel has $128$ goldfish, then in how many months from that time will they have the same number of goldfish?</p>",
+  "solutions": [
+    "<p>Make a table.</p><p>$$\n\\begin{array}{|c|c|c|c|c|c|c|}\n\\hline\n\\text{Month:} &amp; 0 &amp; 1 &amp; 2 &amp; 3 &amp; 4 &amp; 5 \\\\\n\\hline\n\\text{Brent:} &amp; 4 &amp; 16 &amp; 64 &amp; 256 &amp; 1024 &amp; 4096 \\\\\n\\hline\n\\text{Gretel:} &amp; 128 &amp; 256 &amp; 512 &amp; 1024 &amp; 2048 &amp; 4096 \\\\\n\\hline\n\\end{array}\n$$</p><p>Thus it takes $5$ months for the number of goldfish to be equal.</p>",
+    "<p>The ratio of the number of Gretel's goldfish to the number of Brent's goldfish decreases by a factor of $2$ every month. Because they initially differ by a factor of $128/4 = 32 = 2^5$, this indicates that the process will take $5$ months.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$4$",
+    "$5$",
+    "$6$",
+    "$7$",
+    "$8$"
+  ],
+  "correct_answer": "B"
+}

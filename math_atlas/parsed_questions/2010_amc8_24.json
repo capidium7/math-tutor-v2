@@ -1,0 +1,21 @@
+{
+  "id": "2010_amc8_24",
+  "metadata": {
+    "year": 2010,
+    "number": 24,
+    "url": "https://wiki.randommath.com/amc8/2010/problem-24"
+  },
+  "question_html": "<p>What is the correct ordering of the three numbers $10^{8}, 5^{12}$, and $2^{24}$?</p>",
+  "solutions": [
+    "<p>$$2^{24}=\\left(2^{8}\\right) \\cdot\\left(2^{16}\\right)=\\left(2^{8}\\right) \\cdot\\left(4^{8}\\right)&lt;\\left(2^{8}\\right) \\cdot\\left(5^{8}\\right)=10^{8}=\\left(4^{4}\\right) \\cdot\\left(5^{8}\\right)&lt; \\left(5^{4}\\right) \\cdot\\left(5^{8}\\right)=5^{12}.$$</p>"
+  ],
+  "images": [],
+  "options": [
+    "$2^{24}<10^{8}<5^{12}$",
+    "$2^{24}<5^{12}<10^{8}$",
+    "$5^{12}<2^{24}<10^{8}$",
+    "$10^{8}<5^{12}<2^{24}$",
+    "$10^{8}<2^{24}<5^{12}$"
+  ],
+  "correct_answer": "A"
+}

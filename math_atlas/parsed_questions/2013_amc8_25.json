@@ -1,0 +1,32 @@
+{
+  "id": "2013_amc8_25",
+  "metadata": {
+    "year": 2013,
+    "number": 25,
+    "url": "https://wiki.randommath.com/amc8/2013/problem-25"
+  },
+  "question_html": "<p>A ball with diameter $4$ inches starts at point $A$ to roll along the track shown. The track is comprised of $3$ semicircular arcs whose radii are $R_{1}=100$ inches, $R_{2}=60$ inches, and $R_{3}=80$ inches, respectively. The ball always remains in contact with the track and does not slip. What is the distance in inches the center of the ball travels over the course from $A$ to $B$?</p><div><img src=\"/images/2013_25_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The diameter of the ball is $4$ inches, so its radius is $2$ inches. The center of the ball rolls through semicircles of radii $R_{1}-2=100-2=98$ inches, $R_{2}+2=60+2=62$ inches, and $R_{3}-2=80-2=78$ inches, respectively. The length of the path is then $\\pi(98+62+78)=238 \\pi$ inches.</p><div><img src=\"/images/2013_25_1.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-223.jpg",
+      "local": "/images/2013_25_0.jpg",
+      "filename": "2013_25_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2013_amc8_25.jpg",
+      "local": "/images/2013_25_1.jpg",
+      "filename": "2013_25_1.jpg"
+    }
+  ],
+  "options": [
+    "$238 \\pi$",
+    "$240 \\pi$",
+    "$260 \\pi$",
+    "$280 \\pi$",
+    "$500 \\pi$"
+  ],
+  "correct_answer": "A"
+}

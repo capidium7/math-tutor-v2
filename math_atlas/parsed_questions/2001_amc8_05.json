@@ -1,0 +1,28 @@
+{
+  "id": "2001_amc8_05",
+  "metadata": {
+    "year": 2001,
+    "number": 5,
+    "url": "https://wiki.randommath.com/amc8/2001/problem-5"
+  },
+  "question_html": "<p>On a dark and stormy night Snoopy suddenly saw a flash of lightning. Ten seconds later he heard the sound of thunder. The speed of sound is $1088$ feet per second and one mile is $5280$ feet. Estimate, to the nearest halfmile, how far Snoopy was from the flash of lightning.</p><div><img src=\"/images/2001_05_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Use the formula $d=rt$ (distance equals rate times time): $1088$ feet per second $\\times 10$ seconds $=10880$ feet, which is just $320$ feet more than two miles. Therefore, Snoopy is just about two miles from the flash of lightning.</p>",
+    "<p>Since this is an estimate, round the speed of sound down to $1000$ feet per second and the length of a mile down to $5000$ feet. Then $5000 \\div 1000=5$ seconds per mile, so in $10$ seconds the sound will travel about $2$ miles.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-113.jpg",
+      "local": "/images/2001_05_0.jpg",
+      "filename": "2001_05_0.jpg"
+    }
+  ],
+  "options": [
+    "$1$",
+    "$1\\frac{1}{2}$",
+    "$2$",
+    "$2\\frac{1}{2}$",
+    "$3$"
+  ],
+  "correct_answer": "C"
+}

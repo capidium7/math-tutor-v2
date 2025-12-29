@@ -1,0 +1,27 @@
+{
+  "id": "2015_amc8_21",
+  "metadata": {
+    "year": 2015,
+    "number": 21,
+    "url": "https://wiki.randommath.com/amc8/2015/problem-21"
+  },
+  "question_html": "<p>In the given figure hexagon $ABCDEF$ is equiangular, $ABJI$ and $FEHG$ are squares with areas $18$ and $32$ respectively, $\triangle JBK$ is equilateral and $FE=BC$. What is the area of $\triangle KBC$?</p>\n<div><img src=\"/images/2015_21_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The area of the square $ABJI$ is $18$ and $\triangle KJB$ is equilateral, so $KB=JB=\\sqrt{18}=3\\sqrt{2}$. The area of the square $FEHG$ is $32$, so $BC=FE=\\sqrt{32}=4\\sqrt{2}$. Each interior angle of the hexagon is $120^{\\circ}$, so $\\angle KBC=360^{\\circ}-60^{\\circ}-90^{\\circ}-120^{\\circ}=90^{\\circ}$ and $\\triangle KBC$ is a right triangle. Its area is $\\frac{1}{2} \\cdot 3\\sqrt{2} \\cdot 4\\sqrt{2}=12$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-241.jpg",
+      "local": "/images/2015_21_0.jpg",
+      "filename": "2015_21_0.jpg"
+    }
+  ],
+  "options": [
+    "$6\\sqrt{2}$",
+    "$9$",
+    "$12$",
+    "$9\\sqrt{2}$",
+    "$32$"
+  ],
+  "correct_answer": "C"
+}

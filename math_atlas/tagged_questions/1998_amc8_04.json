@@ -1,0 +1,47 @@
+{
+  "id": "1998_amc8_04",
+  "metadata": {
+    "year": 1998,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/1998/problem-4"
+  },
+  "content": {
+    "question_html": "<p>How many triangles are in this figure? (Some triangles may overlap other triangles.)</p><div><img src=\"/images/1998_04_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The triangles are $ABE, ACE, BCD$, $BCE, BDE$.</p><div><img src=\"/images/1998_04_1.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-089.jpg",
+        "local": "/images/1998_04_0.jpg",
+        "filename": "1998_04_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-092.jpg",
+        "local": "/images/1998_04_1.jpg",
+        "filename": "1998_04_1.jpg"
+      }
+    ],
+    "options": [
+      "$9$",
+      "$8$",
+      "$7$",
+      "$6$",
+      "$5$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "3d_geometry_spatial",
+      "tag_name": "3D Geometry & Spatial Visualization"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "2003_amc8_05",
+  "metadata": {
+    "year": 2003,
+    "number": 5,
+    "url": "https://wiki.randommath.com/amc8/2003/problem-5"
+  },
+  "question_html": "<p>If $20\\%$ of a number is $12$, what is $30\\%$ of the same number?</p>",
+  "solutions": [
+    "<p>If $20\\%$ of the number is $12$, the number must be $60$. Then $30\\%$ of $60$ is $0.30 \\times 60 = 18$.</p>",
+    "<p>Since $20\\%$ of the number is $12$, it follows that $10\\%$ of the number is $6$. So $30\\%$ of the number is $18$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$15$",
+    "$18$",
+    "$20$",
+    "$24$",
+    "$30$"
+  ],
+  "correct_answer": "B"
+}

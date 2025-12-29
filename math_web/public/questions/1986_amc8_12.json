@@ -1,0 +1,42 @@
+{
+  "id": "1986_amc8_12",
+  "metadata": {
+    "year": 1986,
+    "number": 12,
+    "url": "https://wiki.randommath.com/amc8/1986/problem-12"
+  },
+  "content": {
+    "question_html": "<p>The table to the right displays the grade distribution of the $30$ students in a mathematics class on the last two tests. For example, exactly one student received a '$D$' on Test $1$ and a '$C$' on Test $2$ (see circled entry). What percent of the students received the same grade on both tests?</p>\n<div> <img src=\"/images/1986_12_0.jpg\"/></div>",
+    "solutions": [
+      "<p>A student received the same grade on both tests if s/he is counted on the main diagonal (from the top left to the bottom right) of the table. Thus the number of students receiving the same grade on both tests is $2+4+5+1+0=12$. Consequently $\\frac{12}{30}=\\frac{4}{10}=40\\%$ of the students received the same grade on both tests.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/1986_amc8_12.jpg",
+        "local": "/images/1986_12_0.jpg",
+        "filename": "1986_12_0.jpg"
+      }
+    ],
+    "options": [
+      "$12\\%$",
+      "$25\\%$",
+      "$33 \\frac{1}{3}\\%$",
+      "$40\\%$",
+      "$50\\%$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

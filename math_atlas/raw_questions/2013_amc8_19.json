@@ -1,0 +1,8 @@
+{
+  "id": "2013_amc8_19",
+  "year": 2013,
+  "number": 19,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2013 AMC8 Problem 19</h1>\n<p><strong>Problem:</strong><br/>\nBridget, Cassie, and Hannah are discussing the results of their last math test. Hannah shows Bridget and Cassie her test, but Bridget and Cassie don't show their tests to anyone. Cassie says, \"I didn't get the lowest score in our class,\" and Bridget adds, \"I didn't get the highest score.\" What is the ranking of the three girls from highest to lowest?</p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. Hannah, Cassie, Bridget <br/><br/>\nB. Hannah, Bridget, Cassie <br/><br/>\nC. Cassie, Bridget, Hannah <br/><br/>\nD. Cassie, Hannah, Bridget <br/><br/>\nE. Bridget, Cassie, Hannah <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Cassie says, \"I didn't get the lowest score,\" so her score is higher than Hannah's score. Bridget says, \"I didn't get the highest score,\" so her score is lower than Hannah's score. Therefore the order, from highest to lowest, must be Cassie, Hannah, Bridget.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>D</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{D}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2013/problem-19",
+  "saved_images": []
+}

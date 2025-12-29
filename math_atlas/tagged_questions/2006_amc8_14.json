@@ -1,0 +1,42 @@
+{
+  "id": "2006_amc8_14",
+  "metadata": {
+    "year": 2006,
+    "number": 14,
+    "url": "https://wiki.randommath.com/amc8/2006/problem-14"
+  },
+  "content": {
+    "question_html": "<p>The students in Mrs. Reed's English class are reading the same $760$-page novel. Three friends, Alice, Bob and Chandra, are in the class. Alice reads a page in $20$ seconds, Bob reads a page in $45$ seconds and Chandra reads a page in $30$ seconds.</p><p>If Bob and Chandra both read the whole book, Bob will spend how many more seconds reading than Chandra?</p><div><img src=\"/images/2006_14_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Bob takes $45 - 30 = 15$ more seconds per page than Chandra. So the difference in their total reading times is $760 \\cdot 15 = 11,400$ seconds. Bob will spend $11,400$ more seconds reading than Chandra.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-158.jpg",
+        "local": "/images/2006_14_0.jpg",
+        "filename": "2006_14_0.jpg"
+      }
+    ],
+    "options": [
+      "$7,600$",
+      "$11,400$",
+      "$12,500$",
+      "$15,200$",
+      "$22,800$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "distance_rate_time",
+      "tag_name": "Distance, Rate & Time"
+    }
+  ]
+}

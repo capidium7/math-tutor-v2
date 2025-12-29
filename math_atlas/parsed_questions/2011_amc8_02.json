@@ -1,0 +1,21 @@
+{
+  "id": "2011_amc8_02",
+  "metadata": {
+    "year": 2011,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/2011/problem-2"
+  },
+  "question_html": "<p>Karl's rectangular vegetable garden is $20$ feet by $45$ feet, and Makenna's is $25$ feet by $40$ feet. Whose garden is larger in area?</p>",
+  "solutions": [
+    "<p>Karl's garden is $20 \\times 45=900$ square feet. Makenna's garden is $25 \\times 40=1000$ square feet. Makenna's garden is larger by $1000-900=100$ square feet.</p>"
+  ],
+  "images": [],
+  "options": [
+    "Karl's garden is larger by $100$ square feet.",
+    "Karl's garden is larger by $25$ square feet.",
+    "The gardens are the same size.",
+    "Makenna's garden is larger by $25$ square feet.",
+    "Makenna's garden is larger by $100$ square feet."
+  ],
+  "correct_answer": "E"
+}

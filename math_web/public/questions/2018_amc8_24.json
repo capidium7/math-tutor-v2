@@ -1,0 +1,52 @@
+{
+  "id": "2018_amc8_24",
+  "metadata": {
+    "year": 2018,
+    "number": 24,
+    "url": "https://wiki.randommath.com/amc8/2018/problem-24"
+  },
+  "content": {
+    "question_html": "<p>In the cube $ABCDEFGH$ with opposite vertices $C$ and $E$, $J$ and $I$ are the midpoints of segments $\\overline{FB}$ and $\\overline{HD}$, respectively. Let $R$ be the ratio of the area of the cross-section $EJCI$ to the area of one of the faces of the cube. What is $R^2$?</p>\n<div><img src=\"/images/2018_24_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Let $s$ denote the length of an edge of the cube. Now $EJCI$ is a non-square rhombus whose area is $\\frac{1}{2} EC \\cdot JI$, because the area of a rhombus is half the product of the lengths of its diagonals. By the Pythagorean Theorem, $JI = FH = s\\sqrt{2}$, and using the Pythagorean Theorem twice, $EC = s\\sqrt{3}$. Thus $R = \\frac{\\frac{1}{2}EC \\cdot JI}{s^2} = \\frac{\\frac{1}{2}(s\\sqrt{3})(s\\sqrt{2})}{s^2} = \\frac{\\sqrt{6}}{2}$ and $R^2 = \\frac{6}{4} = \\frac{3}{2}$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2018_que_24.jpg",
+        "local": "/images/2018_24_0.jpg",
+        "filename": "2018_24_0.jpg"
+      }
+    ],
+    "options": [
+      "$\\frac{5}{4}$",
+      "$\\frac{4}{3}$",
+      "$\\frac{3}{2}$",
+      "$\\frac{25}{16}$",
+      "$\\frac{9}{4}$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "3d_geometry_spatial",
+      "tag_name": "3D Geometry & Spatial Visualization"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "angles_polygons",
+      "tag_name": "Angles & Polygons"
+    }
+  ]
+}

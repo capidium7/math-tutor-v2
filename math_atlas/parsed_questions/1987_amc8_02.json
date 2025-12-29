@@ -1,0 +1,21 @@
+{
+  "id": "1987_amc8_02",
+  "metadata": {
+    "year": 1987,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/1987/problem-2"
+  },
+  "question_html": "<p>$\\frac{2}{25}=$</p>",
+  "solutions": [
+    "<p>$\\frac{2}{25}=\\frac{8}{100}=.08$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$.008$",
+    "$.08$",
+    "$.8$",
+    "$1.25$",
+    "$12.5$"
+  ],
+  "correct_answer": "B"
+}

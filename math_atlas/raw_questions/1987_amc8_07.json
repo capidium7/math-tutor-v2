@@ -1,0 +1,14 @@
+{
+  "id": "1987_amc8_07",
+  "year": 1987,
+  "number": 7,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1987 AMC8 Problem 7</h1>\n<p><strong>Problem:</strong><br/>\nThe large cube shown is made up of <span><span><math><mrow><mn>27</mn></mrow>27</math></span></span> identical sized smaller cubes. For each. face of the large cube, the opposite face is shaded the same way. The total number of smaller cubes that must have at least one face shaded is</p>\n<div><img src=\"/images/1987_07_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>16</mn></mrow>16</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>20</mn></mrow>20</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>22</mn></mrow>22</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>24</mn></mrow>24</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The three faces shown of the larger cube must contain half the smaller shaded cubes, so there are <span><span><math><mrow><mn>2</mn><mo>(</mo><mn>4</mn><mo>+</mo><mn>5</mn><mo>+</mo><mn>1</mn><mo>)</mo><mo>=</mo><mn>20</mn></mrow>2(4+5+1)=20</math></span></span> shaded smaller cubes. By carefully looking at the large cube, we see that each smaller cube has at most one face (contained in a face of the large cube) shaded.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1987/problem-7",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-014(1).jpg",
+      "local": "/images/1987_07_0.jpg",
+      "filename": "1987_07_0.jpg"
+    }
+  ]
+}

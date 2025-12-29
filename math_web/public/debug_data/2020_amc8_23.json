@@ -1,0 +1,21 @@
+{
+  "id": "2020_amc8_23",
+  "metadata": {
+    "year": 2020,
+    "number": 23,
+    "url": "https://wiki.randommath.com/amc8/2020/problem-23"
+  },
+  "question_html": "<p>Five different awards are to be given to three students. Each student will receive at least one award. In how many different ways can the awards be distributed?</p>",
+  "solutions": [
+    "<p>There are two cases to consider.</p><p>$Case 1$: One student receives $1$ award and the other two students receive $2$ awards each. There are $3$ ways to select the student who will receive $1$ award and $5$ choices for that student's award. That leaves $4$ awards to distribute evenly. For the next student there are ${}_{4}{C}_2 = \\binom{4}{2}=\\dfrac{4\\cdot3}{2} = 6$ ways to choose that student's $2$ awards, leaving the remaining $2$ awards for the third student. Therefore the number of ways to give $1$ award to one student and $2$ awards to each of the other two students is $3\\cdot5\\cdot6 = 90$.</p><p>$Case 2$: One student receives $3$ awards and the other two students receive $1$ award each. There are $3$ ways to select the student who receives $3$ awards and ${}_{5}C_{3} = \\binom{5}{3} = \\dfrac{5\\cdot4\\cdot3}{3\\cdot2\\cdot1} = 10$ ways to choose that student's awards. The remaining $2$ awards can be distributed to the other two students in $2$ ways. Therefore the number of ways to give $3$ awards to one student and $1$ award to each of the other two students is $3\\cdot10\\cdot2 = 60$.</p><p>In total there are $90+60= 150$ ways to distribute the $5$ awards.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$120$",
+    "$150$",
+    "$180$",
+    "$210$",
+    "$240$"
+  ],
+  "correct_answer": "B"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "1994_amc8_25",
+  "metadata": {
+    "year": 1994,
+    "number": 25,
+    "url": "https://wiki.randommath.com/amc8/1994/problem-25"
+  },
+  "question_html": "<p>Find the sum of the digits in the answer to</p>\n<p>$$\\underbrace{9999 \\cdots 99}_{94 \\text{ nines}} \\times \\underbrace{4444 \\cdots 44}_{94 \\text{ fours}}$$</p><p>where a string of $94$ nines is multiplied by a string of $94$ fours.</p>",
+  "solutions": [
+    "<p>Since $\\underbrace{9999 \\cdots 99}_{94 \\text{ nines}} = 1\\underbrace{0000 \\cdots 00}_{94 \\text{ zeros}} - 1$, we have</p>\n<p>$$\\begin{aligned}\n\\underbrace{9999 \\cdots 99}_{94 \\text{ nines}} \\times \\underbrace{4444 \\cdots 44}_{94 \\text{ fours}} &amp; = (1\\underbrace{0000 \\cdots 00}_{94 \\text{ zeros}} - 1) \\times \\underbrace{4444 \\cdots 44}_{94 \\text{ fours}} \\\\\n&amp; = (\\underbrace{4444 \\cdots 44}_{94 \\text{ fours}} \\underbrace{0000 \\cdots 00}_{94 \\text{ zeros}} - \\underbrace{4444 \\cdots 44}_{94 \\text{ fours}})\n\\end{aligned}$$</p><p>which is</p>\n<p>$$\\begin{array}{r}\n4444 \\cdots 440000 \\cdots 00 \\\\\n- \\quad 4444 \\cdots 44 \\\\\n\\hline\n\\underbrace{4444 \\cdots 4}_{\\text{93 fours}} \\ 3 \\ \\underbrace{5555 \\cdots 5}_{\\text{93 fives}} 6\n\\end{array}$$</p><p>The sum of the digits of this answer is</p>\n<p>$$93(4)+3+93(5)+6=93(4+5)+(3+6)=94(9)=846.$$</p>",
+    "<p>Try smaller cases to observe a pattern:</p>\n<p>$$\\begin{array}{cccrll}\n9 \\times 4 &amp; = &amp; 36 &amp; \\quad \\text{sum} &amp; = 9 &amp; = 9 \\times 1 \\\\\n99 \\times 44 &amp; = &amp; 4356 &amp; \\quad &amp; = 18 &amp; = 9 \\times 2 \\\\\n999 \\times 444 &amp; = &amp; 443556 &amp; \\quad &amp; = 27 &amp; = 9 \\times 3 \\\\\n9999 \\times 4444 &amp; = &amp; 44435556 &amp; \\quad &amp; = 36 &amp; = 9 \\times 4 \\\\\n\\vdots &amp; = &amp; \\vdots &amp; &amp; &amp; \\\\\n\\underbrace{9999\\ldots99}_{94\\ \\text{nines}} \\times \\underbrace{4444\\ldots44}_{94\\ \\text{fours}} \n&amp; = &amp; \\underbrace{4444\\ldots4}_{93\\ \\text{fours}} \\ 3 \\ \\underbrace{5555\\ldots5}_{93\\ \\text{fives}}6 \n&amp; \\quad &amp; &amp; = 9 \\times 94\n\\end{array}$$</p><p>The sum of the digits of this answer is</p>\n<p>$$93(4)+3+93(5)+6=93(4+5)+(3+6)=94(9)=846.$$</p>"
+  ],
+  "images": [],
+  "options": [
+    "$846$",
+    "$855$",
+    "$945$",
+    "$954$",
+    "$1072$"
+  ],
+  "correct_answer": "A"
+}

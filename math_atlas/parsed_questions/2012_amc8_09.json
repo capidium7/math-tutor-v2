@@ -1,0 +1,27 @@
+{
+  "id": "2012_amc8_09",
+  "metadata": {
+    "year": 2012,
+    "number": 9,
+    "url": "https://wiki.randommath.com/amc8/2012/problem-9"
+  },
+  "question_html": "<p>The Fort Worth Zoo has a number of two-legged birds and a number of fourlegged mammals. On one visit to the zoo, Margie counted $200$ heads and $522$ legs. How many of the animals that Margie counted were two-legged birds?</p><div><img src=\"/images/2012_09_0.jpg\"/></div>",
+  "solutions": [
+    "<p>All $200$ heads belonged to animals with at least two legs, accounting for $400$ of the $522$ legs. The additional $122$ legs belonged to four-legged mammals, each of which had two additional legs. So Margie saw $\\frac{122}{2}=61$ fourlegged mammals and $200-61=139$ birds.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-213(1).jpg",
+      "local": "/images/2012_09_0.jpg",
+      "filename": "2012_09_0.jpg"
+    }
+  ],
+  "options": [
+    "$61$",
+    "$122$",
+    "$139$",
+    "$150$",
+    "$161$"
+  ],
+  "correct_answer": "C"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2006_amc8_13",
+  "metadata": {
+    "year": 2006,
+    "number": 13,
+    "url": "https://wiki.randommath.com/amc8/2006/problem-13"
+  },
+  "question_html": "<p>Cassie leaves Escanaba at $8:30$ AM heading for Marquette on her bike. She bikes at a uniform rate of $12$ miles per hour. Brian leaves Marquette at $9:00$ AM heading for Escanaba on his bike. He bikes at a uniform rate of $16$ miles per hour. They both bike on the same $62$-mile route between Escanaba and Marquette. At what time in the morning do they meet?</p>",
+  "solutions": [
+    "<p>Between $8:30$ and $9:00$ AM Cassie travels $6$ miles. At $9:00$ Cassie and Brian are only $56$ miles apart. After $9:00$, because they are both biking towards each other, the distance between them decreases at the rate of $12+16=28$ miles per hour. At that rate, it will take them $\\frac{56}{28}=2$ hours to meet. So they will meet at $11:00$ AM.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$10:00$",
+    "$10:15$",
+    "$10:30$",
+    "$11:00$",
+    "$11:30$"
+  ],
+  "correct_answer": "D"
+}

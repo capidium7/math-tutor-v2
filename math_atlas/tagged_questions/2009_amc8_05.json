@@ -1,0 +1,37 @@
+{
+  "id": "2009_amc8_05",
+  "metadata": {
+    "year": 2009,
+    "number": 5,
+    "url": "https://wiki.randommath.com/amc8/2009/problem-5"
+  },
+  "content": {
+    "question_html": "A sequence of numbers starts with $1, 2$ and $3$. The fourth number of the sequence is the sum of the previous three numbers in the sequence: $1+2+3=6$. In the same way, every number after the fourth is the sum of the previous three numbers. What is the eighth number in the sequence?",
+    "solutions": [
+      "<p>Make the list:</p>\n<div><img src=\"/images/2009_05_0.jpg\"/></div>\n<p>So the eighth number in the sequence is $68$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2009_amc8_5.jpg",
+        "local": "/images/2009_05_0.jpg",
+        "filename": "2009_05_0.jpg"
+      }
+    ],
+    "options": [
+      "$11$",
+      "$20$",
+      "$37$",
+      "$68$",
+      "$99$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2024_amc8_04",
+  "metadata": {
+    "year": 2024,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/2024/problem-4"
+  },
+  "content": {
+    "question_html": "<p>When Yunji added all the integers from $1$ to $9$, she mistakenly left out a number. Her incorrect sum turned out to be a square number. Which number did Yunji leave out?</p>",
+    "solutions": [
+      "<p>To find the number that Yunji left out, we need to find the sum of the integers from $1$ to $9$ and find its difference with the largest perfect square below the sum. We can calculate the sum of the integers from $1$ to $9$ as follows:</p><p>$$1 + \\ldots + 9 = \\frac{9(9 + 1)}{2} = 45$$</p><p>The largest perfect square less than $45$ would be $36$ and $45 - 36 = 9$.</p><p>Thus, $E$ is the correct answer.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$5$",
+      "$6$",
+      "$7$",
+      "$8$",
+      "$9$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

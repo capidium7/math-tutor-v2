@@ -1,0 +1,33 @@
+{
+  "id": "2007_amc8_08",
+  "metadata": {
+    "year": 2007,
+    "number": 8,
+    "url": "https://wiki.randommath.com/amc8/2007/problem-8"
+  },
+  "question_html": "<p>In trapezoid $A B C D, \\overline{A D}$ is perpendicular to $\\overline{D C}$, $A D=A B=3$, and $D C=6$. In addition, $E$ is on $\\overline{D C}$, and $\\overline{B E}$ is parallel to $\\overline{A D}$. Find the area of $\\triangle B E C$.</p><div><img src=\"/images/2007_08_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Note that $A B E D$ is a square with side $3$. Subtract $D E$ from $D C$, to find that $\\overline{E C}$, the base of $\\triangle B E C$, has length $3$. The area of $\\triangle B E C$ is $\\frac{1}{2} \\cdot 3 \\cdot 3=\\frac{9}{2}=4.5$.</p>",
+    "<div><img src=\"/images/2007_08_1.jpg\"/></div><p>The area of the $\\triangle B E C$ is the area of the trapezoid $A B C D$ minus the area of the square $A B E D$. The area of $\\triangle B E C$ is $\\frac{1}{2}(3+6) 3-3^{2}=13.5-9=4.5$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-165.jpg",
+      "local": "/images/2007_08_0.jpg",
+      "filename": "2007_08_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-157.jpg",
+      "local": "/images/2007_08_1.jpg",
+      "filename": "2007_08_1.jpg"
+    }
+  ],
+  "options": [
+    "$3$",
+    "$4.5$",
+    "$6$",
+    "$9$",
+    "$18$"
+  ],
+  "correct_answer": "B"
+}

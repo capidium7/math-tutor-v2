@@ -1,0 +1,27 @@
+{
+  "id": "1989_amc8_19",
+  "metadata": {
+    "year": 1989,
+    "number": 19,
+    "url": "https://wiki.randommath.com/amc8/1989/problem-19"
+  },
+  "question_html": "<p>The graph below shows the total accumulated dollars (in millions) spent by the Surf City government during $1988$. For example, about $.5$ million had been spent by the beginning of February and approximately $2$ million by the end of April. Approximately how many millions of dollars were spent during the summer months of June, July, and August?</p>\n<div><img src=\"/images/1989_19_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The graph shows expenditures of a bit more than \\$2 million by the beginning of June and a bit more than \\$4.5 million by the end of August. Thus about $4.5-2.0=\\$2.5$ million was spent during the summer months.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-028(1).jpg",
+      "local": "/images/1989_19_0.jpg",
+      "filename": "1989_19_0.jpg"
+    }
+  ],
+  "options": [
+    "$1.5$",
+    "$2.5$",
+    "$3.5$",
+    "$4.5$",
+    "$5.5$"
+  ],
+  "correct_answer": "B"
+}

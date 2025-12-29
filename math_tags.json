@@ -1,0 +1,146 @@
+{
+    "taxonomy_name": "Unified AMC 8 Math Taxonomy",
+    "version": "2.0",
+    "description": "A simplified two-level hierarchy for tagging AMC 8 mathematics problems, merging micro-skills into broader functional sub-categories.",
+    "categories": [
+        {
+            "id": "arithmetic_algebra_data",
+            "name": "Arithmetic, Algebra & Data",
+            "tags": [
+                {
+                    "id": "fundamental_ops_estimation",
+                    "name": "Fundamental Operations & Estimation",
+                    "description": "Problems involving order of operations (PEMDAS), mental math shortcuts, estimation (bounding roots), and 'working backwards' techniques."
+                },
+                {
+                    "id": "fractions_decimals_percents",
+                    "name": "Fractions, Decimals & Percents",
+                    "description": "Covers complex fractions, repeating decimals, percent change (tax/tip/discount), and financial math (profit/loss/interest)."
+                },
+                {
+                    "id": "ratios_proportions_mixtures",
+                    "name": "Ratios, Proportions & Mixtures",
+                    "description": "Includes direct/inverse variation, map scales, recipe scaling, and mixture problems (combining solutions of different concentrations)."
+                },
+                {
+                    "id": "sequences_series_patterns",
+                    "name": "Sequences, Series & Patterns",
+                    "description": "Focuses on finding the Nth term, arithmetic and geometric sequences, telescoping sums, and defined operations (symbol logic)."
+                },
+                {
+                    "id": "linear_equations_inequalities",
+                    "name": "Linear Equations & Inequalities",
+                    "description": "Solving for variables, systems of equations, substitution puzzles, and modeling word problems like 'Chicken and Rabbit' (heads/legs)."
+                },
+                {
+                    "id": "distance_rate_time",
+                    "name": "Distance, Rate & Time",
+                    "description": "Application of d=rt, average speed calculations, relative speed (trains meeting/passing), and circular track motion."
+                },
+                {
+                    "id": "statistics_data_analysis",
+                    "name": "Statistics & Data Analysis",
+                    "description": "Calculating mean, median, mode, and range, as well as interpreting data from pie charts, bar graphs, and line plots."
+                }
+            ]
+        },
+        {
+            "id": "geometry",
+            "name": "Geometry",
+            "tags": [
+                {
+                    "id": "angles_polygons",
+                    "name": "Angles & Polygons",
+                    "description": "Angle chasing, parallel line rules, interior/exterior angle sums of polygons, and clock angle problems."
+                },
+                {
+                    "id": "triangles",
+                    "name": "Triangles",
+                    "description": "Pythagorean theorem & triples, area formulas, triangle inequality rules, and properties of special triangles (isosceles/equilateral)."
+                },
+                {
+                    "id": "area_perimeter",
+                    "name": "Area & Perimeter",
+                    "description": "Finding boundaries and space of composite shapes, 'area by subtraction' (shaded regions), and perimeter of irregular figures."
+                },
+                {
+                    "id": "circles",
+                    "name": "Circles",
+                    "description": "Calculations for circumference and area, arc length, sectors (pizza slices), and rolling wheel distance problems."
+                },
+                {
+                    "id": "coordinate_geometry",
+                    "name": "Coordinate Geometry",
+                    "description": "Plotting points, distance and midpoint formulas, slope, and finding areas on a grid (Pick’s Theorem)."
+                },
+                {
+                    "id": "3d_geometry_spatial",
+                    "name": "3D Geometry & Spatial Visualization",
+                    "description": "Volume and surface area of prisms/cylinders, folding nets (2D to 3D), and counting stacked blocks (visible vs. hidden)."
+                }
+            ]
+        },
+        {
+            "id": "number_theory",
+            "name": "Number Theory",
+            "tags": [
+                {
+                    "id": "primes_factors",
+                    "name": "Primes & Factors",
+                    "description": "Prime factorization, Greatest Common Factor (GCF), Least Common Multiple (LCM), and counting the number of divisors."
+                },
+                {
+                    "id": "divisibility_remainders",
+                    "name": "Divisibility & Remainders",
+                    "description": "Rules for divisibility (2-11), identifying remainders, Euclidean algorithm, and integer equations (Diophantine)."
+                },
+                {
+                    "id": "digits_place_value",
+                    "name": "Digits & Place Value",
+                    "description": "Cryptarithms (letters as digits), finding units digits of large powers, palindromes, and place value logic."
+                },
+                {
+                    "id": "modular_arithmetic_patterns",
+                    "name": "Modular Arithmetic & Patterns",
+                    "description": "Day of the week calendar problems, repeating cycle patterns, and parity logic (Even/Odd properties)."
+                },
+                {
+                    "id": "number_bases",
+                    "name": "Number Bases",
+                    "description": "Converting between Base-10 and other bases (binary, base-5, etc.) and performing arithmetic in non-standard bases."
+                }
+            ]
+        },
+        {
+            "id": "counting_probability",
+            "name": "Counting & Probability",
+            "tags": [
+                {
+                    "id": "systematic_counting",
+                    "name": "Systematic Counting",
+                    "description": "Techniques for listing outcomes, using casework (breaking into scenarios), and drawing tree diagrams."
+                },
+                {
+                    "id": "combinatorics",
+                    "name": "Combinatorics",
+                    "description": "Formulas for Permutations (ordered), Combinations (unordered), Stars and Bars, and Complementary Counting."
+                },
+                {
+                    "id": "probability",
+                    "name": "Probability",
+                    "description": "Simple probability ratios, compound events (AND/OR rules), and Geometric Probability (using area ratios)."
+                },
+                {
+                    "id": "sets_logic",
+                    "name": "Sets & Logic",
+                    "description": "Venn diagrams, Inclusion-Exclusion Principle, Pigeonhole Principle (worst-case logic), and game strategy optimization."
+                },
+                {
+                    "id": "pathfinding",
+                    "name": "Pathfinding",
+                    "description": "Counting routes on a grid, including paths with obstacles or specific directional constraints."
+                }
+            ]
+        }
+    ]
+}

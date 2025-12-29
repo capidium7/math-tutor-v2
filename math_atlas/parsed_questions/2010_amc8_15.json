@@ -1,0 +1,27 @@
+{
+  "id": "2010_amc8_15",
+  "metadata": {
+    "year": 2010,
+    "number": 15,
+    "url": "https://wiki.randommath.com/amc8/2010/problem-15"
+  },
+  "question_html": "<p>A jar contains five different colors of gum drops: $30\\%$ are blue, $20\\%$ are brown, $15\\%$ are red, $10\\%$ are yellow, and the other $30$ gum drops are green. If half of the blue gum drops are replaced by brown gum drops, how many of the gum drops will be brown?</p>\n<div><img src=\"/images/2010_15_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The $30$ green gum drops are $100\\%-(30+20+15+10)\\%=25\\%$ of the total gum drops, so there are $120$ gum drops in the jar. The number of blue gum drops is $30\\%$ of $120$, which is $36$, and the number of brown gum drops is $20\\%$ of $120$, which is $24$. After half the blue gum drops are replaced by brown ones, the number of brown gum drops is $24+\\frac{1}{2}(36)=42$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-194.jpg",
+      "local": "/images/2010_15_0.jpg",
+      "filename": "2010_15_0.jpg"
+    }
+  ],
+  "options": [
+    "$35$",
+    "$36$",
+    "$42$",
+    "$48$",
+    "$64$"
+  ],
+  "correct_answer": "C"
+}

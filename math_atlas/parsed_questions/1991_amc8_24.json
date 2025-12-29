@@ -1,0 +1,21 @@
+{
+  "id": "1991_amc8_24",
+  "metadata": {
+    "year": 1991,
+    "number": 24,
+    "url": "https://wiki.randommath.com/amc8/1991/problem-24"
+  },
+  "question_html": "<p>A cube of edge $3 \\text{ cm}$ is cut into $N$ smaller cubes, not all the same size. If the edge of each of the smaller cubes is a whole number of centimeters, then $N=$</p>",
+  "solutions": [
+    "<p>Since the edge of each smaller cube must be a whole number, the smaller cubes must be $1 \\times 1 \\times 1$ or $2 \\times 2 \\times 2$ cubes. There can be only one smaller cube of edge $2$, so the rest of the smaller cubes have edge $1$. Since the volume of the original cube was $3 \\times 3 \\times 3=27$ cubic $\\text{cm}$, and the volume of the cube of edge $2$ is $2 \\times 2 \\times 2=8$ cubic $\\text{cm}$, then there must be $27-8=19$ cubes of edge $1$(volume $=1$ cubic $\\text{cm}$). There are a total of $20$ cubes so $N=20$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$4$",
+    "$8$",
+    "$12$",
+    "$16$",
+    "$20$"
+  ],
+  "correct_answer": "E"
+}

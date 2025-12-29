@@ -1,0 +1,36 @@
+{
+  "id": "1996_amc8_06",
+  "metadata": {
+    "year": 1996,
+    "number": 6,
+    "url": "https://wiki.randommath.com/amc8/1996/problem-6"
+  },
+  "content": {
+    "question_html": "What is the smallest result that can be obtained by the following process?<ul><li>Choose three different numbers from the set $\\{3, 5, 7, 11, 13, 17\\}$.</li><li>Add two of these numbers.</li><li>Multiply their sum by the third number.</li></ul>",
+    "solutions": [
+      "Let the three chosen numbers be $a, b,$ and $c$. The operation is to calculate the product of the sum of two numbers and the third number, for example, $(a+b) \\times c$. To get the smallest possible result, we should intuitively choose the three smallest numbers from the given set, which are 3, 5, and 7. Now we need to decide which number will be the multiplier and which two will be added.\nLet's test the three possibilities using the numbers 3, 5, and 7:\n<ol>\n<li>Use 3 as the multiplier: $3 \\times (5 + 7) = 3 \\times 12 = 36$.</li>\n<li>Use 5 as the multiplier: $5 \\times (3 + 7) = 5 \\times 10 = 50$.</li>\n<li>Use 7 as the multiplier: $7 \\times (3 + 5) = 7 \\times 8 = 56$.</li>\n</ol>\nComparing the three results, the smallest value obtained is 36."
+    ],
+    "images": [],
+    "options": [
+      "15",
+      "30",
+      "36",
+      "50",
+      "56"
+    ],
+    "correct_answer": "36"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "2022_amc8_04",
+  "metadata": {
+    "year": 2022,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/2022/problem-4"
+  },
+  "question_html": "<p>The letter $M$ in the figure below is first reflected over the line $q$ and then reflected over the line $p$. What is the resulting image?</p><div><img src=\"/images/2022_04_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Reflecting the given figure over the line $q$ results in a sideways $\\textbf{M}$ located below the line $q$ and above the line $p$, as shown in the middle figure below. Then reflecting that figure over the line $p$ results in the figure in choice $(E)$.</p><div><img src=\"/images/2022_04_6.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2022_que_4.jpg",
+      "local": "/images/2022_04_0.jpg",
+      "filename": "2022_04_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2022_que_4a.jpg",
+      "local": "/images/2022_04_1.jpg",
+      "filename": "2022_04_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2022_que_4b.jpg",
+      "local": "/images/2022_04_2.jpg",
+      "filename": "2022_04_2.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2022_que_4c.jpg",
+      "local": "/images/2022_04_3.jpg",
+      "filename": "2022_04_3.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2022_que_4d.jpg",
+      "local": "/images/2022_04_4.jpg",
+      "filename": "2022_04_4.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2022_que_4e.jpg",
+      "local": "/images/2022_04_5.jpg",
+      "filename": "2022_04_5.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2022_4.jpg",
+      "local": "/images/2022_04_6.jpg",
+      "filename": "2022_04_6.jpg"
+    }
+  ],
+  "options": [
+    "<img src=\"/images/2022_04_1.jpg\"/>",
+    "<img src=\"/images/2022_04_2.jpg\"/>",
+    "<img src=\"/images/2022_04_3.jpg\"/>",
+    "<img src=\"/images/2022_04_4.jpg\"/>",
+    "<img src=\"/images/2022_04_5.jpg\"/>"
+  ],
+  "correct_answer": "E"
+}

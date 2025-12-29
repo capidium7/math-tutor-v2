@@ -1,0 +1,47 @@
+{
+  "id": "2006_amc8_10",
+  "metadata": {
+    "year": 2006,
+    "number": 10,
+    "url": "https://wiki.randommath.com/amc8/2006/problem-10"
+  },
+  "question_html": "<p>Jorge's teacher asks him to plot all the ordered pairs $(w, l)$ of positive integers for which $w$ is the width and $l$ is the length of a rectangle with area $12$. What should his graph look like?</p>",
+  "solutions": [
+    "<p>When the area of a rectangle is $12$ square units and the sides are integers, the factors of $12$ are the possible lengths of the sides. In point form, the side lengths could be $(1, 12)$, $(2, 6)$, $(3, 4)$, $(4, 3)$, $(6, 2)$ and $(12, 1)$. Only graph $A$ fits these points.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2006_amc8_10a.jpg",
+      "local": "/images/2006_10_0.jpg",
+      "filename": "2006_10_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2006_amc8_10b.jpg",
+      "local": "/images/2006_10_1.jpg",
+      "filename": "2006_10_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2006_amc8_10c.jpg",
+      "local": "/images/2006_10_2.jpg",
+      "filename": "2006_10_2.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2006_amc8_10d.jpg",
+      "local": "/images/2006_10_3.jpg",
+      "filename": "2006_10_3.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2006_amc8_10e.jpg",
+      "local": "/images/2006_10_4.jpg",
+      "filename": "2006_10_4.jpg"
+    }
+  ],
+  "options": [
+    "<div><img src=\"/images/2006_10_0.jpg\"/></div>",
+    "<div><img src=\"/images/2006_10_1.jpg\"/></div>",
+    "<div><img src=\"/images/2006_10_2.jpg\"/></div>",
+    "<div><img src=\"/images/2006_10_3.jpg\"/></div>",
+    "<div><img src=\"/images/2006_10_4.jpg\"/></div>"
+  ],
+  "correct_answer": "A"
+}

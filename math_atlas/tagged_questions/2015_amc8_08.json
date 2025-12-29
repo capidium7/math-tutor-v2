@@ -1,0 +1,41 @@
+{
+  "id": "2015_amc8_08",
+  "metadata": {
+    "year": 2015,
+    "number": 8,
+    "url": "https://wiki.randommath.com/amc8/2015/problem-8"
+  },
+  "content": {
+    "question_html": "<p>What is the smallest whole number larger than the perimeter of any triangle with a side of length $5$ and a side of length $19$?</p>",
+    "solutions": [
+      "<p>Let $t$ be the length of the third side of the triangle. By the Triangle Inequality, $t &lt; 5+19=24$. So the perimeter $5+19+t &lt; 5+19+(5+19) = 48$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$24$",
+      "$29$",
+      "$43$",
+      "$48$",
+      "$57$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "2004_amc8_24",
+  "metadata": {
+    "year": 2004,
+    "number": 24,
+    "url": "https://wiki.randommath.com/amc8/2004/problem-24"
+  },
+  "question_html": "<p>In the figure, $ABCD$ is a rectangle and $EFGH$ is a parallelogram. Using the measurements given in the figure, what is the length $d$ of the segment that is perpendicular to $\\overline{HE}$ and $\\overline{FG}$?</p><div><img src=\"/images/2004_24_0.jpg\"/></div>",
+  "solutions": [
+    "<p>By the Pythagorean Theorem, $HE = 5$. Rectangle $ABCD$ has area $10 \\times 8 = 80$, and the corner triangles have areas $\\frac{1}{2} \\times 3 \\times 4 = 6$ and $\\frac{1}{2} \\times 6 \\times 5 = 15$. So the area of $EFGH$ is $80 - (2)(6) - (2)(15) = 38$. Because the area of $EFGH$ is $EH \\times d$ and $EH = 5, 38 = 5 \\times d$, so $d = 7.6$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-143(1).jpg",
+      "local": "/images/2004_24_0.jpg",
+      "filename": "2004_24_0.jpg"
+    }
+  ],
+  "options": [
+    "$6.8$",
+    "$7.1$",
+    "$7.6$",
+    "$7.8$",
+    "$8.1$"
+  ],
+  "correct_answer": "C"
+}

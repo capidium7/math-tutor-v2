@@ -1,0 +1,57 @@
+{
+  "id": "2003_amc8_23",
+  "metadata": {
+    "year": 2003,
+    "number": 23,
+    "url": "https://wiki.randommath.com/amc8/2003/problem-23"
+  },
+  "question_html": "<p><strong>Problem:</strong><br/>In the pattern below, the cat moves clockwise through the four squares and the mouse moves counterclockwise through the eight exterior segments of the four squares.</p><div><img src=\"/images/2003_23_0.jpg\"/></div><p>If the pattern is continued, where would the cat and mouse be after the $247$th move?</p>",
+  "solutions": [
+    "<p>There are four different positions for the cat in the $2 \\times 2$ array, so after every fourth move, the cat will be in the same location. Because $247 = 4 \\times 61 + 3$, the cat will be in the $3$rd position clockwise from the first, or the lower right quadrant. There are eight possible positions for the mouse. Because $247 = 8 \\times 30 + 7$, the mouse will be in the $7$th position counterclockwise from the first, or the left-hand side of the lower left quadrant.</p><div><img src=\"/images/2003_23_6.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-134(3).jpg",
+      "local": "/images/2003_23_0.jpg",
+      "filename": "2003_23_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-134.jpg",
+      "local": "/images/2003_23_1.jpg",
+      "filename": "2003_23_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-134(6).jpg",
+      "local": "/images/2003_23_2.jpg",
+      "filename": "2003_23_2.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-134(1).jpg",
+      "local": "/images/2003_23_3.jpg",
+      "filename": "2003_23_3.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-134(2).jpg",
+      "local": "/images/2003_23_4.jpg",
+      "filename": "2003_23_4.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-134(5).jpg",
+      "local": "/images/2003_23_5.jpg",
+      "filename": "2003_23_5.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-132.jpg",
+      "local": "/images/2003_23_6.jpg",
+      "filename": "2003_23_6.jpg"
+    }
+  ],
+  "options": [
+    "<div><img src=\"/images/2003_23_1.jpg\"/></div>",
+    "<div><img src=\"/images/2003_23_2.jpg\"/></div>",
+    "<div><img src=\"/images/2003_23_3.jpg\"/></div>",
+    "<div><img src=\"/images/2003_23_4.jpg\"/></div>",
+    "<div><img src=\"/images/2003_23_5.jpg\"/></div>"
+  ],
+  "correct_answer": "A"
+}

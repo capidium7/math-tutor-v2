@@ -1,0 +1,53 @@
+{
+  "id": "2009_amc8_03",
+  "metadata": {
+    "year": 2009,
+    "number": 3,
+    "url": "https://wiki.randommath.com/amc8/2009/problem-3"
+  },
+  "content": {
+    "question_html": "<p>The graph shows the constant rate at which Suzanna rides her bike. If she rides a total of half an hour at the same speed, how many miles will she have ridden?</p><div><img src=\"/images/2009_03_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Suzanna rides at a constant rate of five minutes per mile. In $30$ minutes there are six $5$-minute intervals, so she travels six miles.</p>",
+      "<p>Suzanna rides $3$ miles in $15$ minutes, so she will ride $6$ miles in $30$ minutes.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-183(1).jpg",
+        "local": "/images/2009_03_0.jpg",
+        "filename": "2009_03_0.jpg"
+      }
+    ],
+    "options": [
+      "$5$",
+      "$5.5$",
+      "$6$",
+      "$6.5$",
+      "$7$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "distance_rate_time",
+      "tag_name": "Distance, Rate & Time"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "coordinate_geometry",
+      "tag_name": "Coordinate Geometry"
+    }
+  ]
+}

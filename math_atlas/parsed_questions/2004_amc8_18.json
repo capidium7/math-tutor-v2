@@ -1,0 +1,28 @@
+{
+  "id": "2004_amc8_18",
+  "metadata": {
+    "year": 2004,
+    "number": 18,
+    "url": "https://wiki.randommath.com/amc8/2004/problem-18"
+  },
+  "question_html": "<p>Five friends compete in a dart-throwing contest. Each one has two darts to throw at the same circular target, and each individual's score is the sum of the scores in the target regions that are hit. The scores for the target regions are the whole numbers $1$ through $10$. Each throw hits the target in a region with a different value. The scores are: Alice $16$ points, Ben $4$ points, Cindy $7$ points, Dave $11$ points, and Ellen $17$ points. Who hits the region worth $6$ points?</p><div><img src=\"/images/2004_18_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Ben must hit $1$ and $3$. This means Cindy must hit $5$ and $2$, because she scores $7$ using two different numbers, neither of which is $1$ or $3$. By similar reasoning, Alice hits $10$ and $6$, Dave hits $7$ and $4$, and Ellen hits $9$ and $8$. Alice hits the $6$.</p>",
+    "<p>Ellen's score can be obtained by either $10+7$ or $9+8$. In the first case, it is impossible for Alice to score $16$. So Ellen's $17$ is obtained by scoring $9$ and $8$, and Alice's total of $16$ is the result of her hitting $10$ and $6$. The others scored $11=7+4,7=5+2$ and $4=3+1$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-141(1).jpg",
+      "local": "/images/2004_18_0.jpg",
+      "filename": "2004_18_0.jpg"
+    }
+  ],
+  "options": [
+    "Alice",
+    "Ben",
+    "Cindy",
+    "Dave",
+    "Ellen"
+  ],
+  "correct_answer": "A"
+}

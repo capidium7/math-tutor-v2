@@ -1,0 +1,22 @@
+{
+  "id": "2009_amc8_02",
+  "metadata": {
+    "year": 2009,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/2009/problem-2"
+  },
+  "question_html": "<p>On average, for every $4$ sports cars sold at the local car dealership, $7$ sedans are sold. The dealership predicts that it will sell $28$ sports cars next month. How many sedans does it expect to sell?</p>",
+  "solutions": [
+    "<p>Let $s=$ number of sedans. Set up a proportion: $$\\frac{4}{7} = \\frac{28}{s} = \\frac{4(7)}{7(7)} = \\frac{28}{49}$$ So the dealership expects to sell $49$ sedans.</p>",
+    "<p>Because selling $4$ sports cars corresponds to selling $7$ sedans, $28 \\text{ sports cars} = 7(4 \\text{ sports cars})$ corresponds to $7(7 \\text{ sedans}) = 49 \\text{ sedans}$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$7$",
+    "$32$",
+    "$35$",
+    "$49$",
+    "$112$"
+  ],
+  "correct_answer": "D"
+}

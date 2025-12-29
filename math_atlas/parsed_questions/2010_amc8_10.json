@@ -1,0 +1,27 @@
+{
+  "id": "2010_amc8_10",
+  "metadata": {
+    "year": 2010,
+    "number": 10,
+    "url": "https://wiki.randommath.com/amc8/2010/problem-10"
+  },
+  "question_html": "<p>Six pepperoni circles will exactly fit across the diameter of a $12$-inch pizza when placed as shown. If a total of $24$ circles of pepperoni are placed on this pizza without overlap, what fraction of the pizza is covered by pepperoni?</p>\n<div><img src=\"/images/2010_10_0.jpg\"/></div>",
+  "solutions": [
+    "<p>If six pepperonis fit across the diameter, then each pepperoni circle has a diameter of $2$ inches and a radius of $1$ inch. The area of each pepperoni is $\\pi(1)^{2}=\\pi$ square inches. The $24$ pepperoni circles cover $24 \\pi$ square inches of the pizza. The area of the pizza is $\\pi(6)^{2}=36 \\pi$ square inches. The fraction of the pizza covered by pepperoni is $\\frac{24 \\pi}{36 \\pi}=\\frac{2}{3}$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-193(2).jpg",
+      "local": "/images/2010_10_0.jpg",
+      "filename": "2010_10_0.jpg"
+    }
+  ],
+  "options": [
+    "$\\frac{1}{2}$",
+    "$\\frac{2}{3}$",
+    "$\\frac{3}{4}$",
+    "$\\frac{5}{6}$",
+    "$\\frac{7}{8}$"
+  ],
+  "correct_answer": "B"
+}

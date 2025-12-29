@@ -1,0 +1,43 @@
+{
+  "id": "1996_amc8_01",
+  "metadata": {
+    "year": 1996,
+    "number": 1,
+    "url": "https://wiki.randommath.com/amc8/1996/problem-1"
+  },
+  "content": {
+    "question_html": "<p>How many positive factors of $36$ are also multiples of $4$?</p>",
+    "solutions": [
+      "<p>The positive factors of $36$ are $1, 2, 3, 4, 6, 9, 12, 18$, and $36$. Of these, $4, 12$, and $36$ are also multiples of $4$.</p>",
+      "<p>List the multiples of $4$ through $36$, then mark those which are factors of $36$:</p>\n<p>$\\mathbf{4}, 8, \\mathbf{12}, 16, 20, 24, 28, 32, \\mathbf{36}$.</p>",
+      "<p>Since $36 = 2^{2}3^{2}$, its positive factors are:</p>\n<p>$$\\begin{aligned}\n    &amp; 2^{0} 3^{0}, \\; 2^{1} 3^{0}, \\; 2^{2} 3^{0} \\\\\n    &amp; 2^{0} 3^{1}, \\; 2^{1} 3^{1}, \\; 2^{2} 3^{1} \\\\\n    &amp; 2^{0} 3^{2}, \\; 2^{1} 3^{2}, \\; 2^{2} 3^{2}\n\\end{aligned}$$</p>\n<p>Of these, only three are also multiples of $4 = 2^{2}$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$",
+      "$6$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "primes_factors",
+      "tag_name": "Primes & Factors"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "divisibility_remainders",
+      "tag_name": "Divisibility & Remainders"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

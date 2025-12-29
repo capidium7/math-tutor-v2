@@ -1,0 +1,14 @@
+{
+  "id": "2008_amc8_05",
+  "year": 2008,
+  "number": 5,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2008 AMC8 Problem 5</h1>\n<p><strong>Problem:</strong><br/>\nBarney Schwinn notices that the odometer on his bicycle reads <span><span><math><mrow><mn>1441</mn></mrow>1441</math></span></span>, a palindrome, because it reads the same forward and backward. After riding <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> more hours that day and <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> the next, he notices that the odometer shows another palindrome, <span><span><math><mrow><mn>1661</mn></mrow>1661</math></span></span>. What was his average speed in miles per hour?</p>\n<div><img src=\"/images/2008_05_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>15</mn></mrow>15</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>16</mn></mrow>16</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>18</mn></mrow>18</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>20</mn></mrow>20</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>22</mn></mrow>22</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Barney rides <span><span><math><mrow><mn>1661</mn><mo>\u2212</mo><mn>1441</mn><mo>=</mo><mn>220</mn></mrow>1661-1441=220</math></span></span> miles in <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span> hours, so his average speed is <span><span><math><mrow><mstyle><mfrac><mn>220</mn><mn>10</mn></mfrac></mstyle><mo>=</mo><mn>22</mn></mrow>\\dfrac{220}{10}=22</math></span></span> miles per hour.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>E</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{E}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2008/problem-5",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-173.jpg",
+      "local": "/images/2008_05_0.jpg",
+      "filename": "2008_05_0.jpg"
+    }
+  ]
+}

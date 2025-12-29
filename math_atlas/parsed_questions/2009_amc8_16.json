@@ -1,0 +1,21 @@
+{
+  "id": "2009_amc8_16",
+  "metadata": {
+    "year": 2009,
+    "number": 16,
+    "url": "https://wiki.randommath.com/amc8/2009/problem-16"
+  },
+  "question_html": "<p>How many $3$-digit positive integers have digits whose product equals $24$?</p>",
+  "solutions": [
+    "<p>The possible ways of expressing $24$ as a product of $3$ digits are $(1 \\cdot 3 \\cdot 8), (1 \\cdot 4 \\cdot 6), (2 \\cdot 3 \\cdot 4)$ and $(2 \\cdot 2 \\cdot 6)$. From the first product, the six integers $138, 183, 318, 381, 813$ and $831$ can be formed. Similarly, six integers can be formed from each of the products $(1 \\cdot 4 \\cdot 6)$ and $(2 \\cdot 3 \\cdot 4)$. From the product $(2 \\cdot 2 \\cdot 6)$, the three integers $226, 262$ and $622$ can be formed. The total number of integers whose digits have a product of $24$ is $6+6+6+3=21$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$12$",
+    "$15$",
+    "$18$",
+    "$21$",
+    "$24$"
+  ],
+  "correct_answer": "D"
+}

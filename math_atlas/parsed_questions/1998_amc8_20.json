@@ -1,0 +1,32 @@
+{
+  "id": "1998_amc8_20",
+  "metadata": {
+    "year": 1998,
+    "number": 20,
+    "url": "https://wiki.randommath.com/amc8/1998/problem-20"
+  },
+  "question_html": "<p>Let $PQRS$ be a square piece of paper. $P$ is folded onto $R$ and then $Q$ is folded onto $S$. The area of the resulting figure is $9$ square inches. Find the perimeter of square $PQRS$.</p><div><img src=\"/images/1998_20_0.jpg\"/></div>",
+  "solutions": [
+    "<p>After folding the square twice the resulting figure is an isosceles triangle with area $9$ square inches. Since there are $4$ such congruent triangles in the square, the area of the square is $36$ square inches. Therefore, the sides of $PQRS$ are $6$ inches, and the perimeter is $24$ inches.</p><div><img src=\"/images/1998_20_1.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-092.jpg",
+      "local": "/images/1998_20_0.jpg",
+      "filename": "1998_20_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-095(1).jpg",
+      "local": "/images/1998_20_1.jpg",
+      "filename": "1998_20_1.jpg"
+    }
+  ],
+  "options": [
+    "$9$",
+    "$16$",
+    "$18$",
+    "$24$",
+    "$36$"
+  ],
+  "correct_answer": "D"
+}

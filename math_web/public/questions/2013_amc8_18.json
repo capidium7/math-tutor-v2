@@ -1,0 +1,42 @@
+{
+  "id": "2013_amc8_18",
+  "metadata": {
+    "year": 2013,
+    "number": 18,
+    "url": "https://wiki.randommath.com/amc8/2013/problem-18"
+  },
+  "content": {
+    "question_html": "<p>Isabella uses one-foot cubical blocks to build a rectangular fort that is $12$ feet long, $10$ feet wide, and $5$ feet high. The floor and the four walls are all one foot thick. How many blocks does the fort contain?</p>\n<div><img src=\"/images/2013_18_0.jpg\"/></div>",
+    "solutions": [
+      "<p>The fort, including the inside, occupies a volume of $12 \\times 10 \\times 5 =$ 600 cubic feet. The inside of the fort is $12-2=10$ feet long, $10-2=8$ feet wide, and $5-1=4$ feet high, so it occupies a volume of $10 \\times 8 \\times 4 = 320$ cubic feet. Therefore the walls and floor occupy $600-320=280$ cubic feet, so the fort contains $280$ blocks.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-220.jpg",
+        "local": "/images/2013_18_0.jpg",
+        "filename": "2013_18_0.jpg"
+      }
+    ],
+    "options": [
+      "$204$",
+      "$280$",
+      "$320$",
+      "$340$",
+      "$600$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "3d_geometry_spatial",
+      "tag_name": "3D Geometry & Spatial Visualization"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    }
+  ]
+}

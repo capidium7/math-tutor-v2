@@ -1,0 +1,14 @@
+{
+  "id": "1998_amc8_14",
+  "year": 1998,
+  "number": 14,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1998 AMC8 Problem 14</h1>\n<p><strong>Problem:</strong><br/>\nAt Annville Junior High School, <span><span><math><mrow><mn>30</mn><mi>%</mi></mrow>30 \\%</math></span></span> of the students in the Math Club are in the Science Club, and <span><span><math><mrow><mn>80</mn><mi>%</mi></mrow>80 \\%</math></span></span> of the students in the Science Club are in the Math Club. There are <span><span><math><mrow><mn>15</mn></mrow>15</math></span></span> students in the Science Club. How many students are in the Math Club?</p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>12</mn></mrow>12</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>15</mn></mrow>15</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>30</mn></mrow>30</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>36</mn></mrow>36</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>40</mn></mrow>40</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Since <span><span><math><mrow><mn>80</mn><mi>%</mi></mrow>80 \\%</math></span></span> of the Science Club members are also in the Math Club, there are <span><span><math><mrow><mn>0.8</mn><mo>(</mo><mn>15</mn><mo>)</mo><mo>=</mo><mn>12</mn></mrow>0.8(15)=12</math></span></span> students common to both clubs. Because <span><span><math><mrow><mn>30</mn><mi>%</mi></mrow>30 \\%</math></span></span> of the students in the Math Club are also in the Science Club, there are <span><span><math><mrow><mn>12</mn><mo>\u00f7</mo><mn>0.3</mn><mo>=</mo><mn>40</mn></mrow>12 \\div 0.3=40</math></span></span> students in the Math Club.</p>\n<div><img src=\"/images/1998_14_0.jpg\"/></div>\n<p><span><span><span><math><mrow><mn>28</mn><mo>+</mo><mn>12</mn><mo>=</mo><mn>40.</mn></mrow>28+12=40.\n</math></span></span></span></p><p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>E</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{E}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1998/problem-14",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-093(1).jpg",
+      "local": "/images/1998_14_0.jpg",
+      "filename": "1998_14_0.jpg"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "1995_amc8_12",
+  "metadata": {
+    "year": 1995,
+    "number": 12,
+    "url": "https://wiki.randommath.com/amc8/1995/problem-12"
+  },
+  "content": {
+    "question_html": "A lucky year is one in which at least one date, when written in the form month/day/year, has the following property: The product of the month times the day equals the last two digits of the year. For example, $1956$ is a lucky year because it has the date $7/8/56$ and $7 \\times 8=56$. Which of the following is NOT a lucky year?",
+    "solutions": [
+      "<p>The last two digits of $1994$ can only be factored as $94=2 \\times 47$. All the other choices have at least one date that makes them lucky:</p><p>$(A)$ $9/10/90$</p><p>$(B)$ $7/13/91$</p><p>$(C)$ $4/23/92$</p><p>$(D)$ $3/31/93$</p>"
+    ],
+    "images": [],
+    "options": [
+      "$1990$",
+      "$1991$",
+      "$1992$",
+      "$1993$",
+      "$1994$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "primes_factors",
+      "tag_name": "Primes & Factors"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

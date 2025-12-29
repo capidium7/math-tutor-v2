@@ -1,0 +1,43 @@
+{
+  "id": "1988_amc8_17",
+  "metadata": {
+    "year": 1988,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/1988/problem-17"
+  },
+  "content": {
+    "question_html": "<p>The shaded area formed by the two intersecting perpendicular rectangles, in square units, is</p><div><img src=\"/images/1988_17_0.jpg\"/></div>",
+    "solutions": [
+      "<div><img src=\"/images/1988_17_1.jpg\"/></div><p>The total shaded area is the sum of the areas of the \"horizontal\" rectangle and the \"vertical\" rectangle minus the area of the \"overlapping\" rectangle that is part of both of the other rectangles. Thus the desired area is $2(10)+3(8)-2(3)=38$.</p>",
+      "<p>\"Slide\" the rectangles as shown in the figure on the right so they form an L-shaped figure. We see that the shaded area is $(10)(2)+(6)(3)=38$ or $(7)(2)+(8)(3)=38$ or $(10)(8)-(7)(6)=38$.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-022(2).jpg",
+        "local": "/images/1988_17_0.jpg",
+        "filename": "1988_17_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-022.jpg",
+        "local": "/images/1988_17_1.jpg",
+        "filename": "1988_17_1.jpg"
+      }
+    ],
+    "options": [
+      "$23$",
+      "$38$",
+      "$44$",
+      "$46$",
+      "unable to be determined from the information given"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    }
+  ]
+}

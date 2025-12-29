@@ -1,0 +1,8 @@
+{
+  "id": "2004_amc8_08",
+  "year": 2004,
+  "number": 8,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2004 AMC8 Problem 8</h1>\n<p><strong>Problem:</strong><br/>\nFind the number of two-digit positive integers whose digits total <span><span><math><mrow><mn>7</mn></mrow>7</math></span></span>.</p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>7</mn></mrow>7</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>9</mn></mrow>9</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>There are <span><span><math><mrow><mn>7</mn></mrow>7</math></span></span> two-digit numbers whose digits sum to <span><span><math><mrow><mn>7</mn><mo>:</mo><mn>16</mn><mo>,</mo><mn>61</mn><mo>,</mo><mn>25</mn><mo>,</mo><mn>52</mn><mo>,</mo><mn>34</mn><mo>,</mo><mn>43</mn></mrow>7: 16,61,25,52,34,43</math></span></span> and <span><span><math><mrow><mn>70</mn></mrow>70</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>B</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{B}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2004/problem-8",
+  "saved_images": []
+}

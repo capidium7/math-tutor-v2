@@ -1,0 +1,57 @@
+{
+  "id": "2023_amc8_02",
+  "metadata": {
+    "year": 2023,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/2023/problem-2"
+  },
+  "question_html": "<p>A square piece of paper is folded twice into four equal quarters, as shown below, then cut along the dashed line. When unfolded, the paper will match which of the following figures?</p><div><img src=\"https://wiki.randommath.com/images/2023_02_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Label the vertices of the folded square $ABCD$, as shown below on the left. Label the endpoints of the cut $E$ and $F$. The cut along $EF$ will remove vertex $B$ and leave a diamond shape in the middle of the original square when the paper is unfolded, corresponding to choice $(E)$.</p><div><img src=\"https://wiki.randommath.com/images/2023_02_6.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2023_que_2.jpg",
+      "local": "/images/2023_02_0.jpg",
+      "filename": "2023_02_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2023_que_2a.jpg",
+      "local": "/images/2023_02_1.jpg",
+      "filename": "2023_02_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2023_que_2b.jpg",
+      "local": "/images/2023_02_2.jpg",
+      "filename": "2023_02_2.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2023_que_2c.jpg",
+      "local": "/images/2023_02_3.jpg",
+      "filename": "2023_02_3.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2023_que_2d.jpg",
+      "local": "/images/2023_02_4.jpg",
+      "filename": "2023_02_4.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2023_que_2e.jpg",
+      "local": "/images/2023_02_5.jpg",
+      "filename": "2023_02_5.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2023_02.jpg",
+      "local": "/images/2023_02_6.jpg",
+      "filename": "2023_02_6.jpg"
+    }
+  ],
+  "options": [
+    "<img src=\"https://wiki.randommath.com/images/2023_02_1.jpg\"/>",
+    "<img src=\"https://wiki.randommath.com/images/2023_02_2.jpg\"/>",
+    "<img src=\"https://wiki.randommath.com/images/2023_02_3.jpg\"/>",
+    "<img src=\"https://wiki.randommath.com/images/2023_02_4.jpg\"/>",
+    "<img src=\"https://wiki.randommath.com/images/2023_02_5.jpg\"/>"
+  ],
+  "correct_answer": "E"
+}

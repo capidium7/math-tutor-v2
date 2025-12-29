@@ -1,0 +1,41 @@
+{
+  "id": "2014_amc8_12",
+  "metadata": {
+    "year": 2014,
+    "number": 12,
+    "url": "https://wiki.randommath.com/amc8/2014/problem-12"
+  },
+  "content": {
+    "question_html": "<p>A magazine printed photos of three celebrities along with three photos of the celebrities as babies. The baby pictures did not identify the celebrities. Readers were asked to match each celebrity with the correct baby picture. What is the probability that a reader guessing at random will match all three correctly?</p>",
+    "solutions": [
+      "<p>Call the celebrities $L, M$, and $N$. There are six possible orderings: $LMN, LNM, MLN, MNL, NLM$, and $NML$. Only one of these identifies all three correctly. Therefore the probability is $\\frac{1}{6}$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$\\frac{1}{9}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{2}$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "probability",
+      "tag_name": "Probability"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "combinatorics",
+      "tag_name": "Combinatorics"
+    }
+  ]
+}

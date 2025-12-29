@@ -1,0 +1,21 @@
+{
+  "id": "1998_amc8_11",
+  "metadata": {
+    "year": 1998,
+    "number": 11,
+    "url": "https://wiki.randommath.com/amc8/1998/problem-11"
+  },
+  "question_html": "<p>Harry has $3$ sisters and $5$ brothers. His sister Harriet has $S$ sisters and $B$ brothers. What is the product of $S$ and $B$?</p>",
+  "solutions": [
+    "<p>Since Harry has $3$ sisters and $5$ brothers, there are $3$ girls and $6$ boys in the family. So Harriet has $2$ sisters and $6$ brothers. The product of $2$ and $6$ is $12$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$8$",
+    "$10$",
+    "$12$",
+    "$15$",
+    "$18$"
+  ],
+  "correct_answer": "C"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2011_amc8_24",
+  "metadata": {
+    "year": 2011,
+    "number": 24,
+    "url": "https://wiki.randommath.com/amc8/2011/problem-24"
+  },
+  "question_html": "<p>In how many ways can $10,001$ be written as the sum of two primes?</p>",
+  "solutions": [
+    "<p>If the sum of two numbers is odd, one number must be even and the other number must be odd. Because all primes except $2$ are odd, $2$ must be one of the summands. Because $10,001=2+9999$, and $9999=9 \\cdot 1111$ is not prime, there are no solutions.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$0$",
+    "$1$",
+    "$2$",
+    "$3$",
+    "$4$"
+  ],
+  "correct_answer": "A"
+}

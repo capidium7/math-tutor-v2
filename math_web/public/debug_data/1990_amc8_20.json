@@ -1,0 +1,21 @@
+{
+  "id": "1990_amc8_20",
+  "metadata": {
+    "year": 1990,
+    "number": 20,
+    "url": "https://wiki.randommath.com/amc8/1990/problem-20"
+  },
+  "question_html": "<p>The annual incomes of $1,000$ families range from $\\$8200$ to $\\$98,000$. In error, the largest income was entered on the computer as $\\$980,000$. The difference between the mean of the incorrect data and the mean of the actual data is</p>",
+  "solutions": [
+    "<p>The difference between the incorrect sum and the actual sum is $\\$980,000-\\ \\$98,000=\\ \\$882,000$. Since this difference is equally shared by all $1000$ families, the difference between the means is $\\frac{\\$882000}{1000}=\\ \\$882$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$\\$882$",
+    "$\\$980$",
+    "$\\$1078$",
+    "$\\$482,000$",
+    "$\\$882,000$"
+  ],
+  "correct_answer": "A"
+}

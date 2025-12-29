@@ -1,0 +1,36 @@
+{
+  "id": "2007_amc8_21",
+  "metadata": {
+    "year": 2007,
+    "number": 21,
+    "url": "https://wiki.randommath.com/amc8/2007/problem-21"
+  },
+  "content": {
+    "question_html": "<p>Two cards are dealt from a deck of four red cards labeled $A, B, C, D$ and four green cards labeled $A, B, C, D$. A winning pair is two of the same color or two of the same letter. What is the probability of drawing a winning pair?</p>",
+    "solutions": [
+      "<p>After the first card is dealt, there are seven left. The three cards with the same color as the initial card are winners and so is the card with the same letter but a different color. That means four of the remaining seven cards form winning pairs with the first card, so the probability of winning is $\\frac{4}{7}$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$\\frac{2}{7}$",
+      "$\\frac{3}{8}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{4}{7}$",
+      "$\\frac{5}{8}$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "probability",
+      "tag_name": "Probability"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "combinatorics",
+      "tag_name": "Combinatorics"
+    }
+  ]
+}

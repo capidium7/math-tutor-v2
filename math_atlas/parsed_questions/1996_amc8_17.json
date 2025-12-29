@@ -1,0 +1,28 @@
+{
+  "id": "1996_amc8_17",
+  "metadata": {
+    "year": 1996,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/1996/problem-17"
+  },
+  "question_html": "<p>Figure $OPQR$ is a square. Point $O$ is the origin, and point $Q$ has coordinates $(2,2)$. What are the coordinates for $T$ so that the area of triangle $PQT$ equals the area of square $OPQR$?</p>\n<div><img src=\"/images/1996_17_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Since $OPQR$ is a square and point $Q$ has coordinates $(2,2)$, it follows that point $P$ has coordinates $(2,0)$ and point $R$ has coordinates $(0,2)$. Thus the side of square $OPQR$ is 2 and the area of the $2$ by $2$ square $OPQR$ is $2^{2}=4$. The area of triangle $PQT$ is $(\\frac{1}{2})(PT)(PQ) = (\\frac{1}{2})(PT)(2) = PT$. Since the area of the triangle equals the area of the square, $PT=4$. Thus the point $T$ has coordinates $(-2,0)$.</p>",
+    "<p>If the area of square $OPQR$ and triangle $PQT$ are equal, then the area of the small triangle with side $\\overline{RQ}$ that is in the square but not in the triangle must equal the area of the small triangle with side $\\overline{OT}$ that is in the triangle but not in the square. These two triangles will be the same size and shape when $\\overline{QT}$ intersects $\\overline{RO}$ at its midpoint and $OT=RQ=2$, so $T$ must have coordinates $(-2,0)$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-077(2).jpg",
+      "local": "/images/1996_17_0.jpg",
+      "filename": "1996_17_0.jpg"
+    }
+  ],
+  "options": [
+    "$(-6,0)$",
+    "$(-4,0)$",
+    "$(-2,0)$",
+    "$(2,0)$",
+    "$(4,0)$"
+  ],
+  "correct_answer": "C"
+}

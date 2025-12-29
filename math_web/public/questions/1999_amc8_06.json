@@ -1,0 +1,36 @@
+{
+  "id": "1999_amc8_06",
+  "metadata": {
+    "year": 1999,
+    "number": 6,
+    "url": "https://wiki.randommath.com/amc8/1999/problem-6"
+  },
+  "content": {
+    "question_html": "<p>Bo, Coe, Flo, Jo, and Moe have different amounts of money. Neither Jo nor Bo has as much money as Flo. Both Bo and Coe have more than Moe. Jo has more than Moe, but less than Bo. Who has the least amount of money?</p>",
+    "solutions": [
+      "<p>From the second sentence, Flo has more than someone so she can't have the least. From the third sentence both Bo and Coe have more than someone so that eliminates them. And, from the fourth sentence, Jo has more than someone, so that leaves only poor Moe!</p>"
+    ],
+    "images": [],
+    "options": [
+      "Bo",
+      "Coe",
+      "Flo",
+      "Jo",
+      "Moe"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "sets_logic",
+      "tag_name": "Sets & Logic"
+    }
+  ]
+}

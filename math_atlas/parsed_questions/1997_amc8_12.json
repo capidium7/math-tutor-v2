@@ -1,0 +1,27 @@
+{
+  "id": "1997_amc8_12",
+  "metadata": {
+    "year": 1997,
+    "number": 12,
+    "url": "https://wiki.randommath.com/amc8/1997/problem-12"
+  },
+  "question_html": "<p>$\\angle 1 + \\angle 2 = 180^{\\circ}$.</p>\n<p>$\\angle 3 = \\angle 4$.</p>\n<p>Find $\\angle 4$.</p>\n<div><img src=\"/images/1997_12_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Since the sum of the angles of a triangle is $180^{\\circ}$, $40^{\\circ} + 70^{\\circ} + \\angle 1 = 180^{\\circ}$ and $\\angle 1 = 70^{\\circ}$. This means that $\\angle 2 = 110^{\\circ}$. Then $110^{\\circ} + \\angle 3 + \\angle 4 = 180^{\\circ}$, so $\\angle 3 + \\angle 4 = 70^{\\circ}$ and $\\angle 3 = \\angle 4 = 35^{\\circ}$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-083(1).jpg",
+      "local": "/images/1997_12_0.jpg",
+      "filename": "1997_12_0.jpg"
+    }
+  ],
+  "options": [
+    "$20^{\\circ}$",
+    "$25^{\\circ}$",
+    "$30^{\\circ}$",
+    "$35^{\\circ}$",
+    "$40^{\\circ}$"
+  ],
+  "correct_answer": "D"
+}

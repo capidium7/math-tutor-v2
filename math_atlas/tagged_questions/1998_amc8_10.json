@@ -1,0 +1,41 @@
+{
+  "id": "1998_amc8_10",
+  "metadata": {
+    "year": 1998,
+    "number": 10,
+    "url": "https://wiki.randommath.com/amc8/1998/problem-10"
+  },
+  "content": {
+    "question_html": "<p>Each of the letters $W, X, Y$, and $Z$ represents a different integer in the set $\\{1, 2, 3, 4\\}$, but not necessarily in that order. If $\\frac{W}{X} - \\frac{Y}{Z} = 1$, then the sum of $W$ and $Y$ is</p>",
+    "solutions": [
+      "<p>The only arrangement that produces a whole number is $\\frac{3}{1} - \\frac{4}{2} = 1$. Therefore, $W+Y = 3+4 = 7$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$3$",
+      "$4$",
+      "$5$",
+      "$6$",
+      "$7$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "1988_amc8_25",
+  "metadata": {
+    "year": 1988,
+    "number": 25,
+    "url": "https://wiki.randommath.com/amc8/1988/problem-25"
+  },
+  "question_html": "<p>A palindrome is a whole number that reads the same forwards as backwards. If one neglects the colon, certain times displayed on a digital watch are palindromes. Three examples are: $1:01$, $4:44$ and $12:21$. How many times during a $12$ -hour period will be palindromes?</p>",
+  "solutions": [
+    "<p>In each hour from $1:00$ through $9:59$, there are six such times. From $3:00$ to $3:59$, for example, these times are $3:03, 3:13, 3:23, 3:33, 3:43, 3:53$.</p><p>From $10:00$ to $12:59$, there is one such time in each hour: $10:01, 11:11$, and $12:21$. Thus there are a total of $9(6)+3=57$ such times.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$57$",
+    "$60$",
+    "$63$",
+    "$90$",
+    "$93$"
+  ],
+  "correct_answer": "A"
+}

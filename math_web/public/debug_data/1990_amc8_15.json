@@ -1,0 +1,27 @@
+{
+  "id": "1990_amc8_15",
+  "metadata": {
+    "year": 1990,
+    "number": 15,
+    "url": "https://wiki.randommath.com/amc8/1990/problem-15"
+  },
+  "question_html": "<p>The area of this figure is $100 \\text{ cm}^{2}$. Its perimeter is</p><div><img src=\"/images/1990_15_0.jpg\"/><p>[figure consists of four identical squares]</p></div>",
+  "solutions": [
+    "<p>The total area of the four squares is $100 \\text{ cm}^{2}$, so the area of each square is $25 \\text{ cm}^{2}$. Thus the side of each square is $5 \\text{ cm}$ and the perimeter of the figure is $10(5 \\text{ cm})=50 \\text{ cm}$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-034(1).jpg",
+      "local": "/images/1990_15_0.jpg",
+      "filename": "1990_15_0.jpg"
+    }
+  ],
+  "options": [
+    "$20 \\text{ cm}$",
+    "$25 \\text{ cm}$",
+    "$30 \\text{ cm}$",
+    "$40 \\text{ cm}$",
+    "$50 \\text{ cm}$"
+  ],
+  "correct_answer": "E"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2014_amc8_19",
+  "metadata": {
+    "year": 2014,
+    "number": 19,
+    "url": "https://wiki.randommath.com/amc8/2014/problem-19"
+  },
+  "question_html": "<p>A cube with $3$-inch edges is to be constructed from $27$ smaller cubes with $1$-inch edges. Twenty-one of the cubes are colored red and $6$ are colored white. If the $3$-inch cube is constructed to have the smallest possible white surface area showing, what fraction of the surface area is white?</p>",
+  "solutions": [
+    "<p>The amount of white surface area is smallest when you place one white cube in the interior of the larger cube. Place each of the other $5$ white cubes at the center of a face so that $1$ white face and $8$ red faces are visible on that face. The total surface area of the larger cube is $6 \\cdot 3^{2}=54$ square inches, so the fraction of the surface area that is white is $\\frac{5}{54}$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$\\frac{5}{54}$",
+    "$\\frac{1}{9}$",
+    "$\\frac{5}{27}$",
+    "$\\frac{2}{9}$",
+    "$\\frac{1}{3}$"
+  ],
+  "correct_answer": "A"
+}

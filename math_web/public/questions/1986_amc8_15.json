@@ -1,0 +1,32 @@
+{
+  "id": "1986_amc8_15",
+  "metadata": {
+    "year": 1986,
+    "number": 15,
+    "url": "https://wiki.randommath.com/amc8/1986/problem-15"
+  },
+  "content": {
+    "question_html": "<p>Sale prices at the Ajax Outlet Store are $50\\%$ below original prices. On Saturdays an additional discount of $20\\%$ off the sale price is given. What is the Saturday price of a coat whose original price is $\\$180$?</p>",
+    "solutions": [
+      "<p>The sale price of the coat is $50\\%$ of $\\$180$ or $\\$90$. The additional discount is $20\\%$ of $\\$90$ or $\\$18$, so the Saturday price is $\\$90-\\$18=\\$72$.</p>",
+      "<p>The Saturday price is $80\\%$ of the sale price and the sale price is $50\\%$ of the original price, so the Saturday price is $.8(.5(\\$180))=.8(\\$90)=\\$72$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$\\\begin{aligned} \\$54 \\end{aligned}$",
+      "$\\\begin{aligned} \\$72 \\end{aligned}$",
+      "$\\\begin{aligned} \\$90 \\end{aligned}$",
+      "$\\\begin{aligned} \\$108 \\end{aligned}$",
+      "$\\\begin{aligned} \\$110 \\end{aligned}$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

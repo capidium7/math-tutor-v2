@@ -1,0 +1,27 @@
+{
+  "id": "2009_amc8_12",
+  "metadata": {
+    "year": 2009,
+    "number": 12,
+    "url": "https://wiki.randommath.com/amc8/2009/problem-12"
+  },
+  "question_html": "<p>The two spinners shown are spun once and each lands on one of the numbered sectors. What is the probability that the sum of the numbers in the two sectors is prime?</p>\n<div><img src=\"/images/2009_12_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Make a table.</p><p>$$ \\begin{array}{|c|c|c|c|} \\hline &amp; 1 &amp; 3 &amp; 5 \\\\ \\hline 2 &amp; 1+2=3 &amp; 3+2=5 &amp; 5+2=7 \\\\ \\hline 4 &amp; 1+4=5 &amp; 3+4=7 &amp; 5+4=9 \\\\ \\hline 6 &amp; 1+6=7 &amp; 3+6=9 &amp; 5+6=11 \\\\ \\hline \\end{array} $$</p><p>The table shows that seven of the nine equally likely events have prime numbers for their outcomes. So the probability of a prime outcome is $\\frac{7}{9}$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-185(2).jpg",
+      "local": "/images/2009_12_0.jpg",
+      "filename": "2009_12_0.jpg"
+    }
+  ],
+  "options": [
+    "$\\frac{1}{2}$",
+    "$\\frac{2}{3}$",
+    "$\\frac{3}{4}$",
+    "$\\frac{7}{9}$",
+    "$\\frac{5}{6}$"
+  ],
+  "correct_answer": "D"
+}

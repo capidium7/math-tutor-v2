@@ -1,0 +1,32 @@
+{
+  "id": "2000_amc8_24",
+  "metadata": {
+    "year": 2000,
+    "number": 24,
+    "url": "https://wiki.randommath.com/amc8/2000/problem-24"
+  },
+  "question_html": "<p>If $\\angle A=20^{\\circ}$ and $\\angle AFG=\\angle AGF$, Then $\\angle B+\\angle D=$</p>\n<div><img src=\"/images/2000_24_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Since $\\angle AFG=\\angle AGF$ and $\\angle GAF+\\angle AFG+\\angle AGF=180^{\\circ}$, we have $20^{\\circ}+2(\\angle AFG)=180^{\\circ}$. So $\\angle AFG=80^{\\circ}$. Also, assuming the angles are supplementary, $\\angle AFG+\\angle BFD=180^{\\circ}$, so $\\angle BFD=100^{\\circ}$. The sum of the angles of $\\triangle BFD$ is $180^{\\circ}$, so $\\angle B+\\angle D=80^{\\circ}$.</p>\n<div><img src=\"/images/2000_24_1.jpg\"/></div>\n<p>Note: In $\\triangle AFG, \\angle AFG=\\angle B+\\angle D$. In general, an exterior angle of a triangle equals the sum of its remote interior angles. For example, in $\\triangle GAF, \\angle x=\\angle GAF+\\angle AGF$.</p>\n<p>Note that, as in Problem $13$, some texts use different symbols to represent an angle and its degree measure.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-109(1).jpg",
+      "local": "/images/2000_24_0.jpg",
+      "filename": "2000_24_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-109(1).jpg",
+      "local": "/images/2000_24_1.jpg",
+      "filename": "2000_24_1.jpg"
+    }
+  ],
+  "options": [
+    "$48^{\\circ}$",
+    "$60^{\\circ}$",
+    "$72^{\\circ}$",
+    "$80^{\\circ}$",
+    "$90^{\\circ}$"
+  ],
+  "correct_answer": "D"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "2005_amc8_23",
+  "year": 2005,
+  "number": 23,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2005 AMC8 Problem 23</h1>\n<p><strong>Problem:</strong><br/>\nIsosceles right triangle <span><span><math><mrow><mi>A</mi><mi>B</mi><mi>C</mi></mrow>A B C</math></span></span> encloses a semicircle of area <span><span><math><mrow><mn>2</mn><mi>\u03c0</mi></mrow>2 \\pi</math></span></span>. The circle has its center <span><span><math><mrow><mi>O</mi></mrow>O</math></span></span> on hypotenuse <span><span><math><mrow><mover><mrow><mi>A</mi><mi>B</mi></mrow><mo>\u203e</mo></mover></mrow>\\overline{A B}</math></span></span> and is tangent to sides <span><span><math><mrow><mover><mrow><mi>A</mi><mi>C</mi></mrow><mo>\u203e</mo></mover></mrow>\\overline{A C}</math></span></span> and <span><span><math><mrow><mover><mrow><mi>B</mi><mi>C</mi></mrow><mo>\u203e</mo></mover></mrow>\\overline{B C}</math></span></span>. What is the area of triangle <span><span><math><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mo>?</mo></mrow>A B C?</math></span></span></p>\n<div><img src=\"/images/2005_23_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>6</mn></mrow>6</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>3</mn><mi>\u03c0</mi></mrow>3 \\pi</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>4</mn><mi>\u03c0</mi></mrow>4 \\pi</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Reflect the triangle and the semicircle across the hypotenuse <span><span><math><mrow><mover><mrow><mi>A</mi><mi>B</mi></mrow><mo>\u203e</mo></mover></mrow>\\overline{A B}</math></span></span> to obtain a circle inscribed in a square. The circle has area <span><span><math><mrow><mn>4</mn><mi>\u03c0</mi></mrow>4 \\pi</math></span></span>. The radius of a circle with area <span><span><math><mrow><mn>4</mn><mi>\u03c0</mi></mrow>4 \\pi</math></span></span> is <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span>. The side length of the square is <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> and the area of the square is <span><span><math><mrow><mn>16</mn></mrow>16</math></span></span>. So the area of the triangle is <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span>.</p>\n<div><img src=\"/images/2005_23_1.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>B</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{B}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2005/problem-23",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-151(1).jpg",
+      "local": "/images/2005_23_0.jpg",
+      "filename": "2005_23_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-146.jpg",
+      "local": "/images/2005_23_1.jpg",
+      "filename": "2005_23_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "1997_amc8_21",
+  "metadata": {
+    "year": 1997,
+    "number": 21,
+    "url": "https://wiki.randommath.com/amc8/1997/problem-21"
+  },
+  "question_html": "Each corner cube is removed from this $3 \\text{ cm} \\times 3 \\text{ cm} \\times 3 \\text{ cm}$ cube. The surface area of the remaining figure is<div><img src=\"/images/1997_21_0.jpg\"/></div>",
+  "solutions": [
+    "<p>In terms of the original cube, three square centimeters are lost from each corner, but three new squares are added as the sides of the cavity in that corner. The total area remains at $54$ square centimenters.</p><div><img src=\"/images/1997_21_1.jpg\"/></div>",
+    "<p>Each face had an area of $9$ square centimeters originally, so the total area was $6(9) = 54 \\text{ sq. cm}$. Four squares are lost from each face, leaving $54 - 4(6) = 30 \\text{ sq. cm}$. But the cavity in each of the eight corners has an area of $3 \\text{ sq. cm}$, so $8(3) = 24 \\text{ sq. cm}$ must be added. Finally, $30 + 24 = 54 \\text{ sq. cm}$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-085.jpg",
+      "local": "/images/1997_21_0.jpg",
+      "filename": "1997_21_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-089.jpg",
+      "local": "/images/1997_21_1.jpg",
+      "filename": "1997_21_1.jpg"
+    }
+  ],
+  "options": [
+    "$19$ sq. cm",
+    "$24$ sq. cm",
+    "$30$ sq. cm",
+    "$54$ sq. cm",
+    "$72$ sq. cm"
+  ],
+  "correct_answer": "D"
+}

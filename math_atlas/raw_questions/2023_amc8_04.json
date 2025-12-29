@@ -1,0 +1,34 @@
+{
+  "id": "2023_amc8_04",
+  "year": 2023,
+  "number": 4,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2023 AMC8 Problem 4</h1>\n<p><strong>Problem:</strong><br/>\nThe numbers from <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span> to <span><span><math><mrow><mn>49</mn></mrow>49</math></span></span> are arranged in a spiral pattern on a square grid, beginning at the center. The first few numbers have been entered into the grid below. Consider the four numbers that will appear in the shaded squares, on the same diagonal as the number <span><span><math><mrow><mn>7</mn></mrow>7</math></span></span>. How many of these four numbers are prime?</p>\n<div><img src=\"/images/2023_04_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>0</mn></mrow>0</math></span></span><br/><br/>\nB. <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span><br/><br/>\nC. <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span><br/><br/>\nD. <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span><br/><br/>\nE. <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span><br/></p>\n<p><strong>Solution:</strong><br/>\nIf the remaining numbers are entered into the grid using the spiral pattern, the shaded squares will correspond to the numbers <span><span><math><mrow><mn>19</mn><mo>,</mo><mn>23</mn><mo>,</mo><mn>39</mn></mrow>19, 23, 39</math></span></span>, and <span><span><math><mrow><mn>47</mn></mrow>47</math></span></span>. Of the four numbers, <span><span><math><mrow><mn>39</mn></mrow>39</math></span></span> is the only composite, so <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> of the numbers in the shaded squares are prime.</p>\n<div><img src=\"/images/2023_04_1.jpg\"/></div>\n<p><span><span><span><math><mrow><mi>O</mi><mi>R</mi></mrow>OR\n</math></span></span></span></p><p>It is possible to determine the number in any square without filling in the entire grid by using the square numbers as reference points. Note that when the positive integers are arranged in a spiral pattern on an <span><span><math><mrow><mi>n</mi><mo>\u00d7</mo><mi>n</mi></mrow>n \\times n</math></span></span> grid, the greatest number, <span><span><math><mrow><msup><mi>n</mi><mn>2</mn></msup></mrow>n^2</math></span></span>, will appear either in the upper left corner (if <span><span><math><mrow><mi>n</mi></mrow>n</math></span></span> is even) or in the lower right corner (if <span><span><math><mrow><mi>n</mi></mrow>n</math></span></span> is odd), as shown below for <span><span><math><mrow><mi>n</mi><mo>=</mo><mn>2</mn></mrow>n=2</math></span></span> and <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span>.</p>\n<div><img src=\"/images/2023_04_2.jpg\"/></div>\n<p>If the remaining square numbers <span><span><math><mrow><mo>(</mo><mn>9</mn><mo>,</mo><mn>16</mn><mo>,</mo><mn>25</mn><mo>,</mo><mn>36</mn><mo>,</mo><mtext>\u00a0</mtext><mi>a</mi><mi>n</mi><mi>d</mi><mtext>\u00a0</mtext><mn>49</mn><mo>)</mo></mrow>(9, 16, 25, 36,\\ and\\ 49)</math></span></span> are entered into the grid, one can determine that the shaded squares correspond to the numbers <span><span><math><mrow><mn>19</mn><mo>,</mo><mn>23</mn><mo>,</mo><mn>39</mn><mo>,</mo><mi>a</mi><mi>n</mi><mi>d</mi><mtext>\u00a0</mtext><mn>47</mn></mrow>19, 23, 39, and\\ 47</math></span></span>. Of the four numbers, <span><span><math><mrow><mn>39</mn></mrow>39</math></span></span> is the only composite, so <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> of the numbers in the shaded squares are prime.</p>\n<div><img src=\"/images/2023_04_3.jpg\"/></div>\n<p><span><span><math><mrow><mi>N</mi><mi>o</mi><mi>t</mi><mi>e</mi><mo>:</mo></mrow>Note:</math></span></span> This <span><span><math><mrow><mi>p</mi><mi>r</mi><mi>i</mi><mi>m</mi><mi>e</mi><mi>s</mi><mi>p</mi><mi>i</mi><mi>r</mi><mi>a</mi><mi>l</mi></mrow>prime spiral</math></span></span>, or <span><span><math><mrow><mi>U</mi><mi>l</mi><mi>a</mi><mi>m</mi><mi>s</mi><mi>p</mi><mi>i</mi><mi>r</mi><mi>a</mi><mi>l</mi></mrow>Ulam spiral</math></span></span>, is named after Stanislaw Ulam <span><span><math><mrow><mo>(</mo><mn>1909</mn><mtext>\u2013</mtext><mn>1984</mn><mo>)</mo></mrow>(1909\u20131984)</math></span></span>, who discovered that when the positive integers are arranged in this pattern, the prime numbers often fall along diagonal lines. These diagonal patterns can be seen in the figure below, which shows the prime numbers between <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span> and <span><span><math><mrow><mn>2500</mn></mrow>2500</math></span></span> as black dots.</p>\n<div><img src=\"/images/2023_04_4.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>D</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{D}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2023/problem-4",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2023_que_4.jpg",
+      "local": "/images/2023_04_0.jpg",
+      "filename": "2023_04_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2023_4_1.jpg",
+      "local": "/images/2023_04_1.jpg",
+      "filename": "2023_04_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2023_4_2.jpg",
+      "local": "/images/2023_04_2.jpg",
+      "filename": "2023_04_2.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2023_4_3.jpg",
+      "local": "/images/2023_04_3.jpg",
+      "filename": "2023_04_3.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2023_4_4.jpg",
+      "local": "/images/2023_04_4.jpg",
+      "filename": "2023_04_4.jpg"
+    }
+  ]
+}

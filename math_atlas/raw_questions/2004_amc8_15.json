@@ -1,0 +1,19 @@
+{
+  "id": "2004_amc8_15",
+  "year": 2004,
+  "number": 15,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2004 AMC8 Problem 15</h1>\n<p><strong>Problem:</strong><br/>\nThirteen black and six white hexagonal tiles were used to create the figure below. If a new figure is created by attaching a border of white tiles with the same size and shape as the others, what will be the difference between the total number of white tiles and the total number of black tiles in the new figure?</p>\n<div><img src=\"/images/2004_15_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>7</mn></mrow>7</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>11</mn></mrow>11</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>12</mn></mrow>12</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>18</mn></mrow>18</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The next border requires an additional <span><span><math><mrow><mn>6</mn><mo>\u00d7</mo><mn>3</mn><mo>=</mo><mn>18</mn></mrow>6 \\times 3=18</math></span></span> white tiles. A total of <span><span><math><mrow><mn>24</mn></mrow>24</math></span></span> white and <span><span><math><mrow><mn>13</mn></mrow>13</math></span></span> black tiles will be used, so the difference is <span><span><math><mrow><mn>24</mn><mo>\u2212</mo><mn>13</mn><mo>=</mo><mn>11</mn></mrow>24-13=11</math></span></span>.</p>\n<div><img src=\"/images/2004_15_1.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2004/problem-15",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-141(2).jpg",
+      "local": "/images/2004_15_0.jpg",
+      "filename": "2004_15_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-137.jpg",
+      "local": "/images/2004_15_1.jpg",
+      "filename": "2004_15_1.jpg"
+    }
+  ]
+}

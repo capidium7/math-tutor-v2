@@ -1,0 +1,41 @@
+{
+  "id": "1988_amc8_23",
+  "metadata": {
+    "year": 1988,
+    "number": 23,
+    "url": "https://wiki.randommath.com/amc8/1988/problem-23"
+  },
+  "content": {
+    "question_html": "<p>Maria buys computer disks at a price of $4$ for \\$5 and sells them at a price of $3$ for \\$5. How many computer disks must she sell in order to make a profit of \\$100?</p>",
+    "solutions": [
+      "<p>Since the computer disks are bought in groups of $4$ and sold in groups of $3$, it is easier to consider them in groups of $12$ or dozens. Each dozen costs \\$15 and sells for \\$20 giving a profit of \\$5. Thus to get a profit of \\$100, she must sell $20$ dozen or $240$ computer disks.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$100$",
+      "$120$",
+      "$200$",
+      "$240$",
+      "$1200$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    }
+  ]
+}

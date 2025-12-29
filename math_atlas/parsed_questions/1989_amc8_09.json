@@ -1,0 +1,21 @@
+{
+  "id": "1989_amc8_09",
+  "metadata": {
+    "year": 1989,
+    "number": 9,
+    "url": "https://wiki.randommath.com/amc8/1989/problem-9"
+  },
+  "question_html": "<p>There are $2$ boys for every $3$ girls in Ms. Johnson's math class. If there are $30$ students in her class, what percent of them are boys?</p>",
+  "solutions": [
+    "<p>We see that $2$ out of every $5$ students or $\\frac{2}{5}$ or $40\\%$ are boys.</p><p><strong>Note:</strong> The number of students in the class is not needed to solve the problem.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$12\\%$",
+    "$20\\%$",
+    "$40\\%$",
+    "$60\\%$",
+    "$66 \\frac{2}{3}\\%$"
+  ],
+  "correct_answer": "C"
+}

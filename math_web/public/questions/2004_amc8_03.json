@@ -1,0 +1,32 @@
+{
+  "id": "2004_amc8_03",
+  "metadata": {
+    "year": 2004,
+    "number": 3,
+    "url": "https://wiki.randommath.com/amc8/2004/problem-3"
+  },
+  "content": {
+    "question_html": "<p>Twelve friends met for dinner at Oscar's Overstuffed Oyster House, and each ordered one meal. The portions were so large, there was enough food for $18$ people. If they share, how many meals should they have ordered to have just enough food for the $12$ of them?</p>",
+    "solutions": [
+      "<p>If $12$ people order $\\frac{18}{12}=1 \\frac{1}{2}$ times too much food, they should have ordered $\\frac{12}{\\frac{3}{2}}=\\frac{2}{3} \\times 12=8$ meals.</p>",
+      "<p>Let $x$ be the number of meals they should have ordered. Then,</p><p>$$\\frac{12}{18}=\\frac{x}{12},$$</p><p>so</p><p>$$x=8.$$</p>"
+    ],
+    "images": [],
+    "options": [
+      "$8$",
+      "$9$",
+      "$10$",
+      "$15$",
+      "$18$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    }
+  ]
+}

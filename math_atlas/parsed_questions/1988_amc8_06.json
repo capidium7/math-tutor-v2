@@ -1,0 +1,22 @@
+{
+  "id": "1988_amc8_06",
+  "metadata": {
+    "year": 1988,
+    "number": 6,
+    "url": "https://wiki.randommath.com/amc8/1988/problem-6"
+  },
+  "question_html": "<p>$\\frac{(.2)^{3}}{(.02)^{2}}=$</p>",
+  "solutions": [
+    "<p>$\\frac{(.2)^{3}}{(.02)^{2}}=\\frac{.008}{.0004}=\\frac{80}{4}=20.$</p>",
+    "<p>$\\frac{.2}{.02} \\times \\frac{.2}{.02} \\times .2=10 \\times 10 \\times .2=20.$</p>"
+  ],
+  "images": [],
+  "options": [
+    "$.2$",
+    "$2$",
+    "$10$",
+    "$15$",
+    "$20$"
+  ],
+  "correct_answer": "E"
+}

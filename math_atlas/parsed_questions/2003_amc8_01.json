@@ -1,0 +1,27 @@
+{
+  "id": "2003_amc8_01",
+  "metadata": {
+    "year": 2003,
+    "number": 1,
+    "url": "https://wiki.randommath.com/amc8/2003/problem-1"
+  },
+  "question_html": "<p>Jamie counted the number of edges of a cube, Jimmy counted the number of corners, and Judy counted the number of faces. They then added the three numbers. What was the resulting sum?</p><div><img src=\"/images/2003_01_0.jpg\"/></div>",
+  "solutions": [
+    "<p>A cube has $12$ edges, $8$ corners and $6$ faces. The sum is $26$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-129.jpg",
+      "local": "/images/2003_01_0.jpg",
+      "filename": "2003_01_0.jpg"
+    }
+  ],
+  "options": [
+    "$12$",
+    "$16$",
+    "$20$",
+    "$22$",
+    "$26$"
+  ],
+  "correct_answer": "E"
+}

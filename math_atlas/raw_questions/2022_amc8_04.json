@@ -1,0 +1,44 @@
+{
+  "id": "2022_amc8_04",
+  "year": 2022,
+  "number": 4,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2022 AMC8 Problem 4</h1>\n<p><strong>Problem:</strong><br/>\nThe letter <span><span><math><mrow><mi>M</mi></mrow>M</math></span></span> in the figure below is first reflected over the line <span><span><math><mrow><mi>q</mi></mrow>q</math></span></span> and then reflected over the line <span><span><math><mrow><mi>p</mi></mrow>p</math></span></span>. What is the resulting image?</p>\n<div><img src=\"/images/2022_04_0.jpg\"/></div>\n<p><b>Answer Choices:</b></p>\n<p>A. <img src=\"/images/2022_04_1.jpg\"/> <br/><br/>\nB. <img src=\"/images/2022_04_2.jpg\"/> <br/><br/>\nC. <img src=\"/images/2022_04_3.jpg\"/> <br/><br/>\nD. <img src=\"/images/2022_04_4.jpg\"/> <br/><br/>\nE. <img src=\"/images/2022_04_5.jpg\"/> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Reflecting the given figure over the line <span><span><math><mrow><mi>q</mi></mrow>q</math></span></span> results in a sideways <span><span><math><mrow><mtext>M</mtext></mrow>\\textbf{M}</math></span></span> located below the line <span><span><math><mrow><mi>q</mi></mrow>q</math></span></span> and above the line <span><span><math><mrow><mi>p</mi></mrow>p</math></span></span>, as shown in the middle figure below. Then reflecting that figure over the line <span><span><math><mrow><mi>p</mi></mrow>p</math></span></span> results in the figure in choice <span><span><math><mrow><mo>(</mo><mi>E</mi><mo>)</mo></mrow>(E)</math></span></span>.</p>\n<div><img src=\"/images/2022_04_6.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>E</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{E}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2022/problem-4",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2022_que_4.jpg",
+      "local": "/images/2022_04_0.jpg",
+      "filename": "2022_04_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2022_que_4a.jpg",
+      "local": "/images/2022_04_1.jpg",
+      "filename": "2022_04_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2022_que_4b.jpg",
+      "local": "/images/2022_04_2.jpg",
+      "filename": "2022_04_2.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2022_que_4c.jpg",
+      "local": "/images/2022_04_3.jpg",
+      "filename": "2022_04_3.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2022_que_4d.jpg",
+      "local": "/images/2022_04_4.jpg",
+      "filename": "2022_04_4.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2022_que_4e.jpg",
+      "local": "/images/2022_04_5.jpg",
+      "filename": "2022_04_5.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/amc8_2022_4.jpg",
+      "local": "/images/2022_04_6.jpg",
+      "filename": "2022_04_6.jpg"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "1985_amc8_21",
+  "metadata": {
+    "year": 1985,
+    "number": 21,
+    "url": "https://wiki.randommath.com/amc8/1985/problem-21"
+  },
+  "content": {
+    "question_html": "<p>Mr. Green receives a $10\\%$ raise every year. His salary after four such raises has gone up by: what percent?</p>",
+    "solutions": [
+      "<p>If the initial salary is thought of as $\\$100$ then the first $10\\%$ increase gives $\\$110$. The second $10\\%$ increase gives $\\$110+\\$11=\\$121$. The third increase gives $\\$121+\\$12.10=\\$133.10$ and the fourth increase gives $\\$133.10+\\$13.31=\\$146.41$ for an increase of $46.41\\%$.</p>",
+      "<p>If $S$ is the initial salary then the salary after four $10\\%$ increases is $(1.1)(1.1)(1.1)(1.1)S = 1.4641 S$ for an increase of $46.41\\%$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "less than $40\\%$",
+      "$40\\%$",
+      "$44\\%$",
+      "$45\\%$",
+      "More than $45\\%$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    }
+  ]
+}

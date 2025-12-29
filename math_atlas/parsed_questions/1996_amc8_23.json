@@ -1,0 +1,22 @@
+{
+  "id": "1996_amc8_23",
+  "metadata": {
+    "year": 1996,
+    "number": 23,
+    "url": "https://wiki.randommath.com/amc8/1996/problem-23"
+  },
+  "question_html": "<p>The manager of a company planned to distribute a <span>$</span>50 bonus to each employee from the company fund, but the fund contained <span>$</span>5 less than what was needed. Instead the manager gave each employee a <span>$</span>45 bonus and kept the remaining <span>$</span>95 in the company fund. The amount of money in the company fund before any bonuses were paid was</p>",
+  "solutions": [
+    "<p>Had there been <span>$</span>5 more in the company fund, there would have been $<span>$</span>95 + <span>$</span>5 = <span>$</span>100$ which would have been enough to give each employee another <span>$</span>5. Thus there are $<span>$</span>100 / <span>$</span>5 = 20$ employees. So the company fund contained $20 \\cdot <span>$</span>45 + <span>$</span>95 = <span>$</span>995$.</p>",
+    "<p>The <span>$</span>95 left over represents <span>$</span>5 for each employee who would have received <span>$</span>50. Thus there are $95 / 5 = 19$ of these employees. Hence the amount of money in the company fund before any bonuses were paid was $(19 \\times <span>$</span>50) + (1 \\times <span>$</span>45) = <span>$</span>995$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "<span>$</span>945",
+    "<span>$</span>950",
+    "<span>$</span>955",
+    "<span>$</span>990",
+    "<span>$</span>995"
+  ],
+  "correct_answer": "E"
+}

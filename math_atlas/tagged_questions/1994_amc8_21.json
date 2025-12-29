@@ -1,0 +1,31 @@
+{
+  "id": "1994_amc8_21",
+  "metadata": {
+    "year": 1994,
+    "number": 21,
+    "url": "https://wiki.randommath.com/amc8/1994/problem-21"
+  },
+  "content": {
+    "question_html": "<p>A gumball machine contains $9$ red, $7$ white, and $8$ blue gumballs. The least number of gumballs a person must buy to be sure of getting four gumballs of the same color is</p>",
+    "solutions": [
+      "<p>It is possible to get four gumballs of the same color by buying $4,5,6, 7,8$, or $9$. However, the first nine gumballs might consist of three of each color, so nine gumballs will not guarantee four of the same color. In this case, the tenth gumball must match one of the previous colors, giving four of that color.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$8$",
+      "$9$",
+      "$10$",
+      "$12$",
+      "$18$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 4,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "sets_logic",
+      "tag_name": "Sets & Logic"
+    }
+  ]
+}

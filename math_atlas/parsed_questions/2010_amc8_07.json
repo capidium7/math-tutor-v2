@@ -1,0 +1,21 @@
+{
+  "id": "2010_amc8_07",
+  "metadata": {
+    "year": 2010,
+    "number": 7,
+    "url": "https://wiki.randommath.com/amc8/2010/problem-7"
+  },
+  "question_html": "<p>Using only pennies, nickels, dimes, and quarters, what is the smallest number of coins Freddie would need so he could pay any amount of money less than a dollar?</p>",
+  "solutions": [
+    "<p>Four pennies are needed to make small change. Adding two nickels means that change up to fourteen cents can be made as efficiently as possible. Adding a dime extends the efficiency up to $24$ cents. Adding three quarters permits any amount of change up to <span>$</span>0.99.</p><p>$$4 \\text{ pennies} +2 \\text{ nickels} +1 \\text{ dime} + 3 \\text{ quarters} = 10 \\text{ coins worth } \\$ 0.99$$</p><p>Note that $4$ pennies, $1$ nickel, $2$ dimes, and $3$ quarters also satisfies the requirements. For $10$ to be the smallest number of coins, one must prove that $9$ coins will not work. Freddie will still need at least $4$ pennies and $1$ nickel to make any amount up to $9$. Freddie will still need at least $1$ more nickel and $1$ dime to make any amount up to $24$. If Freddie chose only $2$ quarters, then he would need at least $9$ other coins ($4$ dimes, $1$ nickel, and $4$ pennies) to reach $99$ cents. He would need at least $11$ coins. Thus $10$ is the smallest number of coins as shown above.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$6$",
+    "$10$",
+    "$15$",
+    "$25$",
+    "$99$"
+  ],
+  "correct_answer": "B"
+}

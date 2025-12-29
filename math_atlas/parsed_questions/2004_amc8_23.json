@@ -1,0 +1,52 @@
+{
+  "id": "2004_amc8_23",
+  "metadata": {
+    "year": 2004,
+    "number": 23,
+    "url": "https://wiki.randommath.com/amc8/2004/problem-23"
+  },
+  "question_html": "<p><strong>Problem:</strong><br/>Tess runs counterclockwise around rectangular block $JKLM$. She lives at corner $J$. Which graph could represent her straight-line distance from home?</p><div><img src=\"/images/2004_23_0.jpg\"/></div>",
+  "solutions": [
+    "<p>The distance increases as Tess moves from $J$ to $K$, and continues at perhaps a different rate as she moves from $K$ to $L$. The greatest distance from home will occur at $L$. The distance decreases as she runs from $L$ to $M$ and continues at perhaps a different rate as she moves from $M$ to $J$. Graph $D$ shows these changes.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-142(2).jpg",
+      "local": "/images/2004_23_0.jpg",
+      "filename": "2004_23_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-142(4).jpg",
+      "local": "/images/2004_23_1.jpg",
+      "filename": "2004_23_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-142(3).jpg",
+      "local": "/images/2004_23_2.jpg",
+      "filename": "2004_23_2.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-142.jpg",
+      "local": "/images/2004_23_3.jpg",
+      "filename": "2004_23_3.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-142(1).jpg",
+      "local": "/images/2004_23_4.jpg",
+      "filename": "2004_23_4.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-142(5).jpg",
+      "local": "/images/2004_23_5.jpg",
+      "filename": "2004_23_5.jpg"
+    }
+  ],
+  "options": [
+    "<div><img src=\"/images/2004_23_1.jpg\"/></div>",
+    "<div><img src=\"/images/2004_23_2.jpg\"/></div>",
+    "<div><img src=\"/images/2004_23_3.jpg\"/></div>",
+    "<div><img src=\"/images/2004_23_4.jpg\"/></div>",
+    "<div><img src=\"/images/2004_23_5.jpg\"/></div>"
+  ],
+  "correct_answer": "D"
+}

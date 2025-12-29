@@ -1,0 +1,48 @@
+{
+  "id": "1989_amc8_01",
+  "metadata": {
+    "year": 1989,
+    "number": 1,
+    "url": "https://wiki.randommath.com/amc8/1989/problem-1"
+  },
+  "content": {
+    "question_html": "<p>$(1+11+21+31+41)+(9+19+29+39+49)=$</p>",
+    "solutions": [
+      "<p>The sum is $5(50)=250$ as can be seen by grouping the sum as shown.</p><div><img src=\"/images/1989_01_0.jpg\"/></div>",
+      "<p>The sum is $10+30+50+70+90=250$ as can be seen by grouping the sum as shown.</p><div><img src=\"/images/1989_01_1.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-026(1).jpg",
+        "local": "/images/1989_01_0.jpg",
+        "filename": "1989_01_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-026.jpg",
+        "local": "/images/1989_01_1.jpg",
+        "filename": "1989_01_1.jpg"
+      }
+    ],
+    "options": [
+      "$150$",
+      "$199$",
+      "$200$",
+      "$249$",
+      "$250$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    }
+  ]
+}

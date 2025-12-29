@@ -1,0 +1,48 @@
+{
+  "id": "2023_amc8_07",
+  "metadata": {
+    "year": 2023,
+    "number": 7,
+    "url": "https://wiki.randommath.com/amc8/2023/problem-7"
+  },
+  "content": {
+    "question_html": "<p>A rectangle, with sides parallel to the $x$-axis and $y$-axis, has opposite vertices located at $(15, 3)$ and $(16, 5)$. A line is drawn through points $A(0, 0)$ and $B(3, 1)$. Another line is drawn through points $C(0, 10)$ and $D(2, 9)$. How many points on the rectangle lie on at least one of the two lines?</p><div><img src=\"/images/2023_07_0.jpg\"/></div>",
+    "solutions": [
+      "<p>Line $AB$ has a slope of $\\frac{1}{3}$, moving up $1$ unit for every $3$ units to the right. It intersects the upper-left corner of the rectangle at $(15, 5)$. Line $CD$ has a slope of $-\\frac{1}{2}$, moving down $1$ unit for every $2$ units to the right. It passes through the points $(15, 2.5)$ and $(16, 2)$, below the rectangle. Therefore $(15, 5)$ is the only point on the rectangle that lies on the lines.</p><div><img src=\"/images/2023_07_1.jpg\"/></div>",
+      "<p>Line $AB$ has the equation $y = \\frac{x}{3}$. It intersects the upper-left corner of the rectangle at $(15, 5)$. Line $CD$ has the equation $y = -\\frac{x}{2} + 10$, which passes through the point $(15, 2.5)$, below the rectangle. Therefore $(15, 5)$ is the only point on the rectangle that lies on the lines.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2023_que_7.jpg",
+        "local": "/images/2023_07_0.jpg",
+        "filename": "2023_07_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2023_sol_7.jpg",
+        "local": "/images/2023_07_1.jpg",
+        "filename": "2023_07_1.jpg"
+      }
+    ],
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "coordinate_geometry",
+      "tag_name": "Coordinate Geometry"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

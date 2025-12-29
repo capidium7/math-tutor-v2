@@ -1,0 +1,41 @@
+{
+  "id": "2000_amc8_02",
+  "metadata": {
+    "year": 2000,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/2000/problem-2"
+  },
+  "content": {
+    "question_html": "<p>Which of these numbers is less than its reciprocal?</p>",
+    "solutions": [
+      "<p>The number $0$ has no reciprocal, and $1$ and $-1$ are their own reciprocals. This leaves only $2$ and $-2$ . The reciprocal of $2$ is $\\frac{1}{2}$, but $2$ is not less than $\\frac{1}{2}$. The reciprocal of $-2$ is $-\\frac{1}{2}$, and $-2$ is less than $-\\frac{1}{2}$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$-2$",
+      "$-1$",
+      "$0$",
+      "$1$",
+      "$2$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

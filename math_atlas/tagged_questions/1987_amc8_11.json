@@ -1,0 +1,36 @@
+{
+  "id": "1987_amc8_11",
+  "metadata": {
+    "year": 1987,
+    "number": 11,
+    "url": "https://wiki.randommath.com/amc8/1987/problem-11"
+  },
+  "content": {
+    "question_html": "<p>The sum $2 \\frac{1}{7}+3 \\frac{1}{2}+5 \\frac{1}{19}$ is between</p>",
+    "solutions": [
+      "<p>The desired sum can be rewritten as $2+3+5+\\frac{1}{7}+\\frac{1}{2}+\\frac{1}{19}$ which equals $10+\\frac{1}{2}+($ a number less than $\\frac{1}{2})$ so $B$ is correct.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$10$ and $10 \\frac{1}{2}$",
+      "$10 \\frac{1}{2}$ and $11$",
+      "$11$ and $11 \\frac{1}{2}$",
+      "$11 \\frac{1}{2}$ and $12$",
+      "$12$ and $12 \\frac{1}{2}$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

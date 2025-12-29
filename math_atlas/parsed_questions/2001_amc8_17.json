@@ -1,0 +1,28 @@
+{
+  "id": "2001_amc8_17",
+  "metadata": {
+    "year": 2001,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/2001/problem-17"
+  },
+  "question_html": "<p>For the game show <em>Who Wants To Be A Millionaire?</em>, the dollar values of each question are shown in the following table (where $K=1000$).</p>\n<style>\n.amc-table { width: 100%; border-collapse: collapse; text-align: center; }\n.amc-table td, .amc-table th { border: 1px solid #ddd; padding: 4px; }\n.amc-table th { background-color: #f2f2f2; }\n</style>\n<table class=\"amc-table\">\n<tr>\n<th>Question</th>\n<td>1</td>\n<td>2</td>\n<td>3</td>\n<td>4</td>\n<td>5</td>\n<td>6</td>\n<td>7</td>\n<td>8</td>\n<td>9</td>\n<td>10</td>\n<td>11</td>\n<td>12</td>\n<td>13</td>\n<td>14</td>\n<td>15</td>\n</tr>\n<tr>\n<th>Value</th>\n<td>100</td>\n<td>200</td>\n<td>300</td>\n<td>500</td>\n<td>1K</td>\n<td>2K</td>\n<td>4K</td>\n<td>8K</td>\n<td>16K</td>\n<td>32K</td>\n<td>64K</td>\n<td>125K</td>\n<td>250K</td>\n<td>500K</td>\n<td>1000K</td>\n</tr>\n</table>\n<p>Between which two questions is the percent increase of the value the smallest?</p>",
+  "solutions": [
+    "<p>The percent increase from $a$ to $b$ is given by</p>\n<p>$$\\frac{b-a}{a}(100\\%)$$</p><p>For example, the percent increase for the first two questions is</p>\n<p>$$\\frac{200-100}{100}(100\\%) = 100\\%$$</p><p>Each time the amount doubles there is a $100\\%$ increase. The only exceptions in this game are from question $2$ to $3$ $(50\\%)$, from $3$ to $4$ $(66\\frac{2}{3}\\%)$ and from $11$ to $12$ (about $95\\%$). The answer is $(B)$.</p>",
+    "<div><img src=\"/images/2001_17_0.jpg\"/></div>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-114(1).jpg",
+      "local": "/images/2001_17_0.jpg",
+      "filename": "2001_17_0.jpg"
+    }
+  ],
+  "options": [
+    "From $1$ to $2$",
+    "From $2$ to $3$",
+    "From $3$ to $4$",
+    "From $11$ to $12$",
+    "From $14$ to $15$"
+  ],
+  "correct_answer": "B"
+}

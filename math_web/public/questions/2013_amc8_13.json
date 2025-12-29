@@ -1,0 +1,36 @@
+{
+  "id": "2013_amc8_13",
+  "metadata": {
+    "year": 2013,
+    "number": 13,
+    "url": "https://wiki.randommath.com/amc8/2013/problem-13"
+  },
+  "content": {
+    "question_html": "<p>When Clara totaled her scores, she inadvertently reversed the units digit and the tens digit of one score. By which of the following might her incorrect sum have differed from the correct one?</p>",
+    "solutions": [
+      "<p>Switching a digit from the units column to the tens column increases the sum by $9$ times the value of that digit. For example, switching a $7$ from the units column to the tens column increases the sum by $70-7=63=9 \\cdot 7$. Similarly, switching a digit from the tens column to the units column decreases the sum by $9$ times the value of that digit. Therefore reversing two digits changes the sum by an amount that must be a multiple of $9$. Among the given choices, only $45$ is a possible difference.</p><p>(Note: Other multiples of $9$ are also possible.)</p>"
+    ],
+    "images": [],
+    "options": [
+      "$45$",
+      "$46$",
+      "$47$",
+      "$48$",
+      "$49$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "digits_place_value",
+      "tag_name": "Digits & Place Value"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "divisibility_remainders",
+      "tag_name": "Divisibility & Remainders"
+    }
+  ]
+}

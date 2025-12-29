@@ -1,0 +1,58 @@
+{
+  "id": "2001_amc8_07",
+  "metadata": {
+    "year": 2001,
+    "number": 7,
+    "url": "https://wiki.randommath.com/amc8/2001/problem-7"
+  },
+  "content": {
+    "question_html": "<p>To promote her school's annual Kite Olympics, Genevieve makes a small kite and a large kite for a bulletin board display. The kites look like the one in the diagram. For her small kite Genevieve draws the kite on a one-inch grid. For the large kite she triples both the height and width of the entire grid.</p> <div><img src=\"/images/2001_07_0.jpg\"/></div> <p>What is the number of square inches in the area of the small kite?</p>",
+    "solutions": [
+      "<p>The area is made up of two pairs of congruent triangles. The top two triangles can be arranged to form a $2 \\times 3$ rectangle. The bottom two triangles can be arranged to form a $5 \\times 3$ rectangle. The kite's area is $6+15=21$ square</p> <div><img src=\"/images/2001_07_1.jpg\"/></div>",
+      "<p>The kite can be divided into two triangles, each with base $7$ and altitude $3$. Each area is $(\\frac{1}{2})(7)(3)=10.5$, so the total area is $2(10.5)=21$ square inches.</p> <div><img src=\"/images/2001_07_2.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-114.jpg",
+        "local": "/images/2001_07_0.jpg",
+        "filename": "2001_07_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-112(1).jpg",
+        "local": "/images/2001_07_1.jpg",
+        "filename": "2001_07_1.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-112.jpg",
+        "local": "/images/2001_07_2.jpg",
+        "filename": "2001_07_2.jpg"
+      }
+    ],
+    "options": [
+      "$21$",
+      "$22$",
+      "$23$",
+      "$24$",
+      "$25$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "coordinate_geometry",
+      "tag_name": "Coordinate Geometry"
+    }
+  ]
+}

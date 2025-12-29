@@ -1,0 +1,27 @@
+{
+  "id": "2009_amc8_20",
+  "metadata": {
+    "year": 2009,
+    "number": 20,
+    "url": "https://wiki.randommath.com/amc8/2009/problem-20"
+  },
+  "question_html": "<p>How many non-congruent triangles have vertices at three of the eight points in the array shown below?</p>\n<div><img src=\"/images/2009_20_0.jpg\"/></div>",
+  "solutions": [
+    "<p>With the points labeled as shown, one set of non-congruent triangles is $AXY, AXZ, AXW, AYZ, AYW, AZW, BXZ$ and $BXW$.</p>\n<p>Every other possible triangle is congruent to one of the $8$ listed triangles.</p>\n<p>$\\text{CHALLENGE}$: Find the $48$ distinct triangles possible and group them into sets of congruent triangles.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-179.jpg",
+      "local": "/images/2009_20_0.jpg",
+      "filename": "2009_20_0.jpg"
+    }
+  ],
+  "options": [
+    "$5$",
+    "$6$",
+    "$7$",
+    "$8$",
+    "$9$"
+  ],
+  "correct_answer": "D"
+}

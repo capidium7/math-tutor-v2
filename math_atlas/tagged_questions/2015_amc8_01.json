@@ -1,0 +1,37 @@
+{
+  "id": "2015_amc8_01",
+  "metadata": {
+    "year": 2015,
+    "number": 1,
+    "url": "https://wiki.randommath.com/amc8/2015/problem-1"
+  },
+  "content": {
+    "question_html": "<p>How many square yards of carpet are required to cover a rectangular floor that is $12$ feet long and $9$ feet wide? (There are $3$ feet in a yard.)</p>",
+    "solutions": [
+      "<p>The floor is $\\frac{12}{3}=4$ yards long and $\\frac{9}{3}=3$ yards wide, so it will take $4 \\times 3=12$ square yards of carpet to cover it.</p>",
+      "<p>The area of the floor is $12 \\times 9$ square feet. There are $3^{2}=9$ square feet in a square yard, so the number of square yards required is $\\frac{12 \\times 9}{9}=12$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$12$",
+      "$36$",
+      "$108$",
+      "$324$",
+      "$972$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

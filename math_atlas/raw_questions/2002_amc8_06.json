@@ -1,0 +1,19 @@
+{
+  "id": "2002_amc8_06",
+  "year": 2002,
+  "number": 6,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2002 AMC8 Problem 6</h1>\n<p><strong>Problem:</strong><br/>\nA birdbath is designed to overflow so that it will be self-cleaning. Water flows in at the rate of <span><span><math><mrow><mn>20</mn></mrow>20</math></span></span> milliliters per minute and drains at the rate of <span><span><math><mrow><mn>18</mn></mrow>18</math></span></span> milliliters per minute. One of these graphs shows the volume of water in the birdbath during the filling time and continuing into the overflow time. Which one is it?</p>\n<div><img src=\"/images/2002_06_0.jpg\"/></div>\n<div><img src=\"/images/2002_06_1.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mi>A</mi></mrow>A</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mi>B</mi></mrow>B</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mi>C</mi></mrow>C</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mi>D</mi></mrow>D</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mi>E</mi></mrow>E</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Initially, volume increases with time as shown by graphs <span><span><math><mrow><mi>A</mi><mo>,</mo><mi>C</mi></mrow>A, C</math></span></span>, and <span><span><math><mrow><mi>E</mi></mrow>E</math></span></span>. But once the birdbath is full, the volume remains constant as the birdbath overflows. Only graph <span><span><math><mrow><mi>A</mi></mrow>A</math></span></span> shows both features.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>A</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{A}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2002/problem-6",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-121.jpg",
+      "local": "/images/2002_06_0.jpg",
+      "filename": "2002_06_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-121(1).jpg",
+      "local": "/images/2002_06_1.jpg",
+      "filename": "2002_06_1.jpg"
+    }
+  ]
+}

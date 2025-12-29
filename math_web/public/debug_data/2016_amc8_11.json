@@ -1,0 +1,21 @@
+{
+  "id": "2016_amc8_11",
+  "metadata": {
+    "year": 2016,
+    "number": 11,
+    "url": "https://wiki.randommath.com/amc8/2016/problem-11"
+  },
+  "question_html": "<p>Determine how many two-digit numbers satisfy the following property: When the number is added to the number obtained by reversing its digits, the sum is $132$.</p>",
+  "solutions": [
+    "<p>Let $\\underline{a} \\ \\underline{b}$ be the two digit number. Then $132=(10 a+b)+(10 b+a)=11(a+b)$.</p><p>Thus $a+b=12$. The possible numbers are: $39, 93, 48, 84, 57, 75$, and $66$. There are seven two-digit numbers that meet this criterion.</p>"
+  ],
+  "images": [],
+  "options": [
+    "5",
+    "7",
+    "9",
+    "11",
+    "12"
+  ],
+  "correct_answer": "B"
+}

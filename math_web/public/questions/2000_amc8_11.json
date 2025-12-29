@@ -1,0 +1,41 @@
+{
+  "id": "2000_amc8_11",
+  "metadata": {
+    "year": 2000,
+    "number": 11,
+    "url": "https://wiki.randommath.com/amc8/2000/problem-11"
+  },
+  "content": {
+    "question_html": "<p>The number $64$ has the property that it is divisible by its units digit. How many whole numbers between $10$ and $50$ have this property?</p>",
+    "solutions": [
+      "<p>Twelve numbers ending with $1, 2$, or $5$ have this property. They are $11, 12, 15, 21, 22, 25, 31, 32, 35, 41, 42$, and $35$. In addition, we have $33, 24, 44, 36$, and $48$, for a total of $17$. (Note that $20, 30$, and $40$ are not divisible by $0$, since division by $0$ is not defined.)</p>"
+    ],
+    "images": [],
+    "options": [
+      "$15$",
+      "$16$",
+      "$17$",
+      "$18$",
+      "$20$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "number_theory",
+      "tag_id": "divisibility_remainders",
+      "tag_name": "Divisibility & Remainders"
+    },
+    {
+      "category_id": "number_theory",
+      "tag_id": "digits_place_value",
+      "tag_name": "Digits & Place Value"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "1998_amc8_08",
+  "metadata": {
+    "year": 1998,
+    "number": 8,
+    "url": "https://wiki.randommath.com/amc8/1998/problem-8"
+  },
+  "question_html": "<p>A child's wading pool contains $200$ gallons of water. If water evaporates at the rate of $0.5$ gallons per day and no other water is added or removed, how many gallons of water will be in the pool after $30$ days?</p>",
+  "solutions": [
+    "<p>The total amount of water that evaporates over $30$ days is $0.5 \\text{ gallons/day} \\times 30 \\text{ days} = 15 \\text{ gallons}$.</p><p>The amount of water remaining in the pool is the initial amount minus the evaporated amount: $200 \\text{ gallons} - 15 \\text{ gallons} = 185 \\text{ gallons}$.</p><p>$$200 - (0.5 \\times 30) = 200 - 15 = 185$$</p>"
+  ],
+  "images": [],
+  "options": [
+    "$140$",
+    "$170$",
+    "$185$",
+    "$198.5$",
+    "$199.85$"
+  ],
+  "correct_answer": "C"
+}

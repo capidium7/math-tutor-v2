@@ -1,0 +1,21 @@
+{
+  "id": "1989_amc8_18",
+  "metadata": {
+    "year": 1989,
+    "number": 18,
+    "url": "https://wiki.randommath.com/amc8/1989/problem-18"
+  },
+  "question_html": "<p>Many calculators have a reciprocal key $\\frac{1}{x}$ that replaces the current number displayed with its reciprocal. For example, if the display is $4$ and the $\\frac{1}{x}$ key is depressed, then the display becomes $0.25$. If $32$ is currently displayed, what is the fewest number of times you must depress the $\\left[\\frac{1}{x}\\right]$ key so the display again reads $32$?</p>",
+  "solutions": [
+    "<p>Depressing the key one time yields the reciprocal of $32$ or $\\frac{1}{32}$. Thus depressing the key a second time yields the reciprocal of $\\frac{1}{32}$ or $\\frac{1}{\\frac{1}{32}}=32$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$4$",
+    "$5$"
+  ],
+  "correct_answer": "B"
+}

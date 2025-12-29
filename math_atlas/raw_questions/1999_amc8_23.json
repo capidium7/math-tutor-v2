@@ -1,0 +1,19 @@
+{
+  "id": "1999_amc8_23",
+  "year": 1999,
+  "number": 23,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1999 AMC8 Problem 23</h1>\n<p><strong>Problem:</strong><br/>\nSquare <span><span><math><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow>A B C D</math></span></span> has sides of length <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span>. Segments <span><span><math><mrow><mi>C</mi><mi>M</mi></mrow>C M</math></span></span> and <span><span><math><mrow><mi>C</mi><mi>N</mi></mrow>C N</math></span></span> divide the square's area into three equal part. How long is segment <span><span><math><mrow><mi>C</mi><mi>M</mi><mo>?</mo></mrow>C M?</math></span></span></p>\n<div><img src=\"/images/1999_23_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><msqrt><mn>10</mn></msqrt></mrow>\\sqrt{10}</math></span></span> <br/><br/>\nB. <span><span><math><mrow><msqrt><mn>12</mn></msqrt></mrow>\\sqrt{12}</math></span></span> <br/><br/>\nC. <span><span><math><mrow><msqrt><mn>13</mn></msqrt></mrow>\\sqrt{13}</math></span></span> <br/><br/>\nD. <span><span><math><mrow><msqrt><mn>14</mn></msqrt></mrow>\\sqrt{14}</math></span></span> <br/><br/>\nE. <span><span><math><mrow><msqrt><mn>15</mn></msqrt></mrow>\\sqrt{15}</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>One-third of the square's area is <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span>, so triangle <span><span><math><mrow><mi>M</mi><mi>B</mi><mi>C</mi></mrow>M B C</math></span></span> has area <span><span><math><mrow><mn>3</mn><mo>=</mo><mstyle><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mo>(</mo><mi>M</mi><mi>B</mi><mo>)</mo><mo>(</mo><mi>B</mi><mi>C</mi><mo>)</mo></mrow>3=\\dfrac{1}{2}(M B)(B C)</math></span></span>. Since side <span><span><math><mrow><mi>B</mi><mi>C</mi></mrow>B C</math></span></span> is <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span>, side <span><span><math><mrow><mi>M</mi><mi>B</mi></mrow>M B</math></span></span> must be <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span>. The hypotenuse <span><span><math><mrow><mi>C</mi><mi>M</mi></mrow>C M</math></span></span> of this right triangle is <span><span><math><mrow><msqrt><mrow><msup><mn>2</mn><mn>2</mn></msup><mo>+</mo><msup><mn>3</mn><mn>2</mn></msup></mrow></msqrt><mo>=</mo><msqrt><mn>13</mn></msqrt></mrow>\\sqrt{2^{2}+3^{2}}=\\sqrt{13}</math></span></span>.</p>\n<div><img src=\"/images/1999_23_1.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>C</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{C}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1999/problem-23",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-101(1).jpg",
+      "local": "/images/1999_23_0.jpg",
+      "filename": "1999_23_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-102.jpg",
+      "local": "/images/1999_23_1.jpg",
+      "filename": "1999_23_1.jpg"
+    }
+  ]
+}

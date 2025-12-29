@@ -1,0 +1,33 @@
+{
+  "id": "2002_amc8_15",
+  "metadata": {
+    "year": 2002,
+    "number": 15,
+    "url": "https://wiki.randommath.com/amc8/2002/problem-15"
+  },
+  "question_html": "<p><strong>Problem:</strong><br/>Which of the following polygons has the largest area?</p><div><img src=\"/images/2002_15_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Areas may be found by dividing each polygon into triangles and squares as shown.</p><div><img src=\"/images/2002_15_1.jpg\"/></div>",
+    "<p><strong>Note:</strong> Pick's Theorem may be used to find areas of geoboard polygons. If $I$ is the number of dots inside the figure, $B$ is the number of dots on the boundary and $A$ is the area, then $A = I + \\frac{B}{2} - 1$. Geoboard figures in this problem have no interior points, so the formula simplifies to $A = \\frac{B}{2} - 1$. For example, in polygon $D$ the number of boundary points is $11$ and $\\frac{11}{2} - 1 = 4\\frac{1}{2}$.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2002_amc8_15.jpg",
+      "local": "/images/2002_15_0.jpg",
+      "filename": "2002_15_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-120(1).jpg",
+      "local": "/images/2002_15_1.jpg",
+      "filename": "2002_15_1.jpg"
+    }
+  ],
+  "options": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "correct_answer": "E"
+}

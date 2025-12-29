@@ -1,0 +1,44 @@
+{
+  "id": "2003_amc8_23",
+  "year": 2003,
+  "number": 23,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2003 AMC8 Problem 23</h1>\n<p><strong>Problem:</strong><br/>\nIn the pattern below, the cat moves clockwise through the four squares and the mouse moves counterclockwise through the eight exterior segments of the four squares.</p>\n<div><img src=\"/images/2003_23_0.jpg\"/></div>\n<p>If the pattern is continued, where would the cat and mouse be after the <span><span><math><mrow><mn>247</mn></mrow>247</math></span></span>th move?</p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. </p><div><img src=\"/images/2003_23_1.jpg\"/></div><br/><div>\nB. </div><div><img src=\"/images/2003_23_2.jpg\"/></div><br/><div>\nC. </div><div><img src=\"/images/2003_23_3.jpg\"/></div><br/><div>\nD. </div><div><img src=\"/images/2003_23_4.jpg\"/></div><br/><div>\nE. </div><div><img src=\"/images/2003_23_5.jpg\"/></div><p></p>\n<p><strong>Solution:</strong></p>\n<p>There are four different positions for the cat in the <span><span><math><mrow><mn>2</mn><mo>\u00d7</mo><mn>2</mn></mrow>2 \\times 2</math></span></span> array, so after every fourth move, the cat will be in the same location. Because <span><span><math><mrow><mn>247</mn><mo>=</mo><mn>4</mn><mo>\u00d7</mo></mrow>247=4 \\times</math></span></span> <span><span><math><mrow><mn>61</mn><mo>+</mo><mn>3</mn></mrow>61+3</math></span></span>, the cat will be in the <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span>rd position clockwise from the first, or the lower right quadrant. There are eight possible positions for the mouse. Because <span><span><math><mrow><mn>247</mn><mo>=</mo><mn>8</mn><mo>\u00d7</mo><mn>30</mn><mo>+</mo><mn>7</mn></mrow>247=8 \\times 30+7</math></span></span>, the mouse will be in the <span><span><math><mrow><mn>7</mn></mrow>7</math></span></span>th position counterclockwise from the first, or the left-hand side of the lower left quadrant.</p>\n<div><img src=\"/images/2003_23_6.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>A</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{A}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2003/problem-23",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-134(3).jpg",
+      "local": "/images/2003_23_0.jpg",
+      "filename": "2003_23_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-134.jpg",
+      "local": "/images/2003_23_1.jpg",
+      "filename": "2003_23_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-134(6).jpg",
+      "local": "/images/2003_23_2.jpg",
+      "filename": "2003_23_2.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-134(1).jpg",
+      "local": "/images/2003_23_3.jpg",
+      "filename": "2003_23_3.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-134(2).jpg",
+      "local": "/images/2003_23_4.jpg",
+      "filename": "2003_23_4.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-134(5).jpg",
+      "local": "/images/2003_23_5.jpg",
+      "filename": "2003_23_5.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-132.jpg",
+      "local": "/images/2003_23_6.jpg",
+      "filename": "2003_23_6.jpg"
+    }
+  ]
+}

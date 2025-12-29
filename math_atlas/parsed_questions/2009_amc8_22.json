@@ -1,0 +1,22 @@
+{
+  "id": "2009_amc8_22",
+  "metadata": {
+    "year": 2009,
+    "number": 22,
+    "url": "https://wiki.randommath.com/amc8/2009/problem-22"
+  },
+  "question_html": "<p>How many whole numbers between $1$ and $1000$ do not contain the digit $1$?</p>",
+  "solutions": [
+    "<p>There are $8$ one-digit positive integers, excluding $1$. There are $8 \\cdot 9=72$ two-digit integers that do not contain the digit $1$. There are $8 \\cdot 9 \\cdot 9=648$ three-digit integers that do not contain the digit $1$. There are $8+72+648=728$ integers between $1$ and $1000$ that do not contain the digit $1$.</p>",
+    "<p>Think of each number between $1$ and $1000$ as a three-digit number. For example, think of $2$ as $002$ and $27$ as $027$. There are $9^{3}=729$ three-digit numbers that do not use the digit $1$. Because $000$ does not represent a whole number between $1$ and $1000$, the total is $728$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$512$",
+    "$648$",
+    "$720$",
+    "$728$",
+    "$800$"
+  ],
+  "correct_answer": "D"
+}

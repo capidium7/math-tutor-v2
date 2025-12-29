@@ -1,0 +1,22 @@
+{
+  "id": "2015_amc8_18",
+  "metadata": {
+    "year": 2015,
+    "number": 18,
+    "url": "https://wiki.randommath.com/amc8/2015/problem-18"
+  },
+  "question_html": "<p>An arithmetic sequence is a sequence in which each term after the first is obtained by adding a constant to the previous term. For example, $2, 5, 8, 11, 14$ is an arithmetic sequence with five terms, in which the first term is $2$ and the constant added is $3$. Each row and each column in this $5 \\times 5$ array is an arithmetic sequence with five terms. What is the value of $X$?</p><p>$$ \\begin{array}{|c|c|c|c|c|} \\hline 1 &amp; &amp; &amp; &amp; 25 \\\\ \\hline &amp; &amp; &amp; &amp; \\\\ \\hline &amp; &amp; X &amp; &amp; \\\\ \\hline &amp; &amp; &amp; &amp; \\\\ \\hline 17 &amp; &amp; &amp; &amp; 81 \\\\ \\hline \\end{array} $$</p>",
+  "solutions": [
+    "<p>The middle number in an arithmetic sequence with $5$ terms is the average of the first and last numbers. The average of $1$ and $25$ is $13$. The average of $17$ and $81$ is $49$. Thus, $X$ is the average of $13$ and $49$, or $31$.</p>",
+    "<p>Alternatively, $X=\\frac{9+53}{2}=31$. In fact, $X$ is the average of the four corner entries.</p><p>$$ \\begin{array}{|c|c|c|c|c|} \\hline 1 &amp; &amp; 13 &amp; &amp; 25 \\\\ \\hline &amp; &amp; &amp; &amp; \\\\ \\hline 9 &amp; &amp; 31 &amp; &amp; 53 \\\\ \\hline &amp; &amp; &amp; &amp; \\\\ \\hline 17 &amp; &amp; 49 &amp; &amp; 81 \\\\ \\hline \\end{array} $$</p>"
+  ],
+  "images": [],
+  "options": [
+    "$21$",
+    "$31$",
+    "$36$",
+    "$40$",
+    "$42$"
+  ],
+  "correct_answer": "B"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2011_amc8_15",
+  "metadata": {
+    "year": 2011,
+    "number": 15,
+    "url": "https://wiki.randommath.com/amc8/2011/problem-15"
+  },
+  "question_html": "<p>How many digits are in the product $4^5 \\cdot 5^{10}$?</p>",
+  "solutions": [
+    "<p>The product $4^5 \\cdot 5^{10} = 2^{10} \\cdot 5^{10} = 10^{10}$ is a number with a $1$ followed by $10$ zeros for a total of $11$ digits.</p>"
+  ],
+  "images": [],
+  "options": [
+    "8",
+    "9",
+    "10",
+    "11",
+    "15"
+  ],
+  "correct_answer": "D"
+}

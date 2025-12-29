@@ -1,0 +1,24 @@
+{
+  "id": "1994_amc8_19",
+  "year": 1994,
+  "number": 19,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1994 AMC8 Problem 19</h1>\n<p><strong>Problem:</strong><br/>\nAround the outside of a <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> by <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> square, construct four semicircles (as shown in the figure) with the four sides of the square as their diameters. Another square, <span><span><math><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow>A B C D</math></span></span>, has its sides parallel to the corresponding sides of the original square, and each side of <span><span><math><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow>A B C D</math></span></span> is tangent to one of the semicircles. The area of the square <span><span><math><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow>A B C D</math></span></span> is</p>\n<div><img src=\"/images/1994_19_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>16</mn></mrow>16</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>32</mn></mrow>32</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>36</mn></mrow>36</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>48</mn></mrow>48</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>64</mn></mrow>64</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The radius of each semicircle is <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> , since it is <span><span><math><mrow><mn>1</mn><mi>/</mi><mn>2</mn></mrow>1 / 2</math></span></span> the length of a side of the <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> by <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> square. Since the length of a side of <span><span><math><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow>A B C D</math></span></span> is the length of a side of the <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> by <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> square plus two radii of semicircles [see figure], each side of <span><span><math><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow>A B C D</math></span></span> measures <span><span><math><mrow><mn>4</mn><mo>+</mo><mn>2</mn><mo>(</mo><mn>2</mn><mo>)</mo><mo>=</mo><mn>8</mn></mrow>4+2(2)=8</math></span></span>, so the area of <span><span><math><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow>A B C D</math></span></span> is <span><span><math><mrow><msup><mn>8</mn><mn>2</mn></msup><mo>=</mo><mn>64</mn></mrow>8^{2}=64</math></span></span>.</p>\n<div><img src=\"/images/1994_19_1.jpg\"/></div>\n<p><span><span><span><math><mrow><mtext>OR</mtext></mrow>\\textbf{OR}\n</math></span></span></span></p><p>Complete each semicircle to a circle, and note that since the radius of each circle is half the side-length of the smaller square, the four circles must intersect at the center of both squares. Thus, <span><span><math><mrow><mi>A</mi><mi>B</mi><mo>=</mo><mi>E</mi><mi>F</mi><mo>=</mo><mn>8</mn></mrow>A B=E F=8</math></span></span> since the length of <span><span><math><mrow><mover><mrow><mi>E</mi><mi>F</mi></mrow><mo>\u203e</mo></mover></mrow>\\overline{E F}</math></span></span> is the length of two diameters. Hence, the area of <span><span><math><mrow><mi>A</mi><mi>B</mi><mi>C</mi><mi>D</mi></mrow>A B C D</math></span></span> is <span><span><math><mrow><msup><mn>8</mn><mn>2</mn></msup><mo>=</mo><mn>64</mn></mrow>8^{2}=64</math></span></span>.</p>\n<div><img src=\"/images/1994_19_2.jpg\"/></div>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>E</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{E}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1994/problem-19",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-063(2).jpg",
+      "local": "/images/1994_19_0.jpg",
+      "filename": "1994_19_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-065(1).jpg",
+      "local": "/images/1994_19_1.jpg",
+      "filename": "1994_19_1.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-066.jpg",
+      "local": "/images/1994_19_2.jpg",
+      "filename": "1994_19_2.jpg"
+    }
+  ]
+}

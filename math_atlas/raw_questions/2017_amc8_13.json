@@ -1,0 +1,14 @@
+{
+  "id": "2017_amc8_13",
+  "year": 2017,
+  "number": 13,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2017 AMC8 Problem 13</h1>\n<p><strong>Problem:</strong><br/>\nPeter, Emma, and Kyler played chess with each other. Peter won <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> games and lost <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> games. Emma won <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> games and lost <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> games. If Kyler lost <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> games, how many games did he win?</p>\n<div><img src=\"/images/2017_13_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>0</mn></mrow>0</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Whenever a person wins a game, another person loses that game. So the total number of wins equals the total number of losses. Peter, Emma, and Kyler lost <span><span><math><mrow><mn>2</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>8</mn></mrow>2+3+3=8</math></span></span> games altogether, and Peter and Emma won <span><span><math><mrow><mn>4</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>7</mn></mrow>4+3=7</math></span></span> games in total. Therefore, Kyler won <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span> game.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>B</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{B}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2017/problem-13",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-256.jpg",
+      "local": "/images/2017_13_0.jpg",
+      "filename": "2017_13_0.jpg"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "2002_amc8_02",
+  "metadata": {
+    "year": 2002,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/2002/problem-2"
+  },
+  "question_html": "<p>How many different combinations of $5 bills and $2 bills can be used to make a total of $17? Order does not matter in this problem.</p>",
+  "solutions": [
+    "<p>Since the total $17 is odd, there must be an odd number of $5 bills. One $5 bill plus six $2 bills is a solution, as is three $5 bills plus one $2 bill. Five $5 bills exceeds $17, so these are the only two combinations that work.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$2$",
+    "$3$",
+    "$4$",
+    "$5$",
+    "$6$"
+  ],
+  "correct_answer": "A"
+}

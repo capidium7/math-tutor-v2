@@ -1,0 +1,21 @@
+{
+  "id": "1987_amc8_13",
+  "metadata": {
+    "year": 1987,
+    "number": 13,
+    "url": "https://wiki.randommath.com/amc8/1987/problem-13"
+  },
+  "question_html": "<p>Which of the following fractions has the largest value?</p>",
+  "solutions": [
+    "<p>If the numerator of a fraction is less than half its denominator, then the value of the fraction is less than $\\frac{1}{2}$. Consequently all the fractions other than $(E)$ are less than $\\frac{1}{2}$ while $\\frac{151}{301} &gt; \\frac{1}{2}$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$\\frac{3}{7}$",
+    "$\\frac{4}{9}$",
+    "$\\frac{17}{35}$",
+    "$\\frac{100}{201}$",
+    "$\\frac{151}{301}$"
+  ],
+  "correct_answer": "E"
+}

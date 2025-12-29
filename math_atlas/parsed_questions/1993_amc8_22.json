@@ -1,0 +1,21 @@
+{
+  "id": "1993_amc8_22",
+  "metadata": {
+    "year": 1993,
+    "number": 22,
+    "url": "https://wiki.randommath.com/amc8/1993/problem-22"
+  },
+  "question_html": "<p>Pat Peano has plenty of $0's, 1's, 3's, 4's, 5's, 6's, 7's, 8's$ and $9's$, but he has only twenty-two $2's$. How far can he number the pages of his scrapbook with these digits?</p>",
+  "solutions": [
+    "<p>Ten $2's$ are needed in the unit's place in counting to $100$ and ten more $2's$ are used in the ten's place. With the remaining two $2's$ he can number $102$ and $112$ and continue all the way to $119$ before needing another $2$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$22$",
+    "$99$",
+    "$112$",
+    "$119$",
+    "$199$"
+  ],
+  "correct_answer": "D"
+}

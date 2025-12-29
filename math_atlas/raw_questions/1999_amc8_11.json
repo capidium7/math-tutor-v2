@@ -1,0 +1,19 @@
+{
+  "id": "1999_amc8_11",
+  "year": 1999,
+  "number": 11,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1999 AMC8 Problem 11</h1>\n<p><strong>Problem:</strong><br/>\nEach of the five numbers <span><span><math><mrow><mn>1</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>7</mn><mo>,</mo><mn>10</mn></mrow>1,4,7,10</math></span></span>, and <span><span><math><mrow><mn>13</mn></mrow>13</math></span></span> is placed in one of the five squares so that the sum of the three numbers in the horizontal row equals the sum of the three numbers in the vertical column. The largest possible value for the horizontal or vertical sum is</p>\n<div><img src=\"/images/1999_11_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>20</mn></mrow>20</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>21</mn></mrow>21</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>22</mn></mrow>22</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>24</mn></mrow>24</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>30</mn></mrow>30</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The largest sum occurs when <span><span><math><mrow><mn>13</mn></mrow>13</math></span></span> is placed in the center. This sum is <span><span><math><mrow><mn>13</mn><mo>+</mo><mn>10</mn><mo>+</mo><mn>1</mn><mo>=</mo></mrow>13+10+1=</math></span></span> <span><span><math><mrow><mn>13</mn><mo>+</mo><mn>7</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>24</mn></mrow>13+7+4=24</math></span></span>. Note: Two other common sums, <span><span><math><mrow><mn>18</mn></mrow>18</math></span></span> and <span><span><math><mrow><mn>21</mn></mrow>21</math></span></span>, are possible.</p>\n<div><img src=\"/images/1999_11_1.jpg\"/></div>\n<p><span><span><span><math><mrow><mtext>OR</mtext></mrow>\\textbf{OR}\n</math></span></span></span></p><p>Since the horizontal sum equals the vertical sum, twice this sum will be the sum of the five numbers plus the number in the center. When the center number is <span><span><math><mrow><mn>13</mn></mrow>13</math></span></span> , the sum is the largest, <span><span><math><mrow><mo>[</mo><mn>10</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>7</mn><mo>+</mo><mn>2</mn><mo>(</mo><mn>13</mn><mo>)</mo><mo>]</mo><mi>/</mi><mn>2</mn><mo>=</mo><mn>48</mn><mi>/</mi><mn>2</mn><mo>=</mo><mn>24</mn></mrow>[10+4+1+7+2(13)] / 2=48 / 2=24</math></span></span>. The other four numbers are divided into two pairs with equal sums.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>D</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{D}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1999/problem-11",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-098(1).jpg",
+      "local": "/images/1999_11_0.jpg",
+      "filename": "1999_11_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-099(2).jpg",
+      "local": "/images/1999_11_1.jpg",
+      "filename": "1999_11_1.jpg"
+    }
+  ]
+}

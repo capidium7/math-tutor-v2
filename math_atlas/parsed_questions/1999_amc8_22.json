@@ -1,0 +1,22 @@
+{
+  "id": "1999_amc8_22",
+  "metadata": {
+    "year": 1999,
+    "number": 22,
+    "url": "https://wiki.randommath.com/amc8/1999/problem-22"
+  },
+  "question_html": "<p>In a far-off land three fish can be traded for two loaves of bread and a loaf of bread can be traded for four bags of rice. How many bags of rice is one fish worth?</p>",
+  "solutions": [
+    "<p>One fish is worth $\\frac{2}{3}$ of a loaf of bread and $\\frac{2}{3}$ of a loaf of bread is worth $\\frac{2}{3} \\cdot 4=\\frac{8}{3}=2 \\frac{2}{3}$ bags of rice.</p>",
+    "<p>$$\\begin{aligned}\n     3F &amp;= 2B \\\\\n     \\frac{3}{2}F &amp;= B = 4R \\\\\n     \\left(\\frac{2}{3}\\right)\\left(\\frac{3}{2}\\right) &amp;= \\frac{2}{3}(4R) \\\\\n     F &amp;= \\frac{8}{3}R = 2\\frac{2}{3}R.\n\\end{aligned}$$</p>"
+  ],
+  "images": [],
+  "options": [
+    "$\\frac{3}{8}$",
+    "$\\frac{1}{2}$",
+    "$\\frac{3}{4}$",
+    "$2 \\frac{2}{3}$",
+    "$3 \\frac{1}{3}$"
+  ],
+  "correct_answer": "D"
+}

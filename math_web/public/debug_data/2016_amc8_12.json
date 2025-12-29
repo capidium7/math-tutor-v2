@@ -1,0 +1,22 @@
+{
+  "id": "2016_amc8_12",
+  "metadata": {
+    "year": 2016,
+    "number": 12,
+    "url": "https://wiki.randommath.com/amc8/2016/problem-12"
+  },
+  "question_html": "<p>Jefferson Middle School has the same number of boys and girls. Three-fourths of the girls and two-thirds of the boys went on a field trip. What fraction of the students on the field trip were girls?</p>",
+  "solutions": [
+    "<p>Converting the given fractions to the same denominator, we see that $\\frac{9}{12}$ of the girls and $\\frac{8}{12}$ of the boys went on the trip. So the ratio of the number of girls to the number of boys was $9:8$, and it follows that $\\frac{9}{17}$ of the students on the trip were girls.</p>",
+    "<p>The number of boys and girls must be a common multiple of $4$ and $3$, the denominators of the fractions given in the problem. Suppose there are $12$ boys and $12$ girls in Jefferson Middle School. Then $9$ girls and $8$ boys went on the trip, for a total of $17$ students. The fraction of girls on the trip is $\\frac{9}{17}$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$\\frac{1}{2}$",
+    "$\\frac{9}{17}$",
+    "$\\frac{7}{13}$",
+    "$\\frac{2}{3}$",
+    "$\\frac{14}{15}$"
+  ],
+  "correct_answer": "B"
+}

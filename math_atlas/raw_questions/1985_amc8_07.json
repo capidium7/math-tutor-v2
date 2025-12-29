@@ -1,0 +1,14 @@
+{
+  "id": "1985_amc8_07",
+  "year": 1985,
+  "number": 7,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1985 AMC8 Problem 7</h1>\n<h1><a>\u00b6</a> nan</h1>\n<p><strong>Problem:</strong><br/>\nA \"stair-step\" figure <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span>s made up of alternating black and white squares in each row. Rows <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span> through <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> are shown. All rows begin and end with a white square. The number of black squares in the <span><span><math><mrow><mn>37</mn></mrow>37</math></span></span>th row is</p>\n<div><img src=\"/images/1985_07_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>34</mn></mrow>34</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>35</mn></mrow>35</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>36</mn></mrow>36</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>37</mn></mrow>37</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>38</mn></mrow>38</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>The number of black squares is one less than the number of the row, so the <span><span><math><mrow><mn>37</mn></mrow>37</math></span></span>th row contains <span><span><math><mrow><mn>36</mn></mrow>36</math></span></span> black squares.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mn>36</mn></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{36}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1985/problem-7",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-003(1).jpg",
+      "local": "/images/1985_07_0.jpg",
+      "filename": "1985_07_0.jpg"
+    }
+  ]
+}

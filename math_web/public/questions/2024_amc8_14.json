@@ -1,0 +1,47 @@
+{
+  "id": "2024_amc8_14",
+  "metadata": {
+    "year": 2024,
+    "number": 14,
+    "url": "https://wiki.randommath.com/amc8/2024/problem-14"
+  },
+  "content": {
+    "question_html": "<p>The one-way routes connecting towns $A, M, C, X, Y,$ and $Z$ are shown in the figure below (not drawn to scale). The distances in kilometers along each route are marked. Traveling along these routes, what is the shortest distance from $A$ to $Z$ in kilometers?</p><div><img src=\"/images/2024_14_0.jpg\"/></div>",
+    "solutions": [
+      "<p>A systematic way of tracking the shortest overall distance to $Z$ is to consider the shortest distance to get to each town from $A$. For instance, the shortest distance to get to town $X$ from $A$ is $5$ km, trivially. Then, for town $M$, going to town $X$ first will be shorter compared to going directly from $A$, so the shortest path to town $M$ has a length of $7$ km. For town $Y$, it will take us $15$ km if we come from town $X$ and only $13$ km coming from $M$, so $13$ km is the length of the shortest path to $Y$ from $A$. Doing the same for town $C$ will give us $18$ km as the shortest distance by coming from town $Y$. Finally, for town $Z$, we can either come from town $Y$, $C$, or $M$. The total distance if we come from each of these three towns respectively would be $30$, $28$, and $32$. Hence, $28$ km is the shortest distance from $A$ to $Z$. The diagram below summarizes our process. Here, the town name is replaced by the shortest distance to get to that town from town $A$.</p><div><img src=\"/images/2024_14_1.jpg\"/></div><p>Thus, $A$ is the correct answer.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_que_14.jpg",
+        "local": "/images/2024_14_0.jpg",
+        "filename": "2024_14_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_sol_14.jpg",
+        "local": "/images/2024_14_1.jpg",
+        "filename": "2024_14_1.jpg"
+      }
+    ],
+    "options": [
+      "$28$",
+      "$29$",
+      "$30$",
+      "$31$",
+      "$32$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "counting_probability",
+      "tag_id": "pathfinding",
+      "tag_name": "Pathfinding"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "systematic_counting",
+      "tag_name": "Systematic Counting"
+    }
+  ]
+}

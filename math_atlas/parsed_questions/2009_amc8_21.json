@@ -1,0 +1,21 @@
+{
+  "id": "2009_amc8_21",
+  "metadata": {
+    "year": 2009,
+    "number": 21,
+    "url": "https://wiki.randommath.com/amc8/2009/problem-21"
+  },
+  "question_html": "<p>Andy and Bethany have a rectangular array of numbers with $40$ rows and $75$ columns. Andy adds the numbers in each row. The average of his $40$ sums is $A$. Bethany adds the numbers in each column. The average of her $75$ sums is $B$. What is the value of $\\frac{A}{B}$?</p>",
+  "solutions": [
+    "<p>There are $40$ rows, so the sum of the $40$ row sums is $40A$. This number is also the sum of all of the numbers in the array because each number in the array is added to obtain one of the row sums. Similarly, there are $75$ columns, so the sum of the $75$ column sums is $75B$, and this, too, is the sum of all of the numbers in the array. So $40A = 75B$, and $\\frac{A}{B} = \\frac{75}{40} = \\frac{15}{8}$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$\\frac{64}{225}$",
+    "$\\frac{8}{15}$",
+    "$1$",
+    "$\\frac{15}{8}$",
+    "$\\frac{225}{64}$"
+  ],
+  "correct_answer": "D"
+}

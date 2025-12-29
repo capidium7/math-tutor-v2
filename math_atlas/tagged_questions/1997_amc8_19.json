@@ -1,0 +1,41 @@
+{
+  "id": "1997_amc8_19",
+  "metadata": {
+    "year": 1997,
+    "number": 19,
+    "url": "https://wiki.randommath.com/amc8/1997/problem-19"
+  },
+  "content": {
+    "question_html": "<p><strong>Problem:</strong><br/>If the product $\\frac{3}{2} \\cdot \\frac{4}{3} \\cdot \\frac{5}{4} \\cdot \\frac{6}{5} \\cdot \\ldots \\cdot \\frac{a}{b}=9$, what is the sum of $a$ and $b?$</p>",
+    "solutions": [
+      "<p>Since $\\frac{3}{2} \\cdot \\frac{4}{3} \\cdot \\frac{5}{4} \\cdot \\ldots \\cdot \\frac{a}{b}=9$, we see that the product is a telescoping series where intermediate terms cancel out, leaving $\\frac{a}{2}=9$. Thus, $a=18$. In this series, the denominator of each term is one less than the numerator, so for the last term $\\frac{a}{b}$, we have $b = a-1$. Therefore, $b=17$, and $a+b=18+17=35$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$11$",
+      "$13$",
+      "$17$",
+      "$35$",
+      "$37$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

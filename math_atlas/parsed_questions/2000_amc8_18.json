@@ -1,0 +1,32 @@
+{
+  "id": "2000_amc8_18",
+  "metadata": {
+    "year": 2000,
+    "number": 18,
+    "url": "https://wiki.randommath.com/amc8/2000/problem-18"
+  },
+  "question_html": "<p><strong>Problem:</strong><br/>Consider these two geoboard quadrilaterals. Which of the following statements is true?</p><div><img src=\"/images/2000_18_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Divide each quadrilateral as shown. The resulting triangles each have base $1$, altitude $1$, and area $\\frac{1}{2}$, so the quadrilaterals each have area $1$.</p><div><img src=\"/images/2000_18_1.jpg\"/></div><p>Three sides of quadrilateral $I$ match those of quadrilateral $II$ as indicated by matching marks. The fourth side of quadrilateral $I$ is less than the fourth side of quadrilateral $II$, hence its perimeter is less, and choice $(E)$ is correct.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2000_amc8_18.jpg",
+      "local": "/images/2000_18_0.jpg",
+      "filename": "2000_18_0.jpg"
+    },
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-107.jpg",
+      "local": "/images/2000_18_1.jpg",
+      "filename": "2000_18_1.jpg"
+    }
+  ],
+  "options": [
+    "The area of quadrilateral $I$ is more than the area of quadrilateral $II$.",
+    "The area of quadrilateral $I$ is less than the area of quadrilateral $II$.",
+    "The quadrilaterals have the same area and the same perimeter.",
+    "The quadrilaterals have the same area, but the perimeter of $I$ is more than the perimeter of $II$.",
+    "The quadrilaterals have the same area, but the perimeter of $I$ is less than the perimeter of $II$."
+  ],
+  "correct_answer": "E"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "2013_amc8_17",
+  "metadata": {
+    "year": 2013,
+    "number": 17,
+    "url": "https://wiki.randommath.com/amc8/2013/problem-17"
+  },
+  "content": {
+    "question_html": "<p>The sum of six consecutive positive integers is $2013$. What is the largest of these six integers?</p>",
+    "solutions": [
+      "<p>The average of the six integers is $\\frac{2013}{6}=335.5$, so $2013=333+334+335+336+337+338$. The largest of the six integers is $338$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$335$",
+      "$338$",
+      "$340$",
+      "$345$",
+      "$350$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2010_amc8_04",
+  "metadata": {
+    "year": 2010,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/2010/problem-4"
+  },
+  "content": {
+    "question_html": "<p>What is the sum of the mean, median, and mode of the numbers $2, 3, 0, 3, 1, 4, 0, 3$?</p>",
+    "solutions": [
+      "<p>Arrange the numbers in increasing order: $0, 0, 1, 2, 3, 3, 3, 4$. The mean is the sum divided by $8$, or $\\frac{16}{8}=2$. The median is halfway between $2$ and $3$, or $2.5$. The mode is $3$, because there are more $3's$ than any other number. The sum of the mean, median, and mode is $2+2.5+3=7.5$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$6.5$",
+      "$7$",
+      "$7.5$",
+      "$8.5$",
+      "$9$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    }
+  ]
+}

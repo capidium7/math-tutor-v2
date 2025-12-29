@@ -1,0 +1,57 @@
+{
+  "id": "1998_amc8_13",
+  "metadata": {
+    "year": 1998,
+    "number": 13,
+    "url": "https://wiki.randommath.com/amc8/1998/problem-13"
+  },
+  "content": {
+    "question_html": "<p><strong>Problem:</strong><br/>What is the ratio of the area of the shaded square to the area of the large square? (The figure is drawn to scale.)</p><div><img src=\"/images/1998_13_0.jpg\"/></div>",
+    "solutions": [
+      "<p><strong>Solution:</strong></p><p>Divide the square into $16$ smaller squares as shown. The shaded square is formed from $4$ halfsquares, so its area is $2$. The ratio $2$ to $16$ is $\\frac{1}{8}$.</p><div><img src=\"/images/1998_13_1.jpg\"/></div><p><strong>Note:</strong> There are several other ways to divide the region to show this.</p>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-090.jpg",
+        "local": "/images/1998_13_0.jpg",
+        "filename": "1998_13_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-093.jpg",
+        "local": "/images/1998_13_1.jpg",
+        "filename": "1998_13_1.jpg"
+      }
+    ],
+    "options": [
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{7}$",
+      "$\\frac{1}{8}$",
+      "$\\frac{1}{12}$",
+      "$\\frac{1}{16}$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 3,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "ratios_proportions_mixtures",
+      "tag_name": "Ratios, Proportions & Mixtures"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "coordinate_geometry",
+      "tag_name": "Coordinate Geometry"
+    },
+    {
+      "category_id": "counting_probability",
+      "tag_id": "probability",
+      "tag_name": "Probability"
+    }
+  ]
+}

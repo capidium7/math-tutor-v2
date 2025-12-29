@@ -1,0 +1,38 @@
+{
+  "id": "1992_amc8_03",
+  "metadata": {
+    "year": 1992,
+    "number": 3,
+    "url": "https://wiki.randommath.com/amc8/1992/problem-3"
+  },
+  "content": {
+    "question_html": "What is the largest difference that can be formed by subtracting two numbers chosen from the set $\\{-16, -4, 0, 2, 4, 12\\}$?",
+    "solutions": [
+      "<p>To obtain the largest difference, subtract the smallest number, $-16$, from the largest number, $12$. Thus $12 - (-16) = 28$.</p>",
+      "<p>Graphing the numbers on the number line, the difference is represented by the distance between two points. The largest difference would be represented by the longest distance between numbers, which is the distance between $-16$ and $12$, a distance of $28$.</p><div><img src=\"/images/1992_03_0.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-046.jpg",
+        "local": "/images/1992_03_0.jpg",
+        "filename": "1992_03_0.jpg"
+      }
+    ],
+    "options": [
+      "$10$",
+      "$12$",
+      "$16$",
+      "$28$",
+      "$48$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

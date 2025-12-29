@@ -1,0 +1,14 @@
+{
+  "id": "2014_amc8_02",
+  "year": 2014,
+  "number": 2,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2014 AMC8 Problem 2</h1>\n<p><strong>Problem:</strong><br/>\nPaul owes Paula <span><span><math><mrow><mn>35</mn></mrow>35</math></span></span> cents and has a pocket full of <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span>-cent coins, <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span>-cent coins, and <span><span><math><mrow><mn>25</mn></mrow>25</math></span></span> -cent coins that he can use to pay her. What is the difference between the largest and the smallest number of coins he can use to pay her?</p>\n<div><img src=\"/images/2014_02_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>1</mn></mrow>1</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>3</mn></mrow>3</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>To use the largest number of coins, Paul would use only <span><span><math><mrow><mn>5</mn></mrow>5</math></span></span>-cent coins. Because <span><span><math><mrow><mn>35</mn><mo>=</mo><mn>5</mn><mo>\u22c5</mo><mn>7</mn></mrow>35=5 \\cdot 7</math></span></span>, the largest number of coins Paul can use is <span><span><math><mrow><mn>7</mn></mrow>7</math></span></span>. To use the smallest number of coins, Paul would use a <span><span><math><mrow><mn>25</mn></mrow>25</math></span></span>-cent coin and a <span><span><math><mrow><mn>10</mn></mrow>10</math></span></span>-cent coin, for a total of <span><span><math><mrow><mn>2</mn></mrow>2</math></span></span> coins. The difference between the largest and the smallest number of coins he can use is <span><span><math><mrow><mn>7</mn><mo>\u2212</mo><mn>2</mn><mo>=</mo><mn>5</mn></mrow>7-2=5</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>E</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{E}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2014/problem-2",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-226(2).jpg",
+      "local": "/images/2014_02_0.jpg",
+      "filename": "2014_02_0.jpg"
+    }
+  ]
+}

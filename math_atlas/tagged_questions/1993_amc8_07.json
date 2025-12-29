@@ -1,0 +1,32 @@
+{
+  "id": "1993_amc8_07",
+  "metadata": {
+    "year": 1993,
+    "number": 7,
+    "url": "https://wiki.randommath.com/amc8/1993/problem-7"
+  },
+  "content": {
+    "question_html": "<p>$3^{3}+3^{3}+3^{3}=$</p>",
+    "solutions": [
+      "<p>$3^{3}+3^{3}+3^{3}=3(3^{3})=3(3 \\times 3 \\times 3)=3 \\times 3 \\times 3 \\times 3=3^{4}.$</p>",
+      "<p>$3^{3}+3^{3}+3^{3}=27+27+27=81=9 \\times 9=3 \\times 3 \\times 3 \\times 3=3^{4}.$</p>"
+    ],
+    "images": [],
+    "options": [
+      "$3^{4}$",
+      "$9^{3}$",
+      "$3^{9}$",
+      "$27^{3}$",
+      "$3^{27}$"
+    ],
+    "correct_answer": "A"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

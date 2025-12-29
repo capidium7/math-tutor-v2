@@ -1,0 +1,8 @@
+{
+  "id": "1999_amc8_06",
+  "year": 1999,
+  "number": 6,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 1999 AMC8 Problem 6</h1>\n<p><strong>Problem:</strong><br/>\nBo, Coe, Flo, Jo, and Moe have different amounts of money. Neither Jo nor Bo has as much money as Flo. Both Bo and Coe have more than Moe. Jo has more than Moe, but less than Bo. Who has the least amount of money?</p>\n<p><strong>Answer Choices:</strong></p>\n<p>A. Bo <br/><br/>\nB. Coe <br/><br/>\nC. Flo <br/><br/>\nD. Jo <br/><br/>\nE. Moe <br/></p>\n<p><strong>Solution:</strong></p>\n<p>From the second sentence, Flo has more than someone so she can't have the least. From the third sentence both Bo and Coe have more than someone so that eliminates them. And, from the fourth sentence, Jo has more than someone, so that leaves only poor Moe!</p>\n<p><strong>Answe:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>E</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{E}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/1999/problem-6",
+  "saved_images": []
+}

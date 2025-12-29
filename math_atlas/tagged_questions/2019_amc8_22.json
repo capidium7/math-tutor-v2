@@ -1,0 +1,36 @@
+{
+  "id": "2019_amc8_22",
+  "metadata": {
+    "year": 2019,
+    "number": 22,
+    "url": "https://wiki.randommath.com/amc8/2019/problem-22"
+  },
+  "content": {
+    "question_html": "<p>A store increased the original price of a shirt by a certain percent and then decreased the new price by the same amount. Given that the resulting price was $84\\%$ of the original price, by what percent was the price increased and decreased?</p>",
+    "solutions": [
+      "<p>Suppose the original price of the shirt was $100$ dollars and the price was increased by $x$ percent, producing a new price of $100 + x$ dollars. Then decreasing the new price by $x$ percent is equivalent to multiplying $100 + x$ by $(100 - x)$ percent. The resulting price was $84$ dollars. Thus</p><p>$$(100+x) \\cdot \\frac{100-x}{100}= 84$$</p><p>$$100^2-x^2 = 8400$$</p><p>$$x^2=1600$$</p><p>$$x=40$$</p><p>Therefore the percent of increase and decrease was $40\\%$</p>"
+    ],
+    "images": [],
+    "options": [
+      "$16$",
+      "$20$",
+      "$28$",
+      "$36$",
+      "$40$"
+    ],
+    "correct_answer": "E"
+  },
+  "difficulty": 5,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

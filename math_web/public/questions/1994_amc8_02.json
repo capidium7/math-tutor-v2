@@ -1,0 +1,42 @@
+{
+  "id": "1994_amc8_02",
+  "metadata": {
+    "year": 1994,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/1994/problem-2"
+  },
+  "content": {
+    "question_html": "<p>$\\frac{1}{10}+\\frac{2}{10}+\\frac{3}{10}+\\frac{4}{10}+\\frac{5}{10}+\\frac{6}{10}+\\frac{7}{10}+\\frac{8}{10}+\\frac{9}{10}+\\frac{55}{10}=$</p>",
+    "solutions": [
+      "<p>The sum of all the numerators is $1+2+3+4+5+6+7+8+9+55 = 45+55=100$. Consequently, the sum of all the fractions is $\\frac{100}{10}=10$.</p>",
+      "<p>Regroup the fractions before adding:</p><p>$$\\left(\\frac{1}{10} + \\frac{9}{10}\\right) + \\left(\\frac{2}{10} + \\frac{8}{10}\\right) + \\left(\\frac{3}{10} + \\frac{7}{10}\\right) + \\left(\\frac{4}{10} + \\frac{6}{10}\\right) + \\left(\\frac{5}{10} + \\frac{55}{10}\\right) = 1 + 1 + 1 + 1 + 6 = 10.$$</p>"
+    ],
+    "images": [],
+    "options": [
+      "$4 \\frac{1}{2}$",
+      "$6.4$",
+      "$9$",
+      "$10$",
+      "$11$"
+    ],
+    "correct_answer": "D"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "sequences_series_patterns",
+      "tag_name": "Sequences, Series & Patterns"
+    }
+  ]
+}

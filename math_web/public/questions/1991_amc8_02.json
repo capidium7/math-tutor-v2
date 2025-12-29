@@ -1,0 +1,31 @@
+{
+  "id": "1991_amc8_02",
+  "metadata": {
+    "year": 1991,
+    "number": 2,
+    "url": "https://wiki.randommath.com/amc8/1991/problem-2"
+  },
+  "content": {
+    "question_html": "<p>$\\frac{16+8}{4-2}=$</p>",
+    "solutions": [
+      "<p>Using the standard order of operations, first simplify the numerator and then the denominator. Finally compute the quotient:</p><p>$$\\frac{16+8}{4-2}=\\frac{24}{2}=12.$$</p><p><em>Note.</em> Keying $16+8 \\div 4-2$ on the calculator will give an incorrect answer for this problem. The problem means $(16+8) \\div(4-2)=24 \\div 2=12$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$4$",
+      "$8$",
+      "$12$",
+      "$16$",
+      "$20$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "1996_amc8_08",
+  "metadata": {
+    "year": 1996,
+    "number": 8,
+    "url": "https://wiki.randommath.com/amc8/1996/problem-8"
+  },
+  "content": {
+    "question_html": "<p>Points $A$ and $B$ are $10$ units apart. Points $B$ and $C$ are $4$ units apart. Points $C$ and $D$ are $3$ units apart. If $A$ and $D$ are as close as possible, then the number of units between them is</p>",
+    "solutions": [
+      "<p>The shortest distance occurs when the four points are collinear. Then $BC=4$ and $CD=3$ so that $AD=3$ as shown.</p>\n<div><img src=\"/images/1996_08_0.jpg\"/></div>",
+      "<p>Once $A$ and $B$ are chosen, $C$ can be anywhere on the circle of radius $4$ centered at $B$. The closest point to $A$ would be on the segment between $B$ and $A$. Then $D$ could be anywhere on the circle of radius $3$ centered at $C$. Once again the closest point to $A$ is on the line segment between $C$ and $A$. Thus the distance from $A$ to $D$ is $3$ units.</p>\n<div><img src=\"/images/1996_08_1.jpg\"/></div>"
+    ],
+    "images": [
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-080(2).jpg",
+        "local": "/images/1996_08_0.jpg",
+        "filename": "1996_08_0.jpg"
+      },
+      {
+        "original": "https://wiki.randommath.com/amc8/2024_07_03_a3afbc5968da103724c1g-080(1).jpg",
+        "local": "/images/1996_08_1.jpg",
+        "filename": "1996_08_1.jpg"
+      }
+    ],
+    "options": [
+      "$0$",
+      "$3$",
+      "$9$",
+      "$11$",
+      "$17$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "3d_geometry_spatial",
+      "tag_name": "3D Geometry & Spatial Visualization"
+    }
+  ]
+}

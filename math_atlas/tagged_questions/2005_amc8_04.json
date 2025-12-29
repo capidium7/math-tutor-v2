@@ -1,0 +1,46 @@
+{
+  "id": "2005_amc8_04",
+  "metadata": {
+    "year": 2005,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/2005/problem-4"
+  },
+  "content": {
+    "question_html": "A square and a triangle have equal perimeters. The lengths of the three sides of the triangle are $6.1 \\text{ cm}, 8.2 \\text{ cm}$ and $9.7 \\text{ cm}$. What is the area of the square in square centimeters?",
+    "solutions": [
+      "<p>The perimeter of the triangle is $6.1+8.2+9.7=24 \\text{ cm}$. The perimeter of the square is also $24 \\text{ cm}$. Each side of the square is $24 \\div 4=6 \\text{ cm}$. The area of the square is $6^{2}=36$ square centimeters.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$24$",
+      "$25$",
+      "$36$",
+      "$48$",
+      "$64$"
+    ],
+    "correct_answer": "C"
+  },
+  "difficulty": 1,
+  "tags": [
+    {
+      "category_id": "geometry",
+      "tag_id": "area_perimeter",
+      "tag_name": "Area & Perimeter"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fundamental_ops_estimation",
+      "tag_name": "Fundamental Operations & Estimation"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "fractions_decimals_percents",
+      "tag_name": "Fractions, Decimals & Percents"
+    },
+    {
+      "category_id": "geometry",
+      "tag_id": "triangles",
+      "tag_name": "Triangles"
+    }
+  ]
+}

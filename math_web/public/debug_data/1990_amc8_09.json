@@ -1,0 +1,21 @@
+{
+  "id": "1990_amc8_09",
+  "metadata": {
+    "year": 1990,
+    "number": 9,
+    "url": "https://wiki.randommath.com/amc8/1990/problem-9"
+  },
+  "question_html": "<p>The grading scale shown is used at Jones Junior High. The fifteen scores in Mr. Freeman's class were:</p><p>$89, 72, 54, 97, 77, 92, 85, 74, 75, 63, 84, 78, 71, 80, 90.$</p><p>In Mr. Freeman's class, what percent of the students received a grade of C?</p><p>$$ \\begin{array}{|c|c|} \\hline \\text{Grade} &amp; \\text{Range} \\\\ \\hline \\text{A} &amp; 93\\text{--}100 \\\\ \\hline \\text{B} &amp; 85\\text{--}92 \\\\ \\hline \\text{C} &amp; 75\\text{--}84 \\\\ \\hline \\text{D} &amp; 70\\text{--}74 \\\\ \\hline \\text{F} &amp; 0\\text{--}69 \\\\ \\hline \\end{array} $$</p>",
+  "solutions": [
+    "<p>Five of the fifteen scores $[77, 75, 84, 78, 80]$ are in the \"C range\", so the desired percent is $\\frac{5}{15}=\\frac{1}{3}=33 \\frac{1}{3} \\%$.</p>"
+  ],
+  "images": [],
+  "options": [
+    "$20 \\%$",
+    "$25 \\%$",
+    "$30 \\%$",
+    "$33 \\frac{1}{3} \\%$",
+    "$40 \\%$"
+  ],
+  "correct_answer": "D"
+}

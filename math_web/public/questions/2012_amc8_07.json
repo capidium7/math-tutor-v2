@@ -1,0 +1,37 @@
+{
+  "id": "2012_amc8_07",
+  "metadata": {
+    "year": 2012,
+    "number": 7,
+    "url": "https://wiki.randommath.com/amc8/2012/problem-7"
+  },
+  "content": {
+    "question_html": "<p>Isabella must take four $100$-point tests in her math class. Her goal is to achieve an average grade of at least $95$ on the tests. Her first two test scores were $97$ and $91$. After seeing her score on the third test, she realized that she could still reach her goal. What is the lowest possible score she could have made on the third test?</p>",
+    "solutions": [
+      "<p>To achieve an average grade of $95$ on the four tests, Isabella must score a total of $4 \\times 95=380$ points. She scored a total of $97+91=188$ points on her first two tests, so she must score a total of at least $380-188=192$ points on her last two tests. Because she can score at most $100$ on her fourth test, she must have scored at least $92$ on her third test.</p>",
+      "<p>Isabella's first score was $95+2$, her second score was $95-4$, and her fourth score can be at most $95+5$. Because she can still achieve an average score of $95$, her third score must have been at least $95-2+4-5=92$.</p>"
+    ],
+    "images": [],
+    "options": [
+      "$90$",
+      "$92$",
+      "$95$",
+      "$96$",
+      "$97$"
+    ],
+    "correct_answer": "B"
+  },
+  "difficulty": 2,
+  "tags": [
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "statistics_data_analysis",
+      "tag_name": "Statistics & Data Analysis"
+    },
+    {
+      "category_id": "arithmetic_algebra_data",
+      "tag_id": "linear_equations_inequalities",
+      "tag_name": "Linear Equations & Inequalities"
+    }
+  ]
+}

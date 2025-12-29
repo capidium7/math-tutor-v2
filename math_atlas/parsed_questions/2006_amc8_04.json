@@ -1,0 +1,27 @@
+{
+  "id": "2006_amc8_04",
+  "metadata": {
+    "year": 2006,
+    "number": 4,
+    "url": "https://wiki.randommath.com/amc8/2006/problem-4"
+  },
+  "question_html": "<p>Initially, a spinner points west. Chenille moves it clockwise $2\\frac{1}{4}$ revolutions and then counterclockwise $3\\frac{3}{4}$ revolutions. In what direction does the spinner point after the two moves?</p><div><img src=\"/images/2006_04_0.jpg\"/></div>",
+  "solutions": [
+    "<p>Ignore the number of complete revolutions because they do not affect direction. One-fourth of the distance around the circle clockwise from west is north. Three-fourths of the distance counter clockwise around the circle from north is east. Chenille's spinner points east.</p>"
+  ],
+  "images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-155.jpg",
+      "local": "/images/2006_04_0.jpg",
+      "filename": "2006_04_0.jpg"
+    }
+  ],
+  "options": [
+    "north",
+    "east",
+    "south",
+    "west",
+    "northwest"
+  ],
+  "correct_answer": "B"
+}

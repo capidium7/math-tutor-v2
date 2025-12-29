@@ -1,0 +1,14 @@
+{
+  "id": "2014_amc8_16",
+  "year": 2014,
+  "number": 16,
+  "html": "<body><div><page><template><div><h1><a>\u00b6</a> 2014 AMC8 Problem 16</h1>\n<p><strong>Problem:</strong><br/>\nThe \"Middle School Eight\" basketball conference has <span><span><math><mrow><mn>8</mn></mrow>8</math></span></span> teams. Every season, each team plays every other conference team twice (home and away), and each team also plays <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> games against non-conference opponents. What is the total number of games in a season involving \"Middle School Eight\" teams?</p>\n<div><img src=\"/images/2014_16_0.jpg\"/></div>\n<p><strong>Answer Choices:</strong></p>\n<p>A. <span><span><math><mrow><mn>60</mn></mrow>60</math></span></span> <br/><br/>\nB. <span><span><math><mrow><mn>88</mn></mrow>88</math></span></span> <br/><br/>\nC. <span><span><math><mrow><mn>96</mn></mrow>96</math></span></span> <br/><br/>\nD. <span><span><math><mrow><mn>144</mn></mrow>144</math></span></span> <br/><br/>\nE. <span><span><math><mrow><mn>160</mn></mrow>160</math></span></span> <br/></p>\n<p><strong>Solution:</strong></p>\n<p>Each team plays <span><span><math><mrow><mn>4</mn></mrow>4</math></span></span> non-conference games for a total of <span><span><math><mrow><mn>32</mn></mrow>32</math></span></span> games against non-conference opponents. Each team plays <span><span><math><mrow><mn>7</mn></mrow>7</math></span></span> conference games at home for a total of <span><span><math><mrow><mn>56</mn></mrow>56</math></span></span> games within the conference. The total number of games is <span><span><math><mrow><mn>32</mn><mo>+</mo><mn>56</mn><mo>=</mo><mn>88</mn></mrow>32+56=88</math></span></span>.</p>\n<p><strong>Answer:</strong> <span><span><math><mrow><menclose><mstyle><mstyle><mstyle><mi>B</mi></mstyle></mstyle></mstyle></menclose></mrow>\\boxed{B}</math></span></span>.</p>\n<hr/>\n<p><em>The problems on this page are the property of the MAA's <a>American Mathematics Competitions</a></em></p>\n</div></template><template><div><comments></comments></div></template></page></div>\n</body>",
+  "url": "https://wiki.randommath.com/amc8/2014/problem-16",
+  "saved_images": [
+    {
+      "original": "https://wiki.randommath.com/amc8/2024_07_03_55725ce4837894a77a2eg-229.jpg",
+      "local": "/images/2014_16_0.jpg",
+      "filename": "2014_16_0.jpg"
+    }
+  ]
+}
